@@ -112,11 +112,12 @@ def render(args: argparse.Namespace) -> list[Path]:
         raise ValueError("--per-class must be positive.")
     dataset_root = args.dataset.resolve()
     classes = parse_dataset_classes(dataset_root / "dataset.yaml")
-    rows = read_rows(dataset_root / "metadata" / "sample_manifest.csv")
+    manifest = getattr(args, "manifest", None) or dataset_root / "metadata" / "sample_manifest.csv"
+    rows = read_rows(manifest)
     selections = select_rows(rows, classes, args.splits, args.per_class)
 
     try:
-        from PIL import Image, ImageDraw
+        from PIL import Image, ImageDraw, ImageFont
     except ImportError as exc:
         raise RuntimeError("Pillow is required to render previews.") from exc
 
@@ -129,6 +130,8 @@ def render(args: argparse.Namespace) -> list[Path]:
         with Image.open(image_path) as source:
             image = source.convert("RGB")
         draw = ImageDraw.Draw(image)
+        font = ImageFont.load_default(size=max(14, round(max(image.size) / 60)))
+        stroke_scale = max(1, round(max(image.size) / 1920))
         label_lines = [
             line
             for line in label_path.read_text(encoding="utf-8").splitlines()
@@ -145,10 +148,10 @@ def render(args: argparse.Namespace) -> list[Path]:
             x2 = min(float(image.width), (box.center_x + box.width / 2) * image.width)
             y2 = min(float(image.height), (box.center_y + box.height / 2) * image.height)
             color = PALETTE[box.class_id % len(PALETTE)]
-            stroke = 7 if box.class_id == target_class_id else 3
+            stroke = (7 if box.class_id == target_class_id else 3) * stroke_scale
             draw.rectangle((x1, y1, x2, y2), outline=color, width=stroke)
             text = classes[box.class_id]
-            text_box = draw.textbbox((x1, y1), text)
+            text_box = draw.textbbox((x1, y1), text, font=font)
             text_height = text_box[3] - text_box[1]
             text_y = max(0, y1 - text_height - 6)
             text_bottom = max(text_y, y1)
@@ -156,18 +159,18 @@ def render(args: argparse.Namespace) -> list[Path]:
                 (x1, text_y, x1 + text_box[2] - text_box[0] + 8, text_bottom),
                 fill=color,
             )
-            draw.text((x1 + 4, text_y + 2), text, fill="black")
+            draw.text((x1 + 4, text_y + 2), text, fill="black", font=font)
 
         header = (
             f"{split} | {row['canonical_task_id']} | frame {row['source_frame']} | "
             f"target: {classes[target_class_id]}"
         )
-        header_box = draw.textbbox((0, 0), header)
+        header_box = draw.textbbox((0, 0), header, font=font)
         draw.rectangle(
             (0, 0, image.width, header_box[3] - header_box[1] + 12),
             fill="black",
         )
-        draw.text((6, 6), header, fill="white")
+        draw.text((6, 6), header, fill="white", font=font)
 
         occurrence[(split, target_class_id)] += 1
         output_name = (

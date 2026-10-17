@@ -360,7 +360,8 @@ def validate(args: argparse.Namespace) -> dict[str, object]:
                         raise ValueError(
                             f"format={image.format}, size={image.size}"
                         )
-                    image.verify()
+                    # JPEG verify() alone checks headers, not the compressed pixels.
+                    image.load()
             except Exception as exc:  # Pillow exposes several decoder exceptions.
                 corrupt_images += 1
                 add_finding(
@@ -377,6 +378,9 @@ def validate(args: argparse.Namespace) -> dict[str, object]:
             class_counts[(split, box.class_id)] += 1
         observed_tasks_by_split[split].add(task_id)
         observed_participants_by_split[split].add(participant)
+        progress_every = int(getattr(args, "progress_every", 0))
+        if progress_every > 0 and (row_number - 1) % progress_every == 0:
+            print(f"Checked {row_number - 1:,}/{len(rows):,} image/label pairs", flush=True)
 
     actual_images = {
         path.relative_to(dataset_root).as_posix()

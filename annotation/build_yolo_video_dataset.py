@@ -40,6 +40,7 @@ EVENT_LABELS = (
     "Gel applied",
     "first_paddle_taken",
     "second_paddle_taken",
+    "first_paddle_firmly_on_the_chest",
     "paddles_firmly_on_chest",
     "both_paddle_buttons_pressed",
     "shock_delivered_on_screen",
