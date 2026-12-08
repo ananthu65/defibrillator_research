@@ -1,0 +1,122 @@
+{
+ "proc_s": 0.6009950637817383,
+ "audio_s": 26.7633125,
+ "kept_s": 16.736,
+ "text": " So, oxygen away, continue CPR, charging, the gel, CPR away, I am going to delay the shock, continue CPR.",
+ "words": [
+  {
+   "word": " So,",
+   "start": 0.0,
+   "end": 0.84,
+   "prob": 0.052
+  },
+  {
+   "word": " oxygen",
+   "start": 0.94,
+   "end": 1.72,
+   "prob": 0.201
+  },
+  {
+   "word": " away,",
+   "start": 1.72,
+   "end": 2.12,
+   "prob": 0.588
+  },
+  {
+   "word": " continue",
+   "start": 2.28,
+   "end": 2.6,
+   "prob": 0.603
+  },
+  {
+   "word": " CPR,",
+   "start": 2.6,
+   "end": 3.28,
+   "prob": 0.461
+  },
+  {
+   "word": " charging,",
+   "start": 3.88,
+   "end": 5.28,
+   "prob": 0.775
+  },
+  {
+   "word": " the",
+   "start": 5.96,
+   "end": 6.74,
+   "prob": 0.067
+  },
+  {
+   "word": " gel,",
+   "start": 6.74,
+   "end": 7.22,
+   "prob": 0.798
+  },
+  {
+   "word": " CPR",
+   "start": 8.32,
+   "end": 8.78,
+   "prob": 0.978
+  },
+  {
+   "word": " away,",
+   "start": 8.78,
+   "end": 9.18,
+   "prob": 0.971
+  },
+  {
+   "word": " I",
+   "start": 9.54,
+   "end": 11.42,
+   "prob": 0.558
+  },
+  {
+   "word": " am",
+   "start": 11.42,
+   "end": 11.52,
+   "prob": 0.92
+  },
+  {
+   "word": " going",
+   "start": 11.52,
+   "end": 11.76,
+   "prob": 0.989
+  },
+  {
+   "word": " to",
+   "start": 11.76,
+   "end": 11.92,
+   "prob": 0.987
+  },
+  {
+   "word": " delay",
+   "start": 11.92,
+   "end": 12.4,
+   "prob": 0.415
+  },
+  {
+   "word": " the",
+   "start": 12.4,
+   "end": 12.68,
+   "prob": 0.95
+  },
+  {
+   "word": " shock,",
+   "start": 12.68,
+   "end": 12.96,
+   "prob": 0.719
+  },
+  {
+   "word": " continue",
+   "start": 14.58,
+   "end": 15.06,
+   "prob": 0.91
+  },
+  {
+   "word": " CPR.",
+   "start": 15.06,
+   "end": 15.58,
+   "prob": 0.971
+  }
+ ]
+}

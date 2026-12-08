@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.7741901874542236,
+ "audio_s": 19.0933125,
+ "text": " Pre-play oxygen away all stand clear, continue chest compressions, charging, applying gel, stop, start.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "word": "-play",
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "word": " oxygen",
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "word": " away",
+   "start": 1.1,
+   "end": 1.58
+  },
+  {
+   "word": " all",
+   "start": 1.58,
+   "end": 2.22
+  },
+  {
+   "word": " stand",
+   "start": 2.22,
+   "end": 2.46
+  },
+  {
+   "word": " clear,",
+   "start": 2.46,
+   "end": 3.02
+  },
+  {
+   "word": " continue",
+   "start": 3.8,
+   "end": 3.9
+  },
+  {
+   "word": " chest",
+   "start": 3.9,
+   "end": 4.12
+  },
+  {
+   "word": " compressions,",
+   "start": 4.12,
+   "end": 4.74
+  },
+  {
+   "word": " charging,",
+   "start": 5.24,
+   "end": 5.68
+  },
+  {
+   "word": " applying",
+   "start": 6.2,
+   "end": 7.24
+  },
+  {
+   "word": " gel,",
+   "start": 7.24,
+   "end": 7.6
+  },
+  {
+   "word": " stop,",
+   "start": 14.26,
+   "end": 15.38
+  },
+  {
+   "word": " start.",
+   "start": 15.38,
+   "end": 16.5
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "proc_s": 0.8637619018554688,
+ "audio_s": 15.33,
+ "text": " One. Continue to CBR, oxygen and other survey. Stop CBR. Stop CBR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " Continue",
+   "start": 0.8,
+   "end": 1.12
+  },
+  {
+   "word": " to",
+   "start": 1.12,
+   "end": 1.34
+  },
+  {
+   "word": " CBR,",
+   "start": 1.34,
+   "end": 1.56
+  },
+  {
+   "word": " oxygen",
+   "start": 1.74,
+   "end": 1.94
+  },
+  {
+   "word": " and",
+   "start": 1.94,
+   "end": 2.1
+  },
+  {
+   "word": " other",
+   "start": 2.1,
+   "end": 2.36
+  },
+  {
+   "word": " survey.",
+   "start": 2.36,
+   "end": 3.12
+  },
+  {
+   "word": " Stop",
+   "start": 7.46,
+   "end": 7.62
+  },
+  {
+   "word": " CBR.",
+   "start": 7.62,
+   "end": 8.0
+  },
+  {
+   "word": " Stop",
+   "start": 13.16,
+   "end": 13.3
+  },
+  {
+   "word": " CBR.",
+   "start": 13.3,
+   "end": 13.66
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "proc_s": 1.194300889968872,
+ "audio_s": 18.03,
+ "text": " We can do this again. We can do this again. We can do it. We can do it. We can do it. We can do it. We can do it. We can do it.",
+ "words": [
+  {
+   "word": " We",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": " can",
+   "start": 0.16,
+   "end": 0.16
+  },
+  {
+   "word": " do",
+   "start": 0.16,
+   "end": 0.16
+  },
+  {
+   "word": " this",
+   "start": 0.16,
+   "end": 0.16
+  },
+  {
+   "word": " again.",
+   "start": 0.16,
+   "end": 0.26
+  },
+  {
+   "word": " We",
+   "start": 0.54,
+   "end": 1.02
+  },
+  {
+   "word": " can",
+   "start": 1.02,
+   "end": 1.06
+  },
+  {
+   "word": " do",
+   "start": 1.06,
+   "end": 1.16
+  },
+  {
+   "word": " this",
+   "start": 1.16,
+   "end": 1.32
+  },
+  {
+   "word": " again.",
+   "start": 1.32,
+   "end": 1.42
+  },
+  {
+   "word": " We",
+   "start": 2.94,
+   "end": 3.28
+  },
+  {
+   "word": " can",
+   "start": 3.28,
+   "end": 3.4
+  },
+  {
+   "word": " do",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "word": " it.",
+   "start": 3.52,
+   "end": 3.64
+  },
+  {
+   "word": " We",
+   "start": 5.52,
+   "end": 6.0
+  },
+  {
+   "word": " can",
+   "start": 6.0,
+   "end": 6.02
+  },
+  {
+   "word": " do",
+   "start": 6.02,
+   "end": 7.48
+  },
+  {
+   "word": " it.",
+   "start": 7.48,
+   "end": 7.48
+  },
+  {
+   "word": " We",
+   "start": 9.16,
+   "end": 9.4
+  },
+  {
+   "word": " can",
+   "start": 9.4,
+   "end": 9.4
+  },
+  {
+   "word": " do",
+   "start": 9.4,
+   "end": 9.98
+  },
+  {
+   "word": " it.",
+   "start": 9.98,
+   "end": 10.16
+  },
+  {
+   "word": " We",
+   "start": 10.94,
+   "end": 10.94
+  },
+  {
+   "word": " can",
+   "start": 10.94,
+   "end": 10.94
+  },
+  {
+   "word": " do",
+   "start": 10.94,
+   "end": 14.14
+  },
+  {
+   "word": " it.",
+   "start": 14.14,
+   "end": 14.26
+  },
+  {
+   "word": " We",
+   "start": 14.88,
+   "end": 15.36
+  },
+  {
+   "word": " can",
+   "start": 15.36,
+   "end": 15.36
+  },
+  {
+   "word": " do",
+   "start": 15.36,
+   "end": 15.52
+  },
+  {
+   "word": " it.",
+   "start": 15.52,
+   "end": 16.0
+  },
+  {
+   "word": " We",
+   "start": 16.36,
+   "end": 16.84
+  },
+  {
+   "word": " can",
+   "start": 16.84,
+   "end": 16.84
+  },
+  {
+   "word": " do",
+   "start": 16.84,
+   "end": 16.94
+  },
+  {
+   "word": " it.",
+   "start": 16.94,
+   "end": 17.38
+  }
+ ]
+}

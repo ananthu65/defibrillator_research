@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.9299948215484619,
+ "audio_s": 18.24,
+ "text": " Free Chlorine Oxygen away, all stand clear, continue chest compressions, charging, applying gel, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.6
+  },
+  {
+   "word": " Chlorine",
+   "start": 0.6,
+   "end": 0.9
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.9,
+   "end": 1.22
+  },
+  {
+   "word": " away,",
+   "start": 1.22,
+   "end": 1.56
+  },
+  {
+   "word": " all",
+   "start": 2.18,
+   "end": 2.4
+  },
+  {
+   "word": " stand",
+   "start": 2.4,
+   "end": 2.66
+  },
+  {
+   "word": " clear,",
+   "start": 2.66,
+   "end": 3.06
+  },
+  {
+   "word": " continue",
+   "start": 3.34,
+   "end": 3.64
+  },
+  {
+   "word": " chest",
+   "start": 3.64,
+   "end": 3.92
+  },
+  {
+   "word": " compressions,",
+   "start": 3.92,
+   "end": 4.56
+  },
+  {
+   "word": " charging,",
+   "start": 5.12,
+   "end": 5.48
+  },
+  {
+   "word": " applying",
+   "start": 7.16,
+   "end": 7.62
+  },
+  {
+   "word": " gel,",
+   "start": 7.62,
+   "end": 7.96
+  },
+  {
+   "word": " stop,",
+   "start": 10.16,
+   "end": 11.6
+  },
+  {
+   "word": " start.",
+   "start": 13.12,
+   "end": 16.3
+  }
+ ]
+}

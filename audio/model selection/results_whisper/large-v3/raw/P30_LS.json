@@ -1,0 +1,67 @@
+{
+ "proc_s": 4.491779327392578,
+ "audio_s": 17.73,
+ "text": " One. Continue CPR. Oxygen away. Abuse away. Charging. Again gel. Stop. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " Continue",
+   "start": 0.24,
+   "end": 0.72
+  },
+  {
+   "word": " CPR.",
+   "start": 0.72,
+   "end": 1.18
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.68,
+   "end": 2.36
+  },
+  {
+   "word": " away.",
+   "start": 2.36,
+   "end": 2.6
+  },
+  {
+   "word": " Abuse",
+   "start": 2.74,
+   "end": 3.18
+  },
+  {
+   "word": " away.",
+   "start": 3.18,
+   "end": 3.42
+  },
+  {
+   "word": " Charging.",
+   "start": 4.08,
+   "end": 4.76
+  },
+  {
+   "word": " Again",
+   "start": 5.42,
+   "end": 6.1
+  },
+  {
+   "word": " gel.",
+   "start": 6.1,
+   "end": 6.52
+  },
+  {
+   "word": " Stop.",
+   "start": 7.58,
+   "end": 8.26
+  },
+  {
+   "word": " Start.",
+   "start": 13.62,
+   "end": 14.3
+  }
+ ]
+}

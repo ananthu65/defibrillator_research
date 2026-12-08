@@ -1,0 +1,92 @@
+{
+ "proc_s": 2.2821731567382812,
+ "audio_s": 19.765,
+ "text": " Continue CPR, oxygen will be, if you want to be charging, a tangent. CPR will be. Stop.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.86
+  },
+  {
+   "word": " CPR,",
+   "start": 0.86,
+   "end": 1.24
+  },
+  {
+   "word": " oxygen",
+   "start": 1.76,
+   "end": 2.16
+  },
+  {
+   "word": " will",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "word": " be,",
+   "start": 2.4,
+   "end": 2.54
+  },
+  {
+   "word": " if",
+   "start": 3.08,
+   "end": 3.24
+  },
+  {
+   "word": " you",
+   "start": 3.24,
+   "end": 3.36
+  },
+  {
+   "word": " want",
+   "start": 3.36,
+   "end": 3.5
+  },
+  {
+   "word": " to",
+   "start": 3.5,
+   "end": 3.6
+  },
+  {
+   "word": " be",
+   "start": 3.6,
+   "end": 3.74
+  },
+  {
+   "word": " charging,",
+   "start": 3.74,
+   "end": 5.14
+  },
+  {
+   "word": " a",
+   "start": 5.74,
+   "end": 6.32
+  },
+  {
+   "word": " tangent.",
+   "start": 6.32,
+   "end": 6.76
+  },
+  {
+   "word": " CPR",
+   "start": 9.88,
+   "end": 10.68
+  },
+  {
+   "word": " will",
+   "start": 10.68,
+   "end": 10.92
+  },
+  {
+   "word": " be.",
+   "start": 10.92,
+   "end": 11.06
+  },
+  {
+   "word": " Stop.",
+   "start": 15.96,
+   "end": 17.36
+  }
+ ]
+}

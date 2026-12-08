@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.771202564239502,
+ "audio_s": 25.3966875,
+ "text": " Start. Continues his compressions. Preparing oxygen array all the way. Charging. Applying zero. Stop. Need your in shop? Start.",
+ "words": [
+  {
+   "word": " Start.",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "word": " Continues",
+   "start": 1.04,
+   "end": 1.4
+  },
+  {
+   "word": " his",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " compressions.",
+   "start": 1.62,
+   "end": 2.22
+  },
+  {
+   "word": " Preparing",
+   "start": 2.5,
+   "end": 2.74
+  },
+  {
+   "word": " oxygen",
+   "start": 2.74,
+   "end": 3.08
+  },
+  {
+   "word": " array",
+   "start": 3.08,
+   "end": 3.42
+  },
+  {
+   "word": " all",
+   "start": 3.42,
+   "end": 3.62
+  },
+  {
+   "word": " the",
+   "start": 3.62,
+   "end": 3.72
+  },
+  {
+   "word": " way.",
+   "start": 3.72,
+   "end": 4.26
+  },
+  {
+   "word": " Charging.",
+   "start": 5.48,
+   "end": 6.42
+  },
+  {
+   "word": " Applying",
+   "start": 7.34,
+   "end": 8.18
+  },
+  {
+   "word": " zero.",
+   "start": 8.18,
+   "end": 8.48
+  },
+  {
+   "word": " Stop.",
+   "start": 13.54,
+   "end": 14.08
+  },
+  {
+   "word": " Need",
+   "start": 19.4,
+   "end": 20.14
+  },
+  {
+   "word": " your",
+   "start": 20.14,
+   "end": 20.26
+  },
+  {
+   "word": " in",
+   "start": 20.26,
+   "end": 20.44
+  },
+  {
+   "word": " shop?",
+   "start": 20.44,
+   "end": 20.62
+  },
+  {
+   "word": " Start.",
+   "start": 23.0,
+   "end": 23.46
+  }
+ ]
+}

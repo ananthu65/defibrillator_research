@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.5096855163574219,
+ "audio_s": 17.984,
+ "text": " Pre-flowing oxygen away all stand clear Continue chest coefficients Charging Applying jail Stop Start",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": "-flowing",
+   "start": 0.4,
+   "end": 0.68
+  },
+  {
+   "word": " oxygen",
+   "start": 0.68,
+   "end": 0.88
+  },
+  {
+   "word": " away",
+   "start": 0.88,
+   "end": 1.36
+  },
+  {
+   "word": " all",
+   "start": 1.36,
+   "end": 1.92
+  },
+  {
+   "word": " stand",
+   "start": 1.92,
+   "end": 2.16
+  },
+  {
+   "word": " clear",
+   "start": 2.16,
+   "end": 2.68
+  },
+  {
+   "word": " Continue",
+   "start": 2.68,
+   "end": 3.74
+  },
+  {
+   "word": " chest",
+   "start": 3.74,
+   "end": 3.88
+  },
+  {
+   "word": " coefficients",
+   "start": 3.88,
+   "end": 4.26
+  },
+  {
+   "word": " Charging",
+   "start": 5.4,
+   "end": 6.36
+  },
+  {
+   "word": " Applying",
+   "start": 7.52,
+   "end": 8.0
+  },
+  {
+   "word": " jail",
+   "start": 8.0,
+   "end": 8.32
+  },
+  {
+   "word": " Stop",
+   "start": 10.22,
+   "end": 10.7
+  },
+  {
+   "word": " Start",
+   "start": 15.98,
+   "end": 16.46
+  }
+ ]
+}

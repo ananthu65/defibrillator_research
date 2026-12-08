@@ -1,0 +1,92 @@
+{
+ "proc_s": 1.4176533222198486,
+ "audio_s": 25.3966875,
+ "text": " Start. Continuous test compression, pre-maintain oxygen all the way, charging. Applying gel. Stop. Neeluring shock. Start.",
+ "words": [
+  {
+   "word": " Start.",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " Continuous",
+   "start": 0.78,
+   "end": 1.32
+  },
+  {
+   "word": " test",
+   "start": 1.32,
+   "end": 1.54
+  },
+  {
+   "word": " compression,",
+   "start": 1.54,
+   "end": 1.92
+  },
+  {
+   "word": " pre",
+   "start": 2.24,
+   "end": 2.52
+  },
+  {
+   "word": "-maintain",
+   "start": 2.52,
+   "end": 2.74
+  },
+  {
+   "word": " oxygen",
+   "start": 2.74,
+   "end": 3.04
+  },
+  {
+   "word": " all",
+   "start": 3.04,
+   "end": 3.34
+  },
+  {
+   "word": " the",
+   "start": 3.34,
+   "end": 3.7
+  },
+  {
+   "word": " way,",
+   "start": 3.7,
+   "end": 3.94
+  },
+  {
+   "word": " charging.",
+   "start": 4.34,
+   "end": 5.72
+  },
+  {
+   "word": " Applying",
+   "start": 7.34,
+   "end": 8.14
+  },
+  {
+   "word": " gel.",
+   "start": 8.14,
+   "end": 8.42
+  },
+  {
+   "word": " Stop.",
+   "start": 13.2,
+   "end": 14.0
+  },
+  {
+   "word": " Neeluring",
+   "start": 19.86,
+   "end": 20.26
+  },
+  {
+   "word": " shock.",
+   "start": 20.26,
+   "end": 20.56
+  },
+  {
+   "word": " Start.",
+   "start": 22.58,
+   "end": 23.38
+  }
+ ]
+}

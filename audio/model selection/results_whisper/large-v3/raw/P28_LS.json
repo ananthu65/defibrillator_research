@@ -1,0 +1,22 @@
+{
+ "proc_s": 1.5984854698181152,
+ "audio_s": 22.2983125,
+ "text": " one stop continuous",
+ "words": [
+  {
+   "word": " one",
+   "start": 8.06,
+   "end": 9.46
+  },
+  {
+   "word": " stop",
+   "start": 9.46,
+   "end": 9.48
+  },
+  {
+   "word": " continuous",
+   "start": 11.32,
+   "end": 12.72
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "proc_s": 1.2756543159484863,
+ "audio_s": 20.6933125,
+ "text": " Anyway, on this leg, I'm going to give it a step, and I'm going to charge it. I'm going to charge it. Let's go. Start.",
+ "words": [
+  {
+   "word": " Anyway,",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "word": " on",
+   "start": 0.88,
+   "end": 0.9
+  },
+  {
+   "word": " this",
+   "start": 0.9,
+   "end": 1.12
+  },
+  {
+   "word": " leg,",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "word": " I'm",
+   "start": 1.54,
+   "end": 1.62
+  },
+  {
+   "word": " going",
+   "start": 1.62,
+   "end": 1.66
+  },
+  {
+   "word": " to",
+   "start": 1.66,
+   "end": 1.7
+  },
+  {
+   "word": " give",
+   "start": 1.7,
+   "end": 1.7
+  },
+  {
+   "word": " it",
+   "start": 1.7,
+   "end": 1.9
+  },
+  {
+   "word": " a",
+   "start": 1.9,
+   "end": 2.06
+  },
+  {
+   "word": " step,",
+   "start": 2.06,
+   "end": 2.3
+  },
+  {
+   "word": " and",
+   "start": 2.84,
+   "end": 3.26
+  },
+  {
+   "word": " I'm",
+   "start": 3.26,
+   "end": 3.26
+  },
+  {
+   "word": " going",
+   "start": 3.26,
+   "end": 3.4
+  },
+  {
+   "word": " to",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "word": " charge",
+   "start": 3.52,
+   "end": 4.02
+  },
+  {
+   "word": " it.",
+   "start": 4.02,
+   "end": 5.86
+  },
+  {
+   "word": " I'm",
+   "start": 5.92,
+   "end": 5.92
+  },
+  {
+   "word": " going",
+   "start": 5.92,
+   "end": 5.92
+  },
+  {
+   "word": " to",
+   "start": 5.92,
+   "end": 5.92
+  },
+  {
+   "word": " charge",
+   "start": 5.92,
+   "end": 5.92
+  },
+  {
+   "word": " it.",
+   "start": 5.92,
+   "end": 6.2
+  },
+  {
+   "word": " Let's",
+   "start": 9.98,
+   "end": 10.54
+  },
+  {
+   "word": " go.",
+   "start": 10.54,
+   "end": 10.72
+  },
+  {
+   "word": " Start.",
+   "start": 15.02,
+   "end": 15.58
+  }
+ ]
+}

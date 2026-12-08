@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.7598648071289062,
+ "audio_s": 17.73,
+ "kept_s": 17.73,
+ "text": " One. Okay, continue CPR. Oxygen away. Address away. Charging. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.24,
+   "prob": 0.218
+  },
+  {
+   "word": " Okay,",
+   "start": 0.38,
+   "end": 0.6,
+   "prob": 0.162
+  },
+  {
+   "word": " continue",
+   "start": 0.6,
+   "end": 0.9,
+   "prob": 0.013
+  },
+  {
+   "word": " CPR.",
+   "start": 0.9,
+   "end": 1.4,
+   "prob": 0.981
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.66,
+   "end": 2.44,
+   "prob": 0.952
+  },
+  {
+   "word": " away.",
+   "start": 2.44,
+   "end": 2.72,
+   "prob": 0.938
+  },
+  {
+   "word": " Address",
+   "start": 2.92,
+   "end": 3.28,
+   "prob": 0.544
+  },
+  {
+   "word": " away.",
+   "start": 3.28,
+   "end": 3.62,
+   "prob": 0.993
+  },
+  {
+   "word": " Charging.",
+   "start": 4.14,
+   "end": 4.78,
+   "prob": 0.993
+  },
+  {
+   "word": " Applying",
+   "start": 5.72,
+   "end": 6.3,
+   "prob": 0.237
+  },
+  {
+   "word": " gel.",
+   "start": 6.3,
+   "end": 6.66,
+   "prob": 0.862
+  },
+  {
+   "word": " Stop.",
+   "start": 7.58,
+   "end": 8.24,
+   "prob": 0.928
+  },
+  {
+   "word": " Start.",
+   "start": 13.36,
+   "end": 14.36,
+   "prob": 0.816
+  }
+ ]
+}

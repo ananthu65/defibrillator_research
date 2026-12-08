@@ -1,0 +1,86 @@
+{
+ "proc_s": 1.0025696754455566,
+ "audio_s": 40.9283125,
+ "kept_s": 40.9283125,
+ "text": " One. Start. Oxygen away. Continue CPR. Others away. Charging. Stop CPR. I'm sorry.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.14,
+   "prob": 0.172
+  },
+  {
+   "word": " Start.",
+   "start": 0.32,
+   "end": 0.62,
+   "prob": 0.341
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.98,
+   "end": 1.96,
+   "prob": 0.834
+  },
+  {
+   "word": " away.",
+   "start": 1.96,
+   "end": 2.42,
+   "prob": 0.817
+  },
+  {
+   "word": " Continue",
+   "start": 2.82,
+   "end": 3.64,
+   "prob": 0.233
+  },
+  {
+   "word": " CPR.",
+   "start": 3.64,
+   "end": 4.22,
+   "prob": 0.997
+  },
+  {
+   "word": " Others",
+   "start": 4.38,
+   "end": 4.66,
+   "prob": 0.902
+  },
+  {
+   "word": " away.",
+   "start": 4.66,
+   "end": 5.18,
+   "prob": 0.881
+  },
+  {
+   "word": " Charging.",
+   "start": 9.42,
+   "end": 10.46,
+   "prob": 0.812
+  },
+  {
+   "word": " Stop",
+   "start": 19.22,
+   "end": 20.26,
+   "prob": 0.978
+  },
+  {
+   "word": " CPR.",
+   "start": 20.26,
+   "end": 20.78,
+   "prob": 0.839
+  },
+  {
+   "word": " I'm",
+   "start": 33.42,
+   "end": 34.82,
+   "prob": 0.134
+  },
+  {
+   "word": " sorry.",
+   "start": 34.82,
+   "end": 36.22,
+   "prob": 0.263
+  }
+ ]
+}

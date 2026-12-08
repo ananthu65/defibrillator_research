@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.229970932006836,
+ "audio_s": 17.473125,
+ "text": " Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " flowing",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "word": " oxygen",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "word": " away.",
+   "start": 0.86,
+   "end": 1.26
+  },
+  {
+   "word": " All",
+   "start": 2.14,
+   "end": 2.38
+  },
+  {
+   "word": " stand",
+   "start": 2.38,
+   "end": 2.68
+  },
+  {
+   "word": " clear.",
+   "start": 2.68,
+   "end": 3.06
+  },
+  {
+   "word": " Continue",
+   "start": 3.34,
+   "end": 3.5
+  },
+  {
+   "word": " chest",
+   "start": 3.5,
+   "end": 3.78
+  },
+  {
+   "word": " compressions.",
+   "start": 3.78,
+   "end": 4.82
+  },
+  {
+   "word": " Charging.",
+   "start": 5.62,
+   "end": 6.36
+  },
+  {
+   "word": " Applying",
+   "start": 7.24,
+   "end": 8.06
+  },
+  {
+   "word": " gel.",
+   "start": 8.06,
+   "end": 8.36
+  },
+  {
+   "word": " Stop.",
+   "start": 10.36,
+   "end": 10.82
+  },
+  {
+   "word": " Start.",
+   "start": 15.06,
+   "end": 15.92
+  }
+ ]
+}

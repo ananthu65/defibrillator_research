@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.301316499710083,
+ "audio_s": 22.9950625,
+ "text": " Exhogena make continuous nuclear, listen to me. Mind you. Stop, see, yeah. Start, see, yeah.",
+ "words": [
+  {
+   "word": " Exhogena",
+   "start": 0.0,
+   "end": 0.82
+  },
+  {
+   "word": " make",
+   "start": 0.82,
+   "end": 1.08
+  },
+  {
+   "word": " continuous",
+   "start": 1.08,
+   "end": 1.5
+  },
+  {
+   "word": " nuclear,",
+   "start": 1.5,
+   "end": 1.98
+  },
+  {
+   "word": " listen",
+   "start": 2.24,
+   "end": 2.5
+  },
+  {
+   "word": " to",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "word": " me.",
+   "start": 2.72,
+   "end": 3.16
+  },
+  {
+   "word": " Mind",
+   "start": 5.06,
+   "end": 5.94
+  },
+  {
+   "word": " you.",
+   "start": 5.94,
+   "end": 6.38
+  },
+  {
+   "word": " Stop,",
+   "start": 9.78,
+   "end": 10.66
+  },
+  {
+   "word": " see,",
+   "start": 10.96,
+   "end": 10.98
+  },
+  {
+   "word": " yeah.",
+   "start": 11.06,
+   "end": 11.64
+  },
+  {
+   "word": " Start,",
+   "start": 20.1,
+   "end": 20.4
+  },
+  {
+   "word": " see,",
+   "start": 20.66,
+   "end": 20.66
+  },
+  {
+   "word": " yeah.",
+   "start": 21.12,
+   "end": 21.12
+  }
+ ]
+}

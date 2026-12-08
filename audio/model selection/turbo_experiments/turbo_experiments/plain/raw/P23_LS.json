@@ -1,0 +1,80 @@
+{
+ "proc_s": 0.6706562042236328,
+ "audio_s": 19.765,
+ "kept_s": 19.765,
+ "text": " continue CPR, oxygen away, everyone away, charging, uptime jail, CPR away, start.",
+ "words": [
+  {
+   "word": " continue",
+   "start": 0.0,
+   "end": 0.9,
+   "prob": 0.308
+  },
+  {
+   "word": " CPR,",
+   "start": 0.9,
+   "end": 1.38,
+   "prob": 0.824
+  },
+  {
+   "word": " oxygen",
+   "start": 1.62,
+   "end": 2.22,
+   "prob": 0.769
+  },
+  {
+   "word": " away,",
+   "start": 2.22,
+   "end": 2.58,
+   "prob": 0.583
+  },
+  {
+   "word": " everyone",
+   "start": 3.16,
+   "end": 3.42,
+   "prob": 0.344
+  },
+  {
+   "word": " away,",
+   "start": 3.42,
+   "end": 3.82,
+   "prob": 0.956
+  },
+  {
+   "word": " charging,",
+   "start": 5.04,
+   "end": 5.34,
+   "prob": 0.931
+  },
+  {
+   "word": " uptime",
+   "start": 5.74,
+   "end": 6.6,
+   "prob": 0.139
+  },
+  {
+   "word": " jail,",
+   "start": 6.6,
+   "end": 6.82,
+   "prob": 0.265
+  },
+  {
+   "word": " CPR",
+   "start": 7.58,
+   "end": 10.78,
+   "prob": 0.98
+  },
+  {
+   "word": " away,",
+   "start": 10.78,
+   "end": 11.1,
+   "prob": 0.994
+  },
+  {
+   "word": " start.",
+   "start": 16.88,
+   "end": 17.36,
+   "prob": 0.332
+  }
+ ]
+}

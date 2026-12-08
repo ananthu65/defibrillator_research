@@ -1,0 +1,107 @@
+{
+ "proc_s": 3.0065417289733887,
+ "audio_s": 19.63,
+ "text": " one. Could you see PR? Excuse me, I mean, could you see me? Sartee? Applying in? Stop seeing PR? Starts.",
+ "words": [
+  {
+   "word": " one.",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " Could",
+   "start": 0.82,
+   "end": 0.94
+  },
+  {
+   "word": " you",
+   "start": 0.94,
+   "end": 1.08
+  },
+  {
+   "word": " see",
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "word": " PR?",
+   "start": 1.28,
+   "end": 1.58
+  },
+  {
+   "word": " Excuse",
+   "start": 1.86,
+   "end": 2.0
+  },
+  {
+   "word": " me,",
+   "start": 2.0,
+   "end": 2.16
+  },
+  {
+   "word": " I",
+   "start": 2.16,
+   "end": 2.2
+  },
+  {
+   "word": " mean,",
+   "start": 2.2,
+   "end": 2.44
+  },
+  {
+   "word": " could",
+   "start": 2.56,
+   "end": 2.62
+  },
+  {
+   "word": " you",
+   "start": 2.62,
+   "end": 2.76
+  },
+  {
+   "word": " see",
+   "start": 2.76,
+   "end": 2.98
+  },
+  {
+   "word": " me?",
+   "start": 2.98,
+   "end": 2.98
+  },
+  {
+   "word": " Sartee?",
+   "start": 5.18,
+   "end": 5.74
+  },
+  {
+   "word": " Applying",
+   "start": 7.34,
+   "end": 7.9
+  },
+  {
+   "word": " in?",
+   "start": 7.9,
+   "end": 8.16
+  },
+  {
+   "word": " Stop",
+   "start": 9.98,
+   "end": 10.54
+  },
+  {
+   "word": " seeing",
+   "start": 10.54,
+   "end": 10.78
+  },
+  {
+   "word": " PR?",
+   "start": 10.78,
+   "end": 11.08
+  },
+  {
+   "word": " Starts.",
+   "start": 16.44,
+   "end": 17.0
+  }
+ ]
+}

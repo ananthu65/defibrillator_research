@@ -1,0 +1,117 @@
+{
+ "proc_s": 1.2358543872833252,
+ "audio_s": 19.2,
+ "text": " I'm going to see if we are listening to me, I'll do the charge. I'm going to bring you a... Store. Start.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " going",
+   "start": 0.28,
+   "end": 0.28
+  },
+  {
+   "word": " to",
+   "start": 0.28,
+   "end": 0.34
+  },
+  {
+   "word": " see",
+   "start": 0.34,
+   "end": 0.52
+  },
+  {
+   "word": " if",
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "word": " we",
+   "start": 0.64,
+   "end": 0.76
+  },
+  {
+   "word": " are",
+   "start": 0.76,
+   "end": 1.2
+  },
+  {
+   "word": " listening",
+   "start": 1.2,
+   "end": 1.66
+  },
+  {
+   "word": " to",
+   "start": 1.66,
+   "end": 1.92
+  },
+  {
+   "word": " me,",
+   "start": 1.92,
+   "end": 2.2
+  },
+  {
+   "word": " I'll",
+   "start": 2.32,
+   "end": 2.34
+  },
+  {
+   "word": " do",
+   "start": 2.34,
+   "end": 2.58
+  },
+  {
+   "word": " the",
+   "start": 2.58,
+   "end": 3.7
+  },
+  {
+   "word": " charge.",
+   "start": 3.7,
+   "end": 4.2
+  },
+  {
+   "word": " I'm",
+   "start": 5.32,
+   "end": 5.42
+  },
+  {
+   "word": " going",
+   "start": 5.42,
+   "end": 5.56
+  },
+  {
+   "word": " to",
+   "start": 5.56,
+   "end": 5.62
+  },
+  {
+   "word": " bring",
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "word": " you",
+   "start": 5.78,
+   "end": 6.56
+  },
+  {
+   "word": " a...",
+   "start": 6.56,
+   "end": 7.0
+  },
+  {
+   "word": " Store.",
+   "start": 9.58,
+   "end": 10.12
+  },
+  {
+   "word": " Start.",
+   "start": 14.36,
+   "end": 14.92
+  }
+ ]
+}

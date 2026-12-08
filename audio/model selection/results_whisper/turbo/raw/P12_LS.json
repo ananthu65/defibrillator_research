@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.5748422145843506,
+ "audio_s": 17.1633125,
+ "text": " One. Oxygen level all in it. Continue CPR. Charging. Stop CPR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.73,
+   "end": 1.04
+  },
+  {
+   "word": " level",
+   "start": 1.04,
+   "end": 1.3
+  },
+  {
+   "word": " all",
+   "start": 1.3,
+   "end": 1.52
+  },
+  {
+   "word": " in",
+   "start": 1.52,
+   "end": 1.66
+  },
+  {
+   "word": " it.",
+   "start": 1.66,
+   "end": 1.88
+  },
+  {
+   "word": " Continue",
+   "start": 2.12,
+   "end": 2.56
+  },
+  {
+   "word": " CPR.",
+   "start": 2.56,
+   "end": 3.0
+  },
+  {
+   "word": " Charging.",
+   "start": 3.58,
+   "end": 4.2
+  },
+  {
+   "word": " Stop",
+   "start": 7.82,
+   "end": 8.44
+  },
+  {
+   "word": " CPR.",
+   "start": 8.44,
+   "end": 8.72
+  }
+ ]
+}

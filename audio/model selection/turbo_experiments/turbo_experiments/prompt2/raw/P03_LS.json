@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.7492196559906006,
+ "audio_s": 21.1983125,
+ "kept_s": 21.1983125,
+ "text": " Free flowing oxygen away. Continue CPR. Other survey. Charging. Applying gel. Stop. Stop.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 1.12,
+   "prob": 0.207
+  },
+  {
+   "word": " flowing",
+   "start": 1.12,
+   "end": 1.38,
+   "prob": 0.664
+  },
+  {
+   "word": " oxygen",
+   "start": 1.38,
+   "end": 1.74,
+   "prob": 0.948
+  },
+  {
+   "word": " away.",
+   "start": 1.74,
+   "end": 2.1,
+   "prob": 0.537
+  },
+  {
+   "word": " Continue",
+   "start": 2.44,
+   "end": 2.72,
+   "prob": 0.396
+  },
+  {
+   "word": " CPR.",
+   "start": 2.72,
+   "end": 3.2,
+   "prob": 0.987
+  },
+  {
+   "word": " Other",
+   "start": 3.4,
+   "end": 3.6,
+   "prob": 0.192
+  },
+  {
+   "word": " survey.",
+   "start": 3.6,
+   "end": 3.94,
+   "prob": 0.707
+  },
+  {
+   "word": " Charging.",
+   "start": 4.74,
+   "end": 5.64,
+   "prob": 0.533
+  },
+  {
+   "word": " Applying",
+   "start": 6.06,
+   "end": 6.8,
+   "prob": 0.868
+  },
+  {
+   "word": " gel.",
+   "start": 6.8,
+   "end": 7.1,
+   "prob": 0.756
+  },
+  {
+   "word": " Stop.",
+   "start": 9.18,
+   "end": 10.08,
+   "prob": 0.973
+  },
+  {
+   "word": " Stop.",
+   "start": 15.56,
+   "end": 16.46,
+   "prob": 0.73
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.8490288257598877,
+ "audio_s": 33.024,
+ "kept_s": 12.782,
+ "text": " Okay. Others can continue CPR. I'm going to charge. CPR stop. Start CPR.",
+ "words": [
+  {
+   "word": " Okay.",
+   "start": 0.0,
+   "end": 0.04,
+   "prob": 0.054
+  },
+  {
+   "word": " Others",
+   "start": 0.42,
+   "end": 0.62,
+   "prob": 0.337
+  },
+  {
+   "word": " can",
+   "start": 0.62,
+   "end": 0.86,
+   "prob": 0.239
+  },
+  {
+   "word": " continue",
+   "start": 0.86,
+   "end": 1.94,
+   "prob": 0.192
+  },
+  {
+   "word": " CPR.",
+   "start": 1.94,
+   "end": 2.5,
+   "prob": 0.99
+  },
+  {
+   "word": " I'm",
+   "start": 2.72,
+   "end": 3.48,
+   "prob": 0.398
+  },
+  {
+   "word": " going",
+   "start": 3.48,
+   "end": 3.56,
+   "prob": 0.838
+  },
+  {
+   "word": " to",
+   "start": 3.56,
+   "end": 3.72,
+   "prob": 0.996
+  },
+  {
+   "word": " charge.",
+   "start": 3.72,
+   "end": 4.06,
+   "prob": 0.985
+  },
+  {
+   "word": " CPR",
+   "start": 5.52,
+   "end": 6.34,
+   "prob": 0.924
+  },
+  {
+   "word": " stop.",
+   "start": 6.34,
+   "end": 6.74,
+   "prob": 0.341
+  },
+  {
+   "word": " Start",
+   "start": 9.16,
+   "end": 9.98,
+   "prob": 0.106
+  },
+  {
+   "word": " CPR.",
+   "start": 9.98,
+   "end": 10.48,
+   "prob": 0.938
+  }
+ ]
+}

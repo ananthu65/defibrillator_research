@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.7614097595214844,
+ "audio_s": 19.63,
+ "text": " 1 Caduce CPR, Oxy and A, A, P and A, Saati, Replace engine, Stop CPR, Start",
+ "words": [
+  {
+   "word": " 1",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " Caduce",
+   "start": 0.34,
+   "end": 1.1
+  },
+  {
+   "word": " CPR,",
+   "start": 1.1,
+   "end": 1.6
+  },
+  {
+   "word": " Oxy",
+   "start": 1.74,
+   "end": 2.02
+  },
+  {
+   "word": " and",
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "word": " A,",
+   "start": 2.2,
+   "end": 2.34
+  },
+  {
+   "word": " A,",
+   "start": 2.48,
+   "end": 2.64
+  },
+  {
+   "word": " P",
+   "start": 2.72,
+   "end": 2.72
+  },
+  {
+   "word": " and",
+   "start": 2.72,
+   "end": 2.88
+  },
+  {
+   "word": " A,",
+   "start": 2.88,
+   "end": 3.08
+  },
+  {
+   "word": " Saati,",
+   "start": 5.12,
+   "end": 5.72
+  },
+  {
+   "word": " Replace",
+   "start": 7.26,
+   "end": 7.86
+  },
+  {
+   "word": " engine,",
+   "start": 7.86,
+   "end": 8.22
+  },
+  {
+   "word": " Stop",
+   "start": 10.28,
+   "end": 10.56
+  },
+  {
+   "word": " CPR,",
+   "start": 10.56,
+   "end": 11.08
+  },
+  {
+   "word": " Start",
+   "start": 16.26,
+   "end": 16.86
+  }
+ ]
+}

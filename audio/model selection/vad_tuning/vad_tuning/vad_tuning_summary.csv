@@ -1,0 +1,5 @@
+﻿variant,total WER %,total CER %,P WER %,GT WER %,phrases correct %,extra command words P,audio kept %
+vadA,19.63,16.59,26.08,0.61,73.8,17,55.5
+vadB,20.71,17.46,27.52,0.61,72.29,18,61.0
+vadC,19.02,15.47,25.46,0.0,73.8,17,62.5
+vadD,18.4,15.41,24.64,0.0,74.1,19,67.5

@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.0030877590179443,
+ "audio_s": 19.2,
+ "text": " Free-flowing oxygen nervous. All stand clear. Continue chest compressions. Charging. Applying gel. Stop. Stop.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 1.04
+  },
+  {
+   "word": "-flowing",
+   "start": 1.04,
+   "end": 1.26
+  },
+  {
+   "word": " oxygen",
+   "start": 1.26,
+   "end": 1.64
+  },
+  {
+   "word": " nervous.",
+   "start": 1.64,
+   "end": 2.02
+  },
+  {
+   "word": " All",
+   "start": 2.92,
+   "end": 3.02
+  },
+  {
+   "word": " stand",
+   "start": 3.02,
+   "end": 3.34
+  },
+  {
+   "word": " clear.",
+   "start": 3.34,
+   "end": 3.7
+  },
+  {
+   "word": " Continue",
+   "start": 4.0,
+   "end": 4.14
+  },
+  {
+   "word": " chest",
+   "start": 4.14,
+   "end": 4.46
+  },
+  {
+   "word": " compressions.",
+   "start": 4.46,
+   "end": 5.98
+  },
+  {
+   "word": " Charging.",
+   "start": 6.94,
+   "end": 7.5
+  },
+  {
+   "word": " Applying",
+   "start": 8.78,
+   "end": 9.12
+  },
+  {
+   "word": " gel.",
+   "start": 9.12,
+   "end": 9.46
+  },
+  {
+   "word": " Stop.",
+   "start": 11.58,
+   "end": 11.84
+  },
+  {
+   "word": " Stop.",
+   "start": 17.38,
+   "end": 18.14
+  }
+ ]
+}

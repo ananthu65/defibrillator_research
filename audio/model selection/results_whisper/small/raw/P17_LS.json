@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.9221751689910889,
+ "audio_s": 15.33,
+ "text": " One. Conduct a CPR optionally, others survey. Restore CPR. Restore CPR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": " Conduct",
+   "start": 0.48,
+   "end": 1.08
+  },
+  {
+   "word": " a",
+   "start": 1.08,
+   "end": 1.22
+  },
+  {
+   "word": " CPR",
+   "start": 1.22,
+   "end": 1.48
+  },
+  {
+   "word": " optionally,",
+   "start": 1.48,
+   "end": 2.04
+  },
+  {
+   "word": " others",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": " survey.",
+   "start": 2.32,
+   "end": 2.6
+  },
+  {
+   "word": " Restore",
+   "start": 7.2,
+   "end": 7.58
+  },
+  {
+   "word": " CPR.",
+   "start": 7.58,
+   "end": 7.9
+  },
+  {
+   "word": " Restore",
+   "start": 12.66,
+   "end": 13.26
+  },
+  {
+   "word": " CPR.",
+   "start": 13.26,
+   "end": 13.48
+  }
+ ]
+}

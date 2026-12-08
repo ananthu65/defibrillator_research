@@ -1,0 +1,32 @@
+{
+ "proc_s": 0.26248693466186523,
+ "audio_s": 31.2966875,
+ "text": " One, please stop. Thank you.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " please",
+   "start": 0.46,
+   "end": 0.46
+  },
+  {
+   "word": " stop.",
+   "start": 0.46,
+   "end": 0.6
+  },
+  {
+   "word": " Thank",
+   "start": 30.0,
+   "end": 30.38
+  },
+  {
+   "word": " you.",
+   "start": 30.38,
+   "end": 31.04
+  }
+ ]
+}

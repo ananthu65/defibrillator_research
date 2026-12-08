@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.9085354804992676,
+ "audio_s": 19.369125,
+ "text": " Free flow of engineering, all stand clear, continue transmissions, charging, applying due, stop, start. start",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.92
+  },
+  {
+   "word": " flow",
+   "start": 0.92,
+   "end": 1.08
+  },
+  {
+   "word": " of",
+   "start": 1.08,
+   "end": 1.3
+  },
+  {
+   "word": " engineering,",
+   "start": 1.3,
+   "end": 1.66
+  },
+  {
+   "word": " all",
+   "start": 2.3,
+   "end": 2.56
+  },
+  {
+   "word": " stand",
+   "start": 2.56,
+   "end": 2.92
+  },
+  {
+   "word": " clear,",
+   "start": 2.92,
+   "end": 3.44
+  },
+  {
+   "word": " continue",
+   "start": 3.64,
+   "end": 3.86
+  },
+  {
+   "word": " transmissions,",
+   "start": 3.86,
+   "end": 4.66
+  },
+  {
+   "word": " charging,",
+   "start": 5.36,
+   "end": 6.06
+  },
+  {
+   "word": " applying",
+   "start": 7.92,
+   "end": 7.92
+  },
+  {
+   "word": " due,",
+   "start": 7.92,
+   "end": 9.62
+  },
+  {
+   "word": " stop,",
+   "start": 13.98,
+   "end": 15.32
+  },
+  {
+   "word": " start.",
+   "start": 15.32,
+   "end": 16.0
+  },
+  {
+   "word": " start",
+   "start": 16.0,
+   "end": 16.68
+  }
+ ]
+}

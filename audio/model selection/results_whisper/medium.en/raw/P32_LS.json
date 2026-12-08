@@ -1,0 +1,47 @@
+{
+ "proc_s": 2.1538681983947754,
+ "audio_s": 19.2,
+ "text": " I'm going to charge an F9G. Stop. Stop.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " going",
+   "start": 0.24,
+   "end": 0.24
+  },
+  {
+   "word": " to",
+   "start": 0.24,
+   "end": 3.6
+  },
+  {
+   "word": " charge",
+   "start": 3.6,
+   "end": 3.88
+  },
+  {
+   "word": " an",
+   "start": 3.88,
+   "end": 5.38
+  },
+  {
+   "word": " F9G.",
+   "start": 5.38,
+   "end": 7.38
+  },
+  {
+   "word": " Stop.",
+   "start": 8.7,
+   "end": 10.04
+  },
+  {
+   "word": " Stop.",
+   "start": 13.92,
+   "end": 14.88
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "proc_s": 1.2818396091461182,
+ "audio_s": 17.5983125,
+ "kept_s": 14.0003125,
+ "kept_ranges": [
+  [
+   0.0,
+   6.48
+  ],
+  [
+   6.48,
+   7.48
+  ],
+  [
+   8.3,
+   10.64
+  ],
+  [
+   14.67,
+   16.27
+  ],
+  [
+   16.27,
+   17.6
+  ]
+ ],
+ "text": " Continue CPR. Exygenary. Adversary. Charging. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.04,
+   "prob": 0.01
+  },
+  {
+   "word": " CPR.",
+   "start": 1.04,
+   "end": 1.58,
+   "prob": 0.188
+  },
+  {
+   "word": " Exygenary.",
+   "start": 1.78,
+   "end": 2.46,
+   "prob": 0.356
+  },
+  {
+   "word": " Adversary.",
+   "start": 2.64,
+   "end": 3.18,
+   "prob": 0.542
+  },
+  {
+   "word": " Charging.",
+   "start": 3.5,
+   "end": 4.52,
+   "prob": 0.98
+  },
+  {
+   "word": " Applying",
+   "start": 5.24,
+   "end": 5.56,
+   "prob": 0.586
+  },
+  {
+   "word": " gel.",
+   "start": 5.56,
+   "end": 5.76,
+   "prob": 0.012
+  },
+  {
+   "word": " Stop",
+   "start": 7.6,
+   "end": 8.68,
+   "prob": 0.971
+  },
+  {
+   "word": " CPR.",
+   "start": 8.68,
+   "end": 9.06,
+   "prob": 0.884
+  },
+  {
+   "word": " Start.",
+   "start": 10.26,
+   "end": 11.26,
+   "prob": 0.772
+  }
+ ]
+}

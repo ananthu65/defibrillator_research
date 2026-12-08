@@ -1,0 +1,107 @@
+{
+ "proc_s": 1.803694725036621,
+ "audio_s": 20.6933125,
+ "text": " Now we add the salad, but we give it a test. Now we're going to chop it. Let's do. Stop.",
+ "words": [
+  {
+   "word": " Now",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " we",
+   "start": 0.24,
+   "end": 0.6
+  },
+  {
+   "word": " add",
+   "start": 0.6,
+   "end": 0.9
+  },
+  {
+   "word": " the",
+   "start": 0.9,
+   "end": 1.06
+  },
+  {
+   "word": " salad,",
+   "start": 1.06,
+   "end": 1.38
+  },
+  {
+   "word": " but",
+   "start": 1.52,
+   "end": 1.56
+  },
+  {
+   "word": " we",
+   "start": 1.56,
+   "end": 1.7
+  },
+  {
+   "word": " give",
+   "start": 1.7,
+   "end": 1.74
+  },
+  {
+   "word": " it",
+   "start": 1.74,
+   "end": 1.9
+  },
+  {
+   "word": " a",
+   "start": 1.9,
+   "end": 2.0
+  },
+  {
+   "word": " test.",
+   "start": 2.0,
+   "end": 2.08
+  },
+  {
+   "word": " Now",
+   "start": 2.38,
+   "end": 2.72
+  },
+  {
+   "word": " we're",
+   "start": 2.72,
+   "end": 3.42
+  },
+  {
+   "word": " going",
+   "start": 3.42,
+   "end": 3.42
+  },
+  {
+   "word": " to",
+   "start": 3.42,
+   "end": 3.5
+  },
+  {
+   "word": " chop",
+   "start": 3.5,
+   "end": 3.66
+  },
+  {
+   "word": " it.",
+   "start": 3.66,
+   "end": 4.0
+  },
+  {
+   "word": " Let's",
+   "start": 10.08,
+   "end": 10.56
+  },
+  {
+   "word": " do.",
+   "start": 10.56,
+   "end": 10.72
+  },
+  {
+   "word": " Stop.",
+   "start": 15.1,
+   "end": 15.58
+  }
+ ]
+}

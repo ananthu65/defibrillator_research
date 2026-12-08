@@ -1,0 +1,67 @@
+{
+ "proc_s": 0.7445423603057861,
+ "audio_s": 16.6633125,
+ "text": " Continue CPR, oxygen level, other select, charge, applying gel, stop CPR, stop.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.3
+  },
+  {
+   "word": " CPR,",
+   "start": 1.3,
+   "end": 1.74
+  },
+  {
+   "word": " oxygen",
+   "start": 1.94,
+   "end": 2.22
+  },
+  {
+   "word": " level,",
+   "start": 2.22,
+   "end": 2.56
+  },
+  {
+   "word": " other",
+   "start": 2.74,
+   "end": 2.88
+  },
+  {
+   "word": " select,",
+   "start": 2.88,
+   "end": 3.18
+  },
+  {
+   "word": " charge,",
+   "start": 4.02,
+   "end": 4.44
+  },
+  {
+   "word": " applying",
+   "start": 6.02,
+   "end": 7.0
+  },
+  {
+   "word": " gel,",
+   "start": 7.0,
+   "end": 7.26
+  },
+  {
+   "word": " stop",
+   "start": 7.74,
+   "end": 10.18
+  },
+  {
+   "word": " CPR,",
+   "start": 10.18,
+   "end": 10.58
+  },
+  {
+   "word": " stop.",
+   "start": 12.68,
+   "end": 15.38
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "proc_s": 0.7803010940551758,
+ "audio_s": 18.03,
+ "kept_s": 10.304,
+ "text": " Oxygen away. Continue CPR. Applying gel. Stop. Delivering shock. Continue.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.28,
+   "prob": 0.52
+  },
+  {
+   "word": " away.",
+   "start": 0.28,
+   "end": 0.54,
+   "prob": 0.927
+  },
+  {
+   "word": " Continue",
+   "start": 0.72,
+   "end": 1.22,
+   "prob": 0.898
+  },
+  {
+   "word": " CPR.",
+   "start": 1.22,
+   "end": 1.66,
+   "prob": 0.957
+  },
+  {
+   "word": " Applying",
+   "start": 2.7,
+   "end": 3.52,
+   "prob": 0.326
+  },
+  {
+   "word": " gel.",
+   "start": 3.52,
+   "end": 3.76,
+   "prob": 0.47
+  },
+  {
+   "word": " Stop.",
+   "start": 5.98,
+   "end": 6.8,
+   "prob": 0.397
+  },
+  {
+   "word": " Delivering",
+   "start": 7.46,
+   "end": 8.14,
+   "prob": 0.005
+  },
+  {
+   "word": " shock.",
+   "start": 8.14,
+   "end": 8.38,
+   "prob": 0.132
+  },
+  {
+   "word": " Continue.",
+   "start": 8.86,
+   "end": 9.54,
+   "prob": 0.951
+  }
+ ]
+}

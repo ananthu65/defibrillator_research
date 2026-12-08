@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.7621932029724121,
+ "audio_s": 20.33,
+ "text": " I am going to see PR, free-flowing oxygen away, others away, charging, a plunger, stop. Start.",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " am",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " going",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " to",
+   "start": 0.52,
+   "end": 0.52
+  },
+  {
+   "word": " see",
+   "start": 0.52,
+   "end": 2.06
+  },
+  {
+   "word": " PR,",
+   "start": 2.06,
+   "end": 2.46
+  },
+  {
+   "word": " free",
+   "start": 3.02,
+   "end": 4.32
+  },
+  {
+   "word": "-flowing",
+   "start": 4.32,
+   "end": 4.52
+  },
+  {
+   "word": " oxygen",
+   "start": 4.52,
+   "end": 4.94
+  },
+  {
+   "word": " away,",
+   "start": 4.94,
+   "end": 5.28
+  },
+  {
+   "word": " others",
+   "start": 5.8,
+   "end": 6.04
+  },
+  {
+   "word": " away,",
+   "start": 6.04,
+   "end": 6.44
+  },
+  {
+   "word": " charging,",
+   "start": 7.08,
+   "end": 8.2
+  },
+  {
+   "word": " a",
+   "start": 9.32,
+   "end": 9.94
+  },
+  {
+   "word": " plunger,",
+   "start": 9.94,
+   "end": 10.74
+  },
+  {
+   "word": " stop.",
+   "start": 11.3,
+   "end": 12.22
+  },
+  {
+   "word": " Start.",
+   "start": 17.42,
+   "end": 18.04
+  }
+ ]
+}

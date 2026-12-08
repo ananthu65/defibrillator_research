@@ -1,0 +1,107 @@
+{
+ "proc_s": 1.936035394668579,
+ "audio_s": 16.965,
+ "text": " one step. Continuous heat here, it is generally as a charging, flying gently, stop the heat here, stops the air.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " step.",
+   "start": 0.34,
+   "end": 0.98
+  },
+  {
+   "word": " Continuous",
+   "start": 1.18,
+   "end": 1.6
+  },
+  {
+   "word": " heat",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "word": " here,",
+   "start": 1.84,
+   "end": 2.14
+  },
+  {
+   "word": " it",
+   "start": 2.38,
+   "end": 2.42
+  },
+  {
+   "word": " is",
+   "start": 2.42,
+   "end": 2.48
+  },
+  {
+   "word": " generally",
+   "start": 2.48,
+   "end": 2.8
+  },
+  {
+   "word": " as",
+   "start": 2.8,
+   "end": 3.38
+  },
+  {
+   "word": " a",
+   "start": 3.38,
+   "end": 4.06
+  },
+  {
+   "word": " charging,",
+   "start": 4.06,
+   "end": 4.9
+  },
+  {
+   "word": " flying",
+   "start": 5.32,
+   "end": 6.24
+  },
+  {
+   "word": " gently,",
+   "start": 6.24,
+   "end": 7.26
+  },
+  {
+   "word": " stop",
+   "start": 8.84,
+   "end": 8.88
+  },
+  {
+   "word": " the",
+   "start": 8.88,
+   "end": 9.06
+  },
+  {
+   "word": " heat",
+   "start": 9.06,
+   "end": 9.18
+  },
+  {
+   "word": " here,",
+   "start": 9.18,
+   "end": 10.56
+  },
+  {
+   "word": " stops",
+   "start": 14.52,
+   "end": 14.64
+  },
+  {
+   "word": " the",
+   "start": 14.64,
+   "end": 14.94
+  },
+  {
+   "word": " air.",
+   "start": 14.94,
+   "end": 15.14
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.0042946338653564,
+ "audio_s": 17.5983125,
+ "text": " What? The only way to see the other side of the chart is changing. Stokes you there. Stokes.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.62
+  },
+  {
+   "word": " The",
+   "start": 1.06,
+   "end": 1.06
+  },
+  {
+   "word": " only",
+   "start": 1.06,
+   "end": 1.1
+  },
+  {
+   "word": " way",
+   "start": 1.1,
+   "end": 1.4
+  },
+  {
+   "word": " to",
+   "start": 1.4,
+   "end": 1.4
+  },
+  {
+   "word": " see",
+   "start": 1.4,
+   "end": 1.4
+  },
+  {
+   "word": " the",
+   "start": 1.4,
+   "end": 1.74
+  },
+  {
+   "word": " other",
+   "start": 1.74,
+   "end": 2.46
+  },
+  {
+   "word": " side",
+   "start": 2.46,
+   "end": 3.22
+  },
+  {
+   "word": " of",
+   "start": 3.22,
+   "end": 4.24
+  },
+  {
+   "word": " the",
+   "start": 4.24,
+   "end": 4.3
+  },
+  {
+   "word": " chart",
+   "start": 4.3,
+   "end": 4.4
+  },
+  {
+   "word": " is",
+   "start": 4.4,
+   "end": 4.74
+  },
+  {
+   "word": " changing.",
+   "start": 4.74,
+   "end": 5.18
+  },
+  {
+   "word": " Stokes",
+   "start": 8.92,
+   "end": 9.16
+  },
+  {
+   "word": " you",
+   "start": 9.16,
+   "end": 9.4
+  },
+  {
+   "word": " there.",
+   "start": 9.4,
+   "end": 9.9
+  },
+  {
+   "word": " Stokes.",
+   "start": 15.26,
+   "end": 15.5
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "proc_s": 1.9637784957885742,
+ "audio_s": 31.2966875,
+ "text": " Thank you.",
+ "words": [
+  {
+   "word": " Thank",
+   "start": 30.0,
+   "end": 30.44
+  },
+  {
+   "word": " you.",
+   "start": 30.44,
+   "end": 30.44
+  }
+ ]
+}

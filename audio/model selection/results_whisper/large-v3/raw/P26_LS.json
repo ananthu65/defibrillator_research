@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.9158167839050293,
+ "audio_s": 19.9966875,
+ "text": " stop oxygen, other survey, continue CPR, charging, a plunger, stop CPR, continue CPR.",
+ "words": [
+  {
+   "word": " stop",
+   "start": 0.0,
+   "end": 0.88
+  },
+  {
+   "word": " oxygen,",
+   "start": 0.88,
+   "end": 1.26
+  },
+  {
+   "word": " other",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "word": " survey,",
+   "start": 1.6,
+   "end": 1.86
+  },
+  {
+   "word": " continue",
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "word": " CPR,",
+   "start": 2.2,
+   "end": 2.58
+  },
+  {
+   "word": " charging,",
+   "start": 2.82,
+   "end": 4.32
+  },
+  {
+   "word": " a",
+   "start": 4.52,
+   "end": 5.18
+  },
+  {
+   "word": " plunger,",
+   "start": 5.18,
+   "end": 5.82
+  },
+  {
+   "word": " stop",
+   "start": 5.82,
+   "end": 8.96
+  },
+  {
+   "word": " CPR,",
+   "start": 8.96,
+   "end": 9.46
+  },
+  {
+   "word": " continue",
+   "start": 9.7,
+   "end": 16.88
+  },
+  {
+   "word": " CPR.",
+   "start": 16.88,
+   "end": 17.28
+  }
+ ]
+}

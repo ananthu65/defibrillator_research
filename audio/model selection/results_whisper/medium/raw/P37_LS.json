@@ -1,0 +1,47 @@
+{
+ "proc_s": 1.9955627918243408,
+ "audio_s": 22.4426875,
+ "text": " Continue CPR. Very good. Continue CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "word": " CPR.",
+   "start": 0.64,
+   "end": 1.08
+  },
+  {
+   "word": " Very",
+   "start": 5.12,
+   "end": 5.56
+  },
+  {
+   "word": " good.",
+   "start": 5.56,
+   "end": 6.1
+  },
+  {
+   "word": " Continue",
+   "start": 8.26,
+   "end": 8.92
+  },
+  {
+   "word": " CPR.",
+   "start": 8.92,
+   "end": 9.46
+  },
+  {
+   "word": " Continue",
+   "start": 19.38,
+   "end": 20.06
+  },
+  {
+   "word": " CPR.",
+   "start": 20.06,
+   "end": 20.5
+  }
+ ]
+}

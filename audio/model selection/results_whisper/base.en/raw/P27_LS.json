@@ -1,0 +1,92 @@
+{
+ "proc_s": 2.020319938659668,
+ "audio_s": 17.5983125,
+ "text": " What? Can you receive your auxiliary? Others say the charge is a changer. Stop seeking that. Stop.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " Can",
+   "start": 0.58,
+   "end": 0.94
+  },
+  {
+   "word": " you",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "word": " receive",
+   "start": 1.06,
+   "end": 1.26
+  },
+  {
+   "word": " your",
+   "start": 1.26,
+   "end": 1.56
+  },
+  {
+   "word": " auxiliary?",
+   "start": 1.56,
+   "end": 2.4
+  },
+  {
+   "word": " Others",
+   "start": 2.66,
+   "end": 2.78
+  },
+  {
+   "word": " say",
+   "start": 2.78,
+   "end": 3.0
+  },
+  {
+   "word": " the",
+   "start": 3.0,
+   "end": 3.12
+  },
+  {
+   "word": " charge",
+   "start": 3.12,
+   "end": 4.28
+  },
+  {
+   "word": " is",
+   "start": 4.28,
+   "end": 4.5
+  },
+  {
+   "word": " a",
+   "start": 4.5,
+   "end": 5.26
+  },
+  {
+   "word": " changer.",
+   "start": 5.26,
+   "end": 5.72
+  },
+  {
+   "word": " Stop",
+   "start": 8.56,
+   "end": 8.94
+  },
+  {
+   "word": " seeking",
+   "start": 8.94,
+   "end": 9.18
+  },
+  {
+   "word": " that.",
+   "start": 9.18,
+   "end": 9.5
+  },
+  {
+   "word": " Stop.",
+   "start": 14.66,
+   "end": 15.28
+  }
+ ]
+}

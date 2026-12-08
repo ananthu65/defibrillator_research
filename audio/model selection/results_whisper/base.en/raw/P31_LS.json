@@ -1,0 +1,132 @@
+{
+ "proc_s": 1.952873945236206,
+ "audio_s": 20.6933125,
+ "text": " In a way, other celery, condiment is kind of the way. We're going to charge it. We're not going to do it. Let's go. Start.",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "word": " a",
+   "start": 0.08,
+   "end": 0.14
+  },
+  {
+   "word": " way,",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "word": " other",
+   "start": 0.68,
+   "end": 0.86
+  },
+  {
+   "word": " celery,",
+   "start": 0.86,
+   "end": 1.26
+  },
+  {
+   "word": " condiment",
+   "start": 1.42,
+   "end": 1.7
+  },
+  {
+   "word": " is",
+   "start": 1.7,
+   "end": 1.88
+  },
+  {
+   "word": " kind",
+   "start": 1.88,
+   "end": 2.06
+  },
+  {
+   "word": " of",
+   "start": 2.06,
+   "end": 2.2
+  },
+  {
+   "word": " the",
+   "start": 2.2,
+   "end": 2.28
+  },
+  {
+   "word": " way.",
+   "start": 2.28,
+   "end": 2.38
+  },
+  {
+   "word": " We're",
+   "start": 2.88,
+   "end": 3.16
+  },
+  {
+   "word": " going",
+   "start": 3.16,
+   "end": 3.28
+  },
+  {
+   "word": " to",
+   "start": 3.28,
+   "end": 3.4
+  },
+  {
+   "word": " charge",
+   "start": 3.4,
+   "end": 3.56
+  },
+  {
+   "word": " it.",
+   "start": 3.56,
+   "end": 3.82
+  },
+  {
+   "word": " We're",
+   "start": 4.98,
+   "end": 5.32
+  },
+  {
+   "word": " not",
+   "start": 5.32,
+   "end": 5.52
+  },
+  {
+   "word": " going",
+   "start": 5.52,
+   "end": 5.64
+  },
+  {
+   "word": " to",
+   "start": 5.64,
+   "end": 5.86
+  },
+  {
+   "word": " do",
+   "start": 5.86,
+   "end": 5.98
+  },
+  {
+   "word": " it.",
+   "start": 5.98,
+   "end": 6.22
+  },
+  {
+   "word": " Let's",
+   "start": 10.04,
+   "end": 10.42
+  },
+  {
+   "word": " go.",
+   "start": 10.42,
+   "end": 10.58
+  },
+  {
+   "word": " Start.",
+   "start": 15.1,
+   "end": 15.48
+  }
+ ]
+}

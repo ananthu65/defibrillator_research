@@ -1,0 +1,118 @@
+{
+ "proc_s": 0.8126401901245117,
+ "audio_s": 23.13,
+ "kept_s": 15.624,
+ "kept_ranges": [
+  [
+   0.0,
+   3.81
+  ],
+  [
+   3.81,
+   6.13
+  ],
+  [
+   6.13,
+   7.92
+  ],
+  [
+   9.96,
+   13.08
+  ],
+  [
+   17.07,
+   18.77
+  ],
+  [
+   20.27,
+   21.65
+  ]
+ ],
+ "text": " One. Start. Oxygen away. Continuous compressions. Charging. Applying gel. Stop. CBO. Reliance sharp. Continue.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.32,
+   "prob": 0.255
+  },
+  {
+   "word": " Start.",
+   "start": 0.72,
+   "end": 0.84,
+   "prob": 0.181
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.1,
+   "end": 1.68,
+   "prob": 0.684
+  },
+  {
+   "word": " away.",
+   "start": 1.68,
+   "end": 1.92,
+   "prob": 0.677
+  },
+  {
+   "word": " Continuous",
+   "start": 2.16,
+   "end": 2.56,
+   "prob": 0.701
+  },
+  {
+   "word": " compressions.",
+   "start": 2.56,
+   "end": 3.28,
+   "prob": 0.779
+  },
+  {
+   "word": " Charging.",
+   "start": 3.86,
+   "end": 4.84,
+   "prob": 0.927
+  },
+  {
+   "word": " Applying",
+   "start": 6.42,
+   "end": 7.2,
+   "prob": 0.137
+  },
+  {
+   "word": " gel.",
+   "start": 7.2,
+   "end": 7.42,
+   "prob": 0.003
+  },
+  {
+   "word": " Stop.",
+   "start": 8.5,
+   "end": 9.36,
+   "prob": 0.974
+  },
+  {
+   "word": " CBO.",
+   "start": 9.56,
+   "end": 9.74,
+   "prob": 0.413
+  },
+  {
+   "word": " Reliance",
+   "start": 11.7,
+   "end": 12.86,
+   "prob": 0.498
+  },
+  {
+   "word": " sharp.",
+   "start": 12.86,
+   "end": 13.1,
+   "prob": 0.151
+  },
+  {
+   "word": " Continue.",
+   "start": 14.12,
+   "end": 14.7,
+   "prob": 0.232
+  }
+ ]
+}

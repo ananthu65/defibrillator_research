@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.6680858135223389,
+ "audio_s": 17.73,
+ "kept_s": 10.716,
+ "text": " one step continue cpr oxygen away others away stop cpr start",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.3,
+   "prob": 0.413
+  },
+  {
+   "word": " step",
+   "start": 0.3,
+   "end": 0.7,
+   "prob": 0.33
+  },
+  {
+   "word": " continue",
+   "start": 0.7,
+   "end": 1.4,
+   "prob": 0.842
+  },
+  {
+   "word": " cpr",
+   "start": 1.4,
+   "end": 1.94,
+   "prob": 0.899
+  },
+  {
+   "word": " oxygen",
+   "start": 1.94,
+   "end": 2.46,
+   "prob": 0.901
+  },
+  {
+   "word": " away",
+   "start": 2.46,
+   "end": 2.88,
+   "prob": 0.939
+  },
+  {
+   "word": " others",
+   "start": 2.88,
+   "end": 3.28,
+   "prob": 0.954
+  },
+  {
+   "word": " away",
+   "start": 3.28,
+   "end": 3.72,
+   "prob": 0.879
+  },
+  {
+   "word": " stop",
+   "start": 6.98,
+   "end": 7.5,
+   "prob": 0.964
+  },
+  {
+   "word": " cpr",
+   "start": 7.5,
+   "end": 8.12,
+   "prob": 0.983
+  },
+  {
+   "word": " start",
+   "start": 8.96,
+   "end": 9.48,
+   "prob": 0.505
+  }
+ ]
+}

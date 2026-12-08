@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.7136044502258301,
+ "audio_s": 17.9330625,
+ "text": " Free-flowing oxygen away all stand clear, but to contest operations, charging, applying due, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.76
+  },
+  {
+   "word": "-flowing",
+   "start": 0.76,
+   "end": 0.98
+  },
+  {
+   "word": " oxygen",
+   "start": 0.98,
+   "end": 1.32
+  },
+  {
+   "word": " away",
+   "start": 1.32,
+   "end": 1.88
+  },
+  {
+   "word": " all",
+   "start": 1.88,
+   "end": 2.24
+  },
+  {
+   "word": " stand",
+   "start": 2.24,
+   "end": 2.58
+  },
+  {
+   "word": " clear,",
+   "start": 2.58,
+   "end": 3.16
+  },
+  {
+   "word": " but",
+   "start": 3.44,
+   "end": 3.5
+  },
+  {
+   "word": " to",
+   "start": 3.5,
+   "end": 3.54
+  },
+  {
+   "word": " contest",
+   "start": 3.54,
+   "end": 3.84
+  },
+  {
+   "word": " operations,",
+   "start": 3.84,
+   "end": 4.54
+  },
+  {
+   "word": " charging,",
+   "start": 5.12,
+   "end": 5.64
+  },
+  {
+   "word": " applying",
+   "start": 7.06,
+   "end": 7.42
+  },
+  {
+   "word": " due,",
+   "start": 7.42,
+   "end": 9.3
+  },
+  {
+   "word": " stop,",
+   "start": 10.98,
+   "end": 12.3
+  },
+  {
+   "word": " start.",
+   "start": 12.64,
+   "end": 16.58
+  }
+ ]
+}

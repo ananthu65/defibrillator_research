@@ -1,0 +1,242 @@
+{
+ "proc_s": 6.998004198074341,
+ "audio_s": 24.896,
+ "text": " Anyway, everyone is making a new CD. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge. I'm going to charge.",
+ "words": [
+  {
+   "word": " Anyway,",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " everyone",
+   "start": 0.84,
+   "end": 0.92
+  },
+  {
+   "word": " is",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "word": " making",
+   "start": 1.2,
+   "end": 1.48
+  },
+  {
+   "word": " a",
+   "start": 1.48,
+   "end": 1.74
+  },
+  {
+   "word": " new",
+   "start": 1.74,
+   "end": 1.84
+  },
+  {
+   "word": " CD.",
+   "start": 1.84,
+   "end": 2.08
+  },
+  {
+   "word": " I'm",
+   "start": 3.52,
+   "end": 3.52
+  },
+  {
+   "word": " going",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "word": " to",
+   "start": 3.68,
+   "end": 3.72
+  },
+  {
+   "word": " charge.",
+   "start": 3.72,
+   "end": 4.1
+  },
+  {
+   "word": " I'm",
+   "start": 6.46,
+   "end": 7.14
+  },
+  {
+   "word": " going",
+   "start": 7.14,
+   "end": 7.28
+  },
+  {
+   "word": " to",
+   "start": 7.28,
+   "end": 7.62
+  },
+  {
+   "word": " charge.",
+   "start": 7.62,
+   "end": 7.62
+  },
+  {
+   "word": " I'm",
+   "start": 7.62,
+   "end": 7.62
+  },
+  {
+   "word": " going",
+   "start": 7.62,
+   "end": 7.62
+  },
+  {
+   "word": " to",
+   "start": 7.62,
+   "end": 8.42
+  },
+  {
+   "word": " charge.",
+   "start": 8.42,
+   "end": 8.62
+  },
+  {
+   "word": " I'm",
+   "start": 11.56,
+   "end": 11.86
+  },
+  {
+   "word": " going",
+   "start": 11.86,
+   "end": 11.86
+  },
+  {
+   "word": " to",
+   "start": 11.86,
+   "end": 11.86
+  },
+  {
+   "word": " charge.",
+   "start": 11.86,
+   "end": 11.86
+  },
+  {
+   "word": " I'm",
+   "start": 11.86,
+   "end": 12.08
+  },
+  {
+   "word": " going",
+   "start": 12.08,
+   "end": 12.08
+  },
+  {
+   "word": " to",
+   "start": 12.08,
+   "end": 12.08
+  },
+  {
+   "word": " charge.",
+   "start": 12.08,
+   "end": 12.08
+  },
+  {
+   "word": " I'm",
+   "start": 14.96,
+   "end": 15.28
+  },
+  {
+   "word": " going",
+   "start": 15.28,
+   "end": 15.28
+  },
+  {
+   "word": " to",
+   "start": 15.28,
+   "end": 15.28
+  },
+  {
+   "word": " charge.",
+   "start": 15.28,
+   "end": 15.28
+  },
+  {
+   "word": " I'm",
+   "start": 15.28,
+   "end": 15.64
+  },
+  {
+   "word": " going",
+   "start": 15.64,
+   "end": 15.64
+  },
+  {
+   "word": " to",
+   "start": 15.64,
+   "end": 15.64
+  },
+  {
+   "word": " charge.",
+   "start": 15.64,
+   "end": 15.64
+  },
+  {
+   "word": " I'm",
+   "start": 15.64,
+   "end": 15.68
+  },
+  {
+   "word": " going",
+   "start": 15.68,
+   "end": 15.68
+  },
+  {
+   "word": " to",
+   "start": 15.68,
+   "end": 15.68
+  },
+  {
+   "word": " charge.",
+   "start": 15.68,
+   "end": 15.68
+  },
+  {
+   "word": " I'm",
+   "start": 17.42,
+   "end": 18.1
+  },
+  {
+   "word": " going",
+   "start": 18.1,
+   "end": 18.1
+  },
+  {
+   "word": " to",
+   "start": 18.1,
+   "end": 18.1
+  },
+  {
+   "word": " charge.",
+   "start": 18.1,
+   "end": 18.1
+  },
+  {
+   "word": " I'm",
+   "start": 20.42,
+   "end": 20.84
+  },
+  {
+   "word": " going",
+   "start": 20.84,
+   "end": 20.84
+  },
+  {
+   "word": " to",
+   "start": 20.84,
+   "end": 24.86
+  },
+  {
+   "word": " charge.",
+   "start": 24.86,
+   "end": 24.86
+  }
+ ]
+}

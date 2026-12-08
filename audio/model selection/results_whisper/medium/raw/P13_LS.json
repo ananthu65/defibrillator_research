@@ -1,0 +1,57 @@
+{
+ "proc_s": 0.9062216281890869,
+ "audio_s": 16.7966875,
+ "text": " Continue chest compression. Spontaneous oxygen away. Everyone away. Stop. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.84
+  },
+  {
+   "word": " chest",
+   "start": 0.84,
+   "end": 1.1
+  },
+  {
+   "word": " compression.",
+   "start": 1.1,
+   "end": 1.58
+  },
+  {
+   "word": " Spontaneous",
+   "start": 1.66,
+   "end": 1.88
+  },
+  {
+   "word": " oxygen",
+   "start": 1.88,
+   "end": 2.24
+  },
+  {
+   "word": " away.",
+   "start": 2.24,
+   "end": 2.62
+  },
+  {
+   "word": " Everyone",
+   "start": 2.76,
+   "end": 2.98
+  },
+  {
+   "word": " away.",
+   "start": 2.98,
+   "end": 3.4
+  },
+  {
+   "word": " Stop.",
+   "start": 9.02,
+   "end": 9.58
+  },
+  {
+   "word": " Continue.",
+   "start": 14.3,
+   "end": 14.54
+  }
+ ]
+}

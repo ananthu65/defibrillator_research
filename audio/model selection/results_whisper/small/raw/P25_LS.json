@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.8286144733428955,
+ "audio_s": 18.865,
+ "text": " One. Start. Oxygen in the way. Can you CPR? Charge. Affluent gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " Start.",
+   "start": 0.56,
+   "end": 0.68
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.82,
+   "end": 1.12
+  },
+  {
+   "word": " in",
+   "start": 1.12,
+   "end": 1.34
+  },
+  {
+   "word": " the",
+   "start": 1.34,
+   "end": 1.38
+  },
+  {
+   "word": " way.",
+   "start": 1.38,
+   "end": 1.54
+  },
+  {
+   "word": " Can",
+   "start": 1.92,
+   "end": 2.12
+  },
+  {
+   "word": " you",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "word": " CPR?",
+   "start": 2.24,
+   "end": 2.6
+  },
+  {
+   "word": " Charge.",
+   "start": 4.84,
+   "end": 5.44
+  },
+  {
+   "word": " Affluent",
+   "start": 5.74,
+   "end": 5.96
+  },
+  {
+   "word": " gel.",
+   "start": 5.96,
+   "end": 6.24
+  },
+  {
+   "word": " Stop",
+   "start": 8.7,
+   "end": 9.3
+  },
+  {
+   "word": " CPR.",
+   "start": 9.3,
+   "end": 9.74
+  },
+  {
+   "word": " Start.",
+   "start": 15.94,
+   "end": 16.54
+  }
+ ]
+}

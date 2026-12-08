@@ -1,0 +1,68 @@
+{
+ "proc_s": 0.49473094940185547,
+ "audio_s": 17.1633125,
+ "kept_s": 7.192,
+ "text": " Oxygen level all in it. Continue CPR. Charging. Stop CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 1.06,
+   "prob": 0.503
+  },
+  {
+   "word": " level",
+   "start": 1.06,
+   "end": 1.3,
+   "prob": 0.323
+  },
+  {
+   "word": " all",
+   "start": 1.3,
+   "end": 1.52,
+   "prob": 0.541
+  },
+  {
+   "word": " in",
+   "start": 1.52,
+   "end": 1.66,
+   "prob": 0.452
+  },
+  {
+   "word": " it.",
+   "start": 1.66,
+   "end": 1.9,
+   "prob": 0.523
+  },
+  {
+   "word": " Continue",
+   "start": 2.08,
+   "end": 2.54,
+   "prob": 0.549
+  },
+  {
+   "word": " CPR.",
+   "start": 2.54,
+   "end": 3.02,
+   "prob": 0.985
+  },
+  {
+   "word": " Charging.",
+   "start": 3.54,
+   "end": 4.22,
+   "prob": 0.611
+  },
+  {
+   "word": " Stop",
+   "start": 5.58,
+   "end": 6.26,
+   "prob": 0.936
+  },
+  {
+   "word": " CPR.",
+   "start": 6.26,
+   "end": 6.56,
+   "prob": 0.974
+  }
+ ]
+}

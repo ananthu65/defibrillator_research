@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.247880220413208,
+ "audio_s": 19.369125,
+ "text": " 3-ployed mops generally all stand clear, continue flex compressions, charging, applying Applying deer Stop Start",
+ "words": [
+  {
+   "word": " 3",
+   "start": 0.0,
+   "end": 0.74
+  },
+  {
+   "word": "-ployed",
+   "start": 0.74,
+   "end": 1.1
+  },
+  {
+   "word": " mops",
+   "start": 1.1,
+   "end": 1.26
+  },
+  {
+   "word": " generally",
+   "start": 1.26,
+   "end": 1.56
+  },
+  {
+   "word": " all",
+   "start": 1.56,
+   "end": 2.36
+  },
+  {
+   "word": " stand",
+   "start": 2.36,
+   "end": 2.64
+  },
+  {
+   "word": " clear,",
+   "start": 2.64,
+   "end": 3.16
+  },
+  {
+   "word": " continue",
+   "start": 3.46,
+   "end": 3.7
+  },
+  {
+   "word": " flex",
+   "start": 3.7,
+   "end": 3.98
+  },
+  {
+   "word": " compressions,",
+   "start": 3.98,
+   "end": 4.6
+  },
+  {
+   "word": " charging,",
+   "start": 5.08,
+   "end": 5.64
+  },
+  {
+   "word": " applying",
+   "start": 6.42,
+   "end": 7.0
+  },
+  {
+   "word": " Applying",
+   "start": 7.0,
+   "end": 7.76
+  },
+  {
+   "word": " deer",
+   "start": 7.76,
+   "end": 8.16
+  },
+  {
+   "word": " Stop",
+   "start": 10.92,
+   "end": 11.62
+  },
+  {
+   "word": " Start",
+   "start": 15.9,
+   "end": 16.6
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "proc_s": 2.019277334213257,
+ "audio_s": 16.1966875,
+ "text": " What is that? Examine the Continue CPR Other stuff Charge Appellention Stop safety No Start Start Start",
+ "words": [
+  {
+   "word": " What",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " is",
+   "start": 0.24,
+   "end": 0.54
+  },
+  {
+   "word": " that?",
+   "start": 0.54,
+   "end": 0.68
+  },
+  {
+   "word": " Examine",
+   "start": 1.04,
+   "end": 1.52
+  },
+  {
+   "word": " the",
+   "start": 1.52,
+   "end": 1.78
+  },
+  {
+   "word": " Continue",
+   "start": 1.78,
+   "end": 2.18
+  },
+  {
+   "word": " CPR",
+   "start": 2.18,
+   "end": 2.72
+  },
+  {
+   "word": " Other",
+   "start": 2.72,
+   "end": 3.2
+  },
+  {
+   "word": " stuff",
+   "start": 3.2,
+   "end": 3.44
+  },
+  {
+   "word": " Charge",
+   "start": 4.26,
+   "end": 5.06
+  },
+  {
+   "word": " Appellention",
+   "start": 5.06,
+   "end": 6.64
+  },
+  {
+   "word": " Stop",
+   "start": 7.76,
+   "end": 8.56
+  },
+  {
+   "word": " safety",
+   "start": 8.56,
+   "end": 8.96
+  },
+  {
+   "word": " No",
+   "start": 8.96,
+   "end": 9.2
+  },
+  {
+   "word": " Start",
+   "start": 11.66,
+   "end": 12.46
+  },
+  {
+   "word": " Start",
+   "start": 13.54,
+   "end": 14.34
+  },
+  {
+   "word": " Start",
+   "start": 14.34,
+   "end": 14.46
+  }
+ ]
+}

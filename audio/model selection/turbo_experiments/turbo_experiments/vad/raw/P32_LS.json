@@ -1,0 +1,110 @@
+{
+ "proc_s": 0.9827134609222412,
+ "audio_s": 19.2,
+ "kept_s": 10.03,
+ "text": " Turning your CPR, oxygen away, others away. I am going to charge the HEPI-G. Stop. Start.",
+ "words": [
+  {
+   "word": " Turning",
+   "start": 0.0,
+   "end": 0.18,
+   "prob": 0.185
+  },
+  {
+   "word": " your",
+   "start": 0.18,
+   "end": 0.36,
+   "prob": 0.45
+  },
+  {
+   "word": " CPR,",
+   "start": 0.36,
+   "end": 0.72,
+   "prob": 0.883
+  },
+  {
+   "word": " oxygen",
+   "start": 1.06,
+   "end": 1.52,
+   "prob": 0.431
+  },
+  {
+   "word": " away,",
+   "start": 1.52,
+   "end": 1.86,
+   "prob": 0.85
+  },
+  {
+   "word": " others",
+   "start": 2.06,
+   "end": 2.38,
+   "prob": 0.555
+  },
+  {
+   "word": " away.",
+   "start": 2.38,
+   "end": 2.72,
+   "prob": 0.974
+  },
+  {
+   "word": " I",
+   "start": 3.04,
+   "end": 3.24,
+   "prob": 0.947
+  },
+  {
+   "word": " am",
+   "start": 3.24,
+   "end": 3.34,
+   "prob": 0.716
+  },
+  {
+   "word": " going",
+   "start": 3.34,
+   "end": 3.44,
+   "prob": 0.986
+  },
+  {
+   "word": " to",
+   "start": 3.44,
+   "end": 3.54,
+   "prob": 0.999
+  },
+  {
+   "word": " charge",
+   "start": 3.54,
+   "end": 3.86,
+   "prob": 0.977
+  },
+  {
+   "word": " the",
+   "start": 3.86,
+   "end": 5.0,
+   "prob": 0.226
+  },
+  {
+   "word": " HEPI",
+   "start": 5.0,
+   "end": 5.28,
+   "prob": 0.137
+  },
+  {
+   "word": "-G.",
+   "start": 5.28,
+   "end": 5.5,
+   "prob": 0.547
+  },
+  {
+   "word": " Stop.",
+   "start": 6.36,
+   "end": 7.0,
+   "prob": 0.64
+  },
+  {
+   "word": " Start.",
+   "start": 7.66,
+   "end": 8.26,
+   "prob": 0.72
+  }
+ ]
+}

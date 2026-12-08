@@ -1,0 +1,177 @@
+{
+ "proc_s": 4.535205364227295,
+ "audio_s": 31.2966875,
+ "text": " One is called Otsigene, but the other is called Otsigene. The charge. The charge. The charge. The charge. Line chain. The charge. The charge. The charge. The charge. The charge. The charge. The charge.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " is",
+   "start": 0.3,
+   "end": 0.52
+  },
+  {
+   "word": " called",
+   "start": 0.52,
+   "end": 0.76
+  },
+  {
+   "word": " Otsigene,",
+   "start": 0.76,
+   "end": 1.26
+  },
+  {
+   "word": " but",
+   "start": 1.68,
+   "end": 1.76
+  },
+  {
+   "word": " the",
+   "start": 1.76,
+   "end": 1.92
+  },
+  {
+   "word": " other",
+   "start": 1.92,
+   "end": 2.06
+  },
+  {
+   "word": " is",
+   "start": 2.06,
+   "end": 2.3
+  },
+  {
+   "word": " called",
+   "start": 2.3,
+   "end": 2.62
+  },
+  {
+   "word": " Otsigene.",
+   "start": 2.62,
+   "end": 3.1
+  },
+  {
+   "word": " The",
+   "start": 3.64,
+   "end": 3.64
+  },
+  {
+   "word": " charge.",
+   "start": 3.64,
+   "end": 3.94
+  },
+  {
+   "word": " The",
+   "start": 6.92,
+   "end": 7.34
+  },
+  {
+   "word": " charge.",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "word": " The",
+   "start": 7.46,
+   "end": 7.46
+  },
+  {
+   "word": " charge.",
+   "start": 7.46,
+   "end": 7.48
+  },
+  {
+   "word": " The",
+   "start": 7.48,
+   "end": 7.48
+  },
+  {
+   "word": " charge.",
+   "start": 7.48,
+   "end": 7.5
+  },
+  {
+   "word": " Line",
+   "start": 7.5,
+   "end": 7.5
+  },
+  {
+   "word": " chain.",
+   "start": 7.5,
+   "end": 7.86
+  },
+  {
+   "word": " The",
+   "start": 11.88,
+   "end": 12.52
+  },
+  {
+   "word": " charge.",
+   "start": 12.52,
+   "end": 12.72
+  },
+  {
+   "word": " The",
+   "start": 14.14,
+   "end": 14.78
+  },
+  {
+   "word": " charge.",
+   "start": 14.78,
+   "end": 14.78
+  },
+  {
+   "word": " The",
+   "start": 15.44,
+   "end": 16.08
+  },
+  {
+   "word": " charge.",
+   "start": 16.08,
+   "end": 16.08
+  },
+  {
+   "word": " The",
+   "start": 20.14,
+   "end": 20.78
+  },
+  {
+   "word": " charge.",
+   "start": 20.78,
+   "end": 20.78
+  },
+  {
+   "word": " The",
+   "start": 26.22,
+   "end": 26.64
+  },
+  {
+   "word": " charge.",
+   "start": 26.64,
+   "end": 26.64
+  },
+  {
+   "word": " The",
+   "start": 28.68,
+   "end": 29.16
+  },
+  {
+   "word": " charge.",
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "word": " The",
+   "start": 29.96,
+   "end": 29.98
+  },
+  {
+   "word": " charge.",
+   "start": 29.98,
+   "end": 29.98
+  }
+ ]
+}

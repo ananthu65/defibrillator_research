@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.4989173412322998,
+ "audio_s": 22.8633125,
+ "text": " Start sitting here. People, sit your head in. On your side. Touch. A plane jet. Stop. Start sitting here.",
+ "words": [
+  {
+   "word": " Start",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "word": " sitting",
+   "start": 0.68,
+   "end": 0.96
+  },
+  {
+   "word": " here.",
+   "start": 0.96,
+   "end": 1.7
+  },
+  {
+   "word": " People,",
+   "start": 2.32,
+   "end": 2.74
+  },
+  {
+   "word": " sit",
+   "start": 2.94,
+   "end": 3.12
+  },
+  {
+   "word": " your",
+   "start": 3.12,
+   "end": 3.32
+  },
+  {
+   "word": " head",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "word": " in.",
+   "start": 3.44,
+   "end": 3.98
+  },
+  {
+   "word": " On",
+   "start": 4.26,
+   "end": 4.34
+  },
+  {
+   "word": " your",
+   "start": 4.34,
+   "end": 4.52
+  },
+  {
+   "word": " side.",
+   "start": 4.52,
+   "end": 4.94
+  },
+  {
+   "word": " Touch.",
+   "start": 6.02,
+   "end": 6.44
+  },
+  {
+   "word": " A",
+   "start": 7.38,
+   "end": 7.68
+  },
+  {
+   "word": " plane",
+   "start": 7.68,
+   "end": 7.9
+  },
+  {
+   "word": " jet.",
+   "start": 7.9,
+   "end": 8.1
+  },
+  {
+   "word": " Stop.",
+   "start": 10.14,
+   "end": 10.98
+  },
+  {
+   "word": " Start",
+   "start": 19.7,
+   "end": 20.12
+  },
+  {
+   "word": " sitting",
+   "start": 20.12,
+   "end": 20.44
+  },
+  {
+   "word": " here.",
+   "start": 20.44,
+   "end": 20.86
+  }
+ ]
+}

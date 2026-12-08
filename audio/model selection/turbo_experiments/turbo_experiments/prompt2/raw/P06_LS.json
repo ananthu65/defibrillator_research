@@ -1,0 +1,134 @@
+{
+ "proc_s": 0.8496980667114258,
+ "audio_s": 26.7633125,
+ "kept_s": 26.7633125,
+ "text": " One. This time. Oxygen away. Continue CPR. Charging. Applying gel. CPR away. I am going to deliver the shock. Continue CPR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.14,
+   "prob": 0.058
+  },
+  {
+   "word": " This",
+   "start": 0.32,
+   "end": 0.72,
+   "prob": 0.25
+  },
+  {
+   "word": " time.",
+   "start": 0.72,
+   "end": 0.9,
+   "prob": 0.604
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.58,
+   "end": 1.82,
+   "prob": 0.733
+  },
+  {
+   "word": " away.",
+   "start": 1.82,
+   "end": 2.12,
+   "prob": 0.45
+  },
+  {
+   "word": " Continue",
+   "start": 2.3,
+   "end": 2.58,
+   "prob": 0.598
+  },
+  {
+   "word": " CPR.",
+   "start": 2.58,
+   "end": 3.24,
+   "prob": 0.639
+  },
+  {
+   "word": " Charging.",
+   "start": 5.2,
+   "end": 5.98,
+   "prob": 0.659
+  },
+  {
+   "word": " Applying",
+   "start": 7.06,
+   "end": 7.78,
+   "prob": 0.282
+  },
+  {
+   "word": " gel.",
+   "start": 7.78,
+   "end": 8.1,
+   "prob": 0.001
+  },
+  {
+   "word": " CPR",
+   "start": 10.3,
+   "end": 11.08,
+   "prob": 0.995
+  },
+  {
+   "word": " away.",
+   "start": 11.08,
+   "end": 11.46,
+   "prob": 0.967
+  },
+  {
+   "word": " I",
+   "start": 18.18,
+   "end": 18.96,
+   "prob": 0.512
+  },
+  {
+   "word": " am",
+   "start": 18.96,
+   "end": 19.1,
+   "prob": 0.829
+  },
+  {
+   "word": " going",
+   "start": 19.1,
+   "end": 19.32,
+   "prob": 0.995
+  },
+  {
+   "word": " to",
+   "start": 19.32,
+   "end": 19.5,
+   "prob": 0.99
+  },
+  {
+   "word": " deliver",
+   "start": 19.5,
+   "end": 19.98,
+   "prob": 0.405
+  },
+  {
+   "word": " the",
+   "start": 19.98,
+   "end": 20.3,
+   "prob": 0.871
+  },
+  {
+   "word": " shock.",
+   "start": 20.3,
+   "end": 20.52,
+   "prob": 0.509
+  },
+  {
+   "word": " Continue",
+   "start": 23.26,
+   "end": 24.04,
+   "prob": 0.993
+  },
+  {
+   "word": " CPR.",
+   "start": 24.04,
+   "end": 24.6,
+   "prob": 0.996
+  }
+ ]
+}

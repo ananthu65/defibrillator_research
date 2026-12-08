@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.7134792804718018,
+ "audio_s": 16.965,
+ "text": " one stop continue cpr oxygen other side charging plunger stop cpr stop cpr",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": " stop",
+   "start": 0.2,
+   "end": 0.56
+  },
+  {
+   "word": " continue",
+   "start": 0.56,
+   "end": 1.3
+  },
+  {
+   "word": " cpr",
+   "start": 1.3,
+   "end": 1.82
+  },
+  {
+   "word": " oxygen",
+   "start": 1.82,
+   "end": 2.34
+  },
+  {
+   "word": " other",
+   "start": 2.34,
+   "end": 2.68
+  },
+  {
+   "word": " side",
+   "start": 2.68,
+   "end": 3.44
+  },
+  {
+   "word": " charging",
+   "start": 3.44,
+   "end": 4.76
+  },
+  {
+   "word": " plunger",
+   "start": 4.76,
+   "end": 6.32
+  },
+  {
+   "word": " stop",
+   "start": 6.32,
+   "end": 8.68
+  },
+  {
+   "word": " cpr",
+   "start": 8.68,
+   "end": 9.14
+  },
+  {
+   "word": " stop",
+   "start": 13.9,
+   "end": 14.42
+  },
+  {
+   "word": " cpr",
+   "start": 14.42,
+   "end": 14.86
+  }
+ ]
+}

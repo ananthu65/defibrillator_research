@@ -1,0 +1,62 @@
+{
+ "proc_s": 4.510329484939575,
+ "audio_s": 19.63,
+ "text": " one CREDIT CPR CNAV APNMA SARTIN APPLY ENGINE STOP CPR START",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " CREDIT",
+   "start": 0.3,
+   "end": 1.02
+  },
+  {
+   "word": " CPR",
+   "start": 1.02,
+   "end": 1.36
+  },
+  {
+   "word": " CNAV",
+   "start": 1.66,
+   "end": 2.36
+  },
+  {
+   "word": " APNMA",
+   "start": 2.36,
+   "end": 2.94
+  },
+  {
+   "word": " SARTIN",
+   "start": 5.0,
+   "end": 5.74
+  },
+  {
+   "word": " APPLY",
+   "start": 7.0,
+   "end": 7.86
+  },
+  {
+   "word": " ENGINE",
+   "start": 7.86,
+   "end": 8.24
+  },
+  {
+   "word": " STOP",
+   "start": 9.76,
+   "end": 10.46
+  },
+  {
+   "word": " CPR",
+   "start": 10.46,
+   "end": 10.9
+  },
+  {
+   "word": " START",
+   "start": 16.0,
+   "end": 16.8
+  }
+ ]
+}

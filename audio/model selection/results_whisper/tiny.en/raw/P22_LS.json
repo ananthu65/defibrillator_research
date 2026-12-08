@@ -1,0 +1,312 @@
+{
+ "proc_s": 6.938822507858276,
+ "audio_s": 40.9283125,
+ "text": " What? What's going on? Is he doing a video? Can we see if he had others in the game? That's how it's going. I'm going to stop. I'm going to stop. I'm going to stop. I'm going to stop. I'm going to stop. I'm going to stop. I'm going to stop. I'm going to stop. I'm going to stop. Thank you.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " What's",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "word": " going",
+   "start": 0.64,
+   "end": 1.36
+  },
+  {
+   "word": " on?",
+   "start": 1.36,
+   "end": 1.36
+  },
+  {
+   "word": " Is",
+   "start": 1.44,
+   "end": 1.82
+  },
+  {
+   "word": " he",
+   "start": 1.82,
+   "end": 1.82
+  },
+  {
+   "word": " doing",
+   "start": 1.82,
+   "end": 2.14
+  },
+  {
+   "word": " a",
+   "start": 2.14,
+   "end": 2.38
+  },
+  {
+   "word": " video?",
+   "start": 2.38,
+   "end": 2.8
+  },
+  {
+   "word": " Can",
+   "start": 3.44,
+   "end": 3.62
+  },
+  {
+   "word": " we",
+   "start": 3.62,
+   "end": 3.64
+  },
+  {
+   "word": " see",
+   "start": 3.64,
+   "end": 3.88
+  },
+  {
+   "word": " if",
+   "start": 3.88,
+   "end": 4.14
+  },
+  {
+   "word": " he",
+   "start": 4.14,
+   "end": 4.22
+  },
+  {
+   "word": " had",
+   "start": 4.22,
+   "end": 4.42
+  },
+  {
+   "word": " others",
+   "start": 4.42,
+   "end": 4.86
+  },
+  {
+   "word": " in",
+   "start": 4.86,
+   "end": 5.12
+  },
+  {
+   "word": " the",
+   "start": 5.12,
+   "end": 5.2
+  },
+  {
+   "word": " game?",
+   "start": 5.2,
+   "end": 5.46
+  },
+  {
+   "word": " That's",
+   "start": 9.76,
+   "end": 10.06
+  },
+  {
+   "word": " how",
+   "start": 10.06,
+   "end": 10.16
+  },
+  {
+   "word": " it's",
+   "start": 10.16,
+   "end": 10.38
+  },
+  {
+   "word": " going.",
+   "start": 10.38,
+   "end": 10.56
+  },
+  {
+   "word": " I'm",
+   "start": 17.34,
+   "end": 18.5
+  },
+  {
+   "word": " going",
+   "start": 18.5,
+   "end": 18.84
+  },
+  {
+   "word": " to",
+   "start": 18.84,
+   "end": 18.84
+  },
+  {
+   "word": " stop.",
+   "start": 18.84,
+   "end": 20.38
+  },
+  {
+   "word": " I'm",
+   "start": 20.78,
+   "end": 20.78
+  },
+  {
+   "word": " going",
+   "start": 20.78,
+   "end": 20.78
+  },
+  {
+   "word": " to",
+   "start": 20.78,
+   "end": 22.82
+  },
+  {
+   "word": " stop.",
+   "start": 22.82,
+   "end": 28.98
+  },
+  {
+   "word": " I'm",
+   "start": 30.02,
+   "end": 31.18
+  },
+  {
+   "word": " going",
+   "start": 31.18,
+   "end": 31.56
+  },
+  {
+   "word": " to",
+   "start": 31.56,
+   "end": 31.56
+  },
+  {
+   "word": " stop.",
+   "start": 31.56,
+   "end": 31.56
+  },
+  {
+   "word": " I'm",
+   "start": 31.56,
+   "end": 32.14
+  },
+  {
+   "word": " going",
+   "start": 32.14,
+   "end": 32.14
+  },
+  {
+   "word": " to",
+   "start": 32.14,
+   "end": 32.14
+  },
+  {
+   "word": " stop.",
+   "start": 32.14,
+   "end": 32.18
+  },
+  {
+   "word": " I'm",
+   "start": 34.0,
+   "end": 35.16
+  },
+  {
+   "word": " going",
+   "start": 35.16,
+   "end": 35.16
+  },
+  {
+   "word": " to",
+   "start": 35.16,
+   "end": 35.16
+  },
+  {
+   "word": " stop.",
+   "start": 35.16,
+   "end": 35.16
+  },
+  {
+   "word": " I'm",
+   "start": 35.68,
+   "end": 36.58
+  },
+  {
+   "word": " going",
+   "start": 36.58,
+   "end": 36.58
+  },
+  {
+   "word": " to",
+   "start": 36.58,
+   "end": 36.58
+  },
+  {
+   "word": " stop.",
+   "start": 36.58,
+   "end": 36.58
+  },
+  {
+   "word": " I'm",
+   "start": 37.02,
+   "end": 37.1
+  },
+  {
+   "word": " going",
+   "start": 37.1,
+   "end": 37.1
+  },
+  {
+   "word": " to",
+   "start": 37.1,
+   "end": 37.1
+  },
+  {
+   "word": " stop.",
+   "start": 37.1,
+   "end": 37.1
+  },
+  {
+   "word": " I'm",
+   "start": 37.74,
+   "end": 38.16
+  },
+  {
+   "word": " going",
+   "start": 38.16,
+   "end": 38.16
+  },
+  {
+   "word": " to",
+   "start": 38.16,
+   "end": 38.16
+  },
+  {
+   "word": " stop.",
+   "start": 38.16,
+   "end": 38.16
+  },
+  {
+   "word": " I'm",
+   "start": 40.34,
+   "end": 40.54
+  },
+  {
+   "word": " going",
+   "start": 40.54,
+   "end": 40.54
+  },
+  {
+   "word": " to",
+   "start": 40.54,
+   "end": 40.54
+  },
+  {
+   "word": " stop.",
+   "start": 40.54,
+   "end": 40.54
+  },
+  {
+   "word": " Thank",
+   "start": 40.54,
+   "end": 40.76
+  },
+  {
+   "word": " you.",
+   "start": 40.76,
+   "end": 40.9
+  }
+ ]
+}

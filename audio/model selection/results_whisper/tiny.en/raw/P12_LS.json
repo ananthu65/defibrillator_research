@@ -1,0 +1,132 @@
+{
+ "proc_s": 2.718904733657837,
+ "audio_s": 17.1633125,
+ "text": " What's the gender of the lift? It's going to be like a chassel Chassel Chassel Chassel Chassel Stop saying that Chassel Chassel Chassel Chassel Chassel",
+ "words": [
+  {
+   "word": " What's",
+   "start": 0.0,
+   "end": 0.92
+  },
+  {
+   "word": " the",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "word": " gender",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "word": " of",
+   "start": 1.22,
+   "end": 1.48
+  },
+  {
+   "word": " the",
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "word": " lift?",
+   "start": 1.66,
+   "end": 2.12
+  },
+  {
+   "word": " It's",
+   "start": 2.48,
+   "end": 2.48
+  },
+  {
+   "word": " going",
+   "start": 2.48,
+   "end": 2.5
+  },
+  {
+   "word": " to",
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "word": " be",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "word": " like",
+   "start": 2.8,
+   "end": 3.06
+  },
+  {
+   "word": " a",
+   "start": 3.06,
+   "end": 3.22
+  },
+  {
+   "word": " chassel",
+   "start": 3.22,
+   "end": 4.28
+  },
+  {
+   "word": " Chassel",
+   "start": 5.98,
+   "end": 6.58
+  },
+  {
+   "word": " Chassel",
+   "start": 6.58,
+   "end": 6.76
+  },
+  {
+   "word": " Chassel",
+   "start": 6.76,
+   "end": 6.8
+  },
+  {
+   "word": " Chassel",
+   "start": 7.48,
+   "end": 8.08
+  },
+  {
+   "word": " Stop",
+   "start": 8.08,
+   "end": 8.4
+  },
+  {
+   "word": " saying",
+   "start": 8.4,
+   "end": 8.78
+  },
+  {
+   "word": " that",
+   "start": 8.78,
+   "end": 9.22
+  },
+  {
+   "word": " Chassel",
+   "start": 12.32,
+   "end": 12.92
+  },
+  {
+   "word": " Chassel",
+   "start": 12.92,
+   "end": 13.22
+  },
+  {
+   "word": " Chassel",
+   "start": 15.72,
+   "end": 16.32
+  },
+  {
+   "word": " Chassel",
+   "start": 16.32,
+   "end": 16.96
+  },
+  {
+   "word": " Chassel",
+   "start": 16.96,
+   "end": 17.14
+  }
+ ]
+}

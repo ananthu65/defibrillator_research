@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.2288689613342285,
+ "audio_s": 19.1146875,
+ "text": " Free-floing oxygen away, all stand clear. Continue chest compressions. Charging. Appan gel. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "word": "-floing",
+   "start": 0.7,
+   "end": 0.98
+  },
+  {
+   "word": " oxygen",
+   "start": 0.98,
+   "end": 1.26
+  },
+  {
+   "word": " away,",
+   "start": 1.26,
+   "end": 1.66
+  },
+  {
+   "word": " all",
+   "start": 2.22,
+   "end": 2.3
+  },
+  {
+   "word": " stand",
+   "start": 2.3,
+   "end": 2.66
+  },
+  {
+   "word": " clear.",
+   "start": 2.66,
+   "end": 3.08
+  },
+  {
+   "word": " Continue",
+   "start": 3.84,
+   "end": 3.92
+  },
+  {
+   "word": " chest",
+   "start": 3.92,
+   "end": 4.26
+  },
+  {
+   "word": " compressions.",
+   "start": 4.26,
+   "end": 5.04
+  },
+  {
+   "word": " Charging.",
+   "start": 5.88,
+   "end": 6.64
+  },
+  {
+   "word": " Appan",
+   "start": 7.86,
+   "end": 8.4
+  },
+  {
+   "word": " gel.",
+   "start": 8.4,
+   "end": 8.68
+  },
+  {
+   "word": " Stop.",
+   "start": 11.02,
+   "end": 11.44
+  },
+  {
+   "word": " Start.",
+   "start": 15.72,
+   "end": 16.82
+  }
+ ]
+}

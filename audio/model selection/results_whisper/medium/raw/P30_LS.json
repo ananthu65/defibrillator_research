@@ -1,0 +1,82 @@
+{
+ "proc_s": 4.2685511112213135,
+ "audio_s": 17.73,
+ "text": " One. Continue CPR. Oxygen away. Adverse away. Charging. Again gel. Stop. Start. Thanks for watching!",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " Continue",
+   "start": 1.04,
+   "end": 1.04
+  },
+  {
+   "word": " CPR.",
+   "start": 1.04,
+   "end": 1.56
+  },
+  {
+   "word": " Oxygen",
+   "start": 2.1,
+   "end": 2.6
+  },
+  {
+   "word": " away.",
+   "start": 2.6,
+   "end": 2.82
+  },
+  {
+   "word": " Adverse",
+   "start": 3.04,
+   "end": 3.4
+  },
+  {
+   "word": " away.",
+   "start": 3.4,
+   "end": 3.9
+  },
+  {
+   "word": " Charging.",
+   "start": 4.36,
+   "end": 5.26
+  },
+  {
+   "word": " Again",
+   "start": 6.06,
+   "end": 6.4
+  },
+  {
+   "word": " gel.",
+   "start": 6.4,
+   "end": 6.88
+  },
+  {
+   "word": " Stop.",
+   "start": 8.14,
+   "end": 8.38
+  },
+  {
+   "word": " Start.",
+   "start": 13.56,
+   "end": 14.56
+  },
+  {
+   "word": " Thanks",
+   "start": 15.8,
+   "end": 16.6
+  },
+  {
+   "word": " for",
+   "start": 16.6,
+   "end": 17.38
+  },
+  {
+   "word": " watching!",
+   "start": 17.38,
+   "end": 17.4
+  }
+ ]
+}

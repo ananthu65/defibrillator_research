@@ -1,0 +1,136 @@
+{
+ "proc_s": 1.4515197277069092,
+ "audio_s": 20.6933125,
+ "kept_s": 14.8013125,
+ "kept_ranges": [
+  [
+   0.0,
+   6.74
+  ],
+  [
+   9.93,
+   11.38
+  ],
+  [
+   11.63,
+   13.17
+  ],
+  [
+   14.83,
+   16.44
+  ],
+  [
+   18.73,
+   20.21
+  ],
+  [
+   20.21,
+   20.69
+  ]
+ ],
+ "text": " In a way, others say, continue chest compressions. I am going to charge. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.08,
+   "prob": 0.2
+  },
+  {
+   "word": " a",
+   "start": 0.08,
+   "end": 0.22,
+   "prob": 0.706
+  },
+  {
+   "word": " way,",
+   "start": 0.22,
+   "end": 0.38,
+   "prob": 0.991
+  },
+  {
+   "word": " others",
+   "start": 0.48,
+   "end": 0.96,
+   "prob": 0.59
+  },
+  {
+   "word": " say,",
+   "start": 0.96,
+   "end": 1.22,
+   "prob": 0.323
+  },
+  {
+   "word": " continue",
+   "start": 1.38,
+   "end": 1.64,
+   "prob": 0.404
+  },
+  {
+   "word": " chest",
+   "start": 1.64,
+   "end": 1.98,
+   "prob": 0.0
+  },
+  {
+   "word": " compressions.",
+   "start": 1.98,
+   "end": 2.54,
+   "prob": 0.056
+  },
+  {
+   "word": " I",
+   "start": 2.9,
+   "end": 3.08,
+   "prob": 0.911
+  },
+  {
+   "word": " am",
+   "start": 3.08,
+   "end": 3.2,
+   "prob": 0.74
+  },
+  {
+   "word": " going",
+   "start": 3.2,
+   "end": 3.28,
+   "prob": 0.995
+  },
+  {
+   "word": " to",
+   "start": 3.28,
+   "end": 3.4,
+   "prob": 0.998
+  },
+  {
+   "word": " charge.",
+   "start": 3.4,
+   "end": 3.72,
+   "prob": 0.982
+  },
+  {
+   "word": " Applying",
+   "start": 5.16,
+   "end": 5.76,
+   "prob": 0.031
+  },
+  {
+   "word": " gel.",
+   "start": 5.76,
+   "end": 6.04,
+   "prob": 0.042
+  },
+  {
+   "word": " Stop.",
+   "start": 7.08,
+   "end": 7.68,
+   "prob": 0.885
+  },
+  {
+   "word": " Start.",
+   "start": 10.64,
+   "end": 11.24,
+   "prob": 0.775
+  }
+ ]
+}

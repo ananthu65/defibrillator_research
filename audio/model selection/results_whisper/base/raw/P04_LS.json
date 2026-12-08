@@ -1,0 +1,162 @@
+{
+ "proc_s": 1.4112732410430908,
+ "audio_s": 18.03,
+ "text": " So, we are going to go to the next station in a way. Continue to see the earth, the plane jail, the bridge. Stop. I'll give it a shot. Thank you.",
+ "words": [
+  {
+   "word": " So,",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " we",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " are",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " going",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " to",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " go",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " to",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": " the",
+   "start": 0.1,
+   "end": 0.1
+  },
+  {
+   "word": " next",
+   "start": 0.1,
+   "end": 0.1
+  },
+  {
+   "word": " station",
+   "start": 0.1,
+   "end": 0.26
+  },
+  {
+   "word": " in",
+   "start": 0.26,
+   "end": 0.38
+  },
+  {
+   "word": " a",
+   "start": 0.38,
+   "end": 0.4
+  },
+  {
+   "word": " way.",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "word": " Continue",
+   "start": 0.96,
+   "end": 1.16
+  },
+  {
+   "word": " to",
+   "start": 1.16,
+   "end": 1.34
+  },
+  {
+   "word": " see",
+   "start": 1.34,
+   "end": 1.44
+  },
+  {
+   "word": " the",
+   "start": 1.44,
+   "end": 1.56
+  },
+  {
+   "word": " earth,",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "word": " the",
+   "start": 2.88,
+   "end": 3.16
+  },
+  {
+   "word": " plane",
+   "start": 3.16,
+   "end": 3.38
+  },
+  {
+   "word": " jail,",
+   "start": 3.38,
+   "end": 3.6
+  },
+  {
+   "word": " the",
+   "start": 4.82,
+   "end": 6.02
+  },
+  {
+   "word": " bridge.",
+   "start": 6.02,
+   "end": 6.22
+  },
+  {
+   "word": " Stop.",
+   "start": 9.54,
+   "end": 9.98
+  },
+  {
+   "word": " I'll",
+   "start": 9.98,
+   "end": 9.98
+  },
+  {
+   "word": " give",
+   "start": 9.98,
+   "end": 13.84
+  },
+  {
+   "word": " it",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "word": " a",
+   "start": 13.92,
+   "end": 14.02
+  },
+  {
+   "word": " shot.",
+   "start": 14.02,
+   "end": 14.26
+  },
+  {
+   "word": " Thank",
+   "start": 15.08,
+   "end": 15.4
+  },
+  {
+   "word": " you.",
+   "start": 15.4,
+   "end": 15.52
+  }
+ ]
+}

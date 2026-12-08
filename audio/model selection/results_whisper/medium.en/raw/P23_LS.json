@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.7636585235595703,
+ "audio_s": 19.765,
+ "text": " Continue CPR. Oxygen away. F1 away. Charging. Up the engine. CPR away. Start.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.94
+  },
+  {
+   "word": " CPR.",
+   "start": 0.94,
+   "end": 1.48
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.98,
+   "end": 2.34
+  },
+  {
+   "word": " away.",
+   "start": 2.34,
+   "end": 2.62
+  },
+  {
+   "word": " F1",
+   "start": 3.22,
+   "end": 3.52
+  },
+  {
+   "word": " away.",
+   "start": 3.52,
+   "end": 3.84
+  },
+  {
+   "word": " Charging.",
+   "start": 4.64,
+   "end": 5.6
+  },
+  {
+   "word": " Up",
+   "start": 6.38,
+   "end": 6.42
+  },
+  {
+   "word": " the",
+   "start": 6.42,
+   "end": 6.58
+  },
+  {
+   "word": " engine.",
+   "start": 6.58,
+   "end": 6.84
+  },
+  {
+   "word": " CPR",
+   "start": 10.22,
+   "end": 10.8
+  },
+  {
+   "word": " away.",
+   "start": 10.8,
+   "end": 11.46
+  },
+  {
+   "word": " Start.",
+   "start": 16.62,
+   "end": 17.44
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "proc_s": 0.3578345775604248,
+ "audio_s": 18.6666875,
+ "text": " Free-flowing absentee in a way. All stand clear. Continue chest compressions. Chargee. Applying gel. Stop. Let's start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": "-flowing",
+   "start": 0.42,
+   "end": 0.7
+  },
+  {
+   "word": " absentee",
+   "start": 0.7,
+   "end": 1.12
+  },
+  {
+   "word": " in",
+   "start": 1.12,
+   "end": 1.22
+  },
+  {
+   "word": " a",
+   "start": 1.22,
+   "end": 1.28
+  },
+  {
+   "word": " way.",
+   "start": 1.28,
+   "end": 1.48
+  },
+  {
+   "word": " All",
+   "start": 2.0,
+   "end": 2.14
+  },
+  {
+   "word": " stand",
+   "start": 2.14,
+   "end": 2.44
+  },
+  {
+   "word": " clear.",
+   "start": 2.44,
+   "end": 2.86
+  },
+  {
+   "word": " Continue",
+   "start": 3.16,
+   "end": 3.4
+  },
+  {
+   "word": " chest",
+   "start": 3.4,
+   "end": 3.7
+  },
+  {
+   "word": " compressions.",
+   "start": 3.7,
+   "end": 4.32
+  },
+  {
+   "word": " Chargee.",
+   "start": 4.8,
+   "end": 5.56
+  },
+  {
+   "word": " Applying",
+   "start": 6.48,
+   "end": 7.32
+  },
+  {
+   "word": " gel.",
+   "start": 7.32,
+   "end": 7.68
+  },
+  {
+   "word": " Stop.",
+   "start": 9.4,
+   "end": 10.24
+  },
+  {
+   "word": " Let's",
+   "start": 15.98,
+   "end": 16.4
+  },
+  {
+   "word": " start.",
+   "start": 16.4,
+   "end": 16.6
+  }
+ ]
+}

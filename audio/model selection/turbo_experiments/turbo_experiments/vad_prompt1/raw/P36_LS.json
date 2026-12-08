@@ -1,0 +1,80 @@
+{
+ "proc_s": 0.4667320251464844,
+ "audio_s": 18.624,
+ "kept_s": 8.75,
+ "text": " My name is Maria Charging. Applying gel. Stop CPR. Look into music.",
+ "words": [
+  {
+   "word": " My",
+   "start": 0.0,
+   "end": 0.26,
+   "prob": 0.137
+  },
+  {
+   "word": " name",
+   "start": 0.26,
+   "end": 0.42,
+   "prob": 0.507
+  },
+  {
+   "word": " is",
+   "start": 0.42,
+   "end": 1.12,
+   "prob": 0.897
+  },
+  {
+   "word": " Maria",
+   "start": 1.12,
+   "end": 1.32,
+   "prob": 0.023
+  },
+  {
+   "word": " Charging.",
+   "start": 1.32,
+   "end": 2.1,
+   "prob": 0.455
+  },
+  {
+   "word": " Applying",
+   "start": 3.48,
+   "end": 4.24,
+   "prob": 0.552
+  },
+  {
+   "word": " gel.",
+   "start": 4.24,
+   "end": 4.64,
+   "prob": 0.001
+  },
+  {
+   "word": " Stop",
+   "start": 4.9,
+   "end": 5.48,
+   "prob": 0.952
+  },
+  {
+   "word": " CPR.",
+   "start": 5.48,
+   "end": 5.98,
+   "prob": 0.325
+  },
+  {
+   "word": " Look",
+   "start": 6.92,
+   "end": 7.56,
+   "prob": 0.345
+  },
+  {
+   "word": " into",
+   "start": 7.56,
+   "end": 7.74,
+   "prob": 0.693
+  },
+  {
+   "word": " music.",
+   "start": 7.74,
+   "end": 8.04,
+   "prob": 0.747
+  }
+ ]
+}

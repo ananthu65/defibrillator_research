@@ -1,0 +1,92 @@
+{
+ "proc_s": 1.37276291847229,
+ "audio_s": 23.13,
+ "text": " One, restart. Oxygen level, continue with these compressions. Charging. Up time gel. Stop CBF. Deluent shock. Continue.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " restart.",
+   "start": 0.8,
+   "end": 1.14
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.48,
+   "end": 1.78
+  },
+  {
+   "word": " level,",
+   "start": 1.78,
+   "end": 2.08
+  },
+  {
+   "word": " continue",
+   "start": 2.32,
+   "end": 2.54
+  },
+  {
+   "word": " with",
+   "start": 2.54,
+   "end": 2.7
+  },
+  {
+   "word": " these",
+   "start": 2.7,
+   "end": 2.8
+  },
+  {
+   "word": " compressions.",
+   "start": 2.8,
+   "end": 4.0
+  },
+  {
+   "word": " Charging.",
+   "start": 4.56,
+   "end": 5.22
+  },
+  {
+   "word": " Up",
+   "start": 6.48,
+   "end": 6.6
+  },
+  {
+   "word": " time",
+   "start": 6.6,
+   "end": 6.74
+  },
+  {
+   "word": " gel.",
+   "start": 6.74,
+   "end": 7.26
+  },
+  {
+   "word": " Stop",
+   "start": 12.8,
+   "end": 13.46
+  },
+  {
+   "word": " CBF.",
+   "start": 13.46,
+   "end": 14.12
+  },
+  {
+   "word": " Deluent",
+   "start": 17.66,
+   "end": 17.98
+  },
+  {
+   "word": " shock.",
+   "start": 17.98,
+   "end": 18.36
+  },
+  {
+   "word": " Continue.",
+   "start": 20.92,
+   "end": 21.14
+  }
+ ]
+}

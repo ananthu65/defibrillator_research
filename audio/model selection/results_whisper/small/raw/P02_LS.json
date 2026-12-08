@@ -1,0 +1,72 @@
+{
+ "proc_s": 1.2295160293579102,
+ "audio_s": 22.8633125,
+ "text": " Start signal. People, oxygen coming. Others, wait. Charge. Applying gel. Stop. Start signal.",
+ "words": [
+  {
+   "word": " Start",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "word": " signal.",
+   "start": 0.64,
+   "end": 0.94
+  },
+  {
+   "word": " People,",
+   "start": 1.78,
+   "end": 2.72
+  },
+  {
+   "word": " oxygen",
+   "start": 2.88,
+   "end": 3.14
+  },
+  {
+   "word": " coming.",
+   "start": 3.14,
+   "end": 3.46
+  },
+  {
+   "word": " Others,",
+   "start": 4.16,
+   "end": 4.4
+  },
+  {
+   "word": " wait.",
+   "start": 4.56,
+   "end": 4.74
+  },
+  {
+   "word": " Charge.",
+   "start": 5.78,
+   "end": 6.28
+  },
+  {
+   "word": " Applying",
+   "start": 7.44,
+   "end": 7.82
+  },
+  {
+   "word": " gel.",
+   "start": 7.82,
+   "end": 8.08
+  },
+  {
+   "word": " Stop.",
+   "start": 9.82,
+   "end": 10.92
+  },
+  {
+   "word": " Start",
+   "start": 19.0,
+   "end": 20.1
+  },
+  {
+   "word": " signal.",
+   "start": 20.1,
+   "end": 20.42
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "proc_s": 0.9834039211273193,
+ "audio_s": 25.3966875,
+ "kept_s": 16.4366875,
+ "text": " Continue CPR. Continue CPR. Pre-blowing oxygen away. All away. Charging. Applying gel. Stop. Delivering shock. Start.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.18,
+   "prob": 0.009
+  },
+  {
+   "word": " CPR.",
+   "start": 1.18,
+   "end": 1.56,
+   "prob": 0.0
+  },
+  {
+   "word": " Continue",
+   "start": 2.1,
+   "end": 2.1,
+   "prob": 0.037
+  },
+  {
+   "word": " CPR.",
+   "start": 2.1,
+   "end": 2.1,
+   "prob": 0.035
+  },
+  {
+   "word": " Pre",
+   "start": 2.12,
+   "end": 2.48,
+   "prob": 0.209
+  },
+  {
+   "word": "-blowing",
+   "start": 2.48,
+   "end": 2.68,
+   "prob": 0.423
+  },
+  {
+   "word": " oxygen",
+   "start": 2.68,
+   "end": 3.04,
+   "prob": 0.762
+  },
+  {
+   "word": " away.",
+   "start": 3.04,
+   "end": 3.36,
+   "prob": 0.665
+  },
+  {
+   "word": " All",
+   "start": 3.6,
+   "end": 3.6,
+   "prob": 0.076
+  },
+  {
+   "word": " away.",
+   "start": 3.6,
+   "end": 3.74,
+   "prob": 0.82
+  },
+  {
+   "word": " Charging.",
+   "start": 5.34,
+   "end": 6.18,
+   "prob": 0.876
+  },
+  {
+   "word": " Applying",
+   "start": 7.84,
+   "end": 8.68,
+   "prob": 0.53
+  },
+  {
+   "word": " gel.",
+   "start": 8.68,
+   "end": 8.94,
+   "prob": 0.084
+  },
+  {
+   "word": " Stop.",
+   "start": 9.42,
+   "end": 9.84,
+   "prob": 0.936
+  },
+  {
+   "word": " Delivering",
+   "start": 12.4,
+   "end": 13.24,
+   "prob": 0.827
+  },
+  {
+   "word": " shock.",
+   "start": 13.24,
+   "end": 13.52,
+   "prob": 0.778
+  },
+  {
+   "word": " Start.",
+   "start": 14.4,
+   "end": 14.72,
+   "prob": 0.896
+  }
+ ]
+}

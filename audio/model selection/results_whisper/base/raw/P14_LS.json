@@ -1,0 +1,42 @@
+{
+ "proc_s": 0.45698118209838867,
+ "audio_s": 18.83,
+ "text": " Can I do a seat here? Stop.",
+ "words": [
+  {
+   "word": " Can",
+   "start": 0.0,
+   "end": 1.06
+  },
+  {
+   "word": " I",
+   "start": 1.06,
+   "end": 1.56
+  },
+  {
+   "word": " do",
+   "start": 1.56,
+   "end": 1.66
+  },
+  {
+   "word": " a",
+   "start": 1.66,
+   "end": 1.84
+  },
+  {
+   "word": " seat",
+   "start": 1.84,
+   "end": 1.9
+  },
+  {
+   "word": " here?",
+   "start": 1.9,
+   "end": 2.22
+  },
+  {
+   "word": " Stop.",
+   "start": 8.54,
+   "end": 9.54
+  }
+ ]
+}

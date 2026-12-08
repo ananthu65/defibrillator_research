@@ -1,0 +1,82 @@
+{
+ "proc_s": 6.160714626312256,
+ "audio_s": 17.73,
+ "text": " What is that? I didn't see the oxygen away others away Stop see via starts",
+ "words": [
+  {
+   "word": " What",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": " is",
+   "start": 0.46,
+   "end": 0.66
+  },
+  {
+   "word": " that?",
+   "start": 0.66,
+   "end": 1.14
+  },
+  {
+   "word": " I",
+   "start": 1.14,
+   "end": 1.26
+  },
+  {
+   "word": " didn't",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "word": " see",
+   "start": 1.44,
+   "end": 1.72
+  },
+  {
+   "word": " the",
+   "start": 1.72,
+   "end": 2.06
+  },
+  {
+   "word": " oxygen",
+   "start": 2.06,
+   "end": 2.54
+  },
+  {
+   "word": " away",
+   "start": 2.54,
+   "end": 3.06
+  },
+  {
+   "word": " others",
+   "start": 3.06,
+   "end": 3.5
+  },
+  {
+   "word": " away",
+   "start": 3.5,
+   "end": 4.0
+  },
+  {
+   "word": " Stop",
+   "start": 10.74,
+   "end": 11.66
+  },
+  {
+   "word": " see",
+   "start": 11.66,
+   "end": 11.98
+  },
+  {
+   "word": " via",
+   "start": 11.98,
+   "end": 12.76
+  },
+  {
+   "word": " starts",
+   "start": 15.64,
+   "end": 16.1
+  }
+ ]
+}

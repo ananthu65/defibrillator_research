@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.3242652416229248,
+ "audio_s": 18.03,
+ "text": " oxygen away, continue CPR, applying gel, it's all good. Stop. You are very short. Continue.",
+ "words": [
+  {
+   "word": " oxygen",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": " away,",
+   "start": 0.26,
+   "end": 0.62
+  },
+  {
+   "word": " continue",
+   "start": 1.1,
+   "end": 1.22
+  },
+  {
+   "word": " CPR,",
+   "start": 1.22,
+   "end": 1.76
+  },
+  {
+   "word": " applying",
+   "start": 2.98,
+   "end": 3.4
+  },
+  {
+   "word": " gel,",
+   "start": 3.4,
+   "end": 4.3
+  },
+  {
+   "word": " it's",
+   "start": 5.24,
+   "end": 6.04
+  },
+  {
+   "word": " all",
+   "start": 6.04,
+   "end": 6.12
+  },
+  {
+   "word": " good.",
+   "start": 6.12,
+   "end": 6.46
+  },
+  {
+   "word": " Stop.",
+   "start": 9.53,
+   "end": 10.04
+  },
+  {
+   "word": " You",
+   "start": 12.76,
+   "end": 13.78
+  },
+  {
+   "word": " are",
+   "start": 13.78,
+   "end": 13.92
+  },
+  {
+   "word": " very",
+   "start": 13.92,
+   "end": 14.1
+  },
+  {
+   "word": " short.",
+   "start": 14.1,
+   "end": 14.28
+  },
+  {
+   "word": " Continue.",
+   "start": 15.38,
+   "end": 15.52
+  }
+ ]
+}

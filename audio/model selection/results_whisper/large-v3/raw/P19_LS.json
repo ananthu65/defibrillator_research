@@ -1,0 +1,62 @@
+{
+ "proc_s": 2.532860040664673,
+ "audio_s": 15.065,
+ "text": " Continue CPR, oxygen away, other side, charge. CPR away. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": " CPR,",
+   "start": 0.32,
+   "end": 0.66
+  },
+  {
+   "word": " oxygen",
+   "start": 0.84,
+   "end": 1.14
+  },
+  {
+   "word": " away,",
+   "start": 1.14,
+   "end": 1.54
+  },
+  {
+   "word": " other",
+   "start": 1.62,
+   "end": 1.86
+  },
+  {
+   "word": " side,",
+   "start": 1.86,
+   "end": 2.08
+  },
+  {
+   "word": " charge.",
+   "start": 2.34,
+   "end": 3.02
+  },
+  {
+   "word": " CPR",
+   "start": 6.74,
+   "end": 7.38
+  },
+  {
+   "word": " away.",
+   "start": 7.38,
+   "end": 7.82
+  },
+  {
+   "word": " Continue",
+   "start": 12.54,
+   "end": 13.18
+  },
+  {
+   "word": " CPR.",
+   "start": 13.18,
+   "end": 13.62
+  }
+ ]
+}

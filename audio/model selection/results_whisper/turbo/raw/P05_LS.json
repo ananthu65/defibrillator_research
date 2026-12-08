@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.6862637996673584,
+ "audio_s": 23.13,
+ "text": " One, start. Oxygen away, continuous compressions. Charging. Time J. Stop CBO. Reluant shop. Continue. Thank you.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " start.",
+   "start": 0.52,
+   "end": 0.84
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.1,
+   "end": 1.68
+  },
+  {
+   "word": " away,",
+   "start": 1.68,
+   "end": 1.92
+  },
+  {
+   "word": " continuous",
+   "start": 2.14,
+   "end": 2.5
+  },
+  {
+   "word": " compressions.",
+   "start": 2.5,
+   "end": 3.28
+  },
+  {
+   "word": " Charging.",
+   "start": 3.88,
+   "end": 4.48
+  },
+  {
+   "word": " Time",
+   "start": 5.72,
+   "end": 6.66
+  },
+  {
+   "word": " J.",
+   "start": 6.66,
+   "end": 6.82
+  },
+  {
+   "word": " Stop",
+   "start": 9.44,
+   "end": 10.64
+  },
+  {
+   "word": " CBO.",
+   "start": 10.64,
+   "end": 11.02
+  },
+  {
+   "word": " Reluant",
+   "start": 16.68,
+   "end": 17.88
+  },
+  {
+   "word": " shop.",
+   "start": 17.88,
+   "end": 18.12
+  },
+  {
+   "word": " Continue.",
+   "start": 20.28,
+   "end": 20.98
+  },
+  {
+   "word": " Thank",
+   "start": 20.98,
+   "end": 20.98
+  },
+  {
+   "word": " you.",
+   "start": 20.98,
+   "end": 21.06
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "proc_s": 0.9014205932617188,
+ "audio_s": 19.2,
+ "kept_s": 10.03,
+ "text": " Turning your CPR. Exygen away. Others away. I am going to charge. My headphone G. Stop. Start.",
+ "words": [
+  {
+   "word": " Turning",
+   "start": 0.0,
+   "end": 0.18,
+   "prob": 0.185
+  },
+  {
+   "word": " your",
+   "start": 0.18,
+   "end": 0.36,
+   "prob": 0.45
+  },
+  {
+   "word": " CPR.",
+   "start": 0.36,
+   "end": 0.72,
+   "prob": 0.883
+  },
+  {
+   "word": " Exygen",
+   "start": 1.04,
+   "end": 1.58,
+   "prob": 0.339
+  },
+  {
+   "word": " away.",
+   "start": 1.58,
+   "end": 1.86,
+   "prob": 0.7
+  },
+  {
+   "word": " Others",
+   "start": 2.08,
+   "end": 2.38,
+   "prob": 0.401
+  },
+  {
+   "word": " away.",
+   "start": 2.38,
+   "end": 2.72,
+   "prob": 0.953
+  },
+  {
+   "word": " I",
+   "start": 3.02,
+   "end": 3.24,
+   "prob": 0.958
+  },
+  {
+   "word": " am",
+   "start": 3.24,
+   "end": 3.34,
+   "prob": 0.741
+  },
+  {
+   "word": " going",
+   "start": 3.34,
+   "end": 3.44,
+   "prob": 0.988
+  },
+  {
+   "word": " to",
+   "start": 3.44,
+   "end": 3.54,
+   "prob": 0.999
+  },
+  {
+   "word": " charge.",
+   "start": 3.54,
+   "end": 3.86,
+   "prob": 0.972
+  },
+  {
+   "word": " My",
+   "start": 4.5,
+   "end": 5.0,
+   "prob": 0.221
+  },
+  {
+   "word": " headphone",
+   "start": 5.0,
+   "end": 5.2,
+   "prob": 0.166
+  },
+  {
+   "word": " G.",
+   "start": 5.2,
+   "end": 5.56,
+   "prob": 0.214
+  },
+  {
+   "word": " Stop.",
+   "start": 6.36,
+   "end": 7.0,
+   "prob": 0.85
+  },
+  {
+   "word": " Start.",
+   "start": 7.66,
+   "end": 8.26,
+   "prob": 0.805
+  }
+ ]
+}

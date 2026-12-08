@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.6305503845214844,
+ "audio_s": 17.065,
+ "kept_s": 10.612,
+ "kept_ranges": [
+  [
+   0.0,
+   3.54
+  ],
+  [
+   3.92,
+   5.65
+  ],
+  [
+   8.04,
+   9.94
+  ],
+  [
+   13.58,
+   16.02
+  ]
+ ],
+ "text": " One, start. Anyway, continuing CPR. Charging. Stop. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.14,
+   "prob": 0.044
+  },
+  {
+   "word": " start.",
+   "start": 0.26,
+   "end": 0.56,
+   "prob": 0.581
+  },
+  {
+   "word": " Anyway,",
+   "start": 0.8,
+   "end": 1.58,
+   "prob": 0.055
+  },
+  {
+   "word": " continuing",
+   "start": 2.0,
+   "end": 2.2,
+   "prob": 0.365
+  },
+  {
+   "word": " CPR.",
+   "start": 2.2,
+   "end": 2.66,
+   "prob": 0.968
+  },
+  {
+   "word": " Charging.",
+   "start": 3.76,
+   "end": 4.64,
+   "prob": 0.939
+  },
+  {
+   "word": " Stop.",
+   "start": 5.6,
+   "end": 6.48,
+   "prob": 0.908
+  },
+  {
+   "word": " Start.",
+   "start": 7.72,
+   "end": 8.58,
+   "prob": 0.972
+  }
+ ]
+}

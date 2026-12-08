@@ -1,0 +1,112 @@
+{
+ "proc_s": 3.7189810276031494,
+ "audio_s": 19.63,
+ "text": " One. Can you see here? See an image? If you can image? Sarti? Appling then? Stop see here? Start. All right.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " Can",
+   "start": 0.58,
+   "end": 0.9
+  },
+  {
+   "word": " you",
+   "start": 0.9,
+   "end": 1.04
+  },
+  {
+   "word": " see",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "word": " here?",
+   "start": 1.22,
+   "end": 1.52
+  },
+  {
+   "word": " See",
+   "start": 1.84,
+   "end": 2.0
+  },
+  {
+   "word": " an",
+   "start": 2.0,
+   "end": 2.16
+  },
+  {
+   "word": " image?",
+   "start": 2.16,
+   "end": 2.28
+  },
+  {
+   "word": " If",
+   "start": 2.6,
+   "end": 2.6
+  },
+  {
+   "word": " you",
+   "start": 2.6,
+   "end": 2.74
+  },
+  {
+   "word": " can",
+   "start": 2.74,
+   "end": 2.86
+  },
+  {
+   "word": " image?",
+   "start": 2.86,
+   "end": 3.08
+  },
+  {
+   "word": " Sarti?",
+   "start": 5.06,
+   "end": 5.66
+  },
+  {
+   "word": " Appling",
+   "start": 7.32,
+   "end": 7.92
+  },
+  {
+   "word": " then?",
+   "start": 7.92,
+   "end": 8.52
+  },
+  {
+   "word": " Stop",
+   "start": 9.92,
+   "end": 10.52
+  },
+  {
+   "word": " see",
+   "start": 10.52,
+   "end": 10.74
+  },
+  {
+   "word": " here?",
+   "start": 10.74,
+   "end": 10.94
+  },
+  {
+   "word": " Start.",
+   "start": 16.2,
+   "end": 16.8
+  },
+  {
+   "word": " All",
+   "start": 16.92,
+   "end": 17.24
+  },
+  {
+   "word": " right.",
+   "start": 17.24,
+   "end": 17.24
+  }
+ ]
+}

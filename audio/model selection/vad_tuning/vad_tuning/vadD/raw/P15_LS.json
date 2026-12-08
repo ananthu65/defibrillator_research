@@ -1,0 +1,112 @@
+{
+ "proc_s": 1.6877806186676025,
+ "audio_s": 23.63,
+ "kept_s": 17.64,
+ "kept_ranges": [
+  [
+   0.0,
+   7.34
+  ],
+  [
+   7.34,
+   9.3
+  ],
+  [
+   11.28,
+   13.02
+  ],
+  [
+   13.02,
+   15.06
+  ],
+  [
+   15.53,
+   16.69
+  ],
+  [
+   20.72,
+   22.61
+  ]
+ ],
+ "text": " One stop. Oxygen away. Continue. Save your. Applying gel. And stop. Continue. Continue.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.32,
+   "prob": 0.206
+  },
+  {
+   "word": " stop.",
+   "start": 0.32,
+   "end": 0.76,
+   "prob": 0.332
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.64,
+   "end": 2.08,
+   "prob": 0.54
+  },
+  {
+   "word": " away.",
+   "start": 2.08,
+   "end": 3.96,
+   "prob": 0.638
+  },
+  {
+   "word": " Continue.",
+   "start": 4.16,
+   "end": 4.44,
+   "prob": 0.385
+  },
+  {
+   "word": " Save",
+   "start": 4.8,
+   "end": 4.8,
+   "prob": 0.169
+  },
+  {
+   "word": " your.",
+   "start": 4.8,
+   "end": 5.08,
+   "prob": 0.244
+  },
+  {
+   "word": " Applying",
+   "start": 7.26,
+   "end": 8.14,
+   "prob": 0.109
+  },
+  {
+   "word": " gel.",
+   "start": 8.14,
+   "end": 8.46,
+   "prob": 0.004
+  },
+  {
+   "word": " And",
+   "start": 10.5,
+   "end": 11.38,
+   "prob": 0.133
+  },
+  {
+   "word": " stop.",
+   "start": 11.38,
+   "end": 12.26,
+   "prob": 0.72
+  },
+  {
+   "word": " Continue.",
+   "start": 13.26,
+   "end": 14.14,
+   "prob": 0.559
+  },
+  {
+   "word": " Continue.",
+   "start": 15.88,
+   "end": 16.32,
+   "prob": 0.121
+  }
+ ]
+}

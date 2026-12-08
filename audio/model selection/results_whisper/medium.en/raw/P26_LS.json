@@ -1,0 +1,67 @@
+{
+ "proc_s": 2.781949996948242,
+ "audio_s": 19.9966875,
+ "text": " Stop oxygen, other severe, continuous CPR. Charging, aplenger. Stop CPR. Continuous CPR.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.96
+  },
+  {
+   "word": " oxygen,",
+   "start": 0.96,
+   "end": 1.38
+  },
+  {
+   "word": " other",
+   "start": 1.62,
+   "end": 1.72
+  },
+  {
+   "word": " severe,",
+   "start": 1.72,
+   "end": 1.98
+  },
+  {
+   "word": " continuous",
+   "start": 2.16,
+   "end": 2.38
+  },
+  {
+   "word": " CPR.",
+   "start": 2.38,
+   "end": 2.78
+  },
+  {
+   "word": " Charging,",
+   "start": 4.08,
+   "end": 4.74
+  },
+  {
+   "word": " aplenger.",
+   "start": 5.28,
+   "end": 5.78
+  },
+  {
+   "word": " Stop",
+   "start": 8.76,
+   "end": 9.16
+  },
+  {
+   "word": " CPR.",
+   "start": 9.16,
+   "end": 10.06
+  },
+  {
+   "word": " Continuous",
+   "start": 16.1,
+   "end": 17.1
+  },
+  {
+   "word": " CPR.",
+   "start": 17.1,
+   "end": 17.36
+  }
+ ]
+}

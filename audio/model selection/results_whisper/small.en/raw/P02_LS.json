@@ -1,0 +1,77 @@
+{
+ "proc_s": 1.0664732456207275,
+ "audio_s": 22.8633125,
+ "text": " Start signal. 3-4, decision heading. On this way. Charge. Applanging. Stop. Start signal.",
+ "words": [
+  {
+   "word": " Start",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "word": " signal.",
+   "start": 0.64,
+   "end": 0.96
+  },
+  {
+   "word": " 3",
+   "start": 1.86,
+   "end": 2.62
+  },
+  {
+   "word": "-4,",
+   "start": 2.62,
+   "end": 2.78
+  },
+  {
+   "word": " decision",
+   "start": 2.94,
+   "end": 3.16
+  },
+  {
+   "word": " heading.",
+   "start": 3.16,
+   "end": 3.46
+  },
+  {
+   "word": " On",
+   "start": 4.22,
+   "end": 4.28
+  },
+  {
+   "word": " this",
+   "start": 4.28,
+   "end": 4.46
+  },
+  {
+   "word": " way.",
+   "start": 4.46,
+   "end": 4.7
+  },
+  {
+   "word": " Charge.",
+   "start": 5.68,
+   "end": 6.28
+  },
+  {
+   "word": " Applanging.",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "word": " Stop.",
+   "start": 9.7,
+   "end": 10.94
+  },
+  {
+   "word": " Start",
+   "start": 19.48,
+   "end": 20.1
+  },
+  {
+   "word": " signal.",
+   "start": 20.1,
+   "end": 20.4
+  }
+ ]
+}

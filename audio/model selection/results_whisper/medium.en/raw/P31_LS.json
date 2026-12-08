@@ -1,0 +1,137 @@
+{
+ "proc_s": 4.306832551956177,
+ "audio_s": 20.6933125,
+ "text": " In a way, others say, I will give you a test for the test. I am going to charge from the phone jail. Stop. Start. Okay.",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": " a",
+   "start": 0.1,
+   "end": 0.24
+  },
+  {
+   "word": " way,",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "word": " others",
+   "start": 0.94,
+   "end": 0.98
+  },
+  {
+   "word": " say,",
+   "start": 0.98,
+   "end": 1.2
+  },
+  {
+   "word": " I",
+   "start": 1.32,
+   "end": 1.4
+  },
+  {
+   "word": " will",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "word": " give",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "word": " you",
+   "start": 1.68,
+   "end": 1.82
+  },
+  {
+   "word": " a",
+   "start": 1.82,
+   "end": 1.98
+  },
+  {
+   "word": " test",
+   "start": 1.98,
+   "end": 2.04
+  },
+  {
+   "word": " for",
+   "start": 2.04,
+   "end": 2.14
+  },
+  {
+   "word": " the",
+   "start": 2.14,
+   "end": 2.26
+  },
+  {
+   "word": " test.",
+   "start": 2.26,
+   "end": 2.4
+  },
+  {
+   "word": " I",
+   "start": 2.76,
+   "end": 3.12
+  },
+  {
+   "word": " am",
+   "start": 3.12,
+   "end": 3.22
+  },
+  {
+   "word": " going",
+   "start": 3.22,
+   "end": 3.34
+  },
+  {
+   "word": " to",
+   "start": 3.34,
+   "end": 3.46
+  },
+  {
+   "word": " charge",
+   "start": 3.46,
+   "end": 3.76
+  },
+  {
+   "word": " from",
+   "start": 5.04,
+   "end": 5.4
+  },
+  {
+   "word": " the",
+   "start": 5.4,
+   "end": 5.58
+  },
+  {
+   "word": " phone",
+   "start": 5.58,
+   "end": 5.76
+  },
+  {
+   "word": " jail.",
+   "start": 5.76,
+   "end": 6.64
+  },
+  {
+   "word": " Stop.",
+   "start": 10.26,
+   "end": 10.62
+  },
+  {
+   "word": " Start.",
+   "start": 15.34,
+   "end": 15.7
+  },
+  {
+   "word": " Okay.",
+   "start": 19.32,
+   "end": 19.68
+  }
+ ]
+}

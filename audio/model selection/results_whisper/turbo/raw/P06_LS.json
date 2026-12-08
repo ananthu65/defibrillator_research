@@ -1,0 +1,137 @@
+{
+ "proc_s": 0.9603886604309082,
+ "audio_s": 26.7633125,
+ "text": " one. This time. Oxygen away, continue CPR. Charging, we are going to the jail. CPR away. I am going to deliver the shock. Continue CPR. Okay.",
+ "words": [
+  {
+   "word": " one.",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " This",
+   "start": 0.32,
+   "end": 0.7
+  },
+  {
+   "word": " time.",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.58,
+   "end": 1.82
+  },
+  {
+   "word": " away,",
+   "start": 1.82,
+   "end": 2.12
+  },
+  {
+   "word": " continue",
+   "start": 2.28,
+   "end": 2.58
+  },
+  {
+   "word": " CPR.",
+   "start": 2.58,
+   "end": 3.26
+  },
+  {
+   "word": " Charging,",
+   "start": 5.44,
+   "end": 6.02
+  },
+  {
+   "word": " we",
+   "start": 7.28,
+   "end": 7.48
+  },
+  {
+   "word": " are",
+   "start": 7.48,
+   "end": 7.54
+  },
+  {
+   "word": " going",
+   "start": 7.54,
+   "end": 7.78
+  },
+  {
+   "word": " to",
+   "start": 7.78,
+   "end": 7.94
+  },
+  {
+   "word": " the",
+   "start": 7.94,
+   "end": 7.96
+  },
+  {
+   "word": " jail.",
+   "start": 7.96,
+   "end": 8.24
+  },
+  {
+   "word": " CPR",
+   "start": 10.5,
+   "end": 11.08
+  },
+  {
+   "word": " away.",
+   "start": 11.08,
+   "end": 11.46
+  },
+  {
+   "word": " I",
+   "start": 18.38,
+   "end": 18.96
+  },
+  {
+   "word": " am",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "word": " going",
+   "start": 19.1,
+   "end": 19.32
+  },
+  {
+   "word": " to",
+   "start": 19.32,
+   "end": 19.52
+  },
+  {
+   "word": " deliver",
+   "start": 19.52,
+   "end": 20.0
+  },
+  {
+   "word": " the",
+   "start": 20.0,
+   "end": 20.28
+  },
+  {
+   "word": " shock.",
+   "start": 20.28,
+   "end": 20.54
+  },
+  {
+   "word": " Continue",
+   "start": 23.46,
+   "end": 24.04
+  },
+  {
+   "word": " CPR.",
+   "start": 24.04,
+   "end": 24.6
+  },
+  {
+   "word": " Okay.",
+   "start": 24.6,
+   "end": 24.64
+  }
+ ]
+}

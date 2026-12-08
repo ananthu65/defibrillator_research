@@ -1,0 +1,37 @@
+{
+ "proc_s": 1.4610834121704102,
+ "audio_s": 15.065,
+ "text": " Contaminase CPA, oxygen levy, adenosine, challenge.",
+ "words": [
+  {
+   "word": " Contaminase",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " CPA,",
+   "start": 0.52,
+   "end": 0.84
+  },
+  {
+   "word": " oxygen",
+   "start": 0.94,
+   "end": 1.26
+  },
+  {
+   "word": " levy,",
+   "start": 1.26,
+   "end": 1.58
+  },
+  {
+   "word": " adenosine,",
+   "start": 1.82,
+   "end": 2.26
+  },
+  {
+   "word": " challenge.",
+   "start": 2.78,
+   "end": 3.22
+  }
+ ]
+}

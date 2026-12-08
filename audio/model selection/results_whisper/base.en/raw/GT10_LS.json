@@ -1,0 +1,102 @@
+{
+ "proc_s": 0.8951525688171387,
+ "audio_s": 19.1146875,
+ "text": " Free flight oxygen away all stand clear, cut to do chest confirmations, charge it, up and do, stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.66
+  },
+  {
+   "word": " flight",
+   "start": 0.66,
+   "end": 0.92
+  },
+  {
+   "word": " oxygen",
+   "start": 0.92,
+   "end": 1.08
+  },
+  {
+   "word": " away",
+   "start": 1.08,
+   "end": 1.54
+  },
+  {
+   "word": " all",
+   "start": 1.54,
+   "end": 2.26
+  },
+  {
+   "word": " stand",
+   "start": 2.26,
+   "end": 2.5
+  },
+  {
+   "word": " clear,",
+   "start": 2.5,
+   "end": 2.98
+  },
+  {
+   "word": " cut",
+   "start": 3.64,
+   "end": 3.78
+  },
+  {
+   "word": " to",
+   "start": 3.78,
+   "end": 3.92
+  },
+  {
+   "word": " do",
+   "start": 3.92,
+   "end": 4.0
+  },
+  {
+   "word": " chest",
+   "start": 4.0,
+   "end": 4.14
+  },
+  {
+   "word": " confirmations,",
+   "start": 4.14,
+   "end": 4.92
+  },
+  {
+   "word": " charge",
+   "start": 5.36,
+   "end": 5.9
+  },
+  {
+   "word": " it,",
+   "start": 5.9,
+   "end": 6.14
+  },
+  {
+   "word": " up",
+   "start": 7.14,
+   "end": 8.06
+  },
+  {
+   "word": " and",
+   "start": 8.06,
+   "end": 8.28
+  },
+  {
+   "word": " do,",
+   "start": 8.28,
+   "end": 8.56
+  },
+  {
+   "word": " stop.",
+   "start": 10.46,
+   "end": 11.38
+  },
+  {
+   "word": " Start.",
+   "start": 16.24,
+   "end": 16.7
+  }
+ ]
+}

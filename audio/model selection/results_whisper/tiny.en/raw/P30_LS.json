@@ -1,0 +1,132 @@
+{
+ "proc_s": 2.066155195236206,
+ "audio_s": 17.73,
+ "text": " One. You can't do a single ear. Okay, oxygen away. I'll do this again. Chard in. And then you can. Store it. Store it. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": " You",
+   "start": 0.78,
+   "end": 0.78
+  },
+  {
+   "word": " can't",
+   "start": 0.78,
+   "end": 0.78
+  },
+  {
+   "word": " do",
+   "start": 0.78,
+   "end": 0.98
+  },
+  {
+   "word": " a",
+   "start": 0.98,
+   "end": 1.1
+  },
+  {
+   "word": " single",
+   "start": 1.1,
+   "end": 1.32
+  },
+  {
+   "word": " ear.",
+   "start": 1.32,
+   "end": 1.76
+  },
+  {
+   "word": " Okay,",
+   "start": 2.1,
+   "end": 2.1
+  },
+  {
+   "word": " oxygen",
+   "start": 2.26,
+   "end": 2.46
+  },
+  {
+   "word": " away.",
+   "start": 2.46,
+   "end": 2.94
+  },
+  {
+   "word": " I'll",
+   "start": 3.14,
+   "end": 3.16
+  },
+  {
+   "word": " do",
+   "start": 3.16,
+   "end": 3.36
+  },
+  {
+   "word": " this",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "word": " again.",
+   "start": 3.44,
+   "end": 3.98
+  },
+  {
+   "word": " Chard",
+   "start": 4.44,
+   "end": 4.66
+  },
+  {
+   "word": " in.",
+   "start": 4.66,
+   "end": 5.32
+  },
+  {
+   "word": " And",
+   "start": 6.44,
+   "end": 6.44
+  },
+  {
+   "word": " then",
+   "start": 6.44,
+   "end": 6.5
+  },
+  {
+   "word": " you",
+   "start": 6.5,
+   "end": 6.52
+  },
+  {
+   "word": " can.",
+   "start": 6.52,
+   "end": 7.04
+  },
+  {
+   "word": " Store",
+   "start": 7.84,
+   "end": 8.3
+  },
+  {
+   "word": " it.",
+   "start": 8.3,
+   "end": 8.72
+  },
+  {
+   "word": " Store",
+   "start": 11.72,
+   "end": 12.6
+  },
+  {
+   "word": " it.",
+   "start": 12.6,
+   "end": 13.06
+  },
+  {
+   "word": " Start.",
+   "start": 13.9,
+   "end": 14.38
+  }
+ ]
+}

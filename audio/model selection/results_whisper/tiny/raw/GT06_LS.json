@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.849010705947876,
+ "audio_s": 18.24,
+ "text": " Free flower oxygenary, all stand clear, continue to test compressions, charge it, applying to stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "word": " flower",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "word": " oxygenary,",
+   "start": 0.9,
+   "end": 1.68
+  },
+  {
+   "word": " all",
+   "start": 2.48,
+   "end": 2.54
+  },
+  {
+   "word": " stand",
+   "start": 2.54,
+   "end": 2.82
+  },
+  {
+   "word": " clear,",
+   "start": 2.82,
+   "end": 3.24
+  },
+  {
+   "word": " continue",
+   "start": 3.6,
+   "end": 3.72
+  },
+  {
+   "word": " to",
+   "start": 3.72,
+   "end": 3.94
+  },
+  {
+   "word": " test",
+   "start": 3.94,
+   "end": 4.08
+  },
+  {
+   "word": " compressions,",
+   "start": 4.08,
+   "end": 5.04
+  },
+  {
+   "word": " charge",
+   "start": 5.44,
+   "end": 5.52
+  },
+  {
+   "word": " it,",
+   "start": 5.52,
+   "end": 7.42
+  },
+  {
+   "word": " applying",
+   "start": 7.52,
+   "end": 7.66
+  },
+  {
+   "word": " to",
+   "start": 11.3,
+   "end": 12.1
+  },
+  {
+   "word": " stop,",
+   "start": 12.1,
+   "end": 12.9
+  },
+  {
+   "word": " start.",
+   "start": 12.9,
+   "end": 16.4
+  }
+ ]
+}

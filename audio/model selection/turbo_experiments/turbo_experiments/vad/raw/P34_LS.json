@@ -1,0 +1,104 @@
+{
+ "proc_s": 0.9180169105529785,
+ "audio_s": 33.024,
+ "kept_s": 12.782,
+ "text": " others can continue CPR and I'm going to charge CPR stop I'm going to stop CPR",
+ "words": [
+  {
+   "word": " others",
+   "start": 0.0,
+   "end": 0.56,
+   "prob": 0.045
+  },
+  {
+   "word": " can",
+   "start": 0.56,
+   "end": 0.86,
+   "prob": 0.163
+  },
+  {
+   "word": " continue",
+   "start": 0.86,
+   "end": 1.94,
+   "prob": 0.392
+  },
+  {
+   "word": " CPR",
+   "start": 1.94,
+   "end": 2.5,
+   "prob": 0.974
+  },
+  {
+   "word": " and",
+   "start": 2.5,
+   "end": 2.82,
+   "prob": 0.323
+  },
+  {
+   "word": " I'm",
+   "start": 2.82,
+   "end": 3.5,
+   "prob": 0.449
+  },
+  {
+   "word": " going",
+   "start": 3.5,
+   "end": 3.62,
+   "prob": 0.762
+  },
+  {
+   "word": " to",
+   "start": 3.62,
+   "end": 3.72,
+   "prob": 0.997
+  },
+  {
+   "word": " charge",
+   "start": 3.72,
+   "end": 4.1,
+   "prob": 0.99
+  },
+  {
+   "word": " CPR",
+   "start": 5.4,
+   "end": 6.34,
+   "prob": 0.546
+  },
+  {
+   "word": " stop",
+   "start": 6.34,
+   "end": 6.76,
+   "prob": 0.554
+  },
+  {
+   "word": " I'm",
+   "start": 7.44,
+   "end": 8.24,
+   "prob": 0.399
+  },
+  {
+   "word": " going",
+   "start": 8.24,
+   "end": 8.48,
+   "prob": 0.684
+  },
+  {
+   "word": " to",
+   "start": 8.48,
+   "end": 9.78,
+   "prob": 0.977
+  },
+  {
+   "word": " stop",
+   "start": 9.78,
+   "end": 10.06,
+   "prob": 0.259
+  },
+  {
+   "word": " CPR",
+   "start": 10.06,
+   "end": 10.58,
+   "prob": 0.88
+  }
+ ]
+}

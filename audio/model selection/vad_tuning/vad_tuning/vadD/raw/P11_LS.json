@@ -1,0 +1,126 @@
+{
+ "proc_s": 1.5855138301849365,
+ "audio_s": 31.2966875,
+ "kept_s": 17.8906875,
+ "kept_ranges": [
+  [
+   0.0,
+   6.2
+  ],
+  [
+   6.76,
+   9.56
+  ],
+  [
+   11.6,
+   14.2
+  ],
+  [
+   14.35,
+   16.6
+  ],
+  [
+   28.49,
+   31.3
+  ]
+ ],
+ "text": " One. Please stop. Oxygen away. This away. Continue CPR. Charging. Applying gel. Stop CPR. Continue music.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.22,
+   "prob": 0.095
+  },
+  {
+   "word": " Please",
+   "start": 0.32,
+   "end": 0.46,
+   "prob": 0.348
+  },
+  {
+   "word": " stop.",
+   "start": 0.46,
+   "end": 0.56,
+   "prob": 0.352
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.8,
+   "end": 1.08,
+   "prob": 0.838
+  },
+  {
+   "word": " away.",
+   "start": 1.08,
+   "end": 1.44,
+   "prob": 0.964
+  },
+  {
+   "word": " This",
+   "start": 1.56,
+   "end": 1.8,
+   "prob": 0.207
+  },
+  {
+   "word": " away.",
+   "start": 1.8,
+   "end": 2.16,
+   "prob": 0.519
+  },
+  {
+   "word": " Continue",
+   "start": 2.38,
+   "end": 2.7,
+   "prob": 0.739
+  },
+  {
+   "word": " CPR.",
+   "start": 2.7,
+   "end": 3.16,
+   "prob": 0.985
+  },
+  {
+   "word": " Charging.",
+   "start": 3.52,
+   "end": 4.1,
+   "prob": 0.964
+  },
+  {
+   "word": " Applying",
+   "start": 6.38,
+   "end": 7.1,
+   "prob": 0.508
+  },
+  {
+   "word": " gel.",
+   "start": 7.1,
+   "end": 7.42,
+   "prob": 0.768
+  },
+  {
+   "word": " Stop",
+   "start": 9.92,
+   "end": 10.64,
+   "prob": 0.986
+  },
+  {
+   "word": " CPR.",
+   "start": 10.64,
+   "end": 11.1,
+   "prob": 0.997
+  },
+  {
+   "word": " Continue",
+   "start": 15.04,
+   "end": 15.76,
+   "prob": 0.428
+  },
+  {
+   "word": " music.",
+   "start": 15.76,
+   "end": 16.16,
+   "prob": 0.485
+  }
+ ]
+}

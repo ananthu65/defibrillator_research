@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.9265406131744385,
+ "audio_s": 17.473125,
+ "text": " Free-flaring oxygen away, all stand clear, continuity of compressions, charging, applying gel, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "-flaring",
+   "start": 0.2,
+   "end": 0.44
+  },
+  {
+   "word": " oxygen",
+   "start": 0.44,
+   "end": 0.68
+  },
+  {
+   "word": " away,",
+   "start": 0.68,
+   "end": 1.06
+  },
+  {
+   "word": " all",
+   "start": 1.66,
+   "end": 2.3
+  },
+  {
+   "word": " stand",
+   "start": 2.3,
+   "end": 2.5
+  },
+  {
+   "word": " clear,",
+   "start": 2.5,
+   "end": 2.94
+  },
+  {
+   "word": " continuity",
+   "start": 3.26,
+   "end": 3.5
+  },
+  {
+   "word": " of",
+   "start": 3.5,
+   "end": 3.7
+  },
+  {
+   "word": " compressions,",
+   "start": 3.7,
+   "end": 4.32
+  },
+  {
+   "word": " charging,",
+   "start": 4.84,
+   "end": 5.76
+  },
+  {
+   "word": " applying",
+   "start": 6.32,
+   "end": 7.9
+  },
+  {
+   "word": " gel,",
+   "start": 7.9,
+   "end": 8.22
+  },
+  {
+   "word": " stop,",
+   "start": 10.14,
+   "end": 10.68
+  },
+  {
+   "word": " start.",
+   "start": 15.22,
+   "end": 15.76
+  }
+ ]
+}

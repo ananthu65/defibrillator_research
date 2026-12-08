@@ -1,0 +1,44 @@
+{
+ "proc_s": 0.39496803283691406,
+ "audio_s": 22.4426875,
+ "kept_s": 5.56,
+ "text": " Continue CPR. Others away. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.46,
+   "prob": 0.203
+  },
+  {
+   "word": " CPR.",
+   "start": 0.46,
+   "end": 0.98,
+   "prob": 0.997
+  },
+  {
+   "word": " Others",
+   "start": 1.16,
+   "end": 1.36,
+   "prob": 0.018
+  },
+  {
+   "word": " away.",
+   "start": 1.36,
+   "end": 1.78,
+   "prob": 0.063
+  },
+  {
+   "word": " Continue",
+   "start": 3.16,
+   "end": 4.0,
+   "prob": 0.979
+  },
+  {
+   "word": " CPR.",
+   "start": 4.0,
+   "end": 4.46,
+   "prob": 0.998
+  }
+ ]
+}

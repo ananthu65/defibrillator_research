@@ -1,0 +1,62 @@
+{
+ "proc_s": 13.414534568786621,
+ "audio_s": 40.9283125,
+ "text": " one step I'm sorry. I'm sorry. I'm sorry. I'm sorry. you",
+ "words": [
+  {
+   "word": " one",
+   "start": 24.04,
+   "end": 25.44
+  },
+  {
+   "word": " step",
+   "start": 25.44,
+   "end": 26.68
+  },
+  {
+   "word": " I'm",
+   "start": 36.98,
+   "end": 38.06
+  },
+  {
+   "word": " sorry.",
+   "start": 38.06,
+   "end": 38.06
+  },
+  {
+   "word": " I'm",
+   "start": 38.76,
+   "end": 39.14
+  },
+  {
+   "word": " sorry.",
+   "start": 39.14,
+   "end": 39.96
+  },
+  {
+   "word": " I'm",
+   "start": 40.06,
+   "end": 40.6
+  },
+  {
+   "word": " sorry.",
+   "start": 40.6,
+   "end": 40.6
+  },
+  {
+   "word": " I'm",
+   "start": 40.6,
+   "end": 40.9
+  },
+  {
+   "word": " sorry.",
+   "start": 40.9,
+   "end": 40.9
+  },
+  {
+   "word": " you",
+   "start": 40.88,
+   "end": 40.9
+  }
+ ]
+}

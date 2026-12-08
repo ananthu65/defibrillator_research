@@ -1,0 +1,157 @@
+﻿variant,file,sheet phrase,whisper,word errors,share of the phrase time kept by VAD
+vadA,P01_LS,Applying gel,applying gel,0,1.0
+vadA,P02_LS,Applying gel,applying gel,0,1.0
+vadA,P03_LS,Applying gel,applying gel,0,1.0
+vadA,P04_LS,Applying gel,applying gel,0,1.0
+vadA,P05_LS,Applying gel,applying gel,0,1.0
+vadA,P06_LS,Applying gel,the gel,1,0.79
+vadA,P07_LS,Applying gel,applying gel,0,1.0
+vadA,P08_LS,Applying gel,apply gel,1,1.0
+vadA,P11_LS,Applying gel,applying gel,0,1.0
+vadA,P15_LS,Applying gel,apply engine,2,1.0
+vadA,P16_LS,gel,one,1,0.0
+vadA,P18_LS,Applying gel,applying gel,0,1.0
+vadA,P21_LS,Applying gel,applying gel,0,1.0
+vadA,P23_LS,Applying gel,applying gel,0,1.0
+vadA,P24_LS,Applying gel,applying gel,0,1.0
+vadA,P25_LS,Applying Gel,applying gel,0,1.0
+vadA,P26_LS,Applying gel,applying gel,0,1.0
+vadA,P27_LS,Applying gel,applying gel,0,1.0
+vadA,P28_LS,Applying gel,applying gel,0,1.0
+vadA,P29_LS,Applying gel,applying gel,0,1.0
+vadA,P30_LS,Applying gel,applying gel,0,1.0
+vadA,P31_LS,I am applying gel,applying gel,2,1.0
+vadA,P32_LS,Applying gel,my headphone,2,1.0
+vadA,P33_LS,I am applying the gel,i am applying gel,1,0.94
+vadA,P35_LS,Applying gel,applying gel,0,1.0
+vadA,P36_LS,Applying gel,applying gel,0,1.0
+vadA,P37_LS,Applying gel,,2,0.0
+vadA,P38_LS,Applying gel,them,2,0.0
+vadA,GT01_LS,Applying gel,applying gel,0,1.0
+vadA,GT02_LS,Applying gel,applying gel,0,1.0
+vadA,GT03_LS,Applying gel,applying gel,0,1.0
+vadA,GT04_LS,Applying gel,applying gel,0,1.0
+vadA,GT05_LS,Applying gel,applying gel,0,1.0
+vadA,GT06_LS,Applying gel,applying gel,0,1.0
+vadA,GT07_LS,Applying gel,applying gel,0,1.0
+vadA,GT08_LS,Applying gel,applying gel,0,1.0
+vadA,GT09_LS,Applying gel,applying gel,0,1.0
+vadA,GT10_LS,Applying gel,applying gel,0,1.0
+vadA,GT11_LS,Applying gel,applying gel,0,1.0
+vadB,P01_LS,Applying gel,applying gel,0,1.0
+vadB,P02_LS,Applying gel,applying gel,0,1.0
+vadB,P03_LS,Applying gel,applying gel,0,1.0
+vadB,P04_LS,Applying gel,applying gel,0,1.0
+vadB,P05_LS,Applying gel,applying gel,0,1.0
+vadB,P06_LS,Applying gel,applying gel,0,1.0
+vadB,P07_LS,Applying gel,applying gel,0,1.0
+vadB,P08_LS,Applying gel,applying gel,0,1.0
+vadB,P11_LS,Applying gel,applying gel,0,1.0
+vadB,P15_LS,Applying gel,applying gel,0,1.0
+vadB,P16_LS,gel,one,1,1.0
+vadB,P18_LS,Applying gel,applying gel,0,1.0
+vadB,P21_LS,Applying gel,applying gel,0,1.0
+vadB,P23_LS,Applying gel,applying gel,0,1.0
+vadB,P24_LS,Applying gel,applying gel,0,1.0
+vadB,P25_LS,Applying Gel,applying gel,0,1.0
+vadB,P26_LS,Applying gel,applying gel,0,1.0
+vadB,P27_LS,Applying gel,applying gel,0,1.0
+vadB,P28_LS,Applying gel,,2,1.0
+vadB,P29_LS,Applying gel,applying gel,0,1.0
+vadB,P30_LS,Applying gel,applying gel,0,1.0
+vadB,P31_LS,I am applying gel,applying gel,2,1.0
+vadB,P32_LS,Applying gel,my hep,2,1.0
+vadB,P33_LS,I am applying the gel,i am applying gel,1,1.0
+vadB,P35_LS,Applying gel,applying gel,0,1.0
+vadB,P36_LS,Applying gel,applying gel,0,1.0
+vadB,P37_LS,Applying gel,address of,2,0.85
+vadB,P38_LS,Applying gel,,2,0.0
+vadB,GT01_LS,Applying gel,applying gel,0,1.0
+vadB,GT02_LS,Applying gel,applying gel,0,1.0
+vadB,GT03_LS,Applying gel,applying gel,0,1.0
+vadB,GT04_LS,Applying gel,applying gel,0,1.0
+vadB,GT05_LS,Applying gel,applying gel,0,1.0
+vadB,GT06_LS,Applying gel,applying gel,0,1.0
+vadB,GT07_LS,Applying gel,applying gel,0,1.0
+vadB,GT08_LS,Applying gel,applying gel,0,1.0
+vadB,GT09_LS,Applying gel,applying gel,0,1.0
+vadB,GT10_LS,Applying gel,applying gel,0,1.0
+vadB,GT11_LS,Applying gel,applying gel,0,1.0
+vadC,P01_LS,Applying gel,applying gel,0,1.0
+vadC,P02_LS,Applying gel,applying gel,0,1.0
+vadC,P03_LS,Applying gel,applying gel,0,1.0
+vadC,P04_LS,Applying gel,applying gel,0,1.0
+vadC,P05_LS,Applying gel,applying gel,0,1.0
+vadC,P06_LS,Applying gel,applying gel,0,1.0
+vadC,P07_LS,Applying gel,applying gel,0,1.0
+vadC,P08_LS,Applying gel,apply gel,1,1.0
+vadC,P11_LS,Applying gel,applying gel,0,1.0
+vadC,P15_LS,Applying gel,applying gel,0,1.0
+vadC,P16_LS,gel,one,1,0.0
+vadC,P18_LS,Applying gel,applying gel,0,1.0
+vadC,P21_LS,Applying gel,applying gel,0,1.0
+vadC,P23_LS,Applying gel,applying gel,0,1.0
+vadC,P24_LS,Applying gel,applying gel,0,1.0
+vadC,P25_LS,Applying Gel,applying gel,0,1.0
+vadC,P26_LS,Applying gel,applying gel,0,1.0
+vadC,P27_LS,Applying gel,applying gel,0,1.0
+vadC,P28_LS,Applying gel,applying gel,0,1.0
+vadC,P29_LS,Applying gel,applying gel,0,1.0
+vadC,P30_LS,Applying gel,applying gel,0,1.0
+vadC,P31_LS,I am applying gel,applying gel,2,1.0
+vadC,P32_LS,Applying gel,the headphone,2,1.0
+vadC,P33_LS,I am applying the gel,i am applying gel,1,1.0
+vadC,P35_LS,Applying gel,applying gel,0,1.0
+vadC,P36_LS,Applying gel,applying gel,0,1.0
+vadC,P37_LS,Applying gel,,2,0.0
+vadC,P38_LS,Applying gel,challenge you,2,0.0
+vadC,GT01_LS,Applying gel,applying gel,0,1.0
+vadC,GT02_LS,Applying gel,applying gel,0,1.0
+vadC,GT03_LS,Applying gel,applying gel,0,1.0
+vadC,GT04_LS,Applying gel,applying gel,0,1.0
+vadC,GT05_LS,Applying gel,applying gel,0,1.0
+vadC,GT06_LS,Applying gel,applying gel,0,1.0
+vadC,GT07_LS,Applying gel,applying gel,0,1.0
+vadC,GT08_LS,Applying gel,applying gel,0,1.0
+vadC,GT09_LS,Applying gel,applying gel,0,1.0
+vadC,GT10_LS,Applying gel,applying gel,0,1.0
+vadC,GT11_LS,Applying gel,applying gel,0,1.0
+vadD,P01_LS,Applying gel,applying gel,0,1.0
+vadD,P02_LS,Applying gel,applying gel,0,1.0
+vadD,P03_LS,Applying gel,applying gel,0,1.0
+vadD,P04_LS,Applying gel,applying gel,0,1.0
+vadD,P05_LS,Applying gel,applying gel,0,1.0
+vadD,P06_LS,Applying gel,applying gel,0,1.0
+vadD,P07_LS,Applying gel,applying gel,0,1.0
+vadD,P08_LS,Applying gel,applying gel,0,1.0
+vadD,P11_LS,Applying gel,applying gel,0,1.0
+vadD,P15_LS,Applying gel,applying gel,0,1.0
+vadD,P16_LS,gel,gel,0,1.0
+vadD,P18_LS,Applying gel,applying gel,0,1.0
+vadD,P21_LS,Applying gel,applying gel,0,1.0
+vadD,P23_LS,Applying gel,applying gel,0,1.0
+vadD,P24_LS,Applying gel,applying gel,0,1.0
+vadD,P25_LS,Applying Gel,applying gel,0,1.0
+vadD,P26_LS,Applying gel,applying gel,0,1.0
+vadD,P27_LS,Applying gel,applying gel,0,1.0
+vadD,P28_LS,Applying gel,,2,1.0
+vadD,P29_LS,Applying gel,applying gel,0,1.0
+vadD,P30_LS,Applying gel,applying gel,0,1.0
+vadD,P31_LS,I am applying gel,applying gel,2,1.0
+vadD,P32_LS,Applying gel,my hepatine,2,1.0
+vadD,P33_LS,I am applying the gel,i am applying gel,1,1.0
+vadD,P35_LS,Applying gel,applying gel,0,1.0
+vadD,P36_LS,Applying gel,applying gel,0,1.0
+vadD,P37_LS,Applying gel,address of,2,0.98
+vadD,P38_LS,Applying gel,,2,0.0
+vadD,GT01_LS,Applying gel,applying gel,0,1.0
+vadD,GT02_LS,Applying gel,applying gel,0,1.0
+vadD,GT03_LS,Applying gel,applying gel,0,1.0
+vadD,GT04_LS,Applying gel,applying gel,0,1.0
+vadD,GT05_LS,Applying gel,applying gel,0,1.0
+vadD,GT06_LS,Applying gel,applying gel,0,1.0
+vadD,GT07_LS,Applying gel,applying gel,0,1.0
+vadD,GT08_LS,Applying gel,applying gel,0,1.0
+vadD,GT09_LS,Applying gel,applying gel,0,1.0
+vadD,GT10_LS,Applying gel,applying gel,0,1.0
+vadD,GT11_LS,Applying gel,applying gel,0,1.0

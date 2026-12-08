@@ -1,0 +1,38 @@
+{
+ "proc_s": 0.8384261131286621,
+ "audio_s": 31.2966875,
+ "kept_s": 31.2966875,
+ "text": " One, please stop. Thank you.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.22,
+   "prob": 0.225
+  },
+  {
+   "word": " please",
+   "start": 0.46,
+   "end": 0.46,
+   "prob": 0.634
+  },
+  {
+   "word": " stop.",
+   "start": 0.46,
+   "end": 0.6,
+   "prob": 0.67
+  },
+  {
+   "word": " Thank",
+   "start": 30.0,
+   "end": 30.38,
+   "prob": 0.081
+  },
+  {
+   "word": " you.",
+   "start": 30.38,
+   "end": 31.04,
+   "prob": 0.995
+  }
+ ]
+}

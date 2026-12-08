@@ -1,0 +1,67 @@
+{
+ "proc_s": 1.456146478652954,
+ "audio_s": 17.73,
+ "text": " What is that? Continue CPR, oxygen, away, others, away. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " What",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " is",
+   "start": 0.22,
+   "end": 0.52
+  },
+  {
+   "word": " that?",
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "word": " Continue",
+   "start": 0.9,
+   "end": 1.36
+  },
+  {
+   "word": " CPR,",
+   "start": 1.36,
+   "end": 1.74
+  },
+  {
+   "word": " oxygen,",
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "word": " away,",
+   "start": 2.72,
+   "end": 2.86
+  },
+  {
+   "word": " others,",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "word": " away.",
+   "start": 3.48,
+   "end": 3.64
+  },
+  {
+   "word": " Stop",
+   "start": 10.98,
+   "end": 11.32
+  },
+  {
+   "word": " CPR.",
+   "start": 11.32,
+   "end": 12.0
+  },
+  {
+   "word": " Start.",
+   "start": 15.3,
+   "end": 15.98
+  }
+ ]
+}

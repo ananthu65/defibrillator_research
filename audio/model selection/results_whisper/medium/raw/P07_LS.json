@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.432302713394165,
+ "audio_s": 25.3966875,
+ "text": " Stop. Continuous disc compressions, pre-laying oxygen array all the way. Charging. Applying ZIL. Stop. Delivering shock. Stop.",
+ "words": [
+  {
+   "word": " Stop.",
+   "start": 0.0,
+   "end": 0.82
+  },
+  {
+   "word": " Continuous",
+   "start": 0.86,
+   "end": 1.48
+  },
+  {
+   "word": " disc",
+   "start": 1.48,
+   "end": 1.68
+  },
+  {
+   "word": " compressions,",
+   "start": 1.68,
+   "end": 2.32
+  },
+  {
+   "word": " pre",
+   "start": 2.52,
+   "end": 2.66
+  },
+  {
+   "word": "-laying",
+   "start": 2.66,
+   "end": 2.92
+  },
+  {
+   "word": " oxygen",
+   "start": 2.92,
+   "end": 3.16
+  },
+  {
+   "word": " array",
+   "start": 3.16,
+   "end": 3.46
+  },
+  {
+   "word": " all",
+   "start": 3.46,
+   "end": 3.7
+  },
+  {
+   "word": " the",
+   "start": 3.7,
+   "end": 3.86
+  },
+  {
+   "word": " way.",
+   "start": 3.86,
+   "end": 4.5
+  },
+  {
+   "word": " Charging.",
+   "start": 5.52,
+   "end": 6.46
+  },
+  {
+   "word": " Applying",
+   "start": 7.9,
+   "end": 8.26
+  },
+  {
+   "word": " ZIL.",
+   "start": 8.26,
+   "end": 9.0
+  },
+  {
+   "word": " Stop.",
+   "start": 13.94,
+   "end": 14.43
+  },
+  {
+   "word": " Delivering",
+   "start": 20.1,
+   "end": 20.42
+  },
+  {
+   "word": " shock.",
+   "start": 20.42,
+   "end": 20.82
+  },
+  {
+   "word": " Stop.",
+   "start": 23.36,
+   "end": 23.6
+  }
+ ]
+}

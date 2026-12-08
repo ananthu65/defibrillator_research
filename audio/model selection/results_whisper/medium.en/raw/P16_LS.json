@@ -1,0 +1,17 @@
+{
+ "proc_s": 0.5298657417297363,
+ "audio_s": 25.43,
+ "text": " What? Stop.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " Stop.",
+   "start": 0.5,
+   "end": 0.64
+  }
+ ]
+}

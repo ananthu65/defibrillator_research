@@ -1,0 +1,90 @@
+{
+ "proc_s": 10.721739053726196,
+ "audio_s": 18.83,
+ "kept_s": 8.218,
+ "kept_ranges": [
+  [
+   0.44,
+   3.02
+  ],
+  [
+   4.34,
+   5.23
+  ],
+  [
+   9.01,
+   10.76
+  ],
+  [
+   10.8,
+   11.6
+  ],
+  [
+   15.67,
+   16.62
+  ]
+ ],
+ "text": " The oxygen has been introduced to the air. Stuff. Stand.",
+ "words": [
+  {
+   "word": " The",
+   "start": 0.0,
+   "end": 0.38,
+   "prob": 0.024
+  },
+  {
+   "word": " oxygen",
+   "start": 0.38,
+   "end": 0.5,
+   "prob": 0.131
+  },
+  {
+   "word": " has",
+   "start": 0.5,
+   "end": 0.76,
+   "prob": 0.116
+  },
+  {
+   "word": " been",
+   "start": 0.76,
+   "end": 0.84,
+   "prob": 0.32
+  },
+  {
+   "word": " introduced",
+   "start": 0.84,
+   "end": 1.3,
+   "prob": 0.174
+  },
+  {
+   "word": " to",
+   "start": 1.3,
+   "end": 1.32,
+   "prob": 0.333
+  },
+  {
+   "word": " the",
+   "start": 1.32,
+   "end": 1.76,
+   "prob": 0.204
+  },
+  {
+   "word": " air.",
+   "start": 1.76,
+   "end": 1.9,
+   "prob": 0.009
+  },
+  {
+   "word": " Stuff.",
+   "start": 3.78,
+   "end": 4.5,
+   "prob": 0.21
+  },
+  {
+   "word": " Stand.",
+   "start": 6.68,
+   "end": 7.44,
+   "prob": 0.073
+  }
+ ]
+}

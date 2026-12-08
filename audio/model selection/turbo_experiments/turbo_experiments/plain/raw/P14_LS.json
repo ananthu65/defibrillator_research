@@ -1,0 +1,44 @@
+{
+ "proc_s": 0.5533068180084229,
+ "audio_s": 18.83,
+ "kept_s": 18.83,
+ "text": " I will introduce you here. Stop.",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.68,
+   "prob": 0.064
+  },
+  {
+   "word": " will",
+   "start": 0.68,
+   "end": 1.2,
+   "prob": 0.096
+  },
+  {
+   "word": " introduce",
+   "start": 1.2,
+   "end": 1.78,
+   "prob": 0.257
+  },
+  {
+   "word": " you",
+   "start": 1.78,
+   "end": 2.0,
+   "prob": 0.287
+  },
+  {
+   "word": " here.",
+   "start": 2.0,
+   "end": 2.36,
+   "prob": 0.373
+  },
+  {
+   "word": " Stop.",
+   "start": 8.97,
+   "end": 9.52,
+   "prob": 0.549
+  }
+ ]
+}

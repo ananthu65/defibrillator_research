@@ -1,0 +1,98 @@
+{
+ "proc_s": 0.5911767482757568,
+ "audio_s": 33.024,
+ "kept_s": 12.782,
+ "text": " Others away. Continue CPR. I'm going to charge. CPR stop. I'm going to stop CPR.",
+ "words": [
+  {
+   "word": " Others",
+   "start": 0.0,
+   "end": 0.62,
+   "prob": 0.014
+  },
+  {
+   "word": " away.",
+   "start": 0.62,
+   "end": 1.0,
+   "prob": 0.019
+  },
+  {
+   "word": " Continue",
+   "start": 1.24,
+   "end": 1.9,
+   "prob": 0.702
+  },
+  {
+   "word": " CPR.",
+   "start": 1.9,
+   "end": 2.5,
+   "prob": 0.99
+  },
+  {
+   "word": " I'm",
+   "start": 2.74,
+   "end": 3.48,
+   "prob": 0.38
+  },
+  {
+   "word": " going",
+   "start": 3.48,
+   "end": 3.56,
+   "prob": 0.831
+  },
+  {
+   "word": " to",
+   "start": 3.56,
+   "end": 3.72,
+   "prob": 0.997
+  },
+  {
+   "word": " charge.",
+   "start": 3.72,
+   "end": 4.06,
+   "prob": 0.983
+  },
+  {
+   "word": " CPR",
+   "start": 5.46,
+   "end": 6.34,
+   "prob": 0.931
+  },
+  {
+   "word": " stop.",
+   "start": 6.34,
+   "end": 6.74,
+   "prob": 0.398
+  },
+  {
+   "word": " I'm",
+   "start": 7.8,
+   "end": 8.26,
+   "prob": 0.539
+  },
+  {
+   "word": " going",
+   "start": 8.26,
+   "end": 8.48,
+   "prob": 0.637
+  },
+  {
+   "word": " to",
+   "start": 8.48,
+   "end": 9.76,
+   "prob": 0.985
+  },
+  {
+   "word": " stop",
+   "start": 9.76,
+   "end": 10.04,
+   "prob": 0.3
+  },
+  {
+   "word": " CPR.",
+   "start": 10.04,
+   "end": 10.5,
+   "prob": 0.825
+  }
+ ]
+}

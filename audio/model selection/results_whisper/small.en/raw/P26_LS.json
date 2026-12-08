@@ -1,0 +1,37 @@
+{
+ "proc_s": 1.418003797531128,
+ "audio_s": 19.9966875,
+ "text": " Stop oxygen, other civic, continuous you",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 18.56,
+   "end": 19.96
+  },
+  {
+   "word": " oxygen,",
+   "start": 19.96,
+   "end": 19.96
+  },
+  {
+   "word": " other",
+   "start": 19.96,
+   "end": 19.96
+  },
+  {
+   "word": " civic,",
+   "start": 19.96,
+   "end": 19.96
+  },
+  {
+   "word": " continuous",
+   "start": 19.96,
+   "end": 19.96
+  },
+  {
+   "word": " you",
+   "start": 19.94,
+   "end": 19.96
+  }
+ ]
+}

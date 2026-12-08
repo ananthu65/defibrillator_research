@@ -1,0 +1,112 @@
+{
+ "proc_s": 2.1303412914276123,
+ "audio_s": 32.1706875,
+ "text": " What's his name? Others have a 13-year CPL and a new charge. I'm a fancy. So, see me out. taxi",
+ "words": [
+  {
+   "word": " What's",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "word": " his",
+   "start": 0.54,
+   "end": 0.64
+  },
+  {
+   "word": " name?",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "word": " Others",
+   "start": 1.38,
+   "end": 1.72
+  },
+  {
+   "word": " have",
+   "start": 1.72,
+   "end": 1.98
+  },
+  {
+   "word": " a",
+   "start": 1.98,
+   "end": 2.12
+  },
+  {
+   "word": " 13",
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "word": "-year",
+   "start": 2.34,
+   "end": 2.56
+  },
+  {
+   "word": " CPL",
+   "start": 2.56,
+   "end": 3.0
+  },
+  {
+   "word": " and",
+   "start": 3.0,
+   "end": 3.44
+  },
+  {
+   "word": " a",
+   "start": 3.44,
+   "end": 3.58
+  },
+  {
+   "word": " new",
+   "start": 3.58,
+   "end": 3.76
+  },
+  {
+   "word": " charge.",
+   "start": 3.76,
+   "end": 4.1
+  },
+  {
+   "word": " I'm",
+   "start": 13.06,
+   "end": 13.74
+  },
+  {
+   "word": " a",
+   "start": 13.74,
+   "end": 13.74
+  },
+  {
+   "word": " fancy.",
+   "start": 13.74,
+   "end": 14.24
+  },
+  {
+   "word": " So,",
+   "start": 19.26,
+   "end": 19.94
+  },
+  {
+   "word": " see",
+   "start": 19.94,
+   "end": 20.16
+  },
+  {
+   "word": " me",
+   "start": 20.16,
+   "end": 20.34
+  },
+  {
+   "word": " out.",
+   "start": 20.34,
+   "end": 20.64
+  },
+  {
+   "word": " taxi",
+   "start": 30.0,
+   "end": 30.5
+  }
+ ]
+}

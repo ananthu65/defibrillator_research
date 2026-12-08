@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.5180394649505615,
+ "audio_s": 32.1706875,
+ "text": " Oxygen away, others away, continue CPR. I am going to charge. I am applying the gel. Stop CPR. Taxi.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.62
+  },
+  {
+   "word": " away,",
+   "start": 0.62,
+   "end": 0.96
+  },
+  {
+   "word": " others",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " away,",
+   "start": 1.62,
+   "end": 1.96
+  },
+  {
+   "word": " continue",
+   "start": 2.08,
+   "end": 2.4
+  },
+  {
+   "word": " CPR.",
+   "start": 2.4,
+   "end": 2.78
+  },
+  {
+   "word": " I",
+   "start": 3.2,
+   "end": 3.3
+  },
+  {
+   "word": " am",
+   "start": 3.3,
+   "end": 3.42
+  },
+  {
+   "word": " going",
+   "start": 3.42,
+   "end": 3.52
+  },
+  {
+   "word": " to",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "word": " charge.",
+   "start": 3.68,
+   "end": 4.06
+  },
+  {
+   "word": " I",
+   "start": 12.8,
+   "end": 13.48
+  },
+  {
+   "word": " am",
+   "start": 13.48,
+   "end": 13.62
+  },
+  {
+   "word": " applying",
+   "start": 13.62,
+   "end": 13.9
+  },
+  {
+   "word": " the",
+   "start": 13.9,
+   "end": 14.12
+  },
+  {
+   "word": " gel.",
+   "start": 14.12,
+   "end": 14.28
+  },
+  {
+   "word": " Stop",
+   "start": 19.16,
+   "end": 19.84
+  },
+  {
+   "word": " CPR.",
+   "start": 19.84,
+   "end": 20.22
+  },
+  {
+   "word": " Taxi.",
+   "start": 30.0,
+   "end": 30.54
+  }
+ ]
+}

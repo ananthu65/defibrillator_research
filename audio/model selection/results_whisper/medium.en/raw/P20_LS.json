@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.64064359664917,
+ "audio_s": 17.73,
+ "text": " What? This time. Continue CPR. Oxygen away. Others away. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " This",
+   "start": 0.56,
+   "end": 0.58
+  },
+  {
+   "word": " time.",
+   "start": 0.58,
+   "end": 0.8
+  },
+  {
+   "word": " Continue",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "word": " CPR.",
+   "start": 1.44,
+   "end": 1.94
+  },
+  {
+   "word": " Oxygen",
+   "start": 2.18,
+   "end": 2.68
+  },
+  {
+   "word": " away.",
+   "start": 2.68,
+   "end": 2.94
+  },
+  {
+   "word": " Others",
+   "start": 3.12,
+   "end": 3.3
+  },
+  {
+   "word": " away.",
+   "start": 3.3,
+   "end": 3.72
+  },
+  {
+   "word": " Stop",
+   "start": 10.96,
+   "end": 11.64
+  },
+  {
+   "word": " CPR.",
+   "start": 11.64,
+   "end": 12.18
+  },
+  {
+   "word": " Start",
+   "start": 15.78,
+   "end": 16.16
+  },
+  {
+   "word": " CPR.",
+   "start": 16.16,
+   "end": 16.44
+  }
+ ]
+}

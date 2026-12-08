@@ -1,0 +1,122 @@
+{
+ "proc_s": 1.9136731624603271,
+ "audio_s": 20.6933125,
+ "text": " Anyway, this is it. Continue to taste it. I am going to charge. I am going to turn it on. Stop. Stop. Coming.",
+ "words": [
+  {
+   "word": " Anyway,",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " this",
+   "start": 0.42,
+   "end": 0.9
+  },
+  {
+   "word": " is",
+   "start": 0.9,
+   "end": 1.08
+  },
+  {
+   "word": " it.",
+   "start": 1.08,
+   "end": 1.26
+  },
+  {
+   "word": " Continue",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " to",
+   "start": 1.62,
+   "end": 1.78
+  },
+  {
+   "word": " taste",
+   "start": 1.78,
+   "end": 1.96
+  },
+  {
+   "word": " it.",
+   "start": 1.96,
+   "end": 2.22
+  },
+  {
+   "word": " I",
+   "start": 2.7,
+   "end": 3.16
+  },
+  {
+   "word": " am",
+   "start": 3.16,
+   "end": 3.18
+  },
+  {
+   "word": " going",
+   "start": 3.18,
+   "end": 3.26
+  },
+  {
+   "word": " to",
+   "start": 3.26,
+   "end": 3.4
+  },
+  {
+   "word": " charge.",
+   "start": 3.4,
+   "end": 3.64
+  },
+  {
+   "word": " I",
+   "start": 5.24,
+   "end": 5.26
+  },
+  {
+   "word": " am",
+   "start": 5.26,
+   "end": 5.4
+  },
+  {
+   "word": " going",
+   "start": 5.4,
+   "end": 5.6
+  },
+  {
+   "word": " to",
+   "start": 5.6,
+   "end": 5.6
+  },
+  {
+   "word": " turn",
+   "start": 5.6,
+   "end": 5.68
+  },
+  {
+   "word": " it",
+   "start": 5.68,
+   "end": 5.84
+  },
+  {
+   "word": " on.",
+   "start": 5.84,
+   "end": 6.08
+  },
+  {
+   "word": " Stop.",
+   "start": 10.1,
+   "end": 10.56
+  },
+  {
+   "word": " Stop.",
+   "start": 15.06,
+   "end": 15.52
+  },
+  {
+   "word": " Coming.",
+   "start": 19.16,
+   "end": 19.62
+  }
+ ]
+}

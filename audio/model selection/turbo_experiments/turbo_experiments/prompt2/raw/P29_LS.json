@@ -1,0 +1,92 @@
+{
+ "proc_s": 3.341088056564331,
+ "audio_s": 19.63,
+ "kept_s": 19.63,
+ "text": " One. Continue CPR. Oxy and A. A. A. A. A. A. A. A. A.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.34,
+   "prob": 0.054
+  },
+  {
+   "word": " Continue",
+   "start": 0.68,
+   "end": 1.04,
+   "prob": 0.012
+  },
+  {
+   "word": " CPR.",
+   "start": 1.04,
+   "end": 1.58,
+   "prob": 0.975
+  },
+  {
+   "word": " Oxy",
+   "start": 1.76,
+   "end": 2.02,
+   "prob": 0.384
+  },
+  {
+   "word": " and",
+   "start": 2.02,
+   "end": 2.2,
+   "prob": 0.533
+  },
+  {
+   "word": " A.",
+   "start": 2.2,
+   "end": 2.32,
+   "prob": 0.198
+  },
+  {
+   "word": " A.",
+   "start": 2.44,
+   "end": 2.66,
+   "prob": 0.052
+  },
+  {
+   "word": " A.",
+   "start": 5.04,
+   "end": 5.4,
+   "prob": 0.1
+  },
+  {
+   "word": " A.",
+   "start": 5.4,
+   "end": 5.46,
+   "prob": 0.119
+  },
+  {
+   "word": " A.",
+   "start": 7.32,
+   "end": 7.68,
+   "prob": 0.567
+  },
+  {
+   "word": " A.",
+   "start": 8.04,
+   "end": 8.16,
+   "prob": 0.817
+  },
+  {
+   "word": " A.",
+   "start": 10.24,
+   "end": 10.6,
+   "prob": 0.871
+  },
+  {
+   "word": " A.",
+   "start": 11.5,
+   "end": 11.86,
+   "prob": 0.87
+  },
+  {
+   "word": " A.",
+   "start": 13.84,
+   "end": 14.2,
+   "prob": 0.868
+  }
+ ]
+}

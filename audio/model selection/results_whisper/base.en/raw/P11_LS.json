@@ -1,0 +1,32 @@
+{
+ "proc_s": 2.5798943042755127,
+ "audio_s": 31.2966875,
+ "text": " One instead. Okay. Okay. Okay.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " instead.",
+   "start": 0.18,
+   "end": 0.48
+  },
+  {
+   "word": " Okay.",
+   "start": 30.08,
+   "end": 30.4
+  },
+  {
+   "word": " Okay.",
+   "start": 30.48,
+   "end": 30.64
+  },
+  {
+   "word": " Okay.",
+   "start": 30.94,
+   "end": 31.26
+  }
+ ]
+}

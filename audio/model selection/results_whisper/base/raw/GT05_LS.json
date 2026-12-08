@@ -1,0 +1,107 @@
+{
+ "proc_s": 1.0944855213165283,
+ "audio_s": 17.8773125,
+ "text": " Free flow is also done in a way. All stand clear. Continue chest functions, charging, Applying, applying gel, stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " flow",
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "word": " is",
+   "start": 0.68,
+   "end": 0.84
+  },
+  {
+   "word": " also",
+   "start": 0.84,
+   "end": 1.06
+  },
+  {
+   "word": " done",
+   "start": 1.06,
+   "end": 1.26
+  },
+  {
+   "word": " in",
+   "start": 1.26,
+   "end": 1.36
+  },
+  {
+   "word": " a",
+   "start": 1.36,
+   "end": 1.38
+  },
+  {
+   "word": " way.",
+   "start": 1.38,
+   "end": 1.56
+  },
+  {
+   "word": " All",
+   "start": 2.04,
+   "end": 2.24
+  },
+  {
+   "word": " stand",
+   "start": 2.24,
+   "end": 2.54
+  },
+  {
+   "word": " clear.",
+   "start": 2.54,
+   "end": 2.96
+  },
+  {
+   "word": " Continue",
+   "start": 3.36,
+   "end": 3.64
+  },
+  {
+   "word": " chest",
+   "start": 3.64,
+   "end": 3.94
+  },
+  {
+   "word": " functions,",
+   "start": 3.94,
+   "end": 4.24
+  },
+  {
+   "word": " charging,",
+   "start": 5.1,
+   "end": 5.66
+  },
+  {
+   "word": " Applying,",
+   "start": 5.66,
+   "end": 7.7
+  },
+  {
+   "word": " applying",
+   "start": 7.92,
+   "end": 8.1
+  },
+  {
+   "word": " gel,",
+   "start": 8.1,
+   "end": 8.1
+  },
+  {
+   "word": " stop.",
+   "start": 8.84,
+   "end": 11.24
+  },
+  {
+   "word": " Start.",
+   "start": 14.54,
+   "end": 15.94
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+variant,total WER %,total CER %,P WER %,P CER %,GT WER %,phrases correct %,wrong,missing,extra,P WER change vs vadA,audio kept %
+vadA,19.63,16.59,26.08,22.86,0.61,73.8,58,70,0,+0.00,55.5
+vadB,20.71,17.46,27.52,24.06,0.61,72.29,57,78,0,+1.44,61.0
+vadC,19.02,15.47,25.46,21.51,0.0,73.8,57,67,0,-0.62,62.5
+vadD,18.4,15.41,24.64,21.44,0.0,74.1,59,61,0,-1.44,67.5

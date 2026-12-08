@@ -1,0 +1,67 @@
+{
+ "proc_s": 1.428398609161377,
+ "audio_s": 16.6633125,
+ "text": " Stop. Continue CPR. Oxygen knowing. Office select. Chart. Applanger. Stop CPR. Stop.",
+ "words": [
+  {
+   "word": " Stop.",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "word": " Continue",
+   "start": 1.22,
+   "end": 1.36
+  },
+  {
+   "word": " CPR.",
+   "start": 1.36,
+   "end": 1.8
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.98,
+   "end": 2.4
+  },
+  {
+   "word": " knowing.",
+   "start": 2.4,
+   "end": 2.62
+  },
+  {
+   "word": " Office",
+   "start": 2.86,
+   "end": 2.96
+  },
+  {
+   "word": " select.",
+   "start": 2.96,
+   "end": 3.26
+  },
+  {
+   "word": " Chart.",
+   "start": 4.1,
+   "end": 4.48
+  },
+  {
+   "word": " Applanger.",
+   "start": 6.74,
+   "end": 7.16
+  },
+  {
+   "word": " Stop",
+   "start": 9.8,
+   "end": 10.22
+  },
+  {
+   "word": " CPR.",
+   "start": 10.22,
+   "end": 10.6
+  },
+  {
+   "word": " Stop.",
+   "start": 14.6,
+   "end": 15.44
+  }
+ ]
+}

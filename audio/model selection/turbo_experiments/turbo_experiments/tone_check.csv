@@ -1,0 +1,333 @@
+file,group,type,manual,start,end,errors,correct,tone_dB,beep_dB
+P01_LS,P,continue CPR,continue cpr,1.6,2.5,1,0,11.2,19.5
+P01_LS,P,oxygen away,free flowing oxygen away,4.2,5.41,0,1,14.3,8.6
+P01_LS,P,stand clear / others away,others away,5.78,6.65,0,1,16.3,18.7
+P01_LS,P,charge,charging,7.81,8.38,0,1,18.5,20.4
+P01_LS,P,apply gel,applying gel,9.87,10.66,0,1,19.5,24.4
+P01_LS,P,stop CPR,stop,12.07,12.25,0,1,6.7,13.9
+P01_LS,P,start CPR,start,17.95,18.09,0,1,6.6,15.5
+P02_LS,P,stop CPR,stop cpr,0.49,1.2,1,0,7.5,16.5
+P02_LS,P,oxygen away,free flowing oxygen away,2.42,3.57,3,0,9.6,14.8
+P02_LS,P,stand clear / others away,others away,4.08,4.85,1,0,9.0,11.2
+P02_LS,P,charge,charge,6.03,6.57,0,1,18.3,17.1
+P02_LS,P,apply gel,applying gel,7.61,8.15,0,1,21.5,20.5
+P02_LS,P,stop CPR,stop,10.87,10.97,0,1,16.5,21.1
+P02_LS,P,stop CPR,stop cpr,20.01,20.43,1,0,9.5,16.2
+P03_LS,P,oxygen away,free flowing oxygen away,1.06,2.23,0,1,7.3,18.0
+P03_LS,P,continue CPR,continue cpr,2.46,3.28,0,1,7.8,20.8
+P03_LS,P,stand clear / others away,others away,3.3,4.17,2,0,9.4,20.2
+P03_LS,P,charge,charging,5.22,5.62,0,1,13.1,20.5
+P03_LS,P,apply gel,applying gel,6.54,7.22,0,1,17.8,16.9
+P03_LS,P,stop CPR,stop,10.0,10.12,0,1,13.6,26.4
+P03_LS,P,start CPR,start,16.38,16.51,1,0,6.0,21.9
+P04_LS,P,oxygen away,oxygen away,0.07,0.55,0,1,13.7,5.2
+P04_LS,P,continue CPR,continue cpr,0.99,1.88,0,1,10.0,8.5
+P04_LS,P,apply gel,applying gel,3.21,3.66,0,1,6.8,11.2
+P04_LS,P,charge,charging,5.97,6.45,1,0,15.1,12.3
+P04_LS,P,stop CPR,stop,9.91,10.3,0,1,12.1,22.8
+P04_LS,P,shock,delivery shock,13.7,14.25,1,0,12.3,25.3
+P04_LS,P,continue CPR,continue,15.31,15.55,0,1,12.3,8.1
+P05_LS,P,start CPR,one start,0.13,0.36,0,1,14.3,22.8
+P05_LS,P,oxygen away,oxygen away,1.36,1.96,0,1,13.1,6.8
+P05_LS,P,continue CPR,continue chest compressions,2.15,3.26,2,0,10.7,8.1
+P05_LS,P,charge,charging,4.24,4.64,0,1,10.5,15.0
+P05_LS,P,apply gel,applying gel,6.51,6.9,2,0,16.9,21.2
+P05_LS,P,stop CPR,stop cpu,10.55,11.06,1,0,13.1,23.9
+P05_LS,P,shock,delivering shock,17.65,18.08,2,0,13.5,21.0
+P05_LS,P,continue CPR,continue,20.78,20.94,0,1,7.4,12.0
+P06_LS,P,start CPR,one start,0.0,0.91,1,0,5.0,10.0
+P06_LS,P,oxygen away,oxygen away,1.56,2.2,0,1,15.0,15.2
+P06_LS,P,continue CPR,continue cpr,2.29,3.39,0,1,9.2,15.5
+P06_LS,P,charge,charging,5.51,5.94,0,1,27.0,25.2
+P06_LS,P,apply gel,applying gel,7.55,8.27,2,0,25.7,19.1
+P06_LS,P,other,cpr remaining,10.71,11.49,1,0,19.9,23.4
+P06_LS,P,shock,point cpu other shock,19.21,20.5,3,0,13.2,21.2
+P06_LS,P,continue CPR,continue cpr,23.73,25.11,0,1,8.9,9.6
+P07_LS,P,start CPR,start,0.19,0.53,0,1,10.3,14.9
+P07_LS,P,continue CPR,continue chest compressions,0.98,2.11,2,0,8.2,13.1
+P07_LS,P,oxygen away,free flowing oxygen away,2.37,3.87,1,0,8.8,13.1
+P07_LS,P,charge,charging,5.6,5.92,0,1,6.6,19.6
+P07_LS,P,apply gel,applying gel,7.77,8.45,1,0,25.2,18.4
+P07_LS,P,stop CPR,stop,13.69,14.13,0,1,12.3,19.0
+P07_LS,P,shock,delivering shock,19.96,20.57,0,1,17.9,19.9
+P07_LS,P,start CPR,start,23.3,23.39,0,1,7.0,24.4
+P08_LS,P,start CPR,one start,0.0,0.69,0,1,5.9,14.9
+P08_LS,P,oxygen away,oxygen away,0.9,1.41,1,0,14.0,16.6
+P08_LS,P,continue CPR,continue cpr,1.66,2.48,0,1,13.7,13.4
+P08_LS,P,charge,charging,3.07,3.36,1,0,9.0,18.8
+P08_LS,P,apply gel,applying gel,5.01,5.55,2,0,25.6,27.7
+P08_LS,P,stop CPR,stop,9.09,9.31,0,1,15.8,20.9
+P08_LS,P,start CPR,start,15.85,15.98,0,1,10.7,14.9
+P09_LS,P,start CPR,one start,0.0,0.52,0,1,8.0,16.4
+P09_LS,P,oxygen away,oxygen away,1.19,1.76,2,0,18.4,10.6
+P09_LS,P,continue CPR,continue cpr,2.01,2.78,1,0,17.8,8.6
+P09_LS,P,charge,charging,4.42,4.76,0,1,19.5,25.0
+P09_LS,P,stop CPR,stop,8.65,8.78,0,1,15.6,22.7
+P09_LS,P,start CPR,start,14.14,14.31,0,1,0.6,20.2
+P10_LS,P,start CPR,one start,0.0,0.64,1,0,6.1,16.5
+P10_LS,P,start CPR,start,0.97,1.21,1,0,15.9,17.5
+P10_LS,P,oxygen away,oxygen away,1.29,1.87,0,1,10.8,13.3
+P10_LS,P,continue CPR,cpr continue,1.99,2.82,0,1,13.8,15.9
+P10_LS,P,other,cpr away,9.05,9.62,0,1,6.8,18.9
+P10_LS,P,continue CPR,continue cpr,13.24,13.7,1,0,9.5,7.6
+P11_LS,P,oxygen away,oxygen away,0.72,1.5,2,0,9.6,13.1
+P11_LS,P,other,compressions away,1.55,2.23,2,0,10.0,11.5
+P11_LS,P,continue CPR,continue cpr,2.43,3.29,2,0,11.8,13.1
+P11_LS,P,charge,charging,3.68,4.16,1,0,8.0,19.7
+P11_LS,P,apply gel,applying gel,7.22,7.74,2,0,17.0,25.1
+P11_LS,P,stop CPR,stop cpr,12.52,13.33,1,0,8.7,21.8
+P11_LS,P,continue CPR,others continue cpr,28.98,30.38,3,0,16.0,10.4
+P12_LS,P,oxygen away,oxygen away,0.8,1.22,1,0,12.9,12.0
+P12_LS,P,stand clear / others away,all away,1.22,1.76,1,0,12.3,17.5
+P12_LS,P,continue CPR,continue cpr,2.16,3.11,0,1,11.7,13.7
+P12_LS,P,charge,charging,3.87,4.18,0,1,16.5,16.0
+P12_LS,P,stop CPR,stop cpr,8.13,8.91,0,1,7.6,20.7
+P13_LS,P,continue CPR,continue chest compressions,0.47,1.6,1,0,11.1,9.0
+P13_LS,P,oxygen away,free flow oxygen away,1.64,2.58,1,0,8.5,10.4
+P13_LS,P,stand clear / others away,everyone away,2.64,3.38,0,1,7.1,10.9
+P13_LS,P,stop CPR,stop,8.85,9.37,0,1,5.9,15.8
+P13_LS,P,continue CPR,continue,14.17,14.63,0,1,10.6,8.2
+P14_LS,P,oxygen away,oxygen away,0.56,1.3,2,0,8.9,10.7
+P14_LS,P,continue CPR,continue cpr,1.33,2.42,2,0,10.8,16.7
+P14_LS,P,stop CPR,stop,9.35,9.62,0,1,13.3,20.1
+P14_LS,P,start CPR,start,15.94,16.28,1,0,10.0,14.1
+P15_LS,P,oxygen away,oxygen away,3.23,3.96,2,0,18.1,10.1
+P15_LS,P,continue CPR,continue cpr,4.19,5.02,2,0,14.0,9.3
+P15_LS,P,apply gel,applying gel,7.54,8.17,2,0,25.1,20.7
+P15_LS,P,stop CPR,stop,13.34,13.79,0,1,16.7,28.1
+P15_LS,P,continue CPR,continue cpr,21.17,21.69,1,0,17.5,7.0
+P16_LS,P,oxygen away,oxygen away,0.66,1.05,2,0,12.0,15.4
+P16_LS,P,stand clear / others away,others away,1.16,1.78,2,0,10.9,17.7
+P16_LS,P,continue CPR,continue cpr,1.86,2.49,2,0,9.3,12.8
+P16_LS,P,charge,charge,3.55,4.22,1,0,15.7,10.8
+P16_LS,P,apply gel,gel,5.77,5.95,1,0,8.7,26.6
+P16_LS,P,stop CPR,stop cpr,8.66,9.32,2,0,11.2,17.9
+P16_LS,P,continue CPR,continue cpr,23.06,23.46,2,0,13.6,14.7
+P17_LS,P,continue CPR,continue cpr,0.85,1.68,2,0,13.7,10.6
+P17_LS,P,oxygen away,oxygen away,1.73,2.08,2,0,11.3,11.5
+P17_LS,P,stand clear / others away,others away,2.17,2.71,2,0,11.5,12.0
+P17_LS,P,stop CPR,stop cpr,7.38,7.98,2,0,9.8,18.8
+P17_LS,P,start CPR,start cpr,13.11,13.62,2,0,6.0,10.9
+P18_LS,P,continue CPR,continue cpr,1.02,1.85,0,1,9.8,11.0
+P18_LS,P,oxygen away,oxygen away,1.95,2.55,1,0,12.7,19.9
+P18_LS,P,stand clear / others away,others away,2.78,3.39,1,0,11.6,10.7
+P18_LS,P,charge,charge,4.12,4.42,0,1,18.1,20.6
+P18_LS,P,apply gel,applying gel,6.81,7.36,2,0,10.5,25.0
+P18_LS,P,stop CPR,stop cpr,10.03,10.71,0,1,15.9,20.4
+P18_LS,P,start CPR,start,15.12,15.39,1,0,7.3,18.1
+P19_LS,P,continue CPR,continue cpr,0.0,1.0,0,1,9.9,15.6
+P19_LS,P,oxygen away,oxygen away,1.09,1.69,1,0,9.8,17.0
+P19_LS,P,stand clear / others away,other away,1.71,2.37,1,0,11.8,18.4
+P19_LS,P,charge,charge,2.97,3.23,0,1,10.3,10.7
+P19_LS,P,other,cpr away,7.2,7.9,2,0,11.9,12.5
+P19_LS,P,continue CPR,continue cpr,12.95,13.53,0,1,15.4,6.3
+P20_LS,P,continue CPR,continue cpr,1.16,1.95,0,1,16.0,19.9
+P20_LS,P,oxygen away,oxygen away,2.1,2.91,0,1,8.9,19.4
+P20_LS,P,stand clear / others away,others away,2.98,3.83,0,1,7.4,15.7
+P20_LS,P,stop CPR,stop cpr,11.4,12.36,0,1,8.4,16.3
+P20_LS,P,start CPR,start cpr,15.9,16.59,1,0,4.3,16.1
+P21_LS,P,oxygen away,oxygen away,1.18,1.87,1,0,14.8,15.2
+P21_LS,P,continue CPR,continue cpr,1.88,3.03,1,0,14.1,23.0
+P21_LS,P,stand clear / others away,others away,2.88,3.71,1,0,9.9,22.7
+P21_LS,P,charge,charge,4.1,4.63,0,1,10.7,16.2
+P21_LS,P,apply gel,applying gel,6.01,6.93,0,1,29.1,24.2
+P21_LS,P,stop CPR,stop cpr,8.35,9.35,0,1,11.1,17.4
+P21_LS,P,start CPR,start,13.66,14.77,0,1,8.1,21.9
+P22_LS,P,oxygen away,oxygen away,1.53,2.61,2,0,16.4,16.0
+P22_LS,P,continue CPR,continue cpr,3.34,4.3,2,0,11.1,16.9
+P22_LS,P,stand clear / others away,others away,4.37,5.49,2,0,12.9,14.3
+P22_LS,P,charge,charging,9.88,10.77,1,0,14.5,11.2
+P22_LS,P,stop CPR,stop cpr,19.92,21.03,2,0,6.9,24.3
+P22_LS,P,start CPR,start,37.68,38.48,1,0,12.0,7.6
+P23_LS,P,start CPR,start,0.3,0.67,1,0,11.2,9.3
+P23_LS,P,continue CPR,continue cpr,0.72,1.62,0,1,14.2,11.2
+P23_LS,P,oxygen away,oxygen away,1.8,2.67,0,1,13.3,9.4
+P23_LS,P,stand clear / others away,everyone away,3.16,3.9,0,1,13.1,13.8
+P23_LS,P,charge,charging,4.9,5.64,0,1,21.4,18.3
+P23_LS,P,apply gel,applying gel,6.21,6.97,2,0,20.9,23.5
+P23_LS,P,other,cpr away,10.42,11.16,0,1,11.0,14.5
+P23_LS,P,start CPR,start,17.04,17.98,0,1,6.1,18.0
+P24_LS,P,start CPR,one start,0.18,1.03,1,0,12.8,16.8
+P24_LS,P,continue CPR,continue cpr,1.12,2.08,2,0,20.7,18.5
+P24_LS,P,oxygen away,oxygen away,2.17,3.01,2,0,14.4,15.9
+P24_LS,P,stand clear / others away,others away,3.16,3.84,2,0,17.9,10.2
+P24_LS,P,charge,charging,4.29,5.12,1,0,12.4,17.6
+P24_LS,P,apply gel,applying gel,5.8,6.68,2,0,22.9,21.1
+P24_LS,P,stop CPR,stop cpr,8.37,9.69,2,0,16.6,20.5
+P24_LS,P,start CPR,start cpr,14.27,15.09,2,0,9.8,26.9
+P25_LS,P,start CPR,one start,0.0,0.69,0,1,10.9,15.2
+P25_LS,P,oxygen away,oxygen away,0.8,1.69,0,1,13.7,11.2
+P25_LS,P,continue CPR,continue cpr,2.02,2.87,1,0,10.4,15.4
+P25_LS,P,charge,charge,5.12,5.64,0,1,24.3,19.3
+P25_LS,P,apply gel,applying gel,5.77,6.3,2,0,19.6,21.6
+P25_LS,P,stop CPR,stop cpr,9.03,9.97,0,1,8.3,18.2
+P25_LS,P,start CPR,start,16.23,17.05,0,1,4.9,17.0
+P26_LS,P,start CPR,start,0.58,0.85,1,0,11.9,4.7
+P26_LS,P,oxygen away,oxygen,0.8,1.5,0,1,8.5,5.9
+P26_LS,P,stand clear / others away,others away,1.55,2.07,2,0,12.3,8.4
+P26_LS,P,continue CPR,continue cpr,2.1,2.97,0,1,8.2,7.8
+P26_LS,P,charge,charging,4.04,4.71,0,1,13.0,17.7
+P26_LS,P,apply gel,applying gel,5.17,5.92,2,0,12.7,7.3
+P26_LS,P,stop CPR,stop cpr,8.9,9.87,0,1,8.8,9.1
+P26_LS,P,continue CPR,continue cpr,16.74,17.65,0,1,11.4,8.7
+P27_LS,P,start CPR,one start,0.13,0.78,1,0,8.4,19.4
+P27_LS,P,continue CPR,continue cpr,0.8,1.61,2,0,18.6,10.4
+P27_LS,P,oxygen away,oxygen away,1.7,2.43,2,0,11.7,10.5
+P27_LS,P,stand clear / others away,others away,2.47,3.3,2,0,15.5,13.2
+P27_LS,P,charge,charging,4.15,4.72,1,0,24.4,19.4
+P27_LS,P,apply gel,applying gel,5.04,5.86,2,0,29.2,23.8
+P27_LS,P,stop CPR,stop cpr,8.77,9.48,2,0,14.8,13.1
+P27_LS,P,start CPR,start cpr,15.16,15.95,2,0,7.5,12.2
+P28_LS,P,other,one,0.0,0.55,0,1,10.7,19.1
+P28_LS,P,oxygen away,oxygen away,0.6,1.31,2,0,15.7,11.5
+P28_LS,P,continue CPR,continue cpr,1.36,2.18,2,0,16.0,11.5
+P28_LS,P,stand clear / others away,others away,2.24,3.1,2,0,13.5,8.9
+P28_LS,P,charge,charging,5.34,6.05,1,0,18.6,23.6
+P28_LS,P,apply gel,applying gel,7.95,8.84,2,0,14.4,23.8
+P28_LS,P,stop CPR,stop cpr,10.8,11.72,2,0,9.4,21.0
+P28_LS,P,continue CPR,continue cpr,20.17,20.81,2,0,13.3,19.2
+P29_LS,P,other,one,0.12,0.53,0,1,12.6,13.6
+P29_LS,P,continue CPR,continue cpr,0.65,1.76,1,0,12.6,15.1
+P29_LS,P,oxygen away,oxygen away,1.84,2.4,2,0,11.4,11.8
+P29_LS,P,stand clear / others away,everyone away,2.55,3.17,2,0,19.1,7.5
+P29_LS,P,charge,charging,5.15,5.92,1,0,28.3,23.2
+P29_LS,P,apply gel,applying gel,7.59,8.5,2,0,10.7,20.6
+P29_LS,P,stop CPR,stop cpr,10.2,11.22,0,1,11.3,19.0
+P29_LS,P,start CPR,start cpr,16.55,17.29,1,0,9.4,9.4
+P30_LS,P,other,one,0.0,0.36,0,1,10.8,10.0
+P30_LS,P,continue CPR,continue cpr,0.47,1.56,1,0,16.3,10.4
+P30_LS,P,oxygen away,oxygen away,2.09,2.8,0,1,10.9,15.7
+P30_LS,P,stand clear / others away,others away,2.86,3.58,0,1,17.4,14.6
+P30_LS,P,charge,charging,4.17,4.95,0,1,23.2,21.7
+P30_LS,P,apply gel,applying gel,5.78,6.84,0,1,27.0,20.9
+P30_LS,P,stop CPR,stop,7.84,8.56,0,1,18.4,23.4
+P30_LS,P,start CPR,start,13.9,14.52,0,1,9.4,16.0
+P31_LS,P,other,away,0.0,0.45,1,0,12.6,13.3
+P31_LS,P,stand clear / others away,others away,0.79,1.3,1,0,11.6,11.6
+P31_LS,P,continue CPR,continue chest compression,1.45,2.5,2,0,10.0,13.8
+P31_LS,P,charge,i am going to charge,2.68,3.74,0,1,15.6,16.2
+P31_LS,P,apply gel,i am applying gel,5.06,6.28,2,0,21.5,23.2
+P31_LS,P,stop CPR,stop,10.33,10.91,0,1,5.6,20.4
+P31_LS,P,start CPR,start,15.18,15.84,0,1,6.3,13.5
+P32_LS,P,continue CPR,continue cpr,0.0,1.03,1,0,16.5,13.8
+P32_LS,P,oxygen away,oxygen away,1.17,1.95,0,1,8.1,10.5
+P32_LS,P,stand clear / others away,others away,2.16,2.89,0,1,9.8,15.6
+P32_LS,P,charge,i am going to charge,3.27,4.02,0,1,13.5,17.5
+P32_LS,P,apply gel,applying gel,5.22,6.17,2,0,16.0,20.9
+P32_LS,P,stop CPR,stop,9.56,10.31,0,1,12.0,23.7
+P32_LS,P,start CPR,start,14.4,15.14,0,1,6.4,20.3
+P33_LS,P,oxygen away,oxygen away,0.13,1.26,0,1,11.4,16.2
+P33_LS,P,stand clear / others away,others away,1.35,2.01,0,1,7.7,17.1
+P33_LS,P,continue CPR,continue cpr,2.08,3.0,0,1,8.1,18.2
+P33_LS,P,charge,i am going to charge,3.08,4.3,0,1,9.3,11.6
+P33_LS,P,apply gel,i am applying the gel,13.25,14.62,0,1,16.5,18.1
+P33_LS,P,stop CPR,stop cpr,19.35,20.44,2,0,10.2,24.4
+P33_LS,P,start CPR,start cpr,29.7,30.98,1,0,8.0,23.4
+P34_LS,P,oxygen away,oxygen away,0.0,0.72,1,0,9.1,16.0
+P34_LS,P,stand clear / others away,others away,0.75,1.55,0,1,12.0,16.0
+P34_LS,P,continue CPR,continue cpr,2.05,2.99,0,1,9.6,18.9
+P34_LS,P,charge,i am going to charge,3.84,4.93,2,0,11.9,15.6
+P34_LS,P,stop CPR,cpr stop,9.66,10.92,0,1,8.2,22.9
+P34_LS,P,other,i am going to,11.7,12.57,2,0,8.5,28.1
+P34_LS,P,start CPR,start cpr,29.58,30.59,2,0,7.6,17.0
+P35_LS,P,oxygen away,oxygen away,0.0,0.96,1,0,17.9,15.2
+P35_LS,P,continue CPR,continue cpr,1.08,1.91,0,1,13.7,19.6
+P35_LS,P,stand clear / others away,others away,2.11,2.84,1,0,7.9,17.6
+P35_LS,P,apply gel,applying gel,4.52,5.57,1,0,18.9,22.6
+P35_LS,P,stop CPR,stop cpr,10.28,11.37,0,1,12.7,20.3
+P35_LS,P,start CPR,start cpr,20.04,20.99,0,1,8.0,13.9
+P36_LS,P,oxygen away,free flowing oxygen away,0.0,1.23,4,0,7.9,17.3
+P36_LS,P,stand clear / others away,others away,1.26,1.9,2,0,12.7,11.0
+P36_LS,P,continue CPR,continue cpr,2.0,2.92,2,0,12.2,14.3
+P36_LS,P,charge,charging,3.08,3.96,0,1,15.9,13.8
+P36_LS,P,apply gel,applying gel,5.24,6.4,1,0,10.2,26.9
+P36_LS,P,stop CPR,stop cpr,9.44,10.6,1,0,8.7,24.9
+P36_LS,P,continue CPR,continue cpr,15.43,16.56,2,0,8.9,15.7
+P37_LS,P,continue CPR,continue cpr,0.0,1.04,0,1,10.6,22.2
+P37_LS,P,stand clear / others away,others away,1.09,1.97,2,0,11.1,19.0
+P37_LS,P,apply gel,applying gel,5.0,6.63,2,0,11.6,27.6
+P37_LS,P,stop CPR,stop cpr,8.5,9.5,1,0,12.2,15.5
+P37_LS,P,continue CPR,continue cpr,19.65,20.45,0,1,12.2,14.1
+P38_LS,P,stand clear / others away,everyone else away,0.47,1.34,1,0,12.4,11.5
+P38_LS,P,continue CPR,continue cpr,1.45,2.45,0,1,10.8,12.9
+P38_LS,P,charge,i am gonna charge,3.34,4.5,3,0,15.8,11.5
+P38_LS,P,apply gel,applying gel,6.9,7.95,2,0,22.0,26.0
+P38_LS,P,stop CPR,stop cpr,11.7,12.75,0,1,9.4,30.4
+P38_LS,P,continue CPR,continue cpr,20.65,21.62,0,1,13.3,14.5
+GT01_LS,GT,oxygen away,free flowing oxygen away,0.13,1.33,0,1,19.5,18.3
+GT01_LS,GT,stand clear / others away,all stand clear,1.47,2.51,0,1,8.3,19.0
+GT01_LS,GT,continue CPR,continue chest compressions,2.83,4.08,0,1,11.9,16.9
+GT01_LS,GT,charge,charging,4.54,5.09,0,1,4.5,24.8
+GT01_LS,GT,apply gel,applying gel,5.9,6.74,1,0,17.6,14.2
+GT01_LS,GT,stop CPR,stop,9.48,9.91,0,1,10.7,23.7
+GT01_LS,GT,start CPR,start,14.5,14.82,0,1,7.6,15.9
+GT02_LS,GT,oxygen away,free flowing oxygen away,0.47,1.74,0,1,14.3,18.7
+GT02_LS,GT,stand clear / others away,all stand clear,1.85,2.87,0,1,12.6,18.5
+GT02_LS,GT,continue CPR,continue chest compressions,3.21,4.48,2,0,6.6,16.2
+GT02_LS,GT,charge,charging,4.93,5.38,0,1,3.8,21.0
+GT02_LS,GT,apply gel,applying gel,6.77,7.67,0,1,18.9,23.6
+GT02_LS,GT,stop CPR,stop,10.86,11.26,0,1,5.6,22.5
+GT02_LS,GT,start CPR,start,16.3,16.67,0,1,7.3,15.1
+GT03_LS,GT,oxygen away,free flowing oxygen away,0.51,1.82,0,1,18.1,15.6
+GT03_LS,GT,stand clear / others away,all stand clear,2.06,3.14,0,1,10.7,15.4
+GT03_LS,GT,continue CPR,continue chest compressions,3.6,4.96,0,1,9.5,16.0
+GT03_LS,GT,charge,charging,5.35,5.83,0,1,3.5,15.2
+GT03_LS,GT,apply gel,applying gel,7.09,7.85,0,1,12.1,21.5
+GT03_LS,GT,stop CPR,stop,10.66,11.05,0,1,11.0,27.1
+GT03_LS,GT,start CPR,start,16.36,16.68,0,1,6.2,16.2
+GT04_LS,GT,oxygen away,free flowing oxygen away,0.27,1.51,0,1,20.1,18.3
+GT04_LS,GT,stand clear / others away,all stand clear,1.94,2.92,0,1,8.3,13.0
+GT04_LS,GT,continue CPR,continue chest compressions,3.07,4.34,0,1,7.6,16.6
+GT04_LS,GT,charge,charging,4.7,5.33,0,1,8.4,15.4
+GT04_LS,GT,apply gel,applying gel,7.11,7.81,0,1,16.3,20.3
+GT04_LS,GT,stop CPR,stop,10.04,10.35,0,1,11.5,22.7
+GT04_LS,GT,start CPR,start,16.31,16.82,0,1,8.0,16.6
+GT05_LS,GT,oxygen away,free flowing oxygen away,0.38,1.65,0,1,21.2,18.3
+GT05_LS,GT,stand clear / others away,all stand clear,2.02,3.09,0,1,11.6,14.7
+GT05_LS,GT,continue CPR,continue chest compressions,3.29,4.87,0,1,11.3,11.9
+GT05_LS,GT,charge,charging,5.27,5.29,0,1,11.8,16.6
+GT05_LS,GT,apply gel,applying gel,7.44,8.24,0,1,19.0,23.5
+GT05_LS,GT,stop CPR,stop,10.95,11.37,0,1,9.7,25.8
+GT05_LS,GT,start CPR,start,15.72,15.65,0,1,9.0,15.2
+GT06_LS,GT,oxygen away,free flowing oxygen away,0.53,1.58,0,1,15.8,16.2
+GT06_LS,GT,stand clear / others away,all stand clear,2.29,3.22,0,1,9.4,17.2
+GT06_LS,GT,continue CPR,continue chest compressions,3.34,4.45,0,1,10.7,13.5
+GT06_LS,GT,charge,charging,5.23,5.62,0,1,9.0,18.9
+GT06_LS,GT,apply gel,applying gel,7.47,8.04,0,1,14.5,19.7
+GT06_LS,GT,stop CPR,stop,11.47,11.74,0,1,13.9,21.6
+GT06_LS,GT,start CPR,start,16.12,16.36,0,1,5.6,15.5
+GT07_LS,GT,oxygen away,free flowing oxygen away,0.13,1.22,0,1,18.0,17.2
+GT07_LS,GT,stand clear / others away,all stand clear,2.14,3.11,0,1,8.9,16.7
+GT07_LS,GT,continue CPR,continue chest compressions,3.18,4.74,0,1,7.1,15.2
+GT07_LS,GT,charge,charging,5.53,5.97,0,1,11.0,18.4
+GT07_LS,GT,apply gel,applying gel,7.79,8.42,0,1,9.5,20.8
+GT07_LS,GT,stop CPR,stop,10.43,10.91,0,1,13.2,25.5
+GT07_LS,GT,start CPR,start,15.66,15.98,0,1,4.8,16.6
+GT08_LS,GT,oxygen away,free flowing oxygen away,0.92,2.1,0,1,17.0,24.2
+GT08_LS,GT,stand clear / others away,all stand clear,2.84,3.74,0,1,9.5,17.5
+GT08_LS,GT,continue CPR,continue chest compressions,3.83,5.18,0,1,10.4,12.9
+GT08_LS,GT,charge,charging,6.77,7.25,0,1,16.8,19.4
+GT08_LS,GT,apply gel,applying gel,8.74,9.45,0,1,13.1,19.3
+GT08_LS,GT,stop CPR,stop,11.68,11.91,0,1,10.4,28.7
+GT08_LS,GT,start CPR,start,17.87,18.16,0,1,7.6,16.0
+GT09_LS,GT,oxygen away,free flowing oxygen away,0.3,1.45,0,1,13.9,20.1
+GT09_LS,GT,stand clear / others away,all stand clear,1.79,2.84,0,1,5.8,19.5
+GT09_LS,GT,continue CPR,continue chest compressions,3.35,4.65,0,1,9.8,15.2
+GT09_LS,GT,charge,charging,5.81,6.29,0,1,14.3,14.8
+GT09_LS,GT,apply gel,applying gel,7.73,8.4,0,1,13.3,17.0
+GT09_LS,GT,stop CPR,stop,10.52,10.86,0,1,9.8,27.3
+GT09_LS,GT,start CPR,start,16.24,16.56,0,1,4.9,13.3
+GT10_LS,GT,oxygen away,free flowing oxygen away,0.49,1.71,0,1,21.4,18.9
+GT10_LS,GT,stand clear / others away,all stand clear,2.19,3.09,0,1,12.5,18.3
+GT10_LS,GT,continue CPR,continue chest compressions,3.63,4.93,1,0,13.4,13.7
+GT10_LS,GT,charge,charging,5.64,6.07,0,1,19.2,19.9
+GT10_LS,GT,apply gel,applying gel,7.92,9.02,0,1,10.9,23.4
+GT10_LS,GT,stop CPR,stop,11.12,11.51,0,1,10.2,23.5
+GT10_LS,GT,start CPR,start,16.56,16.85,0,1,6.4,15.5
+GT11_LS,GT,oxygen away,free flowing oxygen away,0.6,1.9,0,1,17.1,17.7
+GT11_LS,GT,stand clear / others away,all stand clear,2.22,3.22,0,1,8.1,16.3
+GT11_LS,GT,continue CPR,continue chest compressions,3.36,4.75,2,0,10.8,12.2
+GT11_LS,GT,charge,charging,5.2,6.01,0,1,7.7,19.0
+GT11_LS,GT,apply gel,applying gel,7.4,8.39,0,1,17.8,18.3
+GT11_LS,GT,stop CPR,stop,11.19,11.94,0,1,8.8,22.6
+GT11_LS,GT,start CPR,start,16.13,17.04,0,1,6.5,12.5

@@ -1,0 +1,72 @@
+{
+ "proc_s": 1.772547721862793,
+ "audio_s": 22.9950625,
+ "text": " Oxygen, continuous CPR, and other survey. The plane gel. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen,",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " continuous",
+   "start": 0.84,
+   "end": 1.46
+  },
+  {
+   "word": " CPR,",
+   "start": 1.46,
+   "end": 1.86
+  },
+  {
+   "word": " and",
+   "start": 2.04,
+   "end": 2.12
+  },
+  {
+   "word": " other",
+   "start": 2.12,
+   "end": 2.28
+  },
+  {
+   "word": " survey.",
+   "start": 2.28,
+   "end": 2.66
+  },
+  {
+   "word": " The",
+   "start": 4.22,
+   "end": 4.64
+  },
+  {
+   "word": " plane",
+   "start": 4.64,
+   "end": 4.98
+  },
+  {
+   "word": " gel.",
+   "start": 4.98,
+   "end": 5.34
+  },
+  {
+   "word": " Stop",
+   "start": 9.74,
+   "end": 10.58
+  },
+  {
+   "word": " CPR.",
+   "start": 10.58,
+   "end": 11.06
+  },
+  {
+   "word": " Start",
+   "start": 19.86,
+   "end": 20.28
+  },
+  {
+   "word": " CPR.",
+   "start": 20.28,
+   "end": 20.64
+  }
+ ]
+}

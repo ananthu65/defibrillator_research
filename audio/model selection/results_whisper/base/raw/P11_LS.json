@@ -1,0 +1,202 @@
+{
+ "proc_s": 4.165271520614624,
+ "audio_s": 31.2966875,
+ "text": " one is done. One is done. One is done. One is done. One is done. One is done. One is done. One is done. One is done. One is done. One is done. One is done. One is done.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " is",
+   "start": 0.22,
+   "end": 0.42
+  },
+  {
+   "word": " done.",
+   "start": 0.42,
+   "end": 0.58
+  },
+  {
+   "word": " One",
+   "start": 0.76,
+   "end": 0.82
+  },
+  {
+   "word": " is",
+   "start": 0.82,
+   "end": 0.98
+  },
+  {
+   "word": " done.",
+   "start": 0.98,
+   "end": 1.1
+  },
+  {
+   "word": " One",
+   "start": 1.58,
+   "end": 1.64
+  },
+  {
+   "word": " is",
+   "start": 1.64,
+   "end": 1.9
+  },
+  {
+   "word": " done.",
+   "start": 1.9,
+   "end": 3.12
+  },
+  {
+   "word": " One",
+   "start": 6.96,
+   "end": 7.38
+  },
+  {
+   "word": " is",
+   "start": 7.38,
+   "end": 7.56
+  },
+  {
+   "word": " done.",
+   "start": 7.56,
+   "end": 7.6
+  },
+  {
+   "word": " One",
+   "start": 10.5,
+   "end": 10.88
+  },
+  {
+   "word": " is",
+   "start": 10.88,
+   "end": 10.88
+  },
+  {
+   "word": " done.",
+   "start": 10.88,
+   "end": 10.88
+  },
+  {
+   "word": " One",
+   "start": 12.32,
+   "end": 12.74
+  },
+  {
+   "word": " is",
+   "start": 12.74,
+   "end": 12.9
+  },
+  {
+   "word": " done.",
+   "start": 12.9,
+   "end": 13.16
+  },
+  {
+   "word": " One",
+   "start": 13.58,
+   "end": 13.68
+  },
+  {
+   "word": " is",
+   "start": 13.68,
+   "end": 13.78
+  },
+  {
+   "word": " done.",
+   "start": 13.78,
+   "end": 13.78
+  },
+  {
+   "word": " One",
+   "start": 13.94,
+   "end": 13.94
+  },
+  {
+   "word": " is",
+   "start": 13.94,
+   "end": 16.04
+  },
+  {
+   "word": " done.",
+   "start": 16.04,
+   "end": 16.04
+  },
+  {
+   "word": " One",
+   "start": 16.04,
+   "end": 16.04
+  },
+  {
+   "word": " is",
+   "start": 16.04,
+   "end": 21.42
+  },
+  {
+   "word": " done.",
+   "start": 21.42,
+   "end": 21.42
+  },
+  {
+   "word": " One",
+   "start": 21.64,
+   "end": 21.64
+  },
+  {
+   "word": " is",
+   "start": 21.64,
+   "end": 23.78
+  },
+  {
+   "word": " done.",
+   "start": 23.78,
+   "end": 23.78
+  },
+  {
+   "word": " One",
+   "start": 26.2,
+   "end": 26.38
+  },
+  {
+   "word": " is",
+   "start": 26.38,
+   "end": 26.58
+  },
+  {
+   "word": " done.",
+   "start": 26.58,
+   "end": 26.58
+  },
+  {
+   "word": " One",
+   "start": 28.64,
+   "end": 28.64
+  },
+  {
+   "word": " is",
+   "start": 28.64,
+   "end": 28.84
+  },
+  {
+   "word": " done.",
+   "start": 28.84,
+   "end": 28.84
+  },
+  {
+   "word": " One",
+   "start": 28.84,
+   "end": 29.08
+  },
+  {
+   "word": " is",
+   "start": 29.08,
+   "end": 29.24
+  },
+  {
+   "word": " done.",
+   "start": 29.24,
+   "end": 29.4
+  }
+ ]
+}

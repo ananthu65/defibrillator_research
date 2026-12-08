@@ -1,0 +1,97 @@
+{
+ "proc_s": 4.890899896621704,
+ "audio_s": 25.3966875,
+ "text": " Stop. Continuous compressions. Free-lying oxygen away, all the way. Uh, charging. Applying gel. Stop. Deluring shock. Stop.",
+ "words": [
+  {
+   "word": " Stop.",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " Continuous",
+   "start": 0.62,
+   "end": 1.3
+  },
+  {
+   "word": " compressions.",
+   "start": 1.3,
+   "end": 2.1
+  },
+  {
+   "word": " Free",
+   "start": 2.12,
+   "end": 2.48
+  },
+  {
+   "word": "-lying",
+   "start": 2.48,
+   "end": 2.62
+  },
+  {
+   "word": " oxygen",
+   "start": 2.62,
+   "end": 2.94
+  },
+  {
+   "word": " away,",
+   "start": 2.94,
+   "end": 3.3
+  },
+  {
+   "word": " all",
+   "start": 3.34,
+   "end": 3.52
+  },
+  {
+   "word": " the",
+   "start": 3.52,
+   "end": 3.64
+  },
+  {
+   "word": " way.",
+   "start": 3.64,
+   "end": 3.78
+  },
+  {
+   "word": " Uh,",
+   "start": 3.9,
+   "end": 4.5
+  },
+  {
+   "word": " charging.",
+   "start": 5.38,
+   "end": 5.66
+  },
+  {
+   "word": " Applying",
+   "start": 7.44,
+   "end": 8.12
+  },
+  {
+   "word": " gel.",
+   "start": 8.12,
+   "end": 8.34
+  },
+  {
+   "word": " Stop.",
+   "start": 13.26,
+   "end": 13.94
+  },
+  {
+   "word": " Deluring",
+   "start": 19.54,
+   "end": 20.22
+  },
+  {
+   "word": " shock.",
+   "start": 20.22,
+   "end": 20.5
+  },
+  {
+   "word": " Stop.",
+   "start": 22.68,
+   "end": 23.36
+  }
+ ]
+}

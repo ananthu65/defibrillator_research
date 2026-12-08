@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.0368337631225586,
+ "audio_s": 19.2,
+ "text": " Pre-flying oxygen, then we all stand clear, continue to test compressions, charge it, I've planned to stop.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 1.14
+  },
+  {
+   "word": "-flying",
+   "start": 1.14,
+   "end": 1.3
+  },
+  {
+   "word": " oxygen,",
+   "start": 1.3,
+   "end": 1.68
+  },
+  {
+   "word": " then",
+   "start": 1.96,
+   "end": 1.96
+  },
+  {
+   "word": " we",
+   "start": 1.96,
+   "end": 2.26
+  },
+  {
+   "word": " all",
+   "start": 2.26,
+   "end": 3.14
+  },
+  {
+   "word": " stand",
+   "start": 3.14,
+   "end": 3.48
+  },
+  {
+   "word": " clear,",
+   "start": 3.48,
+   "end": 3.8
+  },
+  {
+   "word": " continue",
+   "start": 4.0,
+   "end": 4.18
+  },
+  {
+   "word": " to",
+   "start": 4.18,
+   "end": 4.48
+  },
+  {
+   "word": " test",
+   "start": 4.48,
+   "end": 4.58
+  },
+  {
+   "word": " compressions,",
+   "start": 4.58,
+   "end": 6.42
+  },
+  {
+   "word": " charge",
+   "start": 6.94,
+   "end": 7.12
+  },
+  {
+   "word": " it,",
+   "start": 7.12,
+   "end": 8.82
+  },
+  {
+   "word": " I've",
+   "start": 8.82,
+   "end": 9.02
+  },
+  {
+   "word": " planned",
+   "start": 9.02,
+   "end": 9.26
+  },
+  {
+   "word": " to",
+   "start": 9.26,
+   "end": 10.88
+  },
+  {
+   "word": " stop.",
+   "start": 10.88,
+   "end": 12.34
+  }
+ ]
+}

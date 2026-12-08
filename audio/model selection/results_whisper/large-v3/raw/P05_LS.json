@@ -1,0 +1,102 @@
+{
+ "proc_s": 4.285322189331055,
+ "audio_s": 23.13,
+ "text": " one start oxygen away continue with these compressions charging stop cpr Thank you. Did you finish up? Thank you.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " start",
+   "start": 0.3,
+   "end": 0.74
+  },
+  {
+   "word": " oxygen",
+   "start": 0.74,
+   "end": 1.52
+  },
+  {
+   "word": " away",
+   "start": 1.52,
+   "end": 1.84
+  },
+  {
+   "word": " continue",
+   "start": 1.84,
+   "end": 2.34
+  },
+  {
+   "word": " with",
+   "start": 2.34,
+   "end": 2.54
+  },
+  {
+   "word": " these",
+   "start": 2.54,
+   "end": 2.62
+  },
+  {
+   "word": " compressions",
+   "start": 2.62,
+   "end": 3.22
+  },
+  {
+   "word": " charging",
+   "start": 3.22,
+   "end": 4.4
+  },
+  {
+   "word": " stop",
+   "start": 8.92,
+   "end": 9.92
+  },
+  {
+   "word": " cpr",
+   "start": 9.92,
+   "end": 10.92
+  },
+  {
+   "word": " Thank",
+   "start": 17.24,
+   "end": 17.54
+  },
+  {
+   "word": " you.",
+   "start": 17.54,
+   "end": 17.54
+  },
+  {
+   "word": " Did",
+   "start": 17.54,
+   "end": 17.54
+  },
+  {
+   "word": " you",
+   "start": 17.54,
+   "end": 17.68
+  },
+  {
+   "word": " finish",
+   "start": 17.68,
+   "end": 17.82
+  },
+  {
+   "word": " up?",
+   "start": 17.82,
+   "end": 18.04
+  },
+  {
+   "word": " Thank",
+   "start": 20.52,
+   "end": 20.82
+  },
+  {
+   "word": " you.",
+   "start": 20.82,
+   "end": 20.98
+  }
+ ]
+}

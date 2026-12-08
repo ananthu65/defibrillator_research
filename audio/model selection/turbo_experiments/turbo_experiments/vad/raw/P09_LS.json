@@ -1,0 +1,50 @@
+{
+ "proc_s": 0.44152116775512695,
+ "audio_s": 17.065,
+ "kept_s": 9.212,
+ "text": " 1 start continuing CPR charging stop start",
+ "words": [
+  {
+   "word": " 1",
+   "start": 0.0,
+   "end": 0.16,
+   "prob": 0.119
+  },
+  {
+   "word": " start",
+   "start": 0.16,
+   "end": 0.56,
+   "prob": 0.206
+  },
+  {
+   "word": " continuing",
+   "start": 0.56,
+   "end": 1.54,
+   "prob": 0.013
+  },
+  {
+   "word": " CPR",
+   "start": 1.54,
+   "end": 2.62,
+   "prob": 0.774
+  },
+  {
+   "word": " charging",
+   "start": 3.42,
+   "end": 4.12,
+   "prob": 0.589
+  },
+  {
+   "word": " stop",
+   "start": 4.12,
+   "end": 5.68,
+   "prob": 0.743
+  },
+  {
+   "word": " start",
+   "start": 5.68,
+   "end": 7.38,
+   "prob": 0.697
+  }
+ ]
+}

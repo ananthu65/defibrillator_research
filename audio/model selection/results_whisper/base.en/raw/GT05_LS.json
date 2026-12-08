@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.6424155235290527,
+ "audio_s": 17.8773125,
+ "text": " 3-flow oxygen away all stand clear continue chest operations charging applying gel stop start",
+ "words": [
+  {
+   "word": " 3",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": "-flow",
+   "start": 0.46,
+   "end": 0.68
+  },
+  {
+   "word": " oxygen",
+   "start": 0.68,
+   "end": 0.84
+  },
+  {
+   "word": " away",
+   "start": 0.84,
+   "end": 1.44
+  },
+  {
+   "word": " all",
+   "start": 1.44,
+   "end": 2.2
+  },
+  {
+   "word": " stand",
+   "start": 2.2,
+   "end": 2.46
+  },
+  {
+   "word": " clear",
+   "start": 2.46,
+   "end": 2.92
+  },
+  {
+   "word": " continue",
+   "start": 2.92,
+   "end": 3.6
+  },
+  {
+   "word": " chest",
+   "start": 3.6,
+   "end": 3.86
+  },
+  {
+   "word": " operations",
+   "start": 3.86,
+   "end": 4.22
+  },
+  {
+   "word": " charging",
+   "start": 4.22,
+   "end": 5.66
+  },
+  {
+   "word": " applying",
+   "start": 6.7,
+   "end": 7.62
+  },
+  {
+   "word": " gel",
+   "start": 7.62,
+   "end": 8.02
+  },
+  {
+   "word": " stop",
+   "start": 10.24,
+   "end": 11.16
+  },
+  {
+   "word": " start",
+   "start": 14.98,
+   "end": 15.9
+  }
+ ]
+}

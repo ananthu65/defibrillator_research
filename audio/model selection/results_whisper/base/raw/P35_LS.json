@@ -1,0 +1,77 @@
+{
+ "proc_s": 1.8465373516082764,
+ "audio_s": 22.9950625,
+ "text": " Oxygen and make continuous CPR on the survey. Plain gel. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " and",
+   "start": 0.52,
+   "end": 0.76
+  },
+  {
+   "word": " make",
+   "start": 0.76,
+   "end": 0.86
+  },
+  {
+   "word": " continuous",
+   "start": 0.86,
+   "end": 1.4
+  },
+  {
+   "word": " CPR",
+   "start": 1.4,
+   "end": 1.86
+  },
+  {
+   "word": " on",
+   "start": 1.86,
+   "end": 2.16
+  },
+  {
+   "word": " the",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "word": " survey.",
+   "start": 2.24,
+   "end": 2.94
+  },
+  {
+   "word": " Plain",
+   "start": 4.02,
+   "end": 5.02
+  },
+  {
+   "word": " gel.",
+   "start": 5.02,
+   "end": 5.28
+  },
+  {
+   "word": " Stop",
+   "start": 9.54,
+   "end": 10.54
+  },
+  {
+   "word": " CPR.",
+   "start": 10.54,
+   "end": 11.02
+  },
+  {
+   "word": " Start",
+   "start": 19.74,
+   "end": 20.24
+  },
+  {
+   "word": " CPR.",
+   "start": 20.24,
+   "end": 20.64
+  }
+ ]
+}

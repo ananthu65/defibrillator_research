@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.9999425411224365,
+ "audio_s": 18.03,
+ "text": " Oxygen away, continue CPR, applying gel. Sorry. Stop. This is the rest of the shot. Continue.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": " away,",
+   "start": 0.26,
+   "end": 0.52
+  },
+  {
+   "word": " continue",
+   "start": 0.9,
+   "end": 1.18
+  },
+  {
+   "word": " CPR,",
+   "start": 1.18,
+   "end": 1.6
+  },
+  {
+   "word": " applying",
+   "start": 2.56,
+   "end": 3.34
+  },
+  {
+   "word": " gel.",
+   "start": 3.34,
+   "end": 4.2
+  },
+  {
+   "word": " Sorry.",
+   "start": 5.54,
+   "end": 6.14
+  },
+  {
+   "word": " Stop.",
+   "start": 9.02,
+   "end": 9.96
+  },
+  {
+   "word": " This",
+   "start": 12.84,
+   "end": 13.78
+  },
+  {
+   "word": " is",
+   "start": 13.78,
+   "end": 13.86
+  },
+  {
+   "word": " the",
+   "start": 13.86,
+   "end": 13.88
+  },
+  {
+   "word": " rest",
+   "start": 13.88,
+   "end": 14.02
+  },
+  {
+   "word": " of",
+   "start": 14.02,
+   "end": 14.2
+  },
+  {
+   "word": " the",
+   "start": 14.2,
+   "end": 14.34
+  },
+  {
+   "word": " shot.",
+   "start": 14.34,
+   "end": 14.34
+  },
+  {
+   "word": " Continue.",
+   "start": 15.2,
+   "end": 15.5
+  }
+ ]
+}

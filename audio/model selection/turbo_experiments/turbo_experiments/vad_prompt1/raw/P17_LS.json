@@ -1,0 +1,56 @@
+{
+ "proc_s": 0.7650282382965088,
+ "audio_s": 15.33,
+ "kept_s": 9.372,
+ "text": " Continue CPR. Oxygen away. Others away. Stop CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.02,
+   "prob": 0.042
+  },
+  {
+   "word": " CPR.",
+   "start": 1.02,
+   "end": 1.5,
+   "prob": 0.093
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.62,
+   "end": 1.86,
+   "prob": 0.67
+  },
+  {
+   "word": " away.",
+   "start": 1.86,
+   "end": 2.08,
+   "prob": 0.018
+  },
+  {
+   "word": " Others",
+   "start": 2.18,
+   "end": 2.34,
+   "prob": 0.6
+  },
+  {
+   "word": " away.",
+   "start": 2.34,
+   "end": 2.64,
+   "prob": 0.968
+  },
+  {
+   "word": " Stop",
+   "start": 5.32,
+   "end": 6.02,
+   "prob": 0.697
+  },
+  {
+   "word": " CPR.",
+   "start": 6.02,
+   "end": 6.42,
+   "prob": 0.98
+  }
+ ]
+}

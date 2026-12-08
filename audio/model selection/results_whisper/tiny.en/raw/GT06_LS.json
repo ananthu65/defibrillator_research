@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.553412914276123,
+ "audio_s": 18.24,
+ "text": " Free flow of sustainability, all stand clear, continue chess conventions, charging, Appling due, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "word": " flow",
+   "start": 0.72,
+   "end": 0.98
+  },
+  {
+   "word": " of",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "word": " sustainability,",
+   "start": 1.14,
+   "end": 1.66
+  },
+  {
+   "word": " all",
+   "start": 2.06,
+   "end": 2.58
+  },
+  {
+   "word": " stand",
+   "start": 2.58,
+   "end": 2.9
+  },
+  {
+   "word": " clear,",
+   "start": 2.9,
+   "end": 3.36
+  },
+  {
+   "word": " continue",
+   "start": 3.58,
+   "end": 3.72
+  },
+  {
+   "word": " chess",
+   "start": 3.72,
+   "end": 4.06
+  },
+  {
+   "word": " conventions,",
+   "start": 4.06,
+   "end": 4.82
+  },
+  {
+   "word": " charging,",
+   "start": 5.4,
+   "end": 5.78
+  },
+  {
+   "word": " Appling",
+   "start": 7.5,
+   "end": 7.82
+  },
+  {
+   "word": " due,",
+   "start": 7.82,
+   "end": 9.26
+  },
+  {
+   "word": " stop,",
+   "start": 11.52,
+   "end": 12.12
+  },
+  {
+   "word": " start.",
+   "start": 13.98,
+   "end": 16.3
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.064134359359741,
+ "audio_s": 20.6933125,
+ "text": " I am going to charge the battery and apply the gel stop start",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 1.08
+  },
+  {
+   "word": " am",
+   "start": 1.08,
+   "end": 3.24
+  },
+  {
+   "word": " going",
+   "start": 3.24,
+   "end": 3.34
+  },
+  {
+   "word": " to",
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "word": " charge",
+   "start": 3.56,
+   "end": 4.22
+  },
+  {
+   "word": " the",
+   "start": 4.22,
+   "end": 5.48
+  },
+  {
+   "word": " battery",
+   "start": 5.48,
+   "end": 5.48
+  },
+  {
+   "word": " and",
+   "start": 5.48,
+   "end": 5.48
+  },
+  {
+   "word": " apply",
+   "start": 5.48,
+   "end": 5.8
+  },
+  {
+   "word": " the",
+   "start": 5.8,
+   "end": 8.2
+  },
+  {
+   "word": " gel",
+   "start": 8.2,
+   "end": 9.48
+  },
+  {
+   "word": " stop",
+   "start": 9.48,
+   "end": 11.7
+  },
+  {
+   "word": " start",
+   "start": 14.78,
+   "end": 16.18
+  }
+ ]
+}

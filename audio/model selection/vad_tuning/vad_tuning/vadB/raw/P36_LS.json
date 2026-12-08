@@ -1,0 +1,138 @@
+{
+ "proc_s": 0.7830250263214111,
+ "audio_s": 18.624,
+ "kept_s": 10.766,
+ "kept_ranges": [
+  [
+   0.0,
+   1.13
+  ],
+  [
+   2.8,
+   6.67
+  ],
+  [
+   9.27,
+   11.31
+  ],
+  [
+   15.19,
+   16.75
+  ],
+  [
+   16.79,
+   17.71
+  ]
+ ],
+ "text": " I'm going to be in a rear. Charging. Applying gel. Stop. See the air. Look into the air.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.4,
+   "prob": 0.335
+  },
+  {
+   "word": " going",
+   "start": 0.4,
+   "end": 0.4,
+   "prob": 0.129
+  },
+  {
+   "word": " to",
+   "start": 0.4,
+   "end": 0.62,
+   "prob": 0.913
+  },
+  {
+   "word": " be",
+   "start": 0.62,
+   "end": 0.7,
+   "prob": 0.401
+  },
+  {
+   "word": " in",
+   "start": 0.7,
+   "end": 0.88,
+   "prob": 0.751
+  },
+  {
+   "word": " a",
+   "start": 0.88,
+   "end": 1.0,
+   "prob": 0.321
+  },
+  {
+   "word": " rear.",
+   "start": 1.0,
+   "end": 1.14,
+   "prob": 0.236
+  },
+  {
+   "word": " Charging.",
+   "start": 1.64,
+   "end": 2.2,
+   "prob": 0.728
+  },
+  {
+   "word": " Applying",
+   "start": 3.74,
+   "end": 4.4,
+   "prob": 0.615
+  },
+  {
+   "word": " gel.",
+   "start": 4.4,
+   "end": 4.82,
+   "prob": 0.001
+  },
+  {
+   "word": " Stop.",
+   "start": 5.36,
+   "end": 6.02,
+   "prob": 0.926
+  },
+  {
+   "word": " See",
+   "start": 6.36,
+   "end": 6.36,
+   "prob": 0.188
+  },
+  {
+   "word": " the",
+   "start": 6.36,
+   "end": 6.5,
+   "prob": 0.196
+  },
+  {
+   "word": " air.",
+   "start": 6.5,
+   "end": 6.7,
+   "prob": 0.617
+  },
+  {
+   "word": " Look",
+   "start": 7.9,
+   "end": 8.24,
+   "prob": 0.28
+  },
+  {
+   "word": " into",
+   "start": 8.24,
+   "end": 8.42,
+   "prob": 0.456
+  },
+  {
+   "word": " the",
+   "start": 8.42,
+   "end": 8.62,
+   "prob": 0.4
+  },
+  {
+   "word": " air.",
+   "start": 8.62,
+   "end": 8.8,
+   "prob": 0.174
+  }
+ ]
+}

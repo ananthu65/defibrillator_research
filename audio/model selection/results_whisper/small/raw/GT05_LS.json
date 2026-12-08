@@ -1,0 +1,92 @@
+{
+ "proc_s": 1.0120465755462646,
+ "audio_s": 17.8773125,
+ "text": " 3-Floor is also done away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " 3",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": "-Floor",
+   "start": 0.5,
+   "end": 0.74
+  },
+  {
+   "word": " is",
+   "start": 0.74,
+   "end": 0.84
+  },
+  {
+   "word": " also",
+   "start": 0.84,
+   "end": 1.02
+  },
+  {
+   "word": " done",
+   "start": 1.02,
+   "end": 1.24
+  },
+  {
+   "word": " away.",
+   "start": 1.24,
+   "end": 1.54
+  },
+  {
+   "word": " All",
+   "start": 1.94,
+   "end": 2.26
+  },
+  {
+   "word": " stand",
+   "start": 2.26,
+   "end": 2.54
+  },
+  {
+   "word": " clear.",
+   "start": 2.54,
+   "end": 2.94
+  },
+  {
+   "word": " Continue",
+   "start": 3.3,
+   "end": 3.66
+  },
+  {
+   "word": " chest",
+   "start": 3.66,
+   "end": 3.9
+  },
+  {
+   "word": " compressions.",
+   "start": 3.9,
+   "end": 4.58
+  },
+  {
+   "word": " Charging.",
+   "start": 5.18,
+   "end": 5.72
+  },
+  {
+   "word": " Applying",
+   "start": 7.1,
+   "end": 7.72
+  },
+  {
+   "word": " gel.",
+   "start": 7.72,
+   "end": 8.06
+  },
+  {
+   "word": " Stop.",
+   "start": 10.4,
+   "end": 11.2
+  },
+  {
+   "word": " Start.",
+   "start": 15.16,
+   "end": 15.96
+  }
+ ]
+}

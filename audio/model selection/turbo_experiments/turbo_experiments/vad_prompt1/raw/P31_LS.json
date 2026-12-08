@@ -1,0 +1,110 @@
+{
+ "proc_s": 0.6598248481750488,
+ "audio_s": 20.6933125,
+ "kept_s": 11.4733125,
+ "text": " In a way. Others away. Continue CPR. I am going to charge. Applying gel. Stop. Start. Okay.",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.08,
+   "prob": 0.189
+  },
+  {
+   "word": " a",
+   "start": 0.08,
+   "end": 0.2,
+   "prob": 0.697
+  },
+  {
+   "word": " way.",
+   "start": 0.2,
+   "end": 0.4,
+   "prob": 0.986
+  },
+  {
+   "word": " Others",
+   "start": 0.48,
+   "end": 0.94,
+   "prob": 0.076
+  },
+  {
+   "word": " away.",
+   "start": 0.94,
+   "end": 1.26,
+   "prob": 0.001
+  },
+  {
+   "word": " Continue",
+   "start": 1.36,
+   "end": 1.6,
+   "prob": 0.596
+  },
+  {
+   "word": " CPR.",
+   "start": 1.6,
+   "end": 2.04,
+   "prob": 0.0
+  },
+  {
+   "word": " I",
+   "start": 2.42,
+   "end": 3.06,
+   "prob": 0.664
+  },
+  {
+   "word": " am",
+   "start": 3.06,
+   "end": 3.18,
+   "prob": 0.696
+  },
+  {
+   "word": " going",
+   "start": 3.18,
+   "end": 3.28,
+   "prob": 0.991
+  },
+  {
+   "word": " to",
+   "start": 3.28,
+   "end": 3.4,
+   "prob": 0.997
+  },
+  {
+   "word": " charge.",
+   "start": 3.4,
+   "end": 3.72,
+   "prob": 0.967
+  },
+  {
+   "word": " Applying",
+   "start": 5.36,
+   "end": 6.0,
+   "prob": 0.045
+  },
+  {
+   "word": " gel.",
+   "start": 6.0,
+   "end": 6.3,
+   "prob": 0.038
+  },
+  {
+   "word": " Stop.",
+   "start": 6.84,
+   "end": 7.42,
+   "prob": 0.937
+  },
+  {
+   "word": " Start.",
+   "start": 7.96,
+   "end": 8.6,
+   "prob": 0.961
+  },
+  {
+   "word": " Okay.",
+   "start": 9.28,
+   "end": 9.92,
+   "prob": 0.204
+  }
+ ]
+}

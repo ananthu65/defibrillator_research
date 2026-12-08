@@ -1,0 +1,82 @@
+{
+ "proc_s": 2.6261534690856934,
+ "audio_s": 16.6633125,
+ "text": " stop continue CPR oxygen away other side charge a plunger stop CPR stop stop you",
+ "words": [
+  {
+   "word": " stop",
+   "start": 0.0,
+   "end": 0.92
+  },
+  {
+   "word": " continue",
+   "start": 0.92,
+   "end": 1.48
+  },
+  {
+   "word": " CPR",
+   "start": 1.48,
+   "end": 1.86
+  },
+  {
+   "word": " oxygen",
+   "start": 1.86,
+   "end": 2.38
+  },
+  {
+   "word": " away",
+   "start": 2.38,
+   "end": 2.72
+  },
+  {
+   "word": " other",
+   "start": 2.72,
+   "end": 3.04
+  },
+  {
+   "word": " side",
+   "start": 3.04,
+   "end": 3.82
+  },
+  {
+   "word": " charge",
+   "start": 3.82,
+   "end": 5.36
+  },
+  {
+   "word": " a",
+   "start": 5.36,
+   "end": 7.04
+  },
+  {
+   "word": " plunger",
+   "start": 7.04,
+   "end": 8.64
+  },
+  {
+   "word": " stop",
+   "start": 8.64,
+   "end": 10.28
+  },
+  {
+   "word": " CPR",
+   "start": 10.28,
+   "end": 11.26
+  },
+  {
+   "word": " stop",
+   "start": 14.14,
+   "end": 15.54
+  },
+  {
+   "word": " stop",
+   "start": 15.54,
+   "end": 16.64
+  },
+  {
+   "word": " you",
+   "start": 16.62,
+   "end": 16.64
+  }
+ ]
+}

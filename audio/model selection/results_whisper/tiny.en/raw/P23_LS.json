@@ -1,0 +1,637 @@
+{
+ "proc_s": 10.301596641540527,
+ "audio_s": 19.765,
+ "text": " This continues if you are, post-gen will be, if you are moving, charging, tangent, Let's see, Peirou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou-ou",
+ "words": [
+  {
+   "word": " This",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": " continues",
+   "start": 0.42,
+   "end": 1.04
+  },
+  {
+   "word": " if",
+   "start": 1.04,
+   "end": 1.32
+  },
+  {
+   "word": " you",
+   "start": 1.32,
+   "end": 1.96
+  },
+  {
+   "word": " are,",
+   "start": 1.96,
+   "end": 1.96
+  },
+  {
+   "word": " post",
+   "start": 1.96,
+   "end": 2.2
+  },
+  {
+   "word": "-gen",
+   "start": 2.2,
+   "end": 2.38
+  },
+  {
+   "word": " will",
+   "start": 2.38,
+   "end": 2.56
+  },
+  {
+   "word": " be,",
+   "start": 2.56,
+   "end": 3.26
+  },
+  {
+   "word": " if",
+   "start": 3.3,
+   "end": 3.4
+  },
+  {
+   "word": " you",
+   "start": 3.4,
+   "end": 3.5
+  },
+  {
+   "word": " are",
+   "start": 3.5,
+   "end": 3.62
+  },
+  {
+   "word": " moving,",
+   "start": 3.62,
+   "end": 4.18
+  },
+  {
+   "word": " charging,",
+   "start": 5.1,
+   "end": 5.52
+  },
+  {
+   "word": " tangent,",
+   "start": 6.64,
+   "end": 7.06
+  },
+  {
+   "word": " Let's",
+   "start": 10.18,
+   "end": 10.62
+  },
+  {
+   "word": " see,",
+   "start": 10.62,
+   "end": 10.7
+  },
+  {
+   "word": " Peirou",
+   "start": 10.82,
+   "end": 11.04
+  },
+  {
+   "word": "-ou",
+   "start": 11.04,
+   "end": 11.26
+  },
+  {
+   "word": "-ou",
+   "start": 11.26,
+   "end": 11.84
+  },
+  {
+   "word": "-ou",
+   "start": 11.84,
+   "end": 11.86
+  },
+  {
+   "word": "-ou",
+   "start": 11.86,
+   "end": 14.28
+  },
+  {
+   "word": "-ou",
+   "start": 14.28,
+   "end": 14.94
+  },
+  {
+   "word": "-ou",
+   "start": 14.94,
+   "end": 14.94
+  },
+  {
+   "word": "-ou",
+   "start": 14.94,
+   "end": 16.38
+  },
+  {
+   "word": "-ou",
+   "start": 16.38,
+   "end": 17.06
+  },
+  {
+   "word": "-ou",
+   "start": 17.06,
+   "end": 17.3
+  },
+  {
+   "word": "-ou",
+   "start": 17.3,
+   "end": 17.3
+  },
+  {
+   "word": "-ou",
+   "start": 17.3,
+   "end": 17.36
+  },
+  {
+   "word": "-ou",
+   "start": 17.36,
+   "end": 17.36
+  },
+  {
+   "word": "-ou",
+   "start": 17.36,
+   "end": 17.36
+  },
+  {
+   "word": "-ou",
+   "start": 17.36,
+   "end": 17.36
+  },
+  {
+   "word": "-ou",
+   "start": 17.36,
+   "end": 17.36
+  },
+  {
+   "word": "-ou",
+   "start": 17.36,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.6
+  },
+  {
+   "word": "-ou",
+   "start": 17.6,
+   "end": 17.64
+  },
+  {
+   "word": "-ou",
+   "start": 17.64,
+   "end": 17.64
+  },
+  {
+   "word": "-ou",
+   "start": 17.64,
+   "end": 17.64
+  },
+  {
+   "word": "-ou",
+   "start": 17.64,
+   "end": 17.64
+  },
+  {
+   "word": "-ou",
+   "start": 17.64,
+   "end": 17.64
+  },
+  {
+   "word": "-ou",
+   "start": 17.64,
+   "end": 17.64
+  },
+  {
+   "word": "-ou",
+   "start": 17.64,
+   "end": 17.9
+  },
+  {
+   "word": "-ou",
+   "start": 17.9,
+   "end": 17.96
+  },
+  {
+   "word": "-ou",
+   "start": 17.96,
+   "end": 17.96
+  },
+  {
+   "word": "-ou",
+   "start": 17.96,
+   "end": 18.16
+  },
+  {
+   "word": "-ou",
+   "start": 18.16,
+   "end": 18.38
+  },
+  {
+   "word": "-ou",
+   "start": 18.38,
+   "end": 18.46
+  },
+  {
+   "word": "-ou",
+   "start": 18.46,
+   "end": 18.46
+  },
+  {
+   "word": "-ou",
+   "start": 18.46,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 18.54
+  },
+  {
+   "word": "-ou",
+   "start": 18.54,
+   "end": 19.3
+  },
+  {
+   "word": "-ou",
+   "start": 19.3,
+   "end": 19.3
+  },
+  {
+   "word": "-ou",
+   "start": 19.3,
+   "end": 19.52
+  },
+  {
+   "word": "-ou",
+   "start": 19.52,
+   "end": 19.52
+  },
+  {
+   "word": "-ou",
+   "start": 19.52,
+   "end": 19.52
+  },
+  {
+   "word": "-ou",
+   "start": 19.52,
+   "end": 19.52
+  },
+  {
+   "word": "-ou",
+   "start": 19.52,
+   "end": 19.52
+  },
+  {
+   "word": "-ou",
+   "start": 19.52,
+   "end": 19.52
+  },
+  {
+   "word": "-ou",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "word": "-ou",
+   "start": 19.6,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.68
+  },
+  {
+   "word": "-ou",
+   "start": 19.68,
+   "end": 19.7
+  },
+  {
+   "word": "-ou",
+   "start": 19.7,
+   "end": 19.74
+  }
+ ]
+}

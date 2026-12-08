@@ -1,0 +1,157 @@
+{
+ "proc_s": 1.8778865337371826,
+ "audio_s": 22.4426875,
+ "text": " I'm going to continue to see if we are at the same place. I'm going to show you. It's so cute. I'm going to see if I can see it.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": " going",
+   "start": 0.44,
+   "end": 0.44
+  },
+  {
+   "word": " to",
+   "start": 0.44,
+   "end": 0.44
+  },
+  {
+   "word": " continue",
+   "start": 0.44,
+   "end": 0.6
+  },
+  {
+   "word": " to",
+   "start": 0.6,
+   "end": 0.88
+  },
+  {
+   "word": " see",
+   "start": 0.88,
+   "end": 0.92
+  },
+  {
+   "word": " if",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "word": " we",
+   "start": 0.98,
+   "end": 1.24
+  },
+  {
+   "word": " are",
+   "start": 1.24,
+   "end": 1.24
+  },
+  {
+   "word": " at",
+   "start": 1.24,
+   "end": 1.34
+  },
+  {
+   "word": " the",
+   "start": 1.34,
+   "end": 1.44
+  },
+  {
+   "word": " same",
+   "start": 1.44,
+   "end": 1.62
+  },
+  {
+   "word": " place.",
+   "start": 1.62,
+   "end": 2.0
+  },
+  {
+   "word": " I'm",
+   "start": 5.46,
+   "end": 5.72
+  },
+  {
+   "word": " going",
+   "start": 5.72,
+   "end": 5.72
+  },
+  {
+   "word": " to",
+   "start": 5.72,
+   "end": 6.06
+  },
+  {
+   "word": " show",
+   "start": 6.06,
+   "end": 6.08
+  },
+  {
+   "word": " you.",
+   "start": 6.08,
+   "end": 6.48
+  },
+  {
+   "word": " It's",
+   "start": 8.48,
+   "end": 8.9
+  },
+  {
+   "word": " so",
+   "start": 8.9,
+   "end": 9.0
+  },
+  {
+   "word": " cute.",
+   "start": 9.0,
+   "end": 9.2
+  },
+  {
+   "word": " I'm",
+   "start": 14.64,
+   "end": 15.26
+  },
+  {
+   "word": " going",
+   "start": 15.26,
+   "end": 15.88
+  },
+  {
+   "word": " to",
+   "start": 15.88,
+   "end": 17.12
+  },
+  {
+   "word": " see",
+   "start": 17.12,
+   "end": 17.12
+  },
+  {
+   "word": " if",
+   "start": 17.12,
+   "end": 17.12
+  },
+  {
+   "word": " I",
+   "start": 17.12,
+   "end": 17.12
+  },
+  {
+   "word": " can",
+   "start": 17.12,
+   "end": 17.2
+  },
+  {
+   "word": " see",
+   "start": 17.2,
+   "end": 17.9
+  },
+  {
+   "word": " it.",
+   "start": 17.9,
+   "end": 18.32
+  }
+ ]
+}

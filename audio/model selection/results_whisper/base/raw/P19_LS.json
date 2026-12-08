@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.6066477298736572,
+ "audio_s": 15.065,
+ "text": " Continue to see here, oxygen level, other survey, charts. See here, heavy. Continue to see.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": " to",
+   "start": 0.32,
+   "end": 0.5
+  },
+  {
+   "word": " see",
+   "start": 0.5,
+   "end": 0.58
+  },
+  {
+   "word": " here,",
+   "start": 0.58,
+   "end": 0.84
+  },
+  {
+   "word": " oxygen",
+   "start": 0.96,
+   "end": 1.28
+  },
+  {
+   "word": " level,",
+   "start": 1.28,
+   "end": 1.56
+  },
+  {
+   "word": " other",
+   "start": 1.78,
+   "end": 1.96
+  },
+  {
+   "word": " survey,",
+   "start": 1.96,
+   "end": 2.28
+  },
+  {
+   "word": " charts.",
+   "start": 2.78,
+   "end": 3.08
+  },
+  {
+   "word": " See",
+   "start": 6.74,
+   "end": 7.32
+  },
+  {
+   "word": " here,",
+   "start": 7.32,
+   "end": 7.62
+  },
+  {
+   "word": " heavy.",
+   "start": 7.66,
+   "end": 7.88
+  },
+  {
+   "word": " Continue",
+   "start": 12.66,
+   "end": 13.24
+  },
+  {
+   "word": " to",
+   "start": 13.24,
+   "end": 13.42
+  },
+  {
+   "word": " see.",
+   "start": 13.42,
+   "end": 13.5
+  }
+ ]
+}

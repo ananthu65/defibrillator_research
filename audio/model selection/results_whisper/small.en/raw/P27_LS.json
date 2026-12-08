@@ -1,0 +1,22 @@
+{
+ "proc_s": 0.8489236831665039,
+ "audio_s": 17.5983125,
+ "text": " What? The stop.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": " The",
+   "start": 0.68,
+   "end": 0.68
+  },
+  {
+   "word": " stop.",
+   "start": 0.68,
+   "end": 0.78
+  }
+ ]
+}

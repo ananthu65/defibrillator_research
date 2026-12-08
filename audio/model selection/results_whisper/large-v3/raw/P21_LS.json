@@ -1,0 +1,77 @@
+{
+ "proc_s": 4.252899885177612,
+ "audio_s": 16.1966875,
+ "text": " One step. Oxygen negative, continuous CPR, other step. Charge. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " step.",
+   "start": 0.24,
+   "end": 0.58
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.84,
+   "end": 1.42
+  },
+  {
+   "word": " negative,",
+   "start": 1.42,
+   "end": 1.72
+  },
+  {
+   "word": " continuous",
+   "start": 1.9,
+   "end": 2.3
+  },
+  {
+   "word": " CPR,",
+   "start": 2.3,
+   "end": 2.68
+  },
+  {
+   "word": " other",
+   "start": 2.94,
+   "end": 3.12
+  },
+  {
+   "word": " step.",
+   "start": 3.12,
+   "end": 3.38
+  },
+  {
+   "word": " Charge.",
+   "start": 3.64,
+   "end": 4.22
+  },
+  {
+   "word": " Applying",
+   "start": 5.8,
+   "end": 6.38
+  },
+  {
+   "word": " gel.",
+   "start": 6.38,
+   "end": 6.66
+  },
+  {
+   "word": " Stop",
+   "start": 8.0,
+   "end": 8.58
+  },
+  {
+   "word": " CPR.",
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "word": " Start.",
+   "start": 13.7,
+   "end": 14.28
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.845332622528076,
+ "audio_s": 21.1983125,
+ "text": " Free flowing oxygen away, continue CPR, other side, charging, applying gel. Stop. Stop.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 1.06
+  },
+  {
+   "word": " flowing",
+   "start": 1.06,
+   "end": 1.24
+  },
+  {
+   "word": " oxygen",
+   "start": 1.24,
+   "end": 1.64
+  },
+  {
+   "word": " away,",
+   "start": 1.64,
+   "end": 1.96
+  },
+  {
+   "word": " continue",
+   "start": 2.1,
+   "end": 2.64
+  },
+  {
+   "word": " CPR,",
+   "start": 2.64,
+   "end": 3.08
+  },
+  {
+   "word": " other",
+   "start": 3.28,
+   "end": 3.5
+  },
+  {
+   "word": " side,",
+   "start": 3.5,
+   "end": 3.74
+  },
+  {
+   "word": " charging,",
+   "start": 4.0,
+   "end": 5.4
+  },
+  {
+   "word": " applying",
+   "start": 5.64,
+   "end": 6.6
+  },
+  {
+   "word": " gel.",
+   "start": 6.6,
+   "end": 7.02
+  },
+  {
+   "word": " Stop.",
+   "start": 9.36,
+   "end": 10.08
+  },
+  {
+   "word": " Stop.",
+   "start": 15.7,
+   "end": 16.42
+  }
+ ]
+}

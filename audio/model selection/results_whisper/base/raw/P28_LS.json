@@ -1,0 +1,42 @@
+{
+ "proc_s": 1.6187386512756348,
+ "audio_s": 22.2983125,
+ "text": " One. Charger. Applying G. Stop singing. Continue.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " Charger.",
+   "start": 5.06,
+   "end": 5.76
+  },
+  {
+   "word": " Applying",
+   "start": 7.66,
+   "end": 8.36
+  },
+  {
+   "word": " G.",
+   "start": 8.36,
+   "end": 8.68
+  },
+  {
+   "word": " Stop",
+   "start": 10.4,
+   "end": 11.1
+  },
+  {
+   "word": " singing.",
+   "start": 11.1,
+   "end": 11.46
+  },
+  {
+   "word": " Continue.",
+   "start": 19.76,
+   "end": 20.46
+  }
+ ]
+}

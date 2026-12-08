@@ -1,0 +1,47 @@
+{
+ "proc_s": 0.9304771423339844,
+ "audio_s": 17.065,
+ "text": " One, start. Anyway, contingency, BR. Chargey. Stop. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": " start.",
+   "start": 0.26,
+   "end": 0.46
+  },
+  {
+   "word": " Anyway,",
+   "start": 1.06,
+   "end": 1.52
+  },
+  {
+   "word": " contingency,",
+   "start": 1.88,
+   "end": 2.18
+  },
+  {
+   "word": " BR.",
+   "start": 2.5,
+   "end": 2.66
+  },
+  {
+   "word": " Chargey.",
+   "start": 3.76,
+   "end": 4.78
+  },
+  {
+   "word": " Stop.",
+   "start": 7.64,
+   "end": 8.66
+  },
+  {
+   "word": " Start.",
+   "start": 13.18,
+   "end": 14.2
+  }
+ ]
+}

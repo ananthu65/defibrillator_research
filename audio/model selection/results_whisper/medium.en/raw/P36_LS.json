@@ -1,0 +1,97 @@
+{
+ "proc_s": 2.6937315464019775,
+ "audio_s": 18.624,
+ "text": " I'm going to show you a very, very silly, continuous idea, charging. Applying jet. Stop the idea. Confused.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " going",
+   "start": 0.34,
+   "end": 0.34
+  },
+  {
+   "word": " to",
+   "start": 0.34,
+   "end": 0.72
+  },
+  {
+   "word": " show",
+   "start": 0.72,
+   "end": 0.72
+  },
+  {
+   "word": " you",
+   "start": 0.72,
+   "end": 1.06
+  },
+  {
+   "word": " a",
+   "start": 1.06,
+   "end": 1.12
+  },
+  {
+   "word": " very,",
+   "start": 1.12,
+   "end": 1.12
+  },
+  {
+   "word": " very",
+   "start": 1.24,
+   "end": 1.46
+  },
+  {
+   "word": " silly,",
+   "start": 1.46,
+   "end": 1.98
+  },
+  {
+   "word": " continuous",
+   "start": 2.04,
+   "end": 2.42
+  },
+  {
+   "word": " idea,",
+   "start": 2.42,
+   "end": 2.94
+  },
+  {
+   "word": " charging.",
+   "start": 3.22,
+   "end": 3.6
+  },
+  {
+   "word": " Applying",
+   "start": 5.3,
+   "end": 5.84
+  },
+  {
+   "word": " jet.",
+   "start": 5.84,
+   "end": 6.28
+  },
+  {
+   "word": " Stop",
+   "start": 9.1,
+   "end": 9.86
+  },
+  {
+   "word": " the",
+   "start": 9.86,
+   "end": 10.1
+  },
+  {
+   "word": " idea.",
+   "start": 10.1,
+   "end": 10.32
+  },
+  {
+   "word": " Confused.",
+   "start": 15.2,
+   "end": 15.96
+  }
+ ]
+}

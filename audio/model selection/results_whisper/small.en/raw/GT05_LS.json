@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.9626576900482178,
+ "audio_s": 17.8773125,
+ "text": " Free flowing oxygen nurve, all stand clear, continue chest compressions, charging, applying gel, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " flowing",
+   "start": 0.52,
+   "end": 0.74
+  },
+  {
+   "word": " oxygen",
+   "start": 0.74,
+   "end": 1.14
+  },
+  {
+   "word": " nurve,",
+   "start": 1.14,
+   "end": 1.54
+  },
+  {
+   "word": " all",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": " stand",
+   "start": 2.26,
+   "end": 2.6
+  },
+  {
+   "word": " clear,",
+   "start": 2.6,
+   "end": 3.04
+  },
+  {
+   "word": " continue",
+   "start": 3.48,
+   "end": 3.64
+  },
+  {
+   "word": " chest",
+   "start": 3.64,
+   "end": 3.96
+  },
+  {
+   "word": " compressions,",
+   "start": 3.96,
+   "end": 4.86
+  },
+  {
+   "word": " charging,",
+   "start": 5.04,
+   "end": 5.76
+  },
+  {
+   "word": " applying",
+   "start": 7.38,
+   "end": 7.76
+  },
+  {
+   "word": " gel,",
+   "start": 7.76,
+   "end": 8.18
+  },
+  {
+   "word": " stop,",
+   "start": 10.8,
+   "end": 11.24
+  },
+  {
+   "word": " start.",
+   "start": 13.38,
+   "end": 16.02
+  }
+ ]
+}

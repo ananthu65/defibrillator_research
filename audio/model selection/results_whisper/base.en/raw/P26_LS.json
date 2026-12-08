@@ -1,0 +1,87 @@
+{
+ "proc_s": 8.322062730789185,
+ "audio_s": 19.9966875,
+ "text": " Stop oxygen, others have it. Contensive here. Charging. Applanger. And it stops here. Contensive here. Okay.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.94
+  },
+  {
+   "word": " oxygen,",
+   "start": 0.94,
+   "end": 1.3
+  },
+  {
+   "word": " others",
+   "start": 1.54,
+   "end": 1.66
+  },
+  {
+   "word": " have",
+   "start": 1.66,
+   "end": 1.92
+  },
+  {
+   "word": " it.",
+   "start": 1.92,
+   "end": 1.98
+  },
+  {
+   "word": " Contensive",
+   "start": 2.1,
+   "end": 2.38
+  },
+  {
+   "word": " here.",
+   "start": 2.38,
+   "end": 2.7
+  },
+  {
+   "word": " Charging.",
+   "start": 3.76,
+   "end": 4.48
+  },
+  {
+   "word": " Applanger.",
+   "start": 5.26,
+   "end": 5.5
+  },
+  {
+   "word": " And",
+   "start": 8.14,
+   "end": 8.86
+  },
+  {
+   "word": " it",
+   "start": 8.86,
+   "end": 8.94
+  },
+  {
+   "word": " stops",
+   "start": 8.94,
+   "end": 9.12
+  },
+  {
+   "word": " here.",
+   "start": 9.12,
+   "end": 9.48
+  },
+  {
+   "word": " Contensive",
+   "start": 16.24,
+   "end": 16.96
+  },
+  {
+   "word": " here.",
+   "start": 16.96,
+   "end": 17.34
+  },
+  {
+   "word": " Okay.",
+   "start": 17.34,
+   "end": 18.34
+  }
+ ]
+}

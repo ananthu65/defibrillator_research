@@ -1,0 +1,72 @@
+{
+ "proc_s": 1.0222556591033936,
+ "audio_s": 15.33,
+ "text": " 1, 2 Continue CPR, optional interview, other survey Test of CPR Start CPR",
+ "words": [
+  {
+   "word": " 1,",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " 2",
+   "start": 0.36,
+   "end": 0.68
+  },
+  {
+   "word": " Continue",
+   "start": 0.68,
+   "end": 1.08
+  },
+  {
+   "word": " CPR,",
+   "start": 1.08,
+   "end": 1.54
+  },
+  {
+   "word": " optional",
+   "start": 1.68,
+   "end": 1.86
+  },
+  {
+   "word": " interview,",
+   "start": 1.86,
+   "end": 2.12
+  },
+  {
+   "word": " other",
+   "start": 2.2,
+   "end": 2.36
+  },
+  {
+   "word": " survey",
+   "start": 2.36,
+   "end": 3.18
+  },
+  {
+   "word": " Test",
+   "start": 7.02,
+   "end": 7.52
+  },
+  {
+   "word": " of",
+   "start": 7.52,
+   "end": 7.62
+  },
+  {
+   "word": " CPR",
+   "start": 7.62,
+   "end": 8.86
+  },
+  {
+   "word": " Start",
+   "start": 12.78,
+   "end": 13.28
+  },
+  {
+   "word": " CPR",
+   "start": 13.28,
+   "end": 13.52
+  }
+ ]
+}

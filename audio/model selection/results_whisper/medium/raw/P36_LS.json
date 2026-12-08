@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.6761841773986816,
+ "audio_s": 18.624,
+ "text": " I'm going to continue the video. I'm playing the game. Stop the video. Continue the video.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " going",
+   "start": 0.14,
+   "end": 0.4
+  },
+  {
+   "word": " to",
+   "start": 0.4,
+   "end": 1.26
+  },
+  {
+   "word": " continue",
+   "start": 1.26,
+   "end": 2.42
+  },
+  {
+   "word": " the",
+   "start": 2.42,
+   "end": 2.66
+  },
+  {
+   "word": " video.",
+   "start": 2.66,
+   "end": 3.0
+  },
+  {
+   "word": " I'm",
+   "start": 5.04,
+   "end": 5.84
+  },
+  {
+   "word": " playing",
+   "start": 5.84,
+   "end": 5.84
+  },
+  {
+   "word": " the",
+   "start": 5.84,
+   "end": 6.48
+  },
+  {
+   "word": " game.",
+   "start": 6.48,
+   "end": 6.58
+  },
+  {
+   "word": " Stop",
+   "start": 9.56,
+   "end": 9.96
+  },
+  {
+   "word": " the",
+   "start": 9.96,
+   "end": 10.22
+  },
+  {
+   "word": " video.",
+   "start": 10.22,
+   "end": 11.44
+  },
+  {
+   "word": " Continue",
+   "start": 15.54,
+   "end": 15.94
+  },
+  {
+   "word": " the",
+   "start": 15.94,
+   "end": 16.22
+  },
+  {
+   "word": " video.",
+   "start": 16.22,
+   "end": 16.4
+  }
+ ]
+}

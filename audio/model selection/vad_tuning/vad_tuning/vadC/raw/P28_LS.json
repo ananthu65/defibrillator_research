@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.4829680919647217,
+ "audio_s": 22.2983125,
+ "kept_s": 13.966,
+ "kept_ranges": [
+  [
+   0.0,
+   4.37
+  ],
+  [
+   4.88,
+   7.58
+  ],
+  [
+   7.58,
+   9.49
+  ],
+  [
+   10.38,
+   12.12
+  ],
+  [
+   19.79,
+   21.78
+  ]
+ ],
+ "text": " One. Exigener, continue CPR. Address AB. Charging. Applying gel. Stop CPR. Continue.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.24,
+   "prob": 0.179
+  },
+  {
+   "word": " Exigener,",
+   "start": 0.48,
+   "end": 1.28,
+   "prob": 0.213
+  },
+  {
+   "word": " continue",
+   "start": 1.44,
+   "end": 1.68,
+   "prob": 0.692
+  },
+  {
+   "word": " CPR.",
+   "start": 1.68,
+   "end": 2.18,
+   "prob": 0.076
+  },
+  {
+   "word": " Address",
+   "start": 2.34,
+   "end": 2.68,
+   "prob": 0.764
+  },
+  {
+   "word": " AB.",
+   "start": 2.68,
+   "end": 2.9,
+   "prob": 0.174
+  },
+  {
+   "word": " Charging.",
+   "start": 4.66,
+   "end": 5.62,
+   "prob": 0.451
+  },
+  {
+   "word": " Applying",
+   "start": 7.46,
+   "end": 8.42,
+   "prob": 0.567
+  },
+  {
+   "word": " gel.",
+   "start": 8.42,
+   "end": 8.68,
+   "prob": 0.002
+  },
+  {
+   "word": " Stop",
+   "start": 9.74,
+   "end": 10.46,
+   "prob": 0.994
+  },
+  {
+   "word": " CPR.",
+   "start": 10.46,
+   "end": 10.92,
+   "prob": 0.957
+  },
+  {
+   "word": " Continue.",
+   "start": 11.6,
+   "end": 12.42,
+   "prob": 0.91
+  }
+ ]
+}

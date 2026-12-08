@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.5335664749145508,
+ "audio_s": 15.065,
+ "text": " Continue CPR, oxygen level, other survey, charge. CP level. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " CPR,",
+   "start": 0.34,
+   "end": 0.8
+  },
+  {
+   "word": " oxygen",
+   "start": 0.94,
+   "end": 1.28
+  },
+  {
+   "word": " level,",
+   "start": 1.28,
+   "end": 1.56
+  },
+  {
+   "word": " other",
+   "start": 1.72,
+   "end": 1.96
+  },
+  {
+   "word": " survey,",
+   "start": 1.96,
+   "end": 2.3
+  },
+  {
+   "word": " charge.",
+   "start": 2.66,
+   "end": 3.16
+  },
+  {
+   "word": " CP",
+   "start": 6.74,
+   "end": 7.46
+  },
+  {
+   "word": " level.",
+   "start": 7.46,
+   "end": 7.78
+  },
+  {
+   "word": " Continue",
+   "start": 12.54,
+   "end": 13.26
+  },
+  {
+   "word": " CPR.",
+   "start": 13.26,
+   "end": 13.72
+  }
+ ]
+}

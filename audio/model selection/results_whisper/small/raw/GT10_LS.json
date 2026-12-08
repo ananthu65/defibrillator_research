@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.849050760269165,
+ "audio_s": 19.1146875,
+ "text": " Free-Floid Oxygen Navel All Stand Clear Category Chest Conversions Charging Applying Gel Stop Start",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "word": "-Floid",
+   "start": 0.7,
+   "end": 0.94
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.94,
+   "end": 1.34
+  },
+  {
+   "word": " Navel",
+   "start": 1.34,
+   "end": 1.7
+  },
+  {
+   "word": " All",
+   "start": 1.7,
+   "end": 2.32
+  },
+  {
+   "word": " Stand",
+   "start": 2.32,
+   "end": 2.58
+  },
+  {
+   "word": " Clear",
+   "start": 2.58,
+   "end": 3.0
+  },
+  {
+   "word": " Category",
+   "start": 3.0,
+   "end": 3.94
+  },
+  {
+   "word": " Chest",
+   "start": 3.94,
+   "end": 4.26
+  },
+  {
+   "word": " Conversions",
+   "start": 4.26,
+   "end": 4.88
+  },
+  {
+   "word": " Charging",
+   "start": 4.88,
+   "end": 6.46
+  },
+  {
+   "word": " Applying",
+   "start": 7.0,
+   "end": 8.36
+  },
+  {
+   "word": " Gel",
+   "start": 8.36,
+   "end": 8.7
+  },
+  {
+   "word": " Stop",
+   "start": 10.2,
+   "end": 11.44
+  },
+  {
+   "word": " Start",
+   "start": 16.0,
+   "end": 16.74
+  }
+ ]
+}

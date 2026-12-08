@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.84688138961792,
+ "audio_s": 19.369125,
+ "text": " 3-flowing oxygen away all stand clear, continue chest competitions, charging, applying dew, stop, start.",
+ "words": [
+  {
+   "word": " 3",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "word": "-flowing",
+   "start": 0.72,
+   "end": 1.02
+  },
+  {
+   "word": " oxygen",
+   "start": 1.02,
+   "end": 1.18
+  },
+  {
+   "word": " away",
+   "start": 1.18,
+   "end": 1.66
+  },
+  {
+   "word": " all",
+   "start": 1.66,
+   "end": 2.34
+  },
+  {
+   "word": " stand",
+   "start": 2.34,
+   "end": 2.58
+  },
+  {
+   "word": " clear,",
+   "start": 2.58,
+   "end": 3.08
+  },
+  {
+   "word": " continue",
+   "start": 3.5,
+   "end": 3.66
+  },
+  {
+   "word": " chest",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "word": " competitions,",
+   "start": 3.94,
+   "end": 4.3
+  },
+  {
+   "word": " charging,",
+   "start": 5.04,
+   "end": 5.54
+  },
+  {
+   "word": " applying",
+   "start": 6.0,
+   "end": 7.7
+  },
+  {
+   "word": " dew,",
+   "start": 7.7,
+   "end": 8.16
+  },
+  {
+   "word": " stop,",
+   "start": 14.56,
+   "end": 15.56
+  },
+  {
+   "word": " start.",
+   "start": 15.56,
+   "end": 16.56
+  }
+ ]
+}

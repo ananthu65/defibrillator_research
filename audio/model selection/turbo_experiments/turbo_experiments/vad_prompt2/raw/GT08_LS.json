@@ -1,0 +1,98 @@
+{
+ "proc_s": 0.47243785858154297,
+ "audio_s": 19.2,
+ "kept_s": 12.904,
+ "text": " Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.9,
+   "prob": 0.549
+  },
+  {
+   "word": " flowing",
+   "start": 0.9,
+   "end": 1.16,
+   "prob": 0.403
+  },
+  {
+   "word": " oxygen",
+   "start": 1.16,
+   "end": 1.54,
+   "prob": 0.965
+  },
+  {
+   "word": " away.",
+   "start": 1.54,
+   "end": 1.92,
+   "prob": 0.95
+  },
+  {
+   "word": " All",
+   "start": 2.54,
+   "end": 3.16,
+   "prob": 0.989
+  },
+  {
+   "word": " stand",
+   "start": 3.16,
+   "end": 3.48,
+   "prob": 0.958
+  },
+  {
+   "word": " clear.",
+   "start": 3.48,
+   "end": 3.84,
+   "prob": 0.991
+  },
+  {
+   "word": " Continue",
+   "start": 4.04,
+   "end": 4.32,
+   "prob": 0.715
+  },
+  {
+   "word": " chest",
+   "start": 4.32,
+   "end": 4.58,
+   "prob": 0.994
+  },
+  {
+   "word": " compressions.",
+   "start": 4.58,
+   "end": 5.28,
+   "prob": 0.996
+  },
+  {
+   "word": " Charging.",
+   "start": 5.94,
+   "end": 6.92,
+   "prob": 0.979
+  },
+  {
+   "word": " Applying",
+   "start": 7.64,
+   "end": 8.22,
+   "prob": 0.987
+  },
+  {
+   "word": " gel.",
+   "start": 8.22,
+   "end": 8.52,
+   "prob": 0.977
+  },
+  {
+   "word": " Stop.",
+   "start": 9.3,
+   "end": 9.88,
+   "prob": 0.998
+  },
+  {
+   "word": " Start.",
+   "start": 10.84,
+   "end": 11.52,
+   "prob": 0.99
+  }
+ ]
+}

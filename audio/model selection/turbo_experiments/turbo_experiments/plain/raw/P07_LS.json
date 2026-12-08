@@ -1,0 +1,128 @@
+{
+ "proc_s": 1.4157614707946777,
+ "audio_s": 25.3966875,
+ "kept_s": 25.3966875,
+ "text": " Start. Continuous as compressions, free blowing oxygen away, all the way, charging, applying zero. Stop. Delivering shock. Start. Thank you.",
+ "words": [
+  {
+   "word": " Start.",
+   "start": 0.0,
+   "end": 0.5,
+   "prob": 0.26
+  },
+  {
+   "word": " Continuous",
+   "start": 0.7,
+   "end": 1.38,
+   "prob": 0.596
+  },
+  {
+   "word": " as",
+   "start": 1.38,
+   "end": 1.52,
+   "prob": 0.037
+  },
+  {
+   "word": " compressions,",
+   "start": 1.52,
+   "end": 2.12,
+   "prob": 0.802
+  },
+  {
+   "word": " free",
+   "start": 2.38,
+   "end": 2.5,
+   "prob": 0.438
+  },
+  {
+   "word": " blowing",
+   "start": 2.5,
+   "end": 2.7,
+   "prob": 0.224
+  },
+  {
+   "word": " oxygen",
+   "start": 2.7,
+   "end": 3.04,
+   "prob": 0.951
+  },
+  {
+   "word": " away,",
+   "start": 3.04,
+   "end": 3.36,
+   "prob": 0.951
+  },
+  {
+   "word": " all",
+   "start": 3.44,
+   "end": 3.62,
+   "prob": 0.357
+  },
+  {
+   "word": " the",
+   "start": 3.62,
+   "end": 3.7,
+   "prob": 0.283
+  },
+  {
+   "word": " way,",
+   "start": 3.7,
+   "end": 3.92,
+   "prob": 0.987
+  },
+  {
+   "word": " charging,",
+   "start": 4.48,
+   "end": 5.8,
+   "prob": 0.928
+  },
+  {
+   "word": " applying",
+   "start": 6.76,
+   "end": 8.14,
+   "prob": 0.597
+  },
+  {
+   "word": " zero.",
+   "start": 8.14,
+   "end": 8.44,
+   "prob": 0.439
+  },
+  {
+   "word": " Stop.",
+   "start": 13.28,
+   "end": 14.02,
+   "prob": 0.938
+  },
+  {
+   "word": " Delivering",
+   "start": 19.3,
+   "end": 20.3,
+   "prob": 0.582
+  },
+  {
+   "word": " shock.",
+   "start": 20.3,
+   "end": 20.6,
+   "prob": 0.924
+  },
+  {
+   "word": " Start.",
+   "start": 22.4,
+   "end": 23.4,
+   "prob": 0.97
+  },
+  {
+   "word": " Thank",
+   "start": 23.4,
+   "end": 23.42,
+   "prob": 0.241
+  },
+  {
+   "word": " you.",
+   "start": 23.42,
+   "end": 23.48,
+   "prob": 0.998
+  }
+ ]
+}

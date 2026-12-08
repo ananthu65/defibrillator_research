@@ -1,0 +1,92 @@
+{
+ "proc_s": 2.3235373497009277,
+ "audio_s": 32.1706875,
+ "text": " I'm going to charge I'm going to charge I'm going to charge I'm going to charge Taxi.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 2.86,
+   "end": 3.42
+  },
+  {
+   "word": " going",
+   "start": 3.42,
+   "end": 3.5
+  },
+  {
+   "word": " to",
+   "start": 3.5,
+   "end": 3.68
+  },
+  {
+   "word": " charge",
+   "start": 3.68,
+   "end": 4.04
+  },
+  {
+   "word": " I'm",
+   "start": 13.06,
+   "end": 13.62
+  },
+  {
+   "word": " going",
+   "start": 13.62,
+   "end": 13.76
+  },
+  {
+   "word": " to",
+   "start": 13.76,
+   "end": 13.82
+  },
+  {
+   "word": " charge",
+   "start": 13.82,
+   "end": 13.96
+  },
+  {
+   "word": " I'm",
+   "start": 13.96,
+   "end": 13.96
+  },
+  {
+   "word": " going",
+   "start": 13.96,
+   "end": 13.96
+  },
+  {
+   "word": " to",
+   "start": 13.96,
+   "end": 14.16
+  },
+  {
+   "word": " charge",
+   "start": 14.16,
+   "end": 15.4
+  },
+  {
+   "word": " I'm",
+   "start": 28.86,
+   "end": 29.42
+  },
+  {
+   "word": " going",
+   "start": 29.42,
+   "end": 29.98
+  },
+  {
+   "word": " to",
+   "start": 29.98,
+   "end": 29.98
+  },
+  {
+   "word": " charge",
+   "start": 29.98,
+   "end": 29.98
+  },
+  {
+   "word": " Taxi.",
+   "start": 30.0,
+   "end": 30.54
+  }
+ ]
+}

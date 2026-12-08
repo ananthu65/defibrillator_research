@@ -1,0 +1,92 @@
+{
+ "proc_s": 10.677485227584839,
+ "audio_s": 16.53,
+ "text": " one, stop. . . . . . . . . . . . . . Thank you.",
+ "words": [
+  {
+   "word": " one,",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " stop.",
+   "start": 0.14,
+   "end": 0.5
+  },
+  {
+   "word": " .",
+   "start": 1.12,
+   "end": 1.32
+  },
+  {
+   "word": " .",
+   "start": 4.86,
+   "end": 5.06
+  },
+  {
+   "word": " .",
+   "start": 6.46,
+   "end": 6.66
+  },
+  {
+   "word": " .",
+   "start": 6.66,
+   "end": 6.76
+  },
+  {
+   "word": " .",
+   "start": 9.0,
+   "end": 9.2
+  },
+  {
+   "word": " .",
+   "start": 9.2,
+   "end": 9.3
+  },
+  {
+   "word": " .",
+   "start": 9.3,
+   "end": 9.32
+  },
+  {
+   "word": " .",
+   "start": 9.32,
+   "end": 9.36
+  },
+  {
+   "word": " .",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "word": " .",
+   "start": 9.44,
+   "end": 9.46
+  },
+  {
+   "word": " .",
+   "start": 9.46,
+   "end": 9.54
+  },
+  {
+   "word": " .",
+   "start": 9.54,
+   "end": 9.62
+  },
+  {
+   "word": " .",
+   "start": 9.62,
+   "end": 9.64
+  },
+  {
+   "word": " Thank",
+   "start": 12.7,
+   "end": 13.18
+  },
+  {
+   "word": " you.",
+   "start": 13.18,
+   "end": 13.36
+  }
+ ]
+}

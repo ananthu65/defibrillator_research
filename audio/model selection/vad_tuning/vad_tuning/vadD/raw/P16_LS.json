@@ -1,0 +1,98 @@
+{
+ "proc_s": 1.4487500190734863,
+ "audio_s": 25.43,
+ "kept_s": 11.726,
+ "kept_ranges": [
+  [
+   0.0,
+   5.47
+  ],
+  [
+   5.47,
+   6.61
+  ],
+  [
+   8.36,
+   9.68
+  ],
+  [
+   22.64,
+   25.43
+  ]
+ ],
+ "text": " One. Stop. So, gel away. Address away. Continue chest. Gel. Stop. Stop.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.18,
+   "prob": 0.111
+  },
+  {
+   "word": " Stop.",
+   "start": 0.3,
+   "end": 0.54,
+   "prob": 0.567
+  },
+  {
+   "word": " So,",
+   "start": 0.54,
+   "end": 0.64,
+   "prob": 0.068
+  },
+  {
+   "word": " gel",
+   "start": 0.74,
+   "end": 0.8,
+   "prob": 0.339
+  },
+  {
+   "word": " away.",
+   "start": 0.8,
+   "end": 1.06,
+   "prob": 0.592
+  },
+  {
+   "word": " Address",
+   "start": 1.22,
+   "end": 1.54,
+   "prob": 0.419
+  },
+  {
+   "word": " away.",
+   "start": 1.54,
+   "end": 1.72,
+   "prob": 0.201
+  },
+  {
+   "word": " Continue",
+   "start": 1.82,
+   "end": 2.06,
+   "prob": 0.788
+  },
+  {
+   "word": " chest.",
+   "start": 2.06,
+   "end": 2.26,
+   "prob": 0.0
+  },
+  {
+   "word": " Gel.",
+   "start": 5.6,
+   "end": 6.08,
+   "prob": 0.957
+  },
+  {
+   "word": " Stop.",
+   "start": 7.2,
+   "end": 7.68,
+   "prob": 0.687
+  },
+  {
+   "word": " Stop.",
+   "start": 7.92,
+   "end": 7.92,
+   "prob": 0.071
+  }
+ ]
+}

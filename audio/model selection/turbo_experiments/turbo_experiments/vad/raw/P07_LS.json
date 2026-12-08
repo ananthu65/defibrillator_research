@@ -1,0 +1,110 @@
+{
+ "proc_s": 0.7363080978393555,
+ "audio_s": 25.3966875,
+ "kept_s": 16.4366875,
+ "text": " Start. Continuous S compressions, free blowing oxygen away, all away, charging, applied zero, stop, deluring shock, start.",
+ "words": [
+  {
+   "word": " Start.",
+   "start": 0.0,
+   "end": 0.5,
+   "prob": 0.33
+  },
+  {
+   "word": " Continuous",
+   "start": 0.7,
+   "end": 1.38,
+   "prob": 0.739
+  },
+  {
+   "word": " S",
+   "start": 1.38,
+   "end": 1.5,
+   "prob": 0.073
+  },
+  {
+   "word": " compressions,",
+   "start": 1.5,
+   "end": 2.14,
+   "prob": 0.602
+  },
+  {
+   "word": " free",
+   "start": 2.28,
+   "end": 2.5,
+   "prob": 0.355
+  },
+  {
+   "word": " blowing",
+   "start": 2.5,
+   "end": 2.68,
+   "prob": 0.476
+  },
+  {
+   "word": " oxygen",
+   "start": 2.68,
+   "end": 3.06,
+   "prob": 0.95
+  },
+  {
+   "word": " away,",
+   "start": 3.06,
+   "end": 3.36,
+   "prob": 0.943
+  },
+  {
+   "word": " all",
+   "start": 3.48,
+   "end": 3.6,
+   "prob": 0.43
+  },
+  {
+   "word": " away,",
+   "start": 3.6,
+   "end": 3.74,
+   "prob": 0.707
+  },
+  {
+   "word": " charging,",
+   "start": 4.36,
+   "end": 6.04,
+   "prob": 0.81
+  },
+  {
+   "word": " applied",
+   "start": 6.92,
+   "end": 8.58,
+   "prob": 0.364
+  },
+  {
+   "word": " zero,",
+   "start": 8.58,
+   "end": 8.94,
+   "prob": 0.258
+  },
+  {
+   "word": " stop,",
+   "start": 9.58,
+   "end": 9.88,
+   "prob": 0.952
+  },
+  {
+   "word": " deluring",
+   "start": 12.9,
+   "end": 13.24,
+   "prob": 0.665
+  },
+  {
+   "word": " shock,",
+   "start": 13.24,
+   "end": 13.54,
+   "prob": 0.762
+  },
+  {
+   "word": " start.",
+   "start": 14.44,
+   "end": 14.72,
+   "prob": 0.914
+  }
+ ]
+}

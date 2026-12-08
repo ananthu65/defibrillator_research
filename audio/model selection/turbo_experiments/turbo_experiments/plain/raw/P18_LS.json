@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.7037420272827148,
+ "audio_s": 16.6633125,
+ "kept_s": 16.6633125,
+ "text": " Continue CPR, oxygen away, other select, charge, apply in general, stop CPR, stop.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.32,
+   "prob": 0.151
+  },
+  {
+   "word": " CPR,",
+   "start": 1.32,
+   "end": 1.78,
+   "prob": 0.897
+  },
+  {
+   "word": " oxygen",
+   "start": 1.9,
+   "end": 2.26,
+   "prob": 0.655
+  },
+  {
+   "word": " away,",
+   "start": 2.26,
+   "end": 2.62,
+   "prob": 0.824
+  },
+  {
+   "word": " other",
+   "start": 2.72,
+   "end": 2.92,
+   "prob": 0.736
+  },
+  {
+   "word": " select,",
+   "start": 2.92,
+   "end": 3.28,
+   "prob": 0.654
+  },
+  {
+   "word": " charge,",
+   "start": 4.18,
+   "end": 4.48,
+   "prob": 0.964
+  },
+  {
+   "word": " apply",
+   "start": 6.78,
+   "end": 6.98,
+   "prob": 0.383
+  },
+  {
+   "word": " in",
+   "start": 6.98,
+   "end": 7.1,
+   "prob": 0.189
+  },
+  {
+   "word": " general,",
+   "start": 7.1,
+   "end": 7.36,
+   "prob": 0.606
+  },
+  {
+   "word": " stop",
+   "start": 9.86,
+   "end": 10.2,
+   "prob": 0.877
+  },
+  {
+   "word": " CPR,",
+   "start": 10.2,
+   "end": 10.64,
+   "prob": 0.994
+  },
+  {
+   "word": " stop.",
+   "start": 11.0,
+   "end": 15.4,
+   "prob": 0.679
+  }
+ ]
+}

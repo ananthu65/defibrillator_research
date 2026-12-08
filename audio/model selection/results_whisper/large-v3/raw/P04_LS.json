@@ -1,0 +1,62 @@
+{
+ "proc_s": 3.2938179969787598,
+ "audio_s": 18.03,
+ "text": " Oxygen away, continue CPR, apply gel. Sambhaji. Stop. Reverse shock. Continue.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " away,",
+   "start": 0.22,
+   "end": 0.42
+  },
+  {
+   "word": " continue",
+   "start": 0.52,
+   "end": 1.12
+  },
+  {
+   "word": " CPR,",
+   "start": 1.12,
+   "end": 1.5
+  },
+  {
+   "word": " apply",
+   "start": 1.78,
+   "end": 3.18
+  },
+  {
+   "word": " gel.",
+   "start": 3.18,
+   "end": 3.48
+  },
+  {
+   "word": " Sambhaji.",
+   "start": 5.56,
+   "end": 6.14
+  },
+  {
+   "word": " Stop.",
+   "start": 9.32,
+   "end": 9.9
+  },
+  {
+   "word": " Reverse",
+   "start": 13.3,
+   "end": 13.88
+  },
+  {
+   "word": " shock.",
+   "start": 13.88,
+   "end": 14.16
+  },
+  {
+   "word": " Continue.",
+   "start": 14.88,
+   "end": 15.46
+  }
+ ]
+}

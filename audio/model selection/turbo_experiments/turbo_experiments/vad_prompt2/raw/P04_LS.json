@@ -1,0 +1,44 @@
+{
+ "proc_s": 0.6257083415985107,
+ "audio_s": 18.03,
+ "kept_s": 10.304,
+ "text": " Continue CPR. Applying gel. Stop. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.16,
+   "prob": 0.003
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.66,
+   "prob": 0.826
+  },
+  {
+   "word": " Applying",
+   "start": 2.46,
+   "end": 3.54,
+   "prob": 0.287
+  },
+  {
+   "word": " gel.",
+   "start": 3.54,
+   "end": 3.76,
+   "prob": 0.476
+  },
+  {
+   "word": " Stop.",
+   "start": 5.72,
+   "end": 6.8,
+   "prob": 0.455
+  },
+  {
+   "word": " Continue.",
+   "start": 7.38,
+   "end": 7.98,
+   "prob": 0.225
+  }
+ ]
+}

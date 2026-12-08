@@ -1,0 +1,96 @@
+{
+ "proc_s": 0.7378020286560059,
+ "audio_s": 22.2983125,
+ "kept_s": 12.206,
+ "kept_ranges": [
+  [
+   0.0,
+   4.17
+  ],
+  [
+   5.08,
+   7.4
+  ],
+  [
+   7.76,
+   9.29
+  ],
+  [
+   10.58,
+   11.92
+  ],
+  [
+   19.99,
+   21.58
+  ]
+ ],
+ "text": " One. Continue CPR. Address AB. Charging. Applying gel. Stop CPR. Continue.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.22,
+   "prob": 0.179
+  },
+  {
+   "word": " Continue",
+   "start": 0.46,
+   "end": 1.08,
+   "prob": 0.235
+  },
+  {
+   "word": " CPR.",
+   "start": 1.08,
+   "end": 2.2,
+   "prob": 0.386
+  },
+  {
+   "word": " Address",
+   "start": 2.34,
+   "end": 2.68,
+   "prob": 0.739
+  },
+  {
+   "word": " AB.",
+   "start": 2.68,
+   "end": 2.9,
+   "prob": 0.161
+  },
+  {
+   "word": " Charging.",
+   "start": 4.22,
+   "end": 5.22,
+   "prob": 0.297
+  },
+  {
+   "word": " Applying",
+   "start": 6.76,
+   "end": 7.66,
+   "prob": 0.548
+  },
+  {
+   "word": " gel.",
+   "start": 7.66,
+   "end": 7.92,
+   "prob": 0.001
+  },
+  {
+   "word": " Stop",
+   "start": 8.72,
+   "end": 9.3,
+   "prob": 0.989
+  },
+  {
+   "word": " CPR.",
+   "start": 9.3,
+   "end": 9.78,
+   "prob": 0.976
+  },
+  {
+   "word": " Continue.",
+   "start": 10.18,
+   "end": 10.86,
+   "prob": 0.976
+  }
+ ]
+}

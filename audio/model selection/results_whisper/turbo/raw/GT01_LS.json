@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.42435550689697266,
+ "audio_s": 16.896,
+ "text": " Free flowing oxygen away, all stand clear, continue chest compressions, charging, applying drill, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " flowing",
+   "start": 0.22,
+   "end": 0.48
+  },
+  {
+   "word": " oxygen",
+   "start": 0.48,
+   "end": 0.84
+  },
+  {
+   "word": " away,",
+   "start": 0.84,
+   "end": 1.22
+  },
+  {
+   "word": " all",
+   "start": 1.58,
+   "end": 1.7
+  },
+  {
+   "word": " stand",
+   "start": 1.7,
+   "end": 2.04
+  },
+  {
+   "word": " clear,",
+   "start": 2.04,
+   "end": 2.42
+  },
+  {
+   "word": " continue",
+   "start": 2.84,
+   "end": 3.14
+  },
+  {
+   "word": " chest",
+   "start": 3.14,
+   "end": 3.42
+  },
+  {
+   "word": " compressions,",
+   "start": 3.42,
+   "end": 4.06
+  },
+  {
+   "word": " charging,",
+   "start": 4.3,
+   "end": 4.9
+  },
+  {
+   "word": " applying",
+   "start": 5.34,
+   "end": 6.34
+  },
+  {
+   "word": " drill,",
+   "start": 6.34,
+   "end": 6.72
+  },
+  {
+   "word": " stop,",
+   "start": 8.58,
+   "end": 9.8
+  },
+  {
+   "word": " start.",
+   "start": 10.3,
+   "end": 14.8
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "proc_s": 13.669976711273193,
+ "audio_s": 17.73,
+ "text": " One. Continue sink here. Oxygen in there. And this area. Charging. And then you can. Stop. Stop. Stop. Stop. Stop. Stop. Okay.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " Continue",
+   "start": 0.36,
+   "end": 0.76
+  },
+  {
+   "word": " sink",
+   "start": 0.76,
+   "end": 1.06
+  },
+  {
+   "word": " here.",
+   "start": 1.06,
+   "end": 1.34
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.84,
+   "end": 2.44
+  },
+  {
+   "word": " in",
+   "start": 2.44,
+   "end": 2.52
+  },
+  {
+   "word": " there.",
+   "start": 2.52,
+   "end": 2.68
+  },
+  {
+   "word": " And",
+   "start": 2.96,
+   "end": 2.98
+  },
+  {
+   "word": " this",
+   "start": 2.98,
+   "end": 3.2
+  },
+  {
+   "word": " area.",
+   "start": 3.2,
+   "end": 3.5
+  },
+  {
+   "word": " Charging.",
+   "start": 4.12,
+   "end": 4.72
+  },
+  {
+   "word": " And",
+   "start": 6.0,
+   "end": 6.04
+  },
+  {
+   "word": " then",
+   "start": 6.04,
+   "end": 6.2
+  },
+  {
+   "word": " you",
+   "start": 6.2,
+   "end": 6.34
+  },
+  {
+   "word": " can.",
+   "start": 6.34,
+   "end": 6.48
+  },
+  {
+   "word": " Stop.",
+   "start": 7.58,
+   "end": 8.18
+  },
+  {
+   "word": " Stop.",
+   "start": 9.44,
+   "end": 9.88
+  },
+  {
+   "word": " Stop.",
+   "start": 10.68,
+   "end": 11.28
+  },
+  {
+   "word": " Stop.",
+   "start": 14.78,
+   "end": 15.08
+  },
+  {
+   "word": " Stop.",
+   "start": 15.4,
+   "end": 16.0
+  },
+  {
+   "word": " Stop.",
+   "start": 16.0,
+   "end": 16.08
+  },
+  {
+   "word": " Okay.",
+   "start": 16.08,
+   "end": 16.48
+  }
+ ]
+}

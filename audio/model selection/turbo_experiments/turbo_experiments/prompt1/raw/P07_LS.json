@@ -1,0 +1,104 @@
+{
+ "proc_s": 0.8648033142089844,
+ "audio_s": 25.3966875,
+ "kept_s": 25.3966875,
+ "text": " Start. Continuous compressions. Pre-blown oxygen away. All away. Charging. Applying gel. Stop. Delivering shock. Start.",
+ "words": [
+  {
+   "word": " Start.",
+   "start": 0.0,
+   "end": 0.5,
+   "prob": 0.26
+  },
+  {
+   "word": " Continuous",
+   "start": 0.7,
+   "end": 1.38,
+   "prob": 0.596
+  },
+  {
+   "word": " compressions.",
+   "start": 1.38,
+   "end": 2.14,
+   "prob": 0.523
+  },
+  {
+   "word": " Pre",
+   "start": 2.38,
+   "end": 2.5,
+   "prob": 0.442
+  },
+  {
+   "word": "-blown",
+   "start": 2.5,
+   "end": 2.68,
+   "prob": 0.382
+  },
+  {
+   "word": " oxygen",
+   "start": 2.68,
+   "end": 3.04,
+   "prob": 0.903
+  },
+  {
+   "word": " away.",
+   "start": 3.04,
+   "end": 3.36,
+   "prob": 0.926
+  },
+  {
+   "word": " All",
+   "start": 3.5,
+   "end": 3.6,
+   "prob": 0.188
+  },
+  {
+   "word": " away.",
+   "start": 3.6,
+   "end": 3.74,
+   "prob": 0.673
+  },
+  {
+   "word": " Charging.",
+   "start": 4.56,
+   "end": 5.92,
+   "prob": 0.946
+  },
+  {
+   "word": " Applying",
+   "start": 6.82,
+   "end": 8.18,
+   "prob": 0.798
+  },
+  {
+   "word": " gel.",
+   "start": 8.18,
+   "end": 8.44,
+   "prob": 0.05
+  },
+  {
+   "word": " Stop.",
+   "start": 12.66,
+   "end": 14.02,
+   "prob": 0.965
+  },
+  {
+   "word": " Delivering",
+   "start": 18.94,
+   "end": 20.3,
+   "prob": 0.601
+  },
+  {
+   "word": " shock.",
+   "start": 20.3,
+   "end": 20.6,
+   "prob": 0.955
+  },
+  {
+   "word": " Start.",
+   "start": 22.04,
+   "end": 23.4,
+   "prob": 0.962
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.4507782459259033,
+ "audio_s": 19.9966875,
+ "text": " It's a good thing that we can do this here. Charge, at the end. It's a good thing.",
+ "words": [
+  {
+   "word": " It's",
+   "start": 0.0,
+   "end": 0.86
+  },
+  {
+   "word": " a",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "word": " good",
+   "start": 1.02,
+   "end": 1.18
+  },
+  {
+   "word": " thing",
+   "start": 1.18,
+   "end": 1.36
+  },
+  {
+   "word": " that",
+   "start": 1.36,
+   "end": 1.66
+  },
+  {
+   "word": " we",
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "word": " can",
+   "start": 1.94,
+   "end": 2.22
+  },
+  {
+   "word": " do",
+   "start": 2.22,
+   "end": 2.52
+  },
+  {
+   "word": " this",
+   "start": 2.52,
+   "end": 2.6
+  },
+  {
+   "word": " here.",
+   "start": 2.6,
+   "end": 3.48
+  },
+  {
+   "word": " Charge,",
+   "start": 4.2,
+   "end": 4.4
+  },
+  {
+   "word": " at",
+   "start": 5.3,
+   "end": 5.48
+  },
+  {
+   "word": " the",
+   "start": 5.48,
+   "end": 5.5
+  },
+  {
+   "word": " end.",
+   "start": 5.5,
+   "end": 5.64
+  },
+  {
+   "word": " It's",
+   "start": 8.6,
+   "end": 9.16
+  },
+  {
+   "word": " a",
+   "start": 9.16,
+   "end": 9.24
+  },
+  {
+   "word": " good",
+   "start": 9.24,
+   "end": 9.34
+  },
+  {
+   "word": " thing.",
+   "start": 9.34,
+   "end": 9.68
+  }
+ ]
+}

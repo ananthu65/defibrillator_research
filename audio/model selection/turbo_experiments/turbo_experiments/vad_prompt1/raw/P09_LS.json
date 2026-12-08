@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.7837395668029785,
+ "audio_s": 17.065,
+ "kept_s": 9.212,
+ "text": " Step 1. Start. In a way. Continue CPR. Charging. Stop. Start.",
+ "words": [
+  {
+   "word": " Step",
+   "start": 0.0,
+   "end": 0.0,
+   "prob": 0.042
+  },
+  {
+   "word": " 1.",
+   "start": 0.0,
+   "end": 0.16,
+   "prob": 0.766
+  },
+  {
+   "word": " Start.",
+   "start": 0.24,
+   "end": 0.56,
+   "prob": 0.822
+  },
+  {
+   "word": " In",
+   "start": 0.8,
+   "end": 1.42,
+   "prob": 0.012
+  },
+  {
+   "word": " a",
+   "start": 1.42,
+   "end": 1.42,
+   "prob": 0.078
+  },
+  {
+   "word": " way.",
+   "start": 1.42,
+   "end": 1.7,
+   "prob": 0.054
+  },
+  {
+   "word": " Continue",
+   "start": 2.0,
+   "end": 2.16,
+   "prob": 0.183
+  },
+  {
+   "word": " CPR.",
+   "start": 2.16,
+   "end": 2.64,
+   "prob": 0.953
+  },
+  {
+   "word": " Charging.",
+   "start": 3.32,
+   "end": 4.26,
+   "prob": 0.897
+  },
+  {
+   "word": " Stop.",
+   "start": 4.96,
+   "end": 5.68,
+   "prob": 0.909
+  },
+  {
+   "word": " Start.",
+   "start": 6.72,
+   "end": 7.38,
+   "prob": 0.939
+  }
+ ]
+}

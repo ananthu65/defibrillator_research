@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.3558170795440674,
+ "audio_s": 22.9950625,
+ "text": " oxygen, I mean, continue to see the other person way. Mind you. Stop seeing the other. Starts again.",
+ "words": [
+  {
+   "word": " oxygen,",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " I",
+   "start": 0.84,
+   "end": 0.84
+  },
+  {
+   "word": " mean,",
+   "start": 0.84,
+   "end": 1.06
+  },
+  {
+   "word": " continue",
+   "start": 1.14,
+   "end": 1.42
+  },
+  {
+   "word": " to",
+   "start": 1.42,
+   "end": 1.58
+  },
+  {
+   "word": " see",
+   "start": 1.58,
+   "end": 1.68
+  },
+  {
+   "word": " the",
+   "start": 1.68,
+   "end": 1.94
+  },
+  {
+   "word": " other",
+   "start": 1.94,
+   "end": 2.2
+  },
+  {
+   "word": " person",
+   "start": 2.2,
+   "end": 2.54
+  },
+  {
+   "word": " way.",
+   "start": 2.54,
+   "end": 3.04
+  },
+  {
+   "word": " Mind",
+   "start": 5.02,
+   "end": 5.64
+  },
+  {
+   "word": " you.",
+   "start": 5.64,
+   "end": 5.95
+  },
+  {
+   "word": " Stop",
+   "start": 10.24,
+   "end": 10.68
+  },
+  {
+   "word": " seeing",
+   "start": 10.68,
+   "end": 10.96
+  },
+  {
+   "word": " the",
+   "start": 10.96,
+   "end": 11.18
+  },
+  {
+   "word": " other.",
+   "start": 11.18,
+   "end": 11.64
+  },
+  {
+   "word": " Starts",
+   "start": 19.94,
+   "end": 20.56
+  },
+  {
+   "word": " again.",
+   "start": 20.56,
+   "end": 20.74
+  }
+ ]
+}

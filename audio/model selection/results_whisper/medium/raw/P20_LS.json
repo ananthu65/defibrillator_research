@@ -1,0 +1,67 @@
+{
+ "proc_s": 2.536524772644043,
+ "audio_s": 17.73,
+ "text": " One pistol. Continue CPR. Oxygen away, others away. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " pistol.",
+   "start": 0.4,
+   "end": 0.9
+  },
+  {
+   "word": " Continue",
+   "start": 1.3,
+   "end": 1.54
+  },
+  {
+   "word": " CPR.",
+   "start": 1.54,
+   "end": 1.98
+  },
+  {
+   "word": " Oxygen",
+   "start": 2.24,
+   "end": 2.7
+  },
+  {
+   "word": " away,",
+   "start": 2.7,
+   "end": 2.98
+  },
+  {
+   "word": " others",
+   "start": 3.14,
+   "end": 3.38
+  },
+  {
+   "word": " away.",
+   "start": 3.38,
+   "end": 4.44
+  },
+  {
+   "word": " Stop",
+   "start": 11.5,
+   "end": 11.68
+  },
+  {
+   "word": " CPR.",
+   "start": 11.68,
+   "end": 12.68
+  },
+  {
+   "word": " Start",
+   "start": 16.04,
+   "end": 16.24
+  },
+  {
+   "word": " CPR.",
+   "start": 16.24,
+   "end": 16.48
+  }
+ ]
+}

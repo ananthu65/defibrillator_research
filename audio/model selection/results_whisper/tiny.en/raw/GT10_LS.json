@@ -1,0 +1,97 @@
+{
+ "proc_s": 0.5384159088134766,
+ "audio_s": 19.1146875,
+ "text": " Free flight on civilian highway, all stand clear, particular chess completions, charge it, at van der, stop, stop.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.82
+  },
+  {
+   "word": " flight",
+   "start": 0.82,
+   "end": 1.02
+  },
+  {
+   "word": " on",
+   "start": 1.02,
+   "end": 1.24
+  },
+  {
+   "word": " civilian",
+   "start": 1.24,
+   "end": 1.44
+  },
+  {
+   "word": " highway,",
+   "start": 1.44,
+   "end": 2.02
+  },
+  {
+   "word": " all",
+   "start": 2.48,
+   "end": 2.5
+  },
+  {
+   "word": " stand",
+   "start": 2.5,
+   "end": 2.84
+  },
+  {
+   "word": " clear,",
+   "start": 2.84,
+   "end": 3.46
+  },
+  {
+   "word": " particular",
+   "start": 3.94,
+   "end": 4.06
+  },
+  {
+   "word": " chess",
+   "start": 4.06,
+   "end": 4.38
+  },
+  {
+   "word": " completions,",
+   "start": 4.38,
+   "end": 5.4
+  },
+  {
+   "word": " charge",
+   "start": 5.98,
+   "end": 6.08
+  },
+  {
+   "word": " it,",
+   "start": 6.08,
+   "end": 7.0
+  },
+  {
+   "word": " at",
+   "start": 8.16,
+   "end": 8.28
+  },
+  {
+   "word": " van",
+   "start": 8.28,
+   "end": 8.54
+  },
+  {
+   "word": " der,",
+   "start": 8.54,
+   "end": 8.86
+  },
+  {
+   "word": " stop,",
+   "start": 11.28,
+   "end": 11.92
+  },
+  {
+   "word": " stop.",
+   "start": 12.92,
+   "end": 16.82
+  }
+ ]
+}

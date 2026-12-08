@@ -1,0 +1,42 @@
+{
+ "proc_s": 0.4292328357696533,
+ "audio_s": 18.83,
+ "text": " It's really, really kind of easy here.",
+ "words": [
+  {
+   "word": " It's",
+   "start": 0.0,
+   "end": 0.94
+  },
+  {
+   "word": " really,",
+   "start": 0.94,
+   "end": 1.2
+  },
+  {
+   "word": " really",
+   "start": 1.42,
+   "end": 1.58
+  },
+  {
+   "word": " kind",
+   "start": 1.58,
+   "end": 1.58
+  },
+  {
+   "word": " of",
+   "start": 1.58,
+   "end": 1.84
+  },
+  {
+   "word": " easy",
+   "start": 1.84,
+   "end": 1.96
+  },
+  {
+   "word": " here.",
+   "start": 1.96,
+   "end": 2.94
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "proc_s": 1.681697130203247,
+ "audio_s": 17.73,
+ "text": " One, please. Can you see the oxygen, a bed, a desk, a bed? Stop, please, please. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " please.",
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "word": " Can",
+   "start": 1.14,
+   "end": 1.26
+  },
+  {
+   "word": " you",
+   "start": 1.26,
+   "end": 1.44
+  },
+  {
+   "word": " see",
+   "start": 1.44,
+   "end": 1.7
+  },
+  {
+   "word": " the",
+   "start": 1.7,
+   "end": 2.06
+  },
+  {
+   "word": " oxygen,",
+   "start": 2.06,
+   "end": 2.52
+  },
+  {
+   "word": " a",
+   "start": 2.82,
+   "end": 2.88
+  },
+  {
+   "word": " bed,",
+   "start": 2.88,
+   "end": 3.08
+  },
+  {
+   "word": " a",
+   "start": 3.1,
+   "end": 3.28
+  },
+  {
+   "word": " desk,",
+   "start": 3.28,
+   "end": 3.46
+  },
+  {
+   "word": " a",
+   "start": 3.62,
+   "end": 3.62
+  },
+  {
+   "word": " bed?",
+   "start": 3.62,
+   "end": 4.0
+  },
+  {
+   "word": " Stop,",
+   "start": 11.18,
+   "end": 11.7
+  },
+  {
+   "word": " please,",
+   "start": 11.92,
+   "end": 11.98
+  },
+  {
+   "word": " please.",
+   "start": 12.32,
+   "end": 12.32
+  },
+  {
+   "word": " Start.",
+   "start": 15.68,
+   "end": 16.2
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.190187454223633,
+ "audio_s": 22.9950625,
+ "text": " In the oxygen way, continue CPR and others way. Apply in gel. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": " the",
+   "start": 0.16,
+   "end": 0.34
+  },
+  {
+   "word": " oxygen",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": " way,",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "word": " continue",
+   "start": 0.96,
+   "end": 1.3
+  },
+  {
+   "word": " CPR",
+   "start": 1.3,
+   "end": 1.86
+  },
+  {
+   "word": " and",
+   "start": 1.86,
+   "end": 2.16
+  },
+  {
+   "word": " others",
+   "start": 2.16,
+   "end": 2.34
+  },
+  {
+   "word": " way.",
+   "start": 2.34,
+   "end": 2.7
+  },
+  {
+   "word": " Apply",
+   "start": 4.18,
+   "end": 4.86
+  },
+  {
+   "word": " in",
+   "start": 4.86,
+   "end": 5.08
+  },
+  {
+   "word": " gel.",
+   "start": 5.08,
+   "end": 5.3
+  },
+  {
+   "word": " Stop",
+   "start": 9.88,
+   "end": 10.56
+  },
+  {
+   "word": " CPR.",
+   "start": 10.56,
+   "end": 11.14
+  },
+  {
+   "word": " Start",
+   "start": 19.56,
+   "end": 20.24
+  },
+  {
+   "word": " CPR.",
+   "start": 20.24,
+   "end": 20.7
+  }
+ ]
+}

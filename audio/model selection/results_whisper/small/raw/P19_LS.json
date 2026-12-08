@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.014331579208374,
+ "audio_s": 15.065,
+ "text": " Continue seeping here, oxygen the way, other side way, charge. Seeping the way. Continue seeping.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " seeping",
+   "start": 0.34,
+   "end": 0.74
+  },
+  {
+   "word": " here,",
+   "start": 0.74,
+   "end": 0.88
+  },
+  {
+   "word": " oxygen",
+   "start": 0.98,
+   "end": 1.28
+  },
+  {
+   "word": " the",
+   "start": 1.28,
+   "end": 1.52
+  },
+  {
+   "word": " way,",
+   "start": 1.52,
+   "end": 1.64
+  },
+  {
+   "word": " other",
+   "start": 1.76,
+   "end": 1.94
+  },
+  {
+   "word": " side",
+   "start": 1.94,
+   "end": 2.18
+  },
+  {
+   "word": " way,",
+   "start": 2.18,
+   "end": 2.72
+  },
+  {
+   "word": " charge.",
+   "start": 2.74,
+   "end": 3.16
+  },
+  {
+   "word": " Seeping",
+   "start": 6.92,
+   "end": 7.52
+  },
+  {
+   "word": " the",
+   "start": 7.52,
+   "end": 7.68
+  },
+  {
+   "word": " way.",
+   "start": 7.68,
+   "end": 7.94
+  },
+  {
+   "word": " Continue",
+   "start": 12.64,
+   "end": 13.24
+  },
+  {
+   "word": " seeping.",
+   "start": 13.24,
+   "end": 13.68
+  }
+ ]
+}

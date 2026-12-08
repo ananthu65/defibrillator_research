@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.9581222534179688,
+ "audio_s": 15.33,
+ "text": " One. Contraceive here, option and every other serving. Let's stop the viewer. Let's start the viewer.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": " Contraceive",
+   "start": 0.92,
+   "end": 1.28
+  },
+  {
+   "word": " here,",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "word": " option",
+   "start": 1.62,
+   "end": 1.74
+  },
+  {
+   "word": " and",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "word": " every",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "word": " other",
+   "start": 2.08,
+   "end": 2.28
+  },
+  {
+   "word": " serving.",
+   "start": 2.28,
+   "end": 2.54
+  },
+  {
+   "word": " Let's",
+   "start": 7.1,
+   "end": 7.46
+  },
+  {
+   "word": " stop",
+   "start": 7.46,
+   "end": 7.56
+  },
+  {
+   "word": " the",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": " viewer.",
+   "start": 7.68,
+   "end": 7.86
+  },
+  {
+   "word": " Let's",
+   "start": 12.5,
+   "end": 12.86
+  },
+  {
+   "word": " start",
+   "start": 12.86,
+   "end": 13.22
+  },
+  {
+   "word": " the",
+   "start": 13.22,
+   "end": 13.34
+  },
+  {
+   "word": " viewer.",
+   "start": 13.34,
+   "end": 13.5
+  }
+ ]
+}

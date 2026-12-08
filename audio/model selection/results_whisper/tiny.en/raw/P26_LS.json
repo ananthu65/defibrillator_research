@@ -1,0 +1,107 @@
+{
+ "proc_s": 1.9876019954681396,
+ "audio_s": 19.9966875,
+ "text": " It's still a whole city, another city, can you see the charging up and in here? It stops in here.",
+ "words": [
+  {
+   "word": " It's",
+   "start": 0.5,
+   "end": 0.94
+  },
+  {
+   "word": " still",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "word": " a",
+   "start": 1.06,
+   "end": 1.24
+  },
+  {
+   "word": " whole",
+   "start": 1.24,
+   "end": 1.28
+  },
+  {
+   "word": " city,",
+   "start": 1.28,
+   "end": 1.42
+  },
+  {
+   "word": " another",
+   "start": 1.64,
+   "end": 1.82
+  },
+  {
+   "word": " city,",
+   "start": 1.82,
+   "end": 2.12
+  },
+  {
+   "word": " can",
+   "start": 2.12,
+   "end": 2.3
+  },
+  {
+   "word": " you",
+   "start": 2.3,
+   "end": 2.5
+  },
+  {
+   "word": " see",
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "word": " the",
+   "start": 2.64,
+   "end": 4.0
+  },
+  {
+   "word": " charging",
+   "start": 4.0,
+   "end": 4.62
+  },
+  {
+   "word": " up",
+   "start": 4.62,
+   "end": 5.46
+  },
+  {
+   "word": " and",
+   "start": 5.46,
+   "end": 5.6
+  },
+  {
+   "word": " in",
+   "start": 5.6,
+   "end": 5.7
+  },
+  {
+   "word": " here?",
+   "start": 5.7,
+   "end": 6.74
+  },
+  {
+   "word": " It",
+   "start": 8.84,
+   "end": 9.1
+  },
+  {
+   "word": " stops",
+   "start": 9.1,
+   "end": 9.28
+  },
+  {
+   "word": " in",
+   "start": 9.28,
+   "end": 9.52
+  },
+  {
+   "word": " here.",
+   "start": 9.52,
+   "end": 12.3
+  }
+ ]
+}

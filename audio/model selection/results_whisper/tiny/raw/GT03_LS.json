@@ -1,0 +1,97 @@
+{
+ "proc_s": 0.9799933433532715,
+ "audio_s": 19.0933125,
+ "text": " Free blowing oxygen in the way all stand clear. Continue to test compressions, charging, applying do. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.8
+  },
+  {
+   "word": " blowing",
+   "start": 0.8,
+   "end": 1.0
+  },
+  {
+   "word": " oxygen",
+   "start": 1.0,
+   "end": 1.34
+  },
+  {
+   "word": " in",
+   "start": 1.34,
+   "end": 1.6
+  },
+  {
+   "word": " the",
+   "start": 1.6,
+   "end": 1.66
+  },
+  {
+   "word": " way",
+   "start": 1.66,
+   "end": 2.06
+  },
+  {
+   "word": " all",
+   "start": 2.06,
+   "end": 2.42
+  },
+  {
+   "word": " stand",
+   "start": 2.42,
+   "end": 2.72
+  },
+  {
+   "word": " clear.",
+   "start": 2.72,
+   "end": 3.46
+  },
+  {
+   "word": " Continue",
+   "start": 3.8,
+   "end": 4.0
+  },
+  {
+   "word": " to",
+   "start": 4.0,
+   "end": 4.2
+  },
+  {
+   "word": " test",
+   "start": 4.2,
+   "end": 4.32
+  },
+  {
+   "word": " compressions,",
+   "start": 4.32,
+   "end": 5.22
+  },
+  {
+   "word": " charging,",
+   "start": 5.68,
+   "end": 5.88
+  },
+  {
+   "word": " applying",
+   "start": 7.16,
+   "end": 7.34
+  },
+  {
+   "word": " do.",
+   "start": 7.34,
+   "end": 8.08
+  },
+  {
+   "word": " Stop.",
+   "start": 10.72,
+   "end": 11.14
+  },
+  {
+   "word": " Start.",
+   "start": 16.38,
+   "end": 16.66
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+nohup: ignoring input
+49 files; audio files found: 49
+  vadA {'threshold': 0.4, 'min_silence_duration_ms': 500, 'speech_pad_ms': 300, 'min_speech_duration_ms': 150}: 0/49 done
+  vadB {'threshold': 0.3, 'min_silence_duration_ms': 500, 'speech_pad_ms': 300, 'min_speech_duration_ms': 150}: 0/49 done
+  vadC {'threshold': 0.4, 'min_silence_duration_ms': 500, 'speech_pad_ms': 500, 'min_speech_duration_ms': 150}: 0/49 done
+  vadD {'threshold': 0.3, 'min_silence_duration_ms': 500, 'speech_pad_ms': 500, 'min_speech_duration_ms': 150}: 0/49 done
+device: cuda
+/scratch1/e21-fyp-arts/e21356/Audio/venv/lib/python3.12/site-packages/torch/jit/_serialization.py:176: FutureWarning: `torch.jit.load` is deprecated. Please switch to `torch.export`.
+  warnings.warn(
+[vadA] running 49 files
+/scratch1/e21-fyp-arts/e21356/Audio/venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[vadA] P01_LS: Continue CPR. Free flowing oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadA] P02_LS: CPR. Free flowing oxygen away. Other's away. Charging. Applying gel. Stop. Start.
+[vadA] P03_LS: Free flowing oxygen away. Continue CPR. Other survey. Charging. Applying gel. Stop. Start.
+[vadA] P04_LS: Continue CPR. Applying gel. Stop. Continue.
+[vadA] P05_LS: One. Start. Oxygen away. Continue chest compressions. Charging. Applying gel. Stop. CBR. Reliant sho
+[vadA] P06_LS: One. This time. Oxygen away. Continue CPR. Charging. The gel. CPR away. I am going to delay the shoc
+[vadA] P07_LS: Continue chest compressions. Free flowing oxygen away. All away. Charging. Applying gel. Stop. Deliv
+[vadA] P08_LS: One. Start. Oxygen away. Continue CPR. Charge. Apply gel. Stop. Start.
+[vadA] P09_LS: Continue CPR. Charging. Stop. Start.
+[vadA] P10_LS: Stop oxygen away. CPR continue. CPR away. Continue.
+[vadA] P11_LS: One. Please stop. Oxygen away. This way. Continue CPR. Charging. Applying gel. Stop CPR. Continue mu
+[vadA] P12_LS: One. Oxygen level all in it. Continue CPR. Charging. Stop CPR.
+[vadA] P13_LS: Continue chest compressions. Free flowing oxygen away. Everyone away. Stop. Continue.
+[vadA] P14_LS: Oxygen and it can't reduce it here. Stop. Stand.
+[vadA] P15_LS: One stop. Stop. Oxygen. Oxygen away. Continue CPR. Apply engine. Stop. Continue CPR.
+[vadA] P16_LS: One. Stop.
+[vadA] P17_LS: One. Stop. Continue CPR. Oxygen away. Others away. Stop CPR. Stop CPR.
+[vadA] P18_LS: Continue CPR. Oxygen away. Other select. Charge. Applying gel. Stop CPR. Start.
+[vadA] P19_LS: Continue CPR. Oxygen away. Other survey. Charging. CPR. Continue CPR.
+[vadA] P20_LS: One stop. Continue CPR. Oxygen away. Others away. Stop CPR. Start CPR.
+[vadA] P21_LS: One. Start. Oxygen away. Continue CPR. Address correct. Charge. Applying gel. Stop CPR. Start.
+[vadA] P22_LS: One. Start. Oxygen away. Continue CPR. Others away. Charging. Stop CPR. Stop.
+[vadA] P23_LS: Continue CPR. Oxygen away. Everyone away. Charging. Applying gel. CPR away. Start.
+[vadA] P24_LS: Continue CPR. Oxygen away. Other side. Charging. Applying gel. Stop CPR. Start CPR.
+[vadA] P25_LS: One. Step. Oxygen away. Continue CPR. Charge. Applying gel. Stop CPR. Start.
+[vadA] P26_LS: Stop oxygen. Other cells. Continue CPR. Charging. Applying gel. Stop CPR. Continue CPR.
+[vadA] P27_LS: Continue CPR. Exygenary. Adolesary. Charging. Applying gel. Stop CPR. Start.
+[vadA] P28_LS: One. Continue CPR. Address AB. Charging. Applying gel. Stop CPR. Continue.
+[vadA] P29_LS: One. Continue CPR. Oxygen away. Abbey away. Starting. Applying gel. Stop CPR. Start.
+[vadA] P30_LS: One. Continue CPR. Oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadA] P31_LS: In a way, others will continue to test the pressure. I am going to charge. Applying gel. Stop. Start
+[vadA] P32_LS: Turning your CPR. Exygen away. Others away. I am going to charge. My headphone G. Stop. Start.
+[vadA] P33_LS: Oxygen away. Others away. Continue CPR. I am going to charge. I am applying gel. Start CPR.
+[vadA] P34_LS: Okay. Others can continue CPR. I'm going to charge. CPR stop. Start CPR.
+[vadA] P35_LS: oxygen away. Continue CPR. And others away. Applying gel. Stop CPR. Start CPR.
+[vadA] P36_LS: My name is Maria Charging. Applying gel. Stop. See. What kind of music?
+[vadA] P37_LS: Continue CPR. Address away. Continue CPR.
+[vadA] P38_LS: Everyone else will continue CPR. I'm going to charge them. Stop CPR. Continue CPR.
+[vadA] GT01_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT02_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT03_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT04_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT05_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT06_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT07_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT08_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT09_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadA] GT10_LS: Free flowing oxygen away. All stand clear. Cutting the chest compressions. Charging. Applying gel. S
+[vadA] GT11_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] running 49 files
+[vadB] P01_LS: Continue CPR. Free flowing oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadB] P02_LS: CPR. Free flowing oxygen away. Other's away. Charging. Applying gel. Stop. Start. CPR.
+[vadB] P03_LS: Free flowing oxygen away. Continue CPR. Other survey. Charging. Applying gel. Stop. Start.
+[vadB] P04_LS: Continue CPR. Applying gel. Stop. Leave a very short. Continue.
+[vadB] P05_LS: One. Start. Oxygen away. Continue chest compressions. Charging. Applying gel. Stop. CBR. Reliant sho
+[vadB] P06_LS: One. This time. Oxygen away. Continue CPR. Charging. Applying gel. CPR away. I am going to deliver t
+[vadB] P07_LS: Continue chest compressions. Free flowing oxygen away. All away. Charging. Applying gel. Stop. Delur
+[vadB] P08_LS: One. Start. Oxygen away. Continue CPR. Charge. Applying gel. Stop. Start.
+[vadB] P09_LS: One, start. Anyway, continuing CPR. Charging. Stop. Start.
+[vadB] P10_LS: Stop oxygen away. CPR continue. CPR away. Continue.
+[vadB] P11_LS: One. Please stop. Oxygen away. This away. Continue CPR. Charging. Applying gel. Stop CPR. Continue m
+[vadB] P12_LS: One. Oxygen level all in it. Continue CPR. Charging. Stop CPR.
+[vadB] P13_LS: Continue chest compressions. Free flowing oxygen away. Everyone away. Stop. Continue.
+[vadB] P14_LS: The oxygen has been introduced to the air. Stuff. Stand.
+[vadB] P15_LS: One stop. Stop. Oxygen. Air. Oxygen away. Continue. Save your. Applying gel. Conduct air. Stop. Cut.
+[vadB] P16_LS: One. Stop.
+[vadB] P17_LS: One. Stop. Continue to CBR, oxygen away, others away. Stop CBR. Stop CBR.
+[vadB] P18_LS: Continue CPR. Oxygen away. Other select. Charge. Applying gel. Stop CPR. Start.
+[vadB] P19_LS: Continue CPR. Oxygen away. Other survey. Charging. CPR away. Continue CPR.
+[vadB] P20_LS: One stop. Continue CPR. Oxygen away. Others away. Stop CPR. Start CPR.
+[vadB] P21_LS: One. Start. Oxygen away. Continue CPR. Address. Charge. Applying gel. Stop CPR. Start.
+[vadB] P22_LS: One. Start. Oxygen away. Continue CPR. Others away. Charging. Stop CPR. Stop.
+[vadB] P23_LS: Continue CPR. Oxygen away. Everyone away. Charging. Applying gel. CPR away. Start.
+[vadB] P24_LS: Continue CPR. Oxygen away. Adher side. Charging. Applying gel. Stop CPR. Start CPR.
+[vadB] P25_LS: One. Step. Oxygen away. Continue CPR. Charge. Applying gel. Stop CPR. Start.
+[vadB] P26_LS: Stop oxygen. Other cells. Continue CPR. Charging. Applying gel. Stop CPR. Continue CPR.
+[vadB] P27_LS: Continue CPR. Exygenary. Adversary. Charging. Applying gel. Stop CPR. Start.
+[vadB] P28_LS: Continue.
+[vadB] P29_LS: One. Continue CPR. Oxy and A.P.M.A. Saati. Applying gel. Stop CPR. Start.
+[vadB] P30_LS: One. Continue CPR. Oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadB] P31_LS: In a way, others will continue chest compressions. I am going to charge. Applying gel. Stop. Start.
+[vadB] P32_LS: Turning your CPR oxygen away. Others away. I am going to charge. My Hep9G. Stop. Start.
+[vadB] P33_LS: Oxygen away. Others away. Continue CPR. I am going to charge. I am applying gel. Start CPR.
+[vadB] P34_LS: Turn away. Others can't wait. Continue CPR. I'm going to charge. CPR stop. Start CPR.
+[vadB] P35_LS: Oxygen away. Continue CPR. And others away. Applying gel. Stop CPR. Start CPR.
+[vadB] P36_LS: I'm going to be in a rear. Charging. Applying gel. Stop. See the air. Look into the air.
+[vadB] P37_LS: Continue CPR. Address of the air. Laying in. CPR. Continue CPR.
+[vadB] P38_LS: Anyway, everyone else if I continue CPR, I'm gonna charge. Stop CPR. Continue CPR.
+[vadB] GT01_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT02_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT03_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT04_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT05_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT06_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT07_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT08_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT09_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadB] GT10_LS: Free flowing oxygen away. All stand clear. Cutting the chest compressions. Charging. Applying gel. S
+[vadB] GT11_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] running 49 files
+[vadC] P01_LS: Continue CPR. Free flowing oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadC] P02_LS: CPR. Free flowing oxygen away. Other's away. Charging. Applying gel. Stop. Start CPR.
+[vadC] P03_LS: Free flowing oxygen away. Continue CPR. Other survey. Charging. Applying gel. Stop. Start.
+[vadC] P04_LS: Continue CPR. Applying gel. Stop. Keep the pressure. Continue.
+[vadC] P05_LS: One. Start. Oxygen away. Continuous compressions. Charging. Applying gel. Stop. CBO. Reliance sharp.
+[vadC] P06_LS: One. This time. Oxygen away. Continue CPR. Charging. Applying gel. CPR away. I am going to delay the
+[vadC] P07_LS: Continue chest compressions. Free flowing oxygen away. All away. Charging. Applying gel. Stop. Deliv
+[vadC] P08_LS: One. Start. Oxygen away. Continue CPR. Charge. Apply gel. Stop. Start.
+[vadC] P09_LS: One, start. Anyway, continuing CPR. Charging. Stop. Start.
+[vadC] P10_LS: Stop oxygen away. Cpr continue. Cpr. Continue.
+[vadC] P11_LS: One. Please stop. Oxygen away. This way. Continue CPR. Charging. Applying gel. Stop CPR. Continue mu
+[vadC] P12_LS: One. Oxygen level all in it. Continue CPR. Charging. Stop.
+[vadC] P13_LS: Continue chest compressions. Free flowing oxygen away. Everyone away. Stop. Continue.
+[vadC] P14_LS: Oxygen and air. Continue CPR. Stop.
+[vadC] P15_LS: One stop. Stop. Oxygen. Air. Oxygen away. Continue. Save your. Applying gel. Conduct air. Stop. Cut.
+[vadC] P16_LS: One. Stop.
+[vadC] P17_LS: Continue CPR, oxygen away, others away. Stop CPR.
+[vadC] P18_LS: Continue CPR. Oxygen away. Other select. Charge. Applying gel. Stop CPR. Start.
+[vadC] P19_LS: Continue CPR. Oxygen away. Other survey. Charging. CPR away. Continue CPR.
+[vadC] P20_LS: Continue CPR. Oxygen away. Others away. Stop CPR. Start CPR.
+[vadC] P21_LS: One. Start. Oxygen away. Continue CPR. Address. Charge. Applying gel. Stop CPR. Start.
+[vadC] P22_LS: One. Start. Oxygen away. Continue CPR. Others away. Charging. Stop CPR. Stop.
+[vadC] P23_LS: Continue CPR. Oxygen away. Everyone away. Charging. Applying gel. CPR away. Start.
+[vadC] P24_LS: Continue CPR. Oxygen away. Adher side. Charging. Applying gel. Stop CPR. Stop CPR.
+[vadC] P25_LS: One. Stop. Oxygen away. Continue CPR. Charge. Applying gel. Stop CPR. Start.
+[vadC] P26_LS: Stop oxygen. Other cells. Continue CPR. Charging. Applying gel. Stop CPR. Continue CPR.
+[vadC] P27_LS: Continue CPR. Exygenary. Adversary. Charging. Applying gel. Stop CPR. Start.
+[vadC] P28_LS: One. Exigener, continue CPR. Address AB. Charging. Applying gel. Stop CPR. Continue.
+[vadC] P29_LS: One. Continue CPR. Oxygen away. Apeen away. Starting. Applying gel. Stop CPR. Start.
+[vadC] P30_LS: One. Continue CPR. Oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadC] P31_LS: In a way, others say, continue chest compressions. I am going to charge. Applying gel. Stop. Start.
+[vadC] P32_LS: Turning your CPR oxygen away. Others away. I am going to charge. The headphone G. Stop. Start.
+[vadC] P33_LS: Oxygen away. Others away. Continue CPR. I am going to charge. I am applying gel. Start CPR.
+[vadC] P34_LS: One is away. Others away. Continue CPR. I'm going to charge. CPR stop. Start CPR.
+[vadC] P35_LS: Oxygen away. Continue CPR. And others away. Applying gel. Stop CPR. Start CPR.
+[vadC] P36_LS: I'm going to see you in a hurry. I'm going to see you in a hurry. I'm charging. Applying gel. Stop. 
+[vadC] P37_LS: Continue CPR. Address away. Continue CPR.
+[vadC] P38_LS: Okay, everyone else will continue CPR. I'm gonna challenge you. Stop CPR. Continue CPR.
+[vadC] GT01_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT02_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT03_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT04_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT05_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT06_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT07_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT08_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT09_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT10_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadC] GT11_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] running 49 files
+[vadD] P01_LS: Continue CPR. Free flowing oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadD] P02_LS: CPR. Free for oxygen away. Other's away. Charging. Applying gel. Stop. Start CPR.
+[vadD] P03_LS: Free flowing oxygen away. Continue CPR. Other survey. Charging. Applying gel. Stop. Start.
+[vadD] P04_LS: Continue CPR. Applying gel. Stop. Keep it in shock. Continue.
+[vadD] P05_LS: One. Start. Oxygen away. Continue chest compressions. Charging. Applying gel. Stop. CBR. Reliance sh
+[vadD] P06_LS: One. This time. Oxygen away. Continue CPR. Charging. Applying gel. CPR away. I am going to deliver t
+[vadD] P07_LS: Continue chest compressions. Free flowing oxygen away. All away. Charging. Applying gel. Stop. Delir
+[vadD] P08_LS: One. Start. Oxygen away. Continue CPR. Charge. Applying gel. Stop. Start.
+[vadD] P09_LS: Continue CPR. Charging. Stop. Start.
+[vadD] P10_LS: Stop oxygen away. CPR continue. CPR away. Continue.
+[vadD] P11_LS: One. Please stop. Oxygen away. This away. Continue CPR. Charging. Applying gel. Stop CPR. Continue m
+[vadD] P12_LS: One. Oxygen level all in it. Continue CPR. Charging. Stop CPR.
+[vadD] P13_LS: Continue chest compressions. Free flowing oxygen away. Everyone away. Stop. Continue.
+[vadD] P14_LS: The oxygen is a little bit more than the other. Stop. Stand.
+[vadD] P15_LS: One stop. Oxygen away. Continue. Save your. Applying gel. And stop. Continue. Continue.
+[vadD] P16_LS: One. Stop. So, gel away. Address away. Continue chest. Gel. Stop. Stop.
+[vadD] P17_LS: Continue CPR, oxygen away, others away. Stop CPR. Start CPR.
+[vadD] P18_LS: Continue CPR. Oxygen away. Other select. Charge. Applying gel. Stop CPR. Stop.
+[vadD] P19_LS: Continue CPR. Oxygen away. Other survey. Charging. CPR away. Continue CPR.
+[vadD] P20_LS: One stop. Continue CPR. Oxygen away. Others away. Stop CPR. Start CPR.
+[vadD] P21_LS: One. Start. Oxygen away. Continue CPR. Address. Charge. Applying gel. Stop CPR. Start.
+[vadD] P22_LS: One. Start. Oxygen away. Continue CPR. Others away. Charging. Stop CPR. Stop.
+[vadD] P23_LS: Continue CPR. Oxygen away. Everyone away. Charging. Applying gel. CPR away. Start.
+[vadD] P24_LS: Continue CPR. Oxygen away. Adher side. Charging. Applying gel. Stop CPR. Start CPR.
+[vadD] P25_LS: One. Step. Oxygen away. Continue CPR. Charge. Applying gel. Stop CPR. Start.
+[vadD] P26_LS: Stop oxygen. Other cells. Continue CPR. Charging. Applying gel. Stop CPR. Continue CPR.
+[vadD] P27_LS: Continue CPR. Exygenary. Adversary. Charging. Applying gel. Stop CPR. Start.
+[vadD] P28_LS: One.
+[vadD] P29_LS: One. Continue CPR. Oxygen away. Apeen away. Starting. Applying gel. Stop CPR. Start.
+[vadD] P30_LS: One. Okay, continue CPR. Oxygen away. Others away. Charging. Applying gel. Stop. Start.
+[vadD] P31_LS: In a way, others say, continue chest compressions. I am going to charge. Applying gel. Stop. Start.
+[vadD] P32_LS: Turning your CPR. Exygen away. Others away. I am going to charge. My Hepatine G. Stop. Start.
+[vadD] P33_LS: Oxygen away. Others away. Continue CPR. I am going to charge. I am applying gel. Start CPR.
+[vadD] P34_LS: Turn away. Others can continue CPR. I am going to charge. CPR stop. I am going to start CPR. Thank y
+[vadD] P35_LS: oxygen away. Continue CPR. And others away. Applying gel. Stop CPR. Start CPR.
+[vadD] P36_LS: I'm going to use it. I'm going to use it. Charging. Applying gel. Stop. What kind of music?
+[vadD] P37_LS: Continue CPR. Address of the air. Lay in cherry. CPR. Continue CPR.
+[vadD] P38_LS: Anyway, everyone else if I continue CPR, I'm going to charge. Stop CPR. Continue CPR.
+[vadD] GT01_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT02_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT03_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT04_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT05_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT06_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT07_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT08_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT09_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT10_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+[vadD] GT11_LS: Free flowing oxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop
+
+variant | total WER % | total CER % | P WER % | GT WER % | phrases correct % | extra command words P | audio kept %
+vadA | 19.63 | 16.59 | 26.08 | 0.61 | 73.8 | 17 | 55.5
+vadB | 20.71 | 17.46 | 27.52 | 0.61 | 72.29 | 18 | 61.0
+vadC | 19.02 | 15.47 | 25.46 | 0.0 | 73.8 | 17 | 62.5
+vadD | 18.4 | 15.41 | 24.64 | 0.0 | 74.1 | 19 | 67.5
+
+'applying gel' phrases (apply-gel type): found / total, and how many were cut by VAD (kept < 50%)
+  vadA: found 30/39; VAD kept less than half of 3; wrong AND cut by VAD: 3
+  vadB: found 32/39; VAD kept less than half of 1; wrong AND cut by VAD: 1
+  vadC: found 32/39; VAD kept less than half of 3; wrong AND cut by VAD: 3
+  vadD: found 33/39; VAD kept less than half of 1; wrong AND cut by VAD: 1
+
+Keep vadA (threshold 0.4, padding 300 ms). No variant is better by 2.0 WER points (about 10 words on the P files) with GT not worse. Differences smaller than that can be luck with 651 words.
+
+Done. Open: /scratch1/e21-fyp-arts/e21356/Audio/vad_tuning/report_vad_abcd.pdf (also comparison_vad_abcd.csv, applying_gel_check.csv)

@@ -1,0 +1,72 @@
+{
+ "proc_s": 2.1910595893859863,
+ "audio_s": 17.73,
+ "text": " One. Okay, today CPR, oxygen away, others away, charging, applying gel, stop. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " Okay,",
+   "start": 0.38,
+   "end": 0.6
+  },
+  {
+   "word": " today",
+   "start": 0.6,
+   "end": 0.86
+  },
+  {
+   "word": " CPR,",
+   "start": 0.86,
+   "end": 1.42
+  },
+  {
+   "word": " oxygen",
+   "start": 1.86,
+   "end": 2.38
+  },
+  {
+   "word": " away,",
+   "start": 2.38,
+   "end": 2.7
+  },
+  {
+   "word": " others",
+   "start": 2.9,
+   "end": 3.24
+  },
+  {
+   "word": " away,",
+   "start": 3.24,
+   "end": 3.62
+  },
+  {
+   "word": " charging,",
+   "start": 4.14,
+   "end": 4.7
+  },
+  {
+   "word": " applying",
+   "start": 6.02,
+   "end": 6.26
+  },
+  {
+   "word": " gel,",
+   "start": 6.26,
+   "end": 6.68
+  },
+  {
+   "word": " stop.",
+   "start": 7.9,
+   "end": 8.26
+  },
+  {
+   "word": " Start.",
+   "start": 13.52,
+   "end": 14.36
+  }
+ ]
+}

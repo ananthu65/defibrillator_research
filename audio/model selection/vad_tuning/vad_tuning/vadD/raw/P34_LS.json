@@ -1,0 +1,156 @@
+{
+ "proc_s": 10.393387079238892,
+ "audio_s": 33.024,
+ "kept_s": 17.042,
+ "kept_ranges": [
+  [
+   0.0,
+   6.23
+  ],
+  [
+   8.65,
+   13.02
+  ],
+  [
+   13.02,
+   14.1
+  ],
+  [
+   28.91,
+   31.73
+  ],
+  [
+   31.73,
+   33.02
+  ]
+ ],
+ "text": " Turn away. Others can continue CPR. I am going to charge. CPR stop. I am going to start CPR. Thank you.",
+ "words": [
+  {
+   "word": " Turn",
+   "start": 0.0,
+   "end": 0.18,
+   "prob": 0.007
+  },
+  {
+   "word": " away.",
+   "start": 0.18,
+   "end": 0.46,
+   "prob": 0.971
+  },
+  {
+   "word": " Others",
+   "start": 0.58,
+   "end": 1.04,
+   "prob": 0.369
+  },
+  {
+   "word": " can",
+   "start": 1.04,
+   "end": 1.34,
+   "prob": 0.427
+  },
+  {
+   "word": " continue",
+   "start": 1.34,
+   "end": 2.42,
+   "prob": 0.159
+  },
+  {
+   "word": " CPR.",
+   "start": 2.42,
+   "end": 2.96,
+   "prob": 0.989
+  },
+  {
+   "word": " I",
+   "start": 3.18,
+   "end": 3.66,
+   "prob": 0.427
+  },
+  {
+   "word": " am",
+   "start": 3.66,
+   "end": 3.92,
+   "prob": 0.576
+  },
+  {
+   "word": " going",
+   "start": 3.92,
+   "end": 4.06,
+   "prob": 0.912
+  },
+  {
+   "word": " to",
+   "start": 4.06,
+   "end": 4.2,
+   "prob": 0.999
+  },
+  {
+   "word": " charge.",
+   "start": 4.2,
+   "end": 4.56,
+   "prob": 0.991
+  },
+  {
+   "word": " CPR",
+   "start": 7.3,
+   "end": 7.96,
+   "prob": 0.934
+  },
+  {
+   "word": " stop.",
+   "start": 7.96,
+   "end": 8.38,
+   "prob": 0.334
+  },
+  {
+   "word": " I",
+   "start": 9.5,
+   "end": 9.56,
+   "prob": 0.253
+  },
+  {
+   "word": " am",
+   "start": 9.56,
+   "end": 9.66,
+   "prob": 0.393
+  },
+  {
+   "word": " going",
+   "start": 9.66,
+   "end": 9.96,
+   "prob": 0.901
+  },
+  {
+   "word": " to",
+   "start": 9.96,
+   "end": 13.16,
+   "prob": 0.996
+  },
+  {
+   "word": " start",
+   "start": 13.16,
+   "end": 13.32,
+   "prob": 0.415
+  },
+  {
+   "word": " CPR.",
+   "start": 13.32,
+   "end": 13.74,
+   "prob": 0.885
+  },
+  {
+   "word": " Thank",
+   "start": 13.74,
+   "end": 14.08,
+   "prob": 0.045
+  },
+  {
+   "word": " you.",
+   "start": 14.08,
+   "end": 16.4,
+   "prob": 0.994
+  }
+ ]
+}

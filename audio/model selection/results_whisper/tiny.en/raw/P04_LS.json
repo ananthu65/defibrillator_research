@@ -1,0 +1,122 @@
+{
+ "proc_s": 2.4536454677581787,
+ "audio_s": 18.03,
+ "text": " It's a general way. You can do this here, yes. Time to get... The machine. The machine. The machine. The machine. The machine.",
+ "words": [
+  {
+   "word": " It's",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": " a",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "word": " general",
+   "start": 0.22,
+   "end": 0.46
+  },
+  {
+   "word": " way.",
+   "start": 0.46,
+   "end": 1.0
+  },
+  {
+   "word": " You",
+   "start": 1.14,
+   "end": 1.16
+  },
+  {
+   "word": " can",
+   "start": 1.16,
+   "end": 1.2
+  },
+  {
+   "word": " do",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "word": " this",
+   "start": 1.28,
+   "end": 1.42
+  },
+  {
+   "word": " here,",
+   "start": 1.42,
+   "end": 1.62
+  },
+  {
+   "word": " yes.",
+   "start": 2.34,
+   "end": 2.34
+  },
+  {
+   "word": " Time",
+   "start": 3.28,
+   "end": 3.52
+  },
+  {
+   "word": " to",
+   "start": 3.52,
+   "end": 3.58
+  },
+  {
+   "word": " get...",
+   "start": 3.58,
+   "end": 5.0
+  },
+  {
+   "word": " The",
+   "start": 6.02,
+   "end": 6.18
+  },
+  {
+   "word": " machine.",
+   "start": 6.18,
+   "end": 6.36
+  },
+  {
+   "word": " The",
+   "start": 9.6,
+   "end": 10.0
+  },
+  {
+   "word": " machine.",
+   "start": 10.0,
+   "end": 10.0
+  },
+  {
+   "word": " The",
+   "start": 13.76,
+   "end": 13.88
+  },
+  {
+   "word": " machine.",
+   "start": 13.88,
+   "end": 13.92
+  },
+  {
+   "word": " The",
+   "start": 15.34,
+   "end": 15.54
+  },
+  {
+   "word": " machine.",
+   "start": 15.54,
+   "end": 15.54
+  },
+  {
+   "word": " The",
+   "start": 17.94,
+   "end": 18.0
+  },
+  {
+   "word": " machine.",
+   "start": 18.0,
+   "end": 18.0
+  }
+ ]
+}

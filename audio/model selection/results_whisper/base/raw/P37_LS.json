@@ -1,0 +1,102 @@
+{
+ "proc_s": 2.0208542346954346,
+ "audio_s": 22.4426875,
+ "text": " Continue to see if we are able to add the sauce. Add the chili. Stir it. Continue to see.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": " to",
+   "start": 0.44,
+   "end": 0.68
+  },
+  {
+   "word": " see",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "word": " if",
+   "start": 0.82,
+   "end": 0.86
+  },
+  {
+   "word": " we",
+   "start": 0.86,
+   "end": 0.94
+  },
+  {
+   "word": " are",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "word": " able",
+   "start": 1.06,
+   "end": 1.2
+  },
+  {
+   "word": " to",
+   "start": 1.2,
+   "end": 1.32
+  },
+  {
+   "word": " add",
+   "start": 1.32,
+   "end": 1.32
+  },
+  {
+   "word": " the",
+   "start": 1.32,
+   "end": 1.52
+  },
+  {
+   "word": " sauce.",
+   "start": 1.52,
+   "end": 2.0
+  },
+  {
+   "word": " Add",
+   "start": 4.96,
+   "end": 5.5
+  },
+  {
+   "word": " the",
+   "start": 5.5,
+   "end": 5.82
+  },
+  {
+   "word": " chili.",
+   "start": 5.82,
+   "end": 6.14
+  },
+  {
+   "word": " Stir",
+   "start": 8.16,
+   "end": 8.7
+  },
+  {
+   "word": " it.",
+   "start": 8.7,
+   "end": 8.96
+  },
+  {
+   "word": " Continue",
+   "start": 19.36,
+   "end": 19.9
+  },
+  {
+   "word": " to",
+   "start": 19.9,
+   "end": 19.92
+  },
+  {
+   "word": " see.",
+   "start": 19.92,
+   "end": 20.2
+  }
+ ]
+}

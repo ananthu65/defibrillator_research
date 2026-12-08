@@ -1,0 +1,116 @@
+{
+ "proc_s": 1.2495660781860352,
+ "audio_s": 23.63,
+ "kept_s": 23.63,
+ "text": " One stop. Ok. Oxygen. Oxygen away. Continue. Save here. Applying gel. Conduct air. Stop. Cut. Continue. Save here.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.3,
+   "prob": 0.205
+  },
+  {
+   "word": " stop.",
+   "start": 0.3,
+   "end": 0.74,
+   "prob": 0.332
+  },
+  {
+   "word": " Ok.",
+   "start": 0.96,
+   "end": 1.2,
+   "prob": 0.036
+  },
+  {
+   "word": " Oxygen.",
+   "start": 2.02,
+   "end": 2.1,
+   "prob": 0.592
+  },
+  {
+   "word": " Oxygen",
+   "start": 3.06,
+   "end": 3.74,
+   "prob": 0.566
+  },
+  {
+   "word": " away.",
+   "start": 3.74,
+   "end": 3.98,
+   "prob": 0.742
+  },
+  {
+   "word": " Continue.",
+   "start": 4.2,
+   "end": 4.44,
+   "prob": 0.523
+  },
+  {
+   "word": " Save",
+   "start": 4.82,
+   "end": 4.82,
+   "prob": 0.05
+  },
+  {
+   "word": " here.",
+   "start": 4.82,
+   "end": 5.08,
+   "prob": 0.16
+  },
+  {
+   "word": " Applying",
+   "start": 7.26,
+   "end": 7.92,
+   "prob": 0.167
+  },
+  {
+   "word": " gel.",
+   "start": 7.92,
+   "end": 8.18,
+   "prob": 0.007
+  },
+  {
+   "word": " Conduct",
+   "start": 11.46,
+   "end": 12.14,
+   "prob": 0.237
+  },
+  {
+   "word": " air.",
+   "start": 12.14,
+   "end": 12.5,
+   "prob": 0.468
+  },
+  {
+   "word": " Stop.",
+   "start": 13.18,
+   "end": 13.5,
+   "prob": 0.79
+  },
+  {
+   "word": " Cut.",
+   "start": 13.94,
+   "end": 14.18,
+   "prob": 0.143
+  },
+  {
+   "word": " Continue.",
+   "start": 20.8,
+   "end": 21.48,
+   "prob": 0.934
+  },
+  {
+   "word": " Save",
+   "start": 21.78,
+   "end": 21.78,
+   "prob": 0.793
+  },
+  {
+   "word": " here.",
+   "start": 21.78,
+   "end": 21.96,
+   "prob": 0.462
+  }
+ ]
+}

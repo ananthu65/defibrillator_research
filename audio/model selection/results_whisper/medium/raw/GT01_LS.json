@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.8585989475250244,
+ "audio_s": 16.896,
+ "text": " Free flowing oxygen away, all stand clear, continue chest compressions, charging, applying dill, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " flowing",
+   "start": 0.38,
+   "end": 0.54
+  },
+  {
+   "word": " oxygen",
+   "start": 0.54,
+   "end": 0.98
+  },
+  {
+   "word": " away,",
+   "start": 0.98,
+   "end": 1.38
+  },
+  {
+   "word": " all",
+   "start": 1.7,
+   "end": 1.88
+  },
+  {
+   "word": " stand",
+   "start": 1.88,
+   "end": 2.12
+  },
+  {
+   "word": " clear,",
+   "start": 2.12,
+   "end": 2.62
+  },
+  {
+   "word": " continue",
+   "start": 3.16,
+   "end": 3.28
+  },
+  {
+   "word": " chest",
+   "start": 3.28,
+   "end": 3.52
+  },
+  {
+   "word": " compressions,",
+   "start": 3.52,
+   "end": 4.44
+  },
+  {
+   "word": " charging,",
+   "start": 4.68,
+   "end": 5.16
+  },
+  {
+   "word": " applying",
+   "start": 6.22,
+   "end": 6.46
+  },
+  {
+   "word": " dill,",
+   "start": 7.56,
+   "end": 8.4
+  },
+  {
+   "word": " stop,",
+   "start": 9.86,
+   "end": 10.34
+  },
+  {
+   "word": " start.",
+   "start": 14.74,
+   "end": 15.06
+  }
+ ]
+}

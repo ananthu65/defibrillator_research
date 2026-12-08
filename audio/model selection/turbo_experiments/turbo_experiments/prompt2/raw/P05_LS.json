@@ -1,0 +1,98 @@
+{
+ "proc_s": 0.9195926189422607,
+ "audio_s": 23.13,
+ "kept_s": 23.13,
+ "text": " One. Start. Oxygen away. Continue chest compressions. Charging. Applying gel. Stop. CBR. Reload shop. Continue.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.34,
+   "prob": 0.341
+  },
+  {
+   "word": " Start.",
+   "start": 0.72,
+   "end": 0.84,
+   "prob": 0.188
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.1,
+   "end": 1.68,
+   "prob": 0.666
+  },
+  {
+   "word": " away.",
+   "start": 1.68,
+   "end": 1.92,
+   "prob": 0.655
+  },
+  {
+   "word": " Continue",
+   "start": 2.14,
+   "end": 2.46,
+   "prob": 0.239
+  },
+  {
+   "word": " chest",
+   "start": 2.46,
+   "end": 2.66,
+   "prob": 0.018
+  },
+  {
+   "word": " compressions.",
+   "start": 2.66,
+   "end": 3.28,
+   "prob": 0.921
+  },
+  {
+   "word": " Charging.",
+   "start": 3.88,
+   "end": 4.58,
+   "prob": 0.653
+  },
+  {
+   "word": " Applying",
+   "start": 5.66,
+   "end": 6.68,
+   "prob": 0.011
+  },
+  {
+   "word": " gel.",
+   "start": 6.68,
+   "end": 6.92,
+   "prob": 0.017
+  },
+  {
+   "word": " Stop.",
+   "start": 9.48,
+   "end": 10.64,
+   "prob": 0.975
+  },
+  {
+   "word": " CBR.",
+   "start": 10.88,
+   "end": 11.02,
+   "prob": 0.278
+  },
+  {
+   "word": " Reload",
+   "start": 16.7,
+   "end": 17.86,
+   "prob": 0.399
+  },
+  {
+   "word": " shop.",
+   "start": 17.86,
+   "end": 18.12,
+   "prob": 0.388
+  },
+  {
+   "word": " Continue.",
+   "start": 20.1,
+   "end": 20.98,
+   "prob": 0.599
+  }
+ ]
+}

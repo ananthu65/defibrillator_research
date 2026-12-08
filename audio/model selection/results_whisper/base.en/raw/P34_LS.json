@@ -1,0 +1,142 @@
+{
+ "proc_s": 7.490679979324341,
+ "audio_s": 33.024,
+ "text": " I'm going to make a video of the video. I'm going to see if I can stop. No. No. No. No. No. No. No. No. No. .",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " going",
+   "start": 0.14,
+   "end": 0.22
+  },
+  {
+   "word": " to",
+   "start": 0.22,
+   "end": 0.24
+  },
+  {
+   "word": " make",
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "word": " a",
+   "start": 0.42,
+   "end": 0.76
+  },
+  {
+   "word": " video",
+   "start": 0.76,
+   "end": 0.98
+  },
+  {
+   "word": " of",
+   "start": 0.98,
+   "end": 1.78
+  },
+  {
+   "word": " the",
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "word": " video.",
+   "start": 1.9,
+   "end": 2.34
+  },
+  {
+   "word": " I'm",
+   "start": 8.92,
+   "end": 9.36
+  },
+  {
+   "word": " going",
+   "start": 9.36,
+   "end": 9.8
+  },
+  {
+   "word": " to",
+   "start": 9.8,
+   "end": 9.8
+  },
+  {
+   "word": " see",
+   "start": 9.8,
+   "end": 9.82
+  },
+  {
+   "word": " if",
+   "start": 9.82,
+   "end": 10.02
+  },
+  {
+   "word": " I",
+   "start": 10.02,
+   "end": 10.44
+  },
+  {
+   "word": " can",
+   "start": 10.44,
+   "end": 10.44
+  },
+  {
+   "word": " stop.",
+   "start": 10.44,
+   "end": 10.5
+  },
+  {
+   "word": " No.",
+   "start": 11.28,
+   "end": 11.76
+  },
+  {
+   "word": " No.",
+   "start": 12.02,
+   "end": 12.26
+  },
+  {
+   "word": " No.",
+   "start": 12.78,
+   "end": 13.26
+  },
+  {
+   "word": " No.",
+   "start": 13.26,
+   "end": 13.4
+  },
+  {
+   "word": " No.",
+   "start": 13.64,
+   "end": 13.88
+  },
+  {
+   "word": " No.",
+   "start": 13.88,
+   "end": 13.9
+  },
+  {
+   "word": " No.",
+   "start": 13.92,
+   "end": 13.94
+  },
+  {
+   "word": " No.",
+   "start": 13.96,
+   "end": 13.98
+  },
+  {
+   "word": " No.",
+   "start": 28.92,
+   "end": 29.4
+  },
+  {
+   "word": " .",
+   "start": 32.98,
+   "end": 33.0
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.8695478439331055,
+ "audio_s": 17.065,
+ "text": " one step. And then it continues to be a... charging... Start.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " step.",
+   "start": 0.3,
+   "end": 1.16
+  },
+  {
+   "word": " And",
+   "start": 1.46,
+   "end": 1.54
+  },
+  {
+   "word": " then",
+   "start": 1.54,
+   "end": 1.66
+  },
+  {
+   "word": " it",
+   "start": 1.66,
+   "end": 2.08
+  },
+  {
+   "word": " continues",
+   "start": 2.08,
+   "end": 2.32
+  },
+  {
+   "word": " to",
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "word": " be",
+   "start": 2.52,
+   "end": 2.66
+  },
+  {
+   "word": " a...",
+   "start": 2.66,
+   "end": 3.6
+  },
+  {
+   "word": " charging...",
+   "start": 8.26,
+   "end": 8.98
+  },
+  {
+   "word": " Start.",
+   "start": 13.6,
+   "end": 14.32
+  }
+ ]
+}

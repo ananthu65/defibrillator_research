@@ -1,0 +1,77 @@
+{
+ "proc_s": 1.376844882965088,
+ "audio_s": 18.24,
+ "text": " Free Chlorooxygen away. All stand clear. Continue chest compressions. Charging. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.64
+  },
+  {
+   "word": " Chlorooxygen",
+   "start": 0.64,
+   "end": 1.32
+  },
+  {
+   "word": " away.",
+   "start": 1.32,
+   "end": 1.6
+  },
+  {
+   "word": " All",
+   "start": 2.28,
+   "end": 2.42
+  },
+  {
+   "word": " stand",
+   "start": 2.42,
+   "end": 2.74
+  },
+  {
+   "word": " clear.",
+   "start": 2.74,
+   "end": 3.1
+  },
+  {
+   "word": " Continue",
+   "start": 3.42,
+   "end": 3.68
+  },
+  {
+   "word": " chest",
+   "start": 3.68,
+   "end": 3.96
+  },
+  {
+   "word": " compressions.",
+   "start": 3.96,
+   "end": 4.84
+  },
+  {
+   "word": " Charging.",
+   "start": 5.28,
+   "end": 6.12
+  },
+  {
+   "word": " Applying",
+   "start": 7.2,
+   "end": 7.72
+  },
+  {
+   "word": " gel.",
+   "start": 7.72,
+   "end": 8.04
+  },
+  {
+   "word": " Stop.",
+   "start": 10.7,
+   "end": 11.68
+  },
+  {
+   "word": " Start.",
+   "start": 15.74,
+   "end": 16.38
+  }
+ ]
+}

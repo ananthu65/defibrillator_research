@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.8491830825805664,
+ "audio_s": 16.965,
+ "text": " One, stop. Continue CPR. It's generally others are a charging, applying ging. Stop CPR. Stop CPR.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " stop.",
+   "start": 0.4,
+   "end": 0.66
+  },
+  {
+   "word": " Continue",
+   "start": 1.02,
+   "end": 1.48
+  },
+  {
+   "word": " CPR.",
+   "start": 1.48,
+   "end": 1.86
+  },
+  {
+   "word": " It's",
+   "start": 2.26,
+   "end": 2.36
+  },
+  {
+   "word": " generally",
+   "start": 2.36,
+   "end": 2.7
+  },
+  {
+   "word": " others",
+   "start": 2.7,
+   "end": 3.34
+  },
+  {
+   "word": " are",
+   "start": 3.34,
+   "end": 3.58
+  },
+  {
+   "word": " a",
+   "start": 3.58,
+   "end": 3.8
+  },
+  {
+   "word": " charging,",
+   "start": 3.8,
+   "end": 4.84
+  },
+  {
+   "word": " applying",
+   "start": 5.62,
+   "end": 6.16
+  },
+  {
+   "word": " ging.",
+   "start": 6.16,
+   "end": 6.38
+  },
+  {
+   "word": " Stop",
+   "start": 8.0,
+   "end": 8.76
+  },
+  {
+   "word": " CPR.",
+   "start": 8.76,
+   "end": 9.12
+  },
+  {
+   "word": " Stop",
+   "start": 13.82,
+   "end": 14.58
+  },
+  {
+   "word": " CPR.",
+   "start": 14.58,
+   "end": 14.88
+  }
+ ]
+}

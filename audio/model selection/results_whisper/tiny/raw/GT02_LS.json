@@ -1,0 +1,87 @@
+{
+ "proc_s": 1.2584307193756104,
+ "audio_s": 17.9330625,
+ "text": " Pre-plown of Zinnervy, all stand clear, but with his fabricions, charging, applying do. Stop. Start.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "word": "-plown",
+   "start": 0.72,
+   "end": 0.9
+  },
+  {
+   "word": " of",
+   "start": 0.9,
+   "end": 1.18
+  },
+  {
+   "word": " Zinnervy,",
+   "start": 1.18,
+   "end": 1.78
+  },
+  {
+   "word": " all",
+   "start": 2.12,
+   "end": 2.18
+  },
+  {
+   "word": " stand",
+   "start": 2.18,
+   "end": 2.54
+  },
+  {
+   "word": " clear,",
+   "start": 2.54,
+   "end": 2.94
+  },
+  {
+   "word": " but",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "word": " with",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "word": " his",
+   "start": 3.6,
+   "end": 3.84
+  },
+  {
+   "word": " fabricions,",
+   "start": 3.84,
+   "end": 4.76
+  },
+  {
+   "word": " charging,",
+   "start": 5.12,
+   "end": 5.64
+  },
+  {
+   "word": " applying",
+   "start": 7.12,
+   "end": 7.34
+  },
+  {
+   "word": " do.",
+   "start": 7.34,
+   "end": 8.42
+  },
+  {
+   "word": " Stop.",
+   "start": 10.98,
+   "end": 11.3
+  },
+  {
+   "word": " Start.",
+   "start": 16.42,
+   "end": 16.66
+  }
+ ]
+}

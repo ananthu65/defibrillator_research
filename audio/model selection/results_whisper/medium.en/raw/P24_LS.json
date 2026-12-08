@@ -1,0 +1,92 @@
+{
+ "proc_s": 11.859415769577026,
+ "audio_s": 16.965,
+ "text": " One is stopped. Continue CPR. Oxygen array. Adverse array. Charging. Plunging. Stop CPR. Stop CPR. Stop CPR.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": " is",
+   "start": 0.26,
+   "end": 0.54
+  },
+  {
+   "word": " stopped.",
+   "start": 0.54,
+   "end": 0.9
+  },
+  {
+   "word": " Continue",
+   "start": 1.18,
+   "end": 1.46
+  },
+  {
+   "word": " CPR.",
+   "start": 1.46,
+   "end": 2.0
+  },
+  {
+   "word": " Oxygen",
+   "start": 2.34,
+   "end": 2.56
+  },
+  {
+   "word": " array.",
+   "start": 2.56,
+   "end": 2.86
+  },
+  {
+   "word": " Adverse",
+   "start": 3.32,
+   "end": 3.38
+  },
+  {
+   "word": " array.",
+   "start": 3.38,
+   "end": 3.82
+  },
+  {
+   "word": " Charging.",
+   "start": 4.34,
+   "end": 5.18
+  },
+  {
+   "word": " Plunging.",
+   "start": 5.94,
+   "end": 6.42
+  },
+  {
+   "word": " Stop",
+   "start": 7.98,
+   "end": 8.82
+  },
+  {
+   "word": " CPR.",
+   "start": 8.82,
+   "end": 9.22
+  },
+  {
+   "word": " Stop",
+   "start": 13.8,
+   "end": 14.64
+  },
+  {
+   "word": " CPR.",
+   "start": 14.64,
+   "end": 14.92
+  },
+  {
+   "word": " Stop",
+   "start": 16.1,
+   "end": 16.94
+  },
+  {
+   "word": " CPR.",
+   "start": 16.94,
+   "end": 16.94
+  }
+ ]
+}

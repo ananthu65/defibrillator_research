@@ -1,0 +1,22 @@
+{
+ "proc_s": 0.35108304023742676,
+ "audio_s": 23.13,
+ "text": " One is done.",
+ "words": [
+  {
+   "word": " One",
+   "start": 23.0,
+   "end": 23.04
+  },
+  {
+   "word": " is",
+   "start": 23.04,
+   "end": 23.06
+  },
+  {
+   "word": " done.",
+   "start": 23.06,
+   "end": 23.08
+  }
+ ]
+}

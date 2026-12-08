@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.8494164943695068,
+ "audio_s": 22.8633125,
+ "text": " Stop sleeping, yeah? People, it's such a many. Honestly, I'm charged. I'm playing gym. Stop. Stop sleeping.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " sleeping,",
+   "start": 0.58,
+   "end": 0.86
+  },
+  {
+   "word": " yeah?",
+   "start": 1.08,
+   "end": 1.14
+  },
+  {
+   "word": " People,",
+   "start": 2.18,
+   "end": 2.68
+  },
+  {
+   "word": " it's",
+   "start": 2.9,
+   "end": 3.02
+  },
+  {
+   "word": " such",
+   "start": 3.02,
+   "end": 3.1
+  },
+  {
+   "word": " a",
+   "start": 3.1,
+   "end": 3.22
+  },
+  {
+   "word": " many.",
+   "start": 3.22,
+   "end": 3.4
+  },
+  {
+   "word": " Honestly,",
+   "start": 4.46,
+   "end": 4.46
+  },
+  {
+   "word": " I'm",
+   "start": 5.4,
+   "end": 6.02
+  },
+  {
+   "word": " charged.",
+   "start": 6.02,
+   "end": 6.26
+  },
+  {
+   "word": " I'm",
+   "start": 7.44,
+   "end": 7.6
+  },
+  {
+   "word": " playing",
+   "start": 7.6,
+   "end": 7.76
+  },
+  {
+   "word": " gym.",
+   "start": 7.76,
+   "end": 8.04
+  },
+  {
+   "word": " Stop.",
+   "start": 10.3,
+   "end": 10.86
+  },
+  {
+   "word": " Stop",
+   "start": 19.42,
+   "end": 20.02
+  },
+  {
+   "word": " sleeping.",
+   "start": 20.02,
+   "end": 20.32
+  }
+ ]
+}

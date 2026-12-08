@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.7662954330444336,
+ "audio_s": 17.984,
+ "text": " Free floor goes in the way, all stand clear. Continue chest compressions, charging, applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " floor",
+   "start": 0.58,
+   "end": 0.78
+  },
+  {
+   "word": " goes",
+   "start": 0.78,
+   "end": 1.04
+  },
+  {
+   "word": " in",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "word": " the",
+   "start": 1.22,
+   "end": 1.32
+  },
+  {
+   "word": " way,",
+   "start": 1.32,
+   "end": 1.7
+  },
+  {
+   "word": " all",
+   "start": 2.12,
+   "end": 2.16
+  },
+  {
+   "word": " stand",
+   "start": 2.16,
+   "end": 2.5
+  },
+  {
+   "word": " clear.",
+   "start": 2.5,
+   "end": 3.4
+  },
+  {
+   "word": " Continue",
+   "start": 3.62,
+   "end": 3.76
+  },
+  {
+   "word": " chest",
+   "start": 3.76,
+   "end": 4.06
+  },
+  {
+   "word": " compressions,",
+   "start": 4.06,
+   "end": 5.38
+  },
+  {
+   "word": " charging,",
+   "start": 5.94,
+   "end": 6.46
+  },
+  {
+   "word": " applying",
+   "start": 7.9,
+   "end": 8.1
+  },
+  {
+   "word": " gel.",
+   "start": 8.1,
+   "end": 8.72
+  },
+  {
+   "word": " Stop.",
+   "start": 11.0,
+   "end": 11.04
+  },
+  {
+   "word": " Start.",
+   "start": 15.8,
+   "end": 16.6
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "proc_s": 0.9461793899536133,
+ "audio_s": 22.4426875,
+ "text": " Continue CPR, other side. Larynx cherry. Start CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": " CPR,",
+   "start": 0.48,
+   "end": 0.96
+  },
+  {
+   "word": " other",
+   "start": 1.14,
+   "end": 1.34
+  },
+  {
+   "word": " side.",
+   "start": 1.34,
+   "end": 1.56
+  },
+  {
+   "word": " Larynx",
+   "start": 4.86,
+   "end": 5.82
+  },
+  {
+   "word": " cherry.",
+   "start": 5.82,
+   "end": 6.08
+  },
+  {
+   "word": " Start",
+   "start": 8.0,
+   "end": 8.74
+  },
+  {
+   "word": " CPR.",
+   "start": 8.74,
+   "end": 9.2
+  },
+  {
+   "word": " Continue",
+   "start": 19.4,
+   "end": 19.88
+  },
+  {
+   "word": " CPR.",
+   "start": 19.88,
+   "end": 20.34
+  }
+ ]
+}

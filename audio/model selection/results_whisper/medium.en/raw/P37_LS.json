@@ -1,0 +1,52 @@
+{
+ "proc_s": 1.757007122039795,
+ "audio_s": 22.4426875,
+ "text": " Continue CPR others away. Carrying cherry. CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "word": " CPR",
+   "start": 0.54,
+   "end": 1.0
+  },
+  {
+   "word": " others",
+   "start": 1.0,
+   "end": 1.4
+  },
+  {
+   "word": " away.",
+   "start": 1.4,
+   "end": 2.1
+  },
+  {
+   "word": " Carrying",
+   "start": 5.18,
+   "end": 5.68
+  },
+  {
+   "word": " cherry.",
+   "start": 5.68,
+   "end": 6.18
+  },
+  {
+   "word": " CPR.",
+   "start": 8.52,
+   "end": 9.22
+  },
+  {
+   "word": " Continue",
+   "start": 17.58,
+   "end": 18.98
+  },
+  {
+   "word": " CPR.",
+   "start": 18.98,
+   "end": 20.38
+  }
+ ]
+}

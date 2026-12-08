@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.43749451637268066,
+ "audio_s": 18.83,
+ "kept_s": 6.472,
+ "text": " Oxygen and it can reduce it here Stove Stand",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.5,
+   "prob": 0.575
+  },
+  {
+   "word": " and",
+   "start": 0.5,
+   "end": 0.68,
+   "prob": 0.155
+  },
+  {
+   "word": " it",
+   "start": 0.68,
+   "end": 0.8,
+   "prob": 0.218
+  },
+  {
+   "word": " can",
+   "start": 0.8,
+   "end": 1.0,
+   "prob": 0.559
+  },
+  {
+   "word": " reduce",
+   "start": 1.0,
+   "end": 1.3,
+   "prob": 0.244
+  },
+  {
+   "word": " it",
+   "start": 1.3,
+   "end": 1.54,
+   "prob": 0.202
+  },
+  {
+   "word": " here",
+   "start": 1.54,
+   "end": 1.8,
+   "prob": 0.91
+  },
+  {
+   "word": " Stove",
+   "start": 3.8,
+   "end": 4.32,
+   "prob": 0.226
+  },
+  {
+   "word": " Stand",
+   "start": 5.32,
+   "end": 5.84,
+   "prob": 0.135
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "proc_s": 10.319398164749146,
+ "audio_s": 19.2,
+ "text": " I am turning the CPU on, it is generally addressed the way I am going to charge an F Stop. Stop. Stop. Stop. Stop.",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": " am",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": " turning",
+   "start": 0.24,
+   "end": 0.24
+  },
+  {
+   "word": " the",
+   "start": 0.24,
+   "end": 0.38
+  },
+  {
+   "word": " CPU",
+   "start": 0.38,
+   "end": 0.58
+  },
+  {
+   "word": " on,",
+   "start": 0.58,
+   "end": 0.94
+  },
+  {
+   "word": " it",
+   "start": 1.14,
+   "end": 1.3
+  },
+  {
+   "word": " is",
+   "start": 1.3,
+   "end": 1.42
+  },
+  {
+   "word": " generally",
+   "start": 1.42,
+   "end": 1.68
+  },
+  {
+   "word": " addressed",
+   "start": 1.68,
+   "end": 2.36
+  },
+  {
+   "word": " the",
+   "start": 2.36,
+   "end": 2.62
+  },
+  {
+   "word": " way",
+   "start": 2.62,
+   "end": 2.76
+  },
+  {
+   "word": " I",
+   "start": 2.76,
+   "end": 3.28
+  },
+  {
+   "word": " am",
+   "start": 3.28,
+   "end": 3.32
+  },
+  {
+   "word": " going",
+   "start": 3.32,
+   "end": 3.46
+  },
+  {
+   "word": " to",
+   "start": 3.46,
+   "end": 3.56
+  },
+  {
+   "word": " charge",
+   "start": 3.56,
+   "end": 3.9
+  },
+  {
+   "word": " an",
+   "start": 3.9,
+   "end": 6.48
+  },
+  {
+   "word": " F",
+   "start": 6.48,
+   "end": 7.32
+  },
+  {
+   "word": " Stop.",
+   "start": 8.72,
+   "end": 10.0
+  },
+  {
+   "word": " Stop.",
+   "start": 13.56,
+   "end": 14.84
+  },
+  {
+   "word": " Stop.",
+   "start": 16.94,
+   "end": 17.14
+  },
+  {
+   "word": " Stop.",
+   "start": 17.58,
+   "end": 17.72
+  },
+  {
+   "word": " Stop.",
+   "start": 19.12,
+   "end": 19.18
+  }
+ ]
+}

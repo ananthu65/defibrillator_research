@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.4174258708953857,
+ "audio_s": 33.024,
+ "text": " In a way others will be continuing CPR under a mode of charge. CPS stop. Um...",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " a",
+   "start": 0.14,
+   "end": 0.36
+  },
+  {
+   "word": " way",
+   "start": 0.36,
+   "end": 0.58
+  },
+  {
+   "word": " others",
+   "start": 0.58,
+   "end": 1.08
+  },
+  {
+   "word": " will",
+   "start": 1.08,
+   "end": 1.36
+  },
+  {
+   "word": " be",
+   "start": 1.36,
+   "end": 1.8
+  },
+  {
+   "word": " continuing",
+   "start": 1.8,
+   "end": 2.46
+  },
+  {
+   "word": " CPR",
+   "start": 2.46,
+   "end": 3.02
+  },
+  {
+   "word": " under",
+   "start": 3.02,
+   "end": 3.8
+  },
+  {
+   "word": " a",
+   "start": 3.8,
+   "end": 4.12
+  },
+  {
+   "word": " mode",
+   "start": 4.12,
+   "end": 4.12
+  },
+  {
+   "word": " of",
+   "start": 4.12,
+   "end": 4.38
+  },
+  {
+   "word": " charge.",
+   "start": 4.38,
+   "end": 4.76
+  },
+  {
+   "word": " CPS",
+   "start": 9.75,
+   "end": 10.22
+  },
+  {
+   "word": " stop.",
+   "start": 10.22,
+   "end": 10.76
+  },
+  {
+   "word": " Um...",
+   "start": 25.48,
+   "end": 26.88
+  }
+ ]
+}

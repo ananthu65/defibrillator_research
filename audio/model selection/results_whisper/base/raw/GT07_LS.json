@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.5919787883758545,
+ "audio_s": 17.473125,
+ "text": " Free flight oxygen away, all stand clear, continue test compressions, charging, applying tail, stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " flight",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": " oxygen",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "word": " away,",
+   "start": 0.8,
+   "end": 1.16
+  },
+  {
+   "word": " all",
+   "start": 1.98,
+   "end": 2.3
+  },
+  {
+   "word": " stand",
+   "start": 2.3,
+   "end": 2.6
+  },
+  {
+   "word": " clear,",
+   "start": 2.6,
+   "end": 2.98
+  },
+  {
+   "word": " continue",
+   "start": 3.22,
+   "end": 3.46
+  },
+  {
+   "word": " test",
+   "start": 3.46,
+   "end": 3.74
+  },
+  {
+   "word": " compressions,",
+   "start": 3.74,
+   "end": 4.38
+  },
+  {
+   "word": " charging,",
+   "start": 5.0,
+   "end": 5.88
+  },
+  {
+   "word": " applying",
+   "start": 6.64,
+   "end": 7.94
+  },
+  {
+   "word": " tail,",
+   "start": 7.94,
+   "end": 8.26
+  },
+  {
+   "word": " stop,",
+   "start": 13.74,
+   "end": 14.76
+  },
+  {
+   "word": " start.",
+   "start": 14.76,
+   "end": 15.78
+  }
+ ]
+}

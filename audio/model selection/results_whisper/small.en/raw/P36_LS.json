@@ -1,0 +1,112 @@
+{
+ "proc_s": 1.7501392364501953,
+ "audio_s": 18.624,
+ "text": " I will see you guys later. Can you see here? Charming. A plane jet. Stop, see here. Can you see here?",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " will",
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "word": " see",
+   "start": 0.46,
+   "end": 0.76
+  },
+  {
+   "word": " you",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": " guys",
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "word": " later.",
+   "start": 1.1,
+   "end": 1.72
+  },
+  {
+   "word": " Can",
+   "start": 2.0,
+   "end": 2.1
+  },
+  {
+   "word": " you",
+   "start": 2.1,
+   "end": 2.28
+  },
+  {
+   "word": " see",
+   "start": 2.28,
+   "end": 2.58
+  },
+  {
+   "word": " here?",
+   "start": 2.58,
+   "end": 2.98
+  },
+  {
+   "word": " Charming.",
+   "start": 3.16,
+   "end": 3.56
+  },
+  {
+   "word": " A",
+   "start": 5.12,
+   "end": 5.38
+  },
+  {
+   "word": " plane",
+   "start": 5.38,
+   "end": 5.78
+  },
+  {
+   "word": " jet.",
+   "start": 5.78,
+   "end": 6.24
+  },
+  {
+   "word": " Stop,",
+   "start": 9.34,
+   "end": 9.78
+  },
+  {
+   "word": " see",
+   "start": 10.0,
+   "end": 10.08
+  },
+  {
+   "word": " here.",
+   "start": 10.08,
+   "end": 10.44
+  },
+  {
+   "word": " Can",
+   "start": 15.14,
+   "end": 15.72
+  },
+  {
+   "word": " you",
+   "start": 15.72,
+   "end": 15.9
+  },
+  {
+   "word": " see",
+   "start": 15.9,
+   "end": 16.1
+  },
+  {
+   "word": " here?",
+   "start": 16.1,
+   "end": 16.38
+  }
+ ]
+}

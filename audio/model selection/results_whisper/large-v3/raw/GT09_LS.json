@@ -1,0 +1,77 @@
+{
+ "proc_s": 3.75449275970459,
+ "audio_s": 17.984,
+ "text": " Free flowing concatenate all stand clear Continue chest compressions Charging Applying gel Stop Start",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " flowing",
+   "start": 0.38,
+   "end": 0.64
+  },
+  {
+   "word": " concatenate",
+   "start": 0.64,
+   "end": 1.16
+  },
+  {
+   "word": " all",
+   "start": 1.16,
+   "end": 1.6
+  },
+  {
+   "word": " stand",
+   "start": 1.6,
+   "end": 2.16
+  },
+  {
+   "word": " clear",
+   "start": 2.16,
+   "end": 2.56
+  },
+  {
+   "word": " Continue",
+   "start": 2.56,
+   "end": 3.54
+  },
+  {
+   "word": " chest",
+   "start": 3.54,
+   "end": 3.88
+  },
+  {
+   "word": " compressions",
+   "start": 3.88,
+   "end": 4.6
+  },
+  {
+   "word": " Charging",
+   "start": 4.6,
+   "end": 6.12
+  },
+  {
+   "word": " Applying",
+   "start": 7.0,
+   "end": 8.02
+  },
+  {
+   "word": " gel",
+   "start": 8.02,
+   "end": 8.3
+  },
+  {
+   "word": " Stop",
+   "start": 9.6,
+   "end": 10.68
+  },
+  {
+   "word": " Start",
+   "start": 12.04,
+   "end": 13.12
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "proc_s": 3.249845504760742,
+ "audio_s": 17.73,
+ "text": " One. Continue, see here. Oxygen away. Adverse away. Charging. Addering gel. Stop. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " Continue,",
+   "start": 0.8,
+   "end": 0.8
+  },
+  {
+   "word": " see",
+   "start": 1.1,
+   "end": 1.1
+  },
+  {
+   "word": " here.",
+   "start": 1.1,
+   "end": 1.52
+  },
+  {
+   "word": " Oxygen",
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "word": " away.",
+   "start": 2.48,
+   "end": 2.72
+  },
+  {
+   "word": " Adverse",
+   "start": 3.06,
+   "end": 3.22
+  },
+  {
+   "word": " away.",
+   "start": 3.22,
+   "end": 3.68
+  },
+  {
+   "word": " Charging.",
+   "start": 4.44,
+   "end": 4.9
+  },
+  {
+   "word": " Addering",
+   "start": 6.04,
+   "end": 6.36
+  },
+  {
+   "word": " gel.",
+   "start": 6.36,
+   "end": 6.66
+  },
+  {
+   "word": " Stop.",
+   "start": 7.92,
+   "end": 8.22
+  },
+  {
+   "word": " Start.",
+   "start": 13.94,
+   "end": 14.38
+  }
+ ]
+}

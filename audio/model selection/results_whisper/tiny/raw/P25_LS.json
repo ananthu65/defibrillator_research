@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.318197250366211,
+ "audio_s": 18.865,
+ "text": " Mark, the SPA oxygenary can be CPR. Charge, have lenge in it. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " Mark,",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " the",
+   "start": 0.62,
+   "end": 0.7
+  },
+  {
+   "word": " SPA",
+   "start": 0.7,
+   "end": 0.9
+  },
+  {
+   "word": " oxygenary",
+   "start": 0.9,
+   "end": 1.7
+  },
+  {
+   "word": " can",
+   "start": 1.7,
+   "end": 2.2
+  },
+  {
+   "word": " be",
+   "start": 2.2,
+   "end": 2.38
+  },
+  {
+   "word": " CPR.",
+   "start": 2.38,
+   "end": 3.08
+  },
+  {
+   "word": " Charge,",
+   "start": 4.78,
+   "end": 5.58
+  },
+  {
+   "word": " have",
+   "start": 5.86,
+   "end": 5.96
+  },
+  {
+   "word": " lenge",
+   "start": 5.96,
+   "end": 6.16
+  },
+  {
+   "word": " in",
+   "start": 6.16,
+   "end": 7.7
+  },
+  {
+   "word": " it.",
+   "start": 7.7,
+   "end": 8.98
+  },
+  {
+   "word": " Stop",
+   "start": 9.24,
+   "end": 9.38
+  },
+  {
+   "word": " CPR.",
+   "start": 9.38,
+   "end": 10.1
+  },
+  {
+   "word": " Start.",
+   "start": 16.46,
+   "end": 16.6
+  }
+ ]
+}

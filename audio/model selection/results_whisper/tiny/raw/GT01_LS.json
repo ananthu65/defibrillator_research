@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.9838948249816895,
+ "audio_s": 16.896,
+ "text": " Free fluid oxygen level, all stand clear, 30-view test compressions, charging, applying to stop, start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": " fluid",
+   "start": 0.36,
+   "end": 0.54
+  },
+  {
+   "word": " oxygen",
+   "start": 0.54,
+   "end": 0.88
+  },
+  {
+   "word": " level,",
+   "start": 0.88,
+   "end": 1.36
+  },
+  {
+   "word": " all",
+   "start": 1.7,
+   "end": 1.88
+  },
+  {
+   "word": " stand",
+   "start": 1.88,
+   "end": 2.18
+  },
+  {
+   "word": " clear,",
+   "start": 2.18,
+   "end": 2.58
+  },
+  {
+   "word": " 30",
+   "start": 3.02,
+   "end": 3.12
+  },
+  {
+   "word": "-view",
+   "start": 3.12,
+   "end": 3.3
+  },
+  {
+   "word": " test",
+   "start": 3.3,
+   "end": 3.54
+  },
+  {
+   "word": " compressions,",
+   "start": 3.54,
+   "end": 4.5
+  },
+  {
+   "word": " charging,",
+   "start": 4.78,
+   "end": 5.0
+  },
+  {
+   "word": " applying",
+   "start": 6.36,
+   "end": 7.04
+  },
+  {
+   "word": " to",
+   "start": 7.04,
+   "end": 7.72
+  },
+  {
+   "word": " stop,",
+   "start": 7.72,
+   "end": 10.68
+  },
+  {
+   "word": " start.",
+   "start": 14.22,
+   "end": 14.9
+  }
+ ]
+}

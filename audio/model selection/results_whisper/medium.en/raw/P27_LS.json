@@ -1,0 +1,97 @@
+{
+ "proc_s": 3.870999813079834,
+ "audio_s": 17.5983125,
+ "text": " What? Stop. Continue CPR. It's a human error. Others say that you're... charging... or changing... Stop CPR. Stop.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " Stop.",
+   "start": 0.82,
+   "end": 0.9
+  },
+  {
+   "word": " Continue",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "word": " CPR.",
+   "start": 1.14,
+   "end": 1.62
+  },
+  {
+   "word": " It's",
+   "start": 1.94,
+   "end": 2.08
+  },
+  {
+   "word": " a",
+   "start": 2.08,
+   "end": 2.14
+  },
+  {
+   "word": " human",
+   "start": 2.14,
+   "end": 2.24
+  },
+  {
+   "word": " error.",
+   "start": 2.24,
+   "end": 2.5
+  },
+  {
+   "word": " Others",
+   "start": 2.86,
+   "end": 2.86
+  },
+  {
+   "word": " say",
+   "start": 2.86,
+   "end": 3.08
+  },
+  {
+   "word": " that",
+   "start": 3.08,
+   "end": 3.24
+  },
+  {
+   "word": " you're...",
+   "start": 3.24,
+   "end": 4.18
+  },
+  {
+   "word": " charging...",
+   "start": 4.18,
+   "end": 5.28
+  },
+  {
+   "word": " or",
+   "start": 5.28,
+   "end": 5.34
+  },
+  {
+   "word": " changing...",
+   "start": 5.34,
+   "end": 6.0
+  },
+  {
+   "word": " Stop",
+   "start": 8.34,
+   "end": 9.04
+  },
+  {
+   "word": " CPR.",
+   "start": 9.04,
+   "end": 9.38
+  },
+  {
+   "word": " Stop.",
+   "start": 14.72,
+   "end": 15.42
+  }
+ ]
+}

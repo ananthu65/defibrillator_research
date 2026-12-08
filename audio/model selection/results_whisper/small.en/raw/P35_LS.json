@@ -1,0 +1,67 @@
+{
+ "proc_s": 1.3509936332702637,
+ "audio_s": 22.9950625,
+ "text": " Oxygen away, continuous EPR, others away. Plan G. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.6
+  },
+  {
+   "word": " away,",
+   "start": 0.6,
+   "end": 0.88
+  },
+  {
+   "word": " continuous",
+   "start": 1.08,
+   "end": 1.42
+  },
+  {
+   "word": " EPR,",
+   "start": 1.42,
+   "end": 1.94
+  },
+  {
+   "word": " others",
+   "start": 2.16,
+   "end": 2.3
+  },
+  {
+   "word": " away.",
+   "start": 2.3,
+   "end": 3.1
+  },
+  {
+   "word": " Plan",
+   "start": 4.6,
+   "end": 4.92
+  },
+  {
+   "word": " G.",
+   "start": 4.92,
+   "end": 5.26
+  },
+  {
+   "word": " Stop",
+   "start": 10.06,
+   "end": 10.58
+  },
+  {
+   "word": " CPR.",
+   "start": 10.58,
+   "end": 11.1
+  },
+  {
+   "word": " Start",
+   "start": 19.74,
+   "end": 20.26
+  },
+  {
+   "word": " CPR.",
+   "start": 20.26,
+   "end": 20.68
+  }
+ ]
+}

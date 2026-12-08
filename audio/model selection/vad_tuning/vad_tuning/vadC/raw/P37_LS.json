@@ -1,0 +1,54 @@
+{
+ "proc_s": 0.8950021266937256,
+ "audio_s": 22.4426875,
+ "kept_s": 6.16,
+ "kept_ranges": [
+  [
+   0.0,
+   3.57
+  ],
+  [
+   19.31,
+   21.4
+  ]
+ ],
+ "text": " Continue CPR. Address away. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.46,
+   "prob": 0.248
+  },
+  {
+   "word": " CPR.",
+   "start": 0.46,
+   "end": 0.96,
+   "prob": 0.995
+  },
+  {
+   "word": " Address",
+   "start": 1.16,
+   "end": 1.5,
+   "prob": 0.305
+  },
+  {
+   "word": " away.",
+   "start": 1.5,
+   "end": 1.8,
+   "prob": 0.522
+  },
+  {
+   "word": " Continue",
+   "start": 3.76,
+   "end": 4.44,
+   "prob": 0.977
+  },
+  {
+   "word": " CPR.",
+   "start": 4.44,
+   "end": 4.88,
+   "prob": 0.998
+  }
+ ]
+}

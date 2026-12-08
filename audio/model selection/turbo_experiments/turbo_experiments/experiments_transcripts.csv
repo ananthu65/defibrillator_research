@@ -1,0 +1,333 @@
+file,manual_text,plain,vad,prompt1,prompt2,vad_prompt1,vad_prompt2
+P01_LS,continue cpr,contains cpr *,continue cpr,continue cpr,contains cpr *,continue cpr,continue cpr
+P01_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+P01_LS,others away,others away,others away,others away,others away,others away,others away
+P01_LS,charging,charging,charging,charging,charging,charging,charging
+P01_LS,applying gel,applying gel,applying jail *,applying gel,applying gel,applying gel,applying gel
+P01_LS,stop,stop,stop,stop,stop,stop,stop
+P01_LS,start,start,start,start,start,start,start
+P02_LS,stop cpr,start cpr *,start cpr *,start cpr *,start cpr *,start cpr *,cpr *
+P02_LS,free flowing oxygen away,people oxygen honey *,prepo oxygen honey *,people oxygen away *,free flowing oxygen away,people oxygen away *,free flowing oxygen away
+P02_LS,others away,others honey *,others honey *,others away,others away,others away,others away
+P02_LS,charge,charge,charge,charge,charge,charge, *
+P02_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+P02_LS,stop,stop,stop,stop,stop,stop, *
+P02_LS,stop cpr,start cpr *,start cpr *,start cpr *,start cpr *,start cpr *,stop start *
+P03_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+P03_LS,continue cpr,continue cpr,continuing cpr *,continue cpr,continue cpr,continue cpr,continue cpr
+P03_LS,others away, *, *,others away, *,others away, *
+P03_LS,charging,charging,charging,charging,charging,charging,charging
+P03_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+P03_LS,stop,stop,stop,stop,stop,stop,stop
+P03_LS,start, *,start, *, *,start,start
+P04_LS,oxygen away,oxygen away,oxygen away,oxygen away, *,oxygen away, *
+P04_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P04_LS,applying gel,applying gel,plant gel *,applying gel,applying gel,applying gel,applying gel
+P04_LS,charging, *, *, *, *, *, *
+P04_LS,stop,stop,stop,stop,stop,stop,stop
+P04_LS,delivery shock,in shock *,in shock *,delivering shock *,in shock *,delivering shock *, *
+P04_LS,continue,continue,continue,continue,continue,continue,continue
+P05_LS,one start,one start,one *,one start,one start,one start,one start
+P05_LS,oxygen away,oxygen away, *,oxygen away,oxygen away,oxygen away,oxygen away
+P05_LS,continue chest compressions,continuous compressions *, *,continue this compression *,continue chest compressions,continue test compressions *,continue chest compressions
+P05_LS,charging,charging, *,charging,charging,charging,charging
+P05_LS,applying gel, *, *,applying gel,applying gel,applying gel,applying gel
+P05_LS,stop cpu,stop *, *,stop cpr *,stop *,stop cpr *,stop *
+P05_LS,delivering shock, *, *,delivering shock, *,delivering shock, *
+P05_LS,continue,continue, *,continue,continue,continue,continue
+P06_LS,one start,one this *, *, *,one this *, *,one this *
+P06_LS,oxygen away,oxygen away,oxygen away, *,oxygen away, *,oxygen away
+P06_LS,continue cpr,continue cpr,continue cpr, *,continue cpr, *,continue cpr
+P06_LS,charging,charging,charging, *,charging, *,charging
+P06_LS,applying gel, *,the gel *, *,applying gel, *,the gel *
+P06_LS,cpr remaining,cpr away *,cpr away *, *,cpr away *, *,cpr away *
+P06_LS,point cpu other shock,to deliver the shock *,to delay the shock *, *,to deliver the shock *, *,to delay the shock *
+P06_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P07_LS,start,start,start,start, *, *, *
+P07_LS,continue chest compressions,continuous as compressions *,continuous s compressions *,continuous compressions *,continue chest compressions,continue cpr continue *,continue chest compressions
+P07_LS,free flowing oxygen away,free blowing oxygen away *,free blowing oxygen away *,pre blown oxygen away *,free flowing oxygen away,pre blowing oxygen away *,free flowing oxygen away
+P07_LS,charging,charging,charging,charging,charging,charging,charging
+P07_LS,applying gel,applying zero *, *,applying gel,applying gel,applying gel,applying gel
+P07_LS,stop,stop,stop,stop,stop,stop,stop
+P07_LS,delivering shock,delivering shock,deluring shock *,delivering shock,delivering shock,delivering shock,delivering shock
+P07_LS,start,start,start,start,start,start,start
+P08_LS,one start,one start,one *,one start,one start,one start,one start
+P08_LS,oxygen away,oxygen *, *,oxygen away,oxygen away,oxygen away,oxygen away
+P08_LS,continue cpr,continue cpr, *,continue cpr,continue cpr,continue cpr,continue cpr
+P08_LS,charging, *, *, *, *, *, *
+P08_LS,applying gel, *, *,apply gel *,apply gel *,apply gel *,apply gel *
+P08_LS,stop,stop, *,stop,stop,stop,stop
+P08_LS,start,start,start,start,start,start,start
+P09_LS,one start,one start,one start,one start,one start,one start, *
+P09_LS,oxygen away, *, *, *, *, *, *
+P09_LS,continue cpr,continuing cpr *,continuing cpr *,continue cpr,continuing cpr *,continue cpr,continue cpr
+P09_LS,charging,charging,charging,charging,charging,charging,charging
+P09_LS,stop,stop,stop,stop,stop,stop,stop
+P09_LS,start,start,start,start,start,start,start
+P10_LS,one start,one *, *, *, *, *, *
+P10_LS,start, *, *, *, *, *, *
+P10_LS,oxygen away,oxygen away, *,oxygen away,oxygen away,oxygen away,oxygen away
+P10_LS,cpr continue,cpr continue, *,cpr continue,cpr continue,cpr continue,cpr continue
+P10_LS,cpr away,cpr away, *,cpr away,cpr away,cpr *,cpr away
+P10_LS,continue cpr,continue thank *, *,continue cpr,continue *,continue cpr,continue *
+P11_LS,oxygen away, *,oxygen away,oxygen away, *,oxygen away,oxygen *
+P11_LS,compressions away, *,this away *,others away *, *,others away *,away *
+P11_LS,continue cpr, *,continue cpr,continue cpr, *,continue cpr,continue cpr
+P11_LS,charging, *,charging,charging, *,charging,charging
+P11_LS,applying gel, *,applying gel,applying gel, *,applying gel,applying gel
+P11_LS,stop cpr,stop *,stop cpr,stop *,stop *,stop cpr,stop cpr
+P11_LS,others continue cpr, *,continue music *,cpr *, *,continue music *,continue music *
+P12_LS,oxygen away,oxygen level *,oxygen to *,oxygen level *,oxygen level *,oxygen level *,oxygen level *
+P12_LS,all away,all in *,all of *,all in *,all in *,all in *,all in *
+P12_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P12_LS,charging,charging,charging,charging,charging,charging,charging
+P12_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P13_LS,continue chest compressions,continue chest compression *,continue chest compression *,continue chest compression *,continue chest compressions,continue chest compression *,continue chest compressions
+P13_LS,free flow oxygen away,speed flow oxygen away *,speed flow oxygen away *,speed flow oxygen away *,free flowing oxygen away *,speed flow oxygen away *,free flowing oxygen away *
+P13_LS,everyone away,everyone away,everyone away,everyone away,everyone away,everyone away,everyone away
+P13_LS,stop,stop,stop,stop,stop,stop,stop
+P13_LS,continue,continue,continue,continue,continue,continue,continue
+P14_LS,oxygen away, *,oxygen *,oxygen away,oxygen is *,oxygen and *,oxygen *
+P14_LS,continue cpr, *, *,continue cpr,continue cpr,continue cpr, *
+P14_LS,stop,stop, *,stop,stop,stop,stop
+P14_LS,start, *, *, *, *, *, *
+P15_LS,oxygen away, *, *,oxygen away,oxygen away,oxygen away,oxygen away
+P15_LS,continue cpr, *, *,continue cpr,continue save *,continue cpr,continue cpr
+P15_LS,applying gel, *, *,applying gel,applying gel, *, *
+P15_LS,stop,stop,stop,stop,stop,stop,stop
+P15_LS,continue cpr,continue *, *,continue cpr,continue save *,continue cpr,continue cpr
+P16_LS,oxygen away, *, *, *, *, *, *
+P16_LS,others away, *, *, *, *, *, *
+P16_LS,continue cpr, *, *, *, *, *, *
+P16_LS,charge, *, *, *, *, *, *
+P16_LS,gel, *, *, *, *, *, *
+P16_LS,stop cpr, *,stop *,stop *,stop *,stop *,stop *
+P16_LS,continue cpr, *, *, *, *, *, *
+P17_LS,continue cpr, *, *,continue cpr,continue to cpr *,continue cpr,continue cpr
+P17_LS,oxygen away, *, *,oxygen away,oxygen *,oxygen away,oxygen away
+P17_LS,others away, *, *,others away,away *,others away,others away
+P17_LS,stop cpr, *, *,stop *,stop cpr,stop *,stop cpr
+P17_LS,start cpr, *, *,cpr *,start cpr,cpr *,stop cpr *
+P18_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P18_LS,oxygen away,oxygen *,oxygen *,oxygen away,oxygen *,oxygen away,oxygen *
+P18_LS,others away,away *,away *,others away,away *,others away,away *
+P18_LS,charge,charge,charge,charge,charge, *,charge
+P18_LS,applying gel, *, *,applying gel,applying gel,applying gel,applying gel
+P18_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P18_LS,start, *,start, *, *,start,start
+P19_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P19_LS,oxygen away,oxygen level *,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P19_LS,other away,other survey *,other survey *,others away *,other *,others away *,other *
+P19_LS,charge,charge,charge, *, *, *, *
+P19_LS,cpr away, *,cpr *,cpr away,cp away *,cpr *,cpr *
+P19_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P20_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P20_LS,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P20_LS,others away,others away,others away,others away,others away,others away,others away
+P20_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P20_LS,start cpr,start *,start *,start cpr,start cpr,start cpr,start cpr
+P21_LS,oxygen away,oxygen negative *, *,oxygen away,oxygen away,oxygen away,oxygen away
+P21_LS,continue cpr,continuous cpr *, *,continue cpr,continue cpr,continue cpr,continue cpr
+P21_LS,others away,others other *, *,others away, *,others away, *
+P21_LS,charge,charge, *,charge,charge,charge,charge
+P21_LS,applying gel,applying gel, *,applying gel,applying gel,applying gel,applying gel
+P21_LS,stop cpr,stop cpr, *,stop cpr,stop cpr,stop cpr,stop cpr
+P21_LS,start,start,start,start,start,start,start
+P22_LS,oxygen away, *, *,oxygen away,oxygen away,oxygen away,oxygen away
+P22_LS,continue cpr, *, *,continue cpr,continue cpr,continue cpr,continue cpr
+P22_LS,others away, *, *,others away,others away,others away,others away
+P22_LS,charging, *, *,charging,charging,charging,charging
+P22_LS,stop cpr, *, *,stop cpr,stop cpr,stop cpr,stop cpr
+P22_LS,start, *, *, *, *, *, *
+P23_LS,start, *, *, *, *, *, *
+P23_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P23_LS,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P23_LS,everyone away,everyone away,everyone away,everyone away,everyone away,everyone away,everyone away
+P23_LS,charging,charging,charging,charging,charging,charging,charging
+P23_LS,applying gel, *, *,applying gel,applying gel,applying gel,applying gel
+P23_LS,cpr away,cpr away,cpr away,cpr away,cpr away,cpr away,cpr away
+P23_LS,start,start,start,start,start,start,start
+P24_LS,one start,one *,one step *,one stand *, *, *, *
+P24_LS,continue cpr, *,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P24_LS,oxygen away, *, *,oxygen away,oxygen *,oxygen away,oxygen *
+P24_LS,others away, *, *,others away,away *,others away,away *
+P24_LS,charging, *,charging,charging,charging,charging,charging
+P24_LS,applying gel, *, *,applying gel,applying gel,applying gel,applying gel
+P24_LS,stop cpr, *,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P24_LS,start cpr, *,stop cpr *,stop cpr *,stop cpr *,start cpr,start cpr
+P25_LS,one start,one start,one step *,one step *,one start, *,one step *
+P25_LS,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P25_LS,continue cpr,do cpr *,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P25_LS,charge,charge,charge,charge,charge,charge,charge
+P25_LS,applying gel, *, *,apply gel *,apply gel *,applying gel,applying gel
+P25_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P25_LS,start,start,start,start,start,start,start
+P26_LS,start, *, *, *, *, *, *
+P26_LS,oxygen,oxygen,oxygen,oxygen,oxygen,oxygen,oxygen
+P26_LS,others away, *, *,other away *, *,other away *, *
+P26_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P26_LS,charging,charging,charging,charging,charging,charging,charging
+P26_LS,applying gel, *, *,applying gel,applying gel,applying gel,applying gel
+P26_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P26_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P27_LS,one start,one *,one *,one stop *, *, *, *
+P27_LS,continue cpr, *, *,continue cpr,continue cpr,continue cpr,continue cpr
+P27_LS,oxygen away, *, *,oxygen away, *,exygen away *, *
+P27_LS,others away, *, *,others away, *,others away, *
+P27_LS,charging, *, *,charging,charging,charging,charging
+P27_LS,applying gel, *, *,applying gel,applying gel,applying gel,applying gel
+P27_LS,stop cpr, *, *,stop *,stop *,stop cpr,stop cpr
+P27_LS,start cpr, *, *,cpr *,cpr *,start cpr,start *
+P28_LS,one,one,one,one,one,one,one
+P28_LS,oxygen away, *, *, *, *,oxygen away, *
+P28_LS,continue cpr, *, *, *, *,continue cpr,continue cpr
+P28_LS,others away, *, *, *, *,address away *, *
+P28_LS,charging, *, *, *, *,charging,charging
+P28_LS,applying gel, *, *, *, *,applying gel,applying gel
+P28_LS,stop cpr, *, *, *, *,stop cpr,stop cpr
+P28_LS,continue cpr, *, *, *, *,continue *,continue *
+P29_LS,one,one,one,one,one,one,one
+P29_LS,continue cpr,caduce cpr *,caduce cpr *,continue cpr,continue *,continue cpr,continue cpr
+P29_LS,oxygen away, *, *,oxygen away, *,oxygen *,oxygen away
+P29_LS,everyone away, *, *,you away *, *,away *,abbey away *
+P29_LS,charging, *, *, *, *, *, *
+P29_LS,applying gel, *, *,applying gel, *,applying gel,applying gel
+P29_LS,stop cpr,stop cpr,stop *,stop cpr, *,stop cpr,stop cpr
+P29_LS,start cpr,start *,cpr *,start cpr,cpr *,start *,start *
+P30_LS,one,one,one, *,one, *,one
+P30_LS,continue cpr,today cpr *,today cpr *,continue cpr,continue cpr,continue cpr,continue cpr
+P30_LS,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P30_LS,others away,others away,others away,others away,address away *,others away,others away
+P30_LS,charging,charging,charging,charging,charging,charging,charging
+P30_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+P30_LS,stop,stop,stop,stop,stop,stop,stop
+P30_LS,start,start,start,start,start,start,start
+P31_LS,away, *, *, *, *, *, *
+P31_LS,others away,others are *,others say *,others away,others will *,others away,others will *
+P31_LS,continue chest compression,continue testing the *,continue to test *,continue cpr *,continue chest compressions *,continue cpr *,continue to test *
+P31_LS,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge
+P31_LS,i am applying gel,i am going to *,i am going to *,applying gel *, *,applying gel *,applying gel *
+P31_LS,stop,stop,stop,stop,stop,stop,stop
+P31_LS,start,start,start,start,start,start,start
+P32_LS,continue cpr,my cpr *,your cpr *,your cpr *,your cpr *,your cpr *,your cpr *
+P32_LS,oxygen away,oxygen away,oxygen away,oxygen away,exygen away *,oxygen away,exygen away *
+P32_LS,others away,others away,others away,others away,others away,others away,others away
+P32_LS,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge
+P32_LS,applying gel, *, *, *, *, *, *
+P32_LS,stop,stop,stop,stop,stop,stop,stop
+P32_LS,start,start,start,start,start,start,start
+P33_LS,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P33_LS,others away,others away,others away,others away,others away,others away,others away
+P33_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P33_LS,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge,i am going to charge
+P33_LS,i am applying the gel,i am applying the gel,i am applying the gel,i am applying gel *,i am applying gel *,i am applying gel *,i am applying gel *
+P33_LS,stop cpr, *, *,stop *,stop *, *, *
+P33_LS,start cpr,top cpr *,start cpr,cpr *,cpr *,start cpr,start cpr
+P34_LS,oxygen away,one away *, *,one away *,one away *, *, *
+P34_LS,others away,others away,others can *,others away,others can *,others away,others can *
+P34_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P34_LS,i am going to charge,and im going to charge *,and im going to charge *,im going to charge *,im going to charge *,im going to charge *,im going to charge *
+P34_LS,cpr stop,cpr stop,cpr stop,cpr stop,cpr stop,cpr stop,cpr stop
+P34_LS,i am going to,im going to *,im going to *,im going to *,im going to *,im going to *, *
+P34_LS,start cpr, *,stop cpr *, *, *,stop cpr *,start cpr
+P35_LS,oxygen away,oxygen way *,oxygen away,oxygen away,oxygen away,oxygen away,oxygen away
+P35_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P35_LS,others away,others way *,others away,others away,others away,others away,others away
+P35_LS,applying gel,in gel *,apply gel *,applying gel,applying gel,applying gel,applying gel
+P35_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P35_LS,start cpr,start cpr,start cpr,start cpr,start cpr,start cpr,start cpr
+P36_LS,free flowing oxygen away, *, *, *, *, *, *
+P36_LS,others away, *, *, *, *, *, *
+P36_LS,continue cpr, *, *, *, *, *, *
+P36_LS,charging,charging, *,charging, *,charging,charging
+P36_LS,applying gel,applying jet *, *,applying gel, *,applying gel,applying gel
+P36_LS,stop cpr,stop *,stop *,stop *, *,stop *,stop *
+P36_LS,continue cpr, *,cpr *,cpr *, *,cpr *, *
+P37_LS,continue cpr,continue cpr,continue *,continue cpr,continue cpr,continue cpr,continue cpr
+P37_LS,others away, *, *,others away, *,others away,address away *
+P37_LS,applying gel, *, *, *, *, *, *
+P37_LS,stop cpr,start cpr *,cpr *,stop cpr,start cpr *, *, *
+P37_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P38_LS,everyone else away,everyone else if *,everyone else if *,everyone else will *,everyone else if *,everyone else away,everyone else will *
+P38_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+P38_LS,i am gonna charge,im going to charge *,im gonna charge *,im going to charge *,im going to charge *,im going to charge *,im going to charge *
+P38_LS,applying gel, *, *,applying gel,applying gel, *, *
+P38_LS,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr,stop cpr
+P38_LS,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr,continue cpr
+GT01_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT01_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT01_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT01_LS,charging,charging,charging,charging,charging,charging,charging
+GT01_LS,applying gel,applying drill *,applying drill *,applying gel,applying gel,applying gel,applying gel
+GT01_LS,stop,stop,stop,stop,stop,stop,stop
+GT01_LS,start,start,start,start,start,start,start
+GT02_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT02_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT02_LS,continue chest compressions,continuous compressions *,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT02_LS,charging,charging,charging,charging,charging,charging,charging
+GT02_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT02_LS,stop,stop,stop,stop,stop,stop,stop
+GT02_LS,start,start,start,start,start,start,start
+GT03_LS,free flowing oxygen away,free flowing oxygen away,free glowing oxygen away *,free flowing oxygen away,free flowing oxygen away,free glowing oxygen away *,free flowing oxygen away
+GT03_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT03_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT03_LS,charging,charging,charging,charging,charging,charging,charging
+GT03_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT03_LS,stop,stop,stop,stop,stop,stop,stop
+GT03_LS,start,start,start,start,start,start,start
+GT04_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT04_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT04_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT04_LS,charging,charging,charging,charging,charging,charging,charging
+GT04_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT04_LS,stop,stop,stop,stop,stop,stop,stop
+GT04_LS,start,start,start,start,start,start,start
+GT05_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT05_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT05_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT05_LS,charging,charging,charging,charging,charging,charging,charging
+GT05_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT05_LS,stop,stop,stop,stop,stop,stop,stop
+GT05_LS,start,start,start,start,start,start,start
+GT06_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT06_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT06_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT06_LS,charging,charging,charging,charging,charging,charging,charging
+GT06_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT06_LS,stop,stop,stop,stop,stop,stop,stop
+GT06_LS,start,start,start,start,start,start,start
+GT07_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT07_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT07_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT07_LS,charging,charging,charging,charging,charging,charging,charging
+GT07_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT07_LS,stop,stop,stop,stop,stop,stop,stop
+GT07_LS,start,start,start,start,start,start,start
+GT08_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT08_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT08_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT08_LS,charging,charging,charging,charging,charging,charging,charging
+GT08_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT08_LS,stop,stop,stop,stop,stop,stop,stop
+GT08_LS,start,start,start,start,start,start,start
+GT09_LS,free flowing oxygen away,free flowing oxygen away,preflowing oxygen away *,free flowing oxygen away,free flowing oxygen away,preflowing oxygen away *,free flowing oxygen away
+GT09_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT09_LS,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT09_LS,charging,charging,charging,charging,charging,charging,charging
+GT09_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT09_LS,stop,stop,stop,stop,stop,stop,stop
+GT09_LS,start,start,start,start,start,start,start
+GT10_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT10_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT10_LS,continue chest compressions,into chest compressions *,into chest compressions *,continue chest compressions,continue chest compressions,the chest compressions *,the chest compressions *
+GT10_LS,charging,charging,charging,charging,charging,charging,charging
+GT10_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT10_LS,stop,stop,stop,stop,stop,stop,stop
+GT10_LS,start,start,start,start,start,start,start
+GT11_LS,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away,free flowing oxygen away
+GT11_LS,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear,all stand clear
+GT11_LS,continue chest compressions,continuous compressions *,continuous compressions *,continue chest compressions,continue chest compressions,continue chest compressions,continue chest compressions
+GT11_LS,charging,charging,charging,charging,charging,charging,charging
+GT11_LS,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel,applying gel
+GT11_LS,stop,stop,stop,stop,stop,stop,stop
+GT11_LS,start,start,start,start,start,start,start

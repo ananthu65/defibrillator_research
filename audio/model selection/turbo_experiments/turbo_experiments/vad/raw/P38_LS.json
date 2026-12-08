@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.8837692737579346,
+ "audio_s": 24.896,
+ "kept_s": 8.726,
+ "text": " Everyone else, if I continue CPR, I'm gonna charge them. Stop CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Everyone",
+   "start": 0.0,
+   "end": 0.38,
+   "prob": 0.1
+  },
+  {
+   "word": " else,",
+   "start": 0.38,
+   "end": 0.62,
+   "prob": 0.57
+  },
+  {
+   "word": " if",
+   "start": 0.76,
+   "end": 0.76,
+   "prob": 0.477
+  },
+  {
+   "word": " I",
+   "start": 0.76,
+   "end": 0.78,
+   "prob": 0.982
+  },
+  {
+   "word": " continue",
+   "start": 0.78,
+   "end": 1.16,
+   "prob": 0.957
+  },
+  {
+   "word": " CPR,",
+   "start": 1.16,
+   "end": 1.66,
+   "prob": 0.975
+  },
+  {
+   "word": " I'm",
+   "start": 1.88,
+   "end": 2.98,
+   "prob": 0.911
+  },
+  {
+   "word": " gonna",
+   "start": 2.98,
+   "end": 3.1,
+   "prob": 0.566
+  },
+  {
+   "word": " charge",
+   "start": 3.1,
+   "end": 3.52,
+   "prob": 0.535
+  },
+  {
+   "word": " them.",
+   "start": 3.52,
+   "end": 3.88,
+   "prob": 0.426
+  },
+  {
+   "word": " Stop",
+   "start": 5.46,
+   "end": 5.84,
+   "prob": 0.654
+  },
+  {
+   "word": " CPR.",
+   "start": 5.84,
+   "end": 6.36,
+   "prob": 0.994
+  },
+  {
+   "word": " Continue",
+   "start": 6.92,
+   "end": 7.62,
+   "prob": 0.988
+  },
+  {
+   "word": " CPR.",
+   "start": 7.62,
+   "end": 8.08,
+   "prob": 0.999
+  }
+ ]
+}

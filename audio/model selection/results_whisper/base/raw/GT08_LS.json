@@ -1,0 +1,77 @@
+{
+ "proc_s": 0.6229627132415771,
+ "audio_s": 19.2,
+ "text": " Pre-flowing oxygen away, all stand clear, continuous compressions, charging, applying gel, stop, stop.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 1.04
+  },
+  {
+   "word": "-flowing",
+   "start": 1.04,
+   "end": 1.22
+  },
+  {
+   "word": " oxygen",
+   "start": 1.22,
+   "end": 1.6
+  },
+  {
+   "word": " away,",
+   "start": 1.6,
+   "end": 2.02
+  },
+  {
+   "word": " all",
+   "start": 2.64,
+   "end": 3.0
+  },
+  {
+   "word": " stand",
+   "start": 3.0,
+   "end": 3.32
+  },
+  {
+   "word": " clear,",
+   "start": 3.32,
+   "end": 3.7
+  },
+  {
+   "word": " continuous",
+   "start": 3.94,
+   "end": 4.26
+  },
+  {
+   "word": " compressions,",
+   "start": 4.26,
+   "end": 5.16
+  },
+  {
+   "word": " charging,",
+   "start": 5.6,
+   "end": 7.12
+  },
+  {
+   "word": " applying",
+   "start": 8.04,
+   "end": 9.06
+  },
+  {
+   "word": " gel,",
+   "start": 9.06,
+   "end": 9.44
+  },
+  {
+   "word": " stop,",
+   "start": 16.0,
+   "end": 17.04
+  },
+  {
+   "word": " stop.",
+   "start": 17.04,
+   "end": 18.08
+  }
+ ]
+}

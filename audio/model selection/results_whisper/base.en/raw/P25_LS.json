@@ -1,0 +1,82 @@
+{
+ "proc_s": 2.7055442333221436,
+ "audio_s": 18.865,
+ "text": " What? Stuck. Oxygen, the rate. Can you CPR? Charge. Have an engineer. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " Stuck.",
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "word": " Oxygen,",
+   "start": 1.02,
+   "end": 1.12
+  },
+  {
+   "word": " the",
+   "start": 1.24,
+   "end": 1.28
+  },
+  {
+   "word": " rate.",
+   "start": 1.28,
+   "end": 1.38
+  },
+  {
+   "word": " Can",
+   "start": 1.98,
+   "end": 2.1
+  },
+  {
+   "word": " you",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "word": " CPR?",
+   "start": 2.22,
+   "end": 2.48
+  },
+  {
+   "word": " Charge.",
+   "start": 4.74,
+   "end": 5.3
+  },
+  {
+   "word": " Have",
+   "start": 5.8,
+   "end": 5.82
+  },
+  {
+   "word": " an",
+   "start": 5.82,
+   "end": 5.92
+  },
+  {
+   "word": " engineer.",
+   "start": 5.92,
+   "end": 6.14
+  },
+  {
+   "word": " Stop",
+   "start": 8.7,
+   "end": 9.26
+  },
+  {
+   "word": " CPR.",
+   "start": 9.26,
+   "end": 9.64
+  },
+  {
+   "word": " Start.",
+   "start": 15.9,
+   "end": 16.46
+  }
+ ]
+}

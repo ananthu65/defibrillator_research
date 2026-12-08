@@ -1,0 +1,162 @@
+{
+ "proc_s": 2.379812717437744,
+ "audio_s": 18.624,
+ "text": " I'm going to use the other side and then I'm going to use the other side. I'm going to apply the object. Stop it, see if it works. Look at this.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": " going",
+   "start": 0.42,
+   "end": 0.42
+  },
+  {
+   "word": " to",
+   "start": 0.42,
+   "end": 0.68
+  },
+  {
+   "word": " use",
+   "start": 0.68,
+   "end": 0.68
+  },
+  {
+   "word": " the",
+   "start": 0.68,
+   "end": 0.9
+  },
+  {
+   "word": " other",
+   "start": 0.9,
+   "end": 1.1
+  },
+  {
+   "word": " side",
+   "start": 1.1,
+   "end": 1.1
+  },
+  {
+   "word": " and",
+   "start": 1.1,
+   "end": 1.32
+  },
+  {
+   "word": " then",
+   "start": 1.32,
+   "end": 2.12
+  },
+  {
+   "word": " I'm",
+   "start": 2.12,
+   "end": 2.44
+  },
+  {
+   "word": " going",
+   "start": 2.44,
+   "end": 2.46
+  },
+  {
+   "word": " to",
+   "start": 2.46,
+   "end": 2.58
+  },
+  {
+   "word": " use",
+   "start": 2.58,
+   "end": 2.66
+  },
+  {
+   "word": " the",
+   "start": 2.66,
+   "end": 2.74
+  },
+  {
+   "word": " other",
+   "start": 2.74,
+   "end": 3.06
+  },
+  {
+   "word": " side.",
+   "start": 3.06,
+   "end": 3.4
+  },
+  {
+   "word": " I'm",
+   "start": 4.58,
+   "end": 5.14
+  },
+  {
+   "word": " going",
+   "start": 5.14,
+   "end": 5.7
+  },
+  {
+   "word": " to",
+   "start": 5.7,
+   "end": 5.7
+  },
+  {
+   "word": " apply",
+   "start": 5.7,
+   "end": 5.7
+  },
+  {
+   "word": " the",
+   "start": 5.7,
+   "end": 6.14
+  },
+  {
+   "word": " object.",
+   "start": 6.14,
+   "end": 7.18
+  },
+  {
+   "word": " Stop",
+   "start": 9.66,
+   "end": 9.86
+  },
+  {
+   "word": " it,",
+   "start": 9.86,
+   "end": 10.1
+  },
+  {
+   "word": " see",
+   "start": 10.12,
+   "end": 10.28
+  },
+  {
+   "word": " if",
+   "start": 10.28,
+   "end": 10.3
+  },
+  {
+   "word": " it",
+   "start": 10.3,
+   "end": 12.0
+  },
+  {
+   "word": " works.",
+   "start": 12.0,
+   "end": 12.0
+  },
+  {
+   "word": " Look",
+   "start": 15.46,
+   "end": 15.76
+  },
+  {
+   "word": " at",
+   "start": 15.76,
+   "end": 15.82
+  },
+  {
+   "word": " this.",
+   "start": 15.82,
+   "end": 16.08
+  }
+ ]
+}

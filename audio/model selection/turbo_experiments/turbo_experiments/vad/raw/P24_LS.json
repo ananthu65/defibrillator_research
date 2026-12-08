@@ -1,0 +1,68 @@
+{
+ "proc_s": 0.7884707450866699,
+ "audio_s": 16.965,
+ "kept_s": 11.438,
+ "text": " one step continue CPR charging plunging stop CPR stop CPR",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.26,
+   "prob": 0.351
+  },
+  {
+   "word": " step",
+   "start": 0.26,
+   "end": 0.68,
+   "prob": 0.335
+  },
+  {
+   "word": " continue",
+   "start": 0.68,
+   "end": 1.44,
+   "prob": 0.301
+  },
+  {
+   "word": " CPR",
+   "start": 1.44,
+   "end": 1.94,
+   "prob": 0.671
+  },
+  {
+   "word": " charging",
+   "start": 1.94,
+   "end": 3.42,
+   "prob": 0.0
+  },
+  {
+   "word": " plunging",
+   "start": 6.0,
+   "end": 6.74,
+   "prob": 0.897
+  },
+  {
+   "word": " stop",
+   "start": 6.74,
+   "end": 7.76,
+   "prob": 0.941
+  },
+  {
+   "word": " CPR",
+   "start": 7.76,
+   "end": 8.24,
+   "prob": 0.984
+  },
+  {
+   "word": " stop",
+   "start": 8.24,
+   "end": 9.46,
+   "prob": 0.343
+  },
+  {
+   "word": " CPR",
+   "start": 9.46,
+   "end": 9.9,
+   "prob": 0.99
+  }
+ ]
+}

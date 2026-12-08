@@ -1,0 +1,56 @@
+{
+ "proc_s": 0.7061958312988281,
+ "audio_s": 17.065,
+ "kept_s": 17.065,
+ "text": " One. Start. General. Continue CPR. Charging. Stop. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.14,
+   "prob": 0.096
+  },
+  {
+   "word": " Start.",
+   "start": 0.4,
+   "end": 0.54,
+   "prob": 0.898
+  },
+  {
+   "word": " General.",
+   "start": 0.8,
+   "end": 1.44,
+   "prob": 0.015
+  },
+  {
+   "word": " Continue",
+   "start": 1.8,
+   "end": 2.18,
+   "prob": 0.122
+  },
+  {
+   "word": " CPR.",
+   "start": 2.18,
+   "end": 2.68,
+   "prob": 0.925
+  },
+  {
+   "word": " Charging.",
+   "start": 3.88,
+   "end": 4.76,
+   "prob": 0.908
+  },
+  {
+   "word": " Stop.",
+   "start": 7.86,
+   "end": 8.74,
+   "prob": 0.926
+  },
+  {
+   "word": " Start.",
+   "start": 13.8,
+   "end": 14.24,
+   "prob": 0.852
+  }
+ ]
+}

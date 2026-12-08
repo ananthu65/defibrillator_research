@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.7771565914154053,
+ "audio_s": 19.369125,
+ "text": " The employing of the dinner we all stand here, continue with his competitions, charging, applying deer, stop, start.",
+ "words": [
+  {
+   "word": " The",
+   "start": 0.0,
+   "end": 0.82
+  },
+  {
+   "word": " employing",
+   "start": 0.82,
+   "end": 1.14
+  },
+  {
+   "word": " of",
+   "start": 1.14,
+   "end": 1.32
+  },
+  {
+   "word": " the",
+   "start": 1.32,
+   "end": 1.38
+  },
+  {
+   "word": " dinner",
+   "start": 1.38,
+   "end": 1.66
+  },
+  {
+   "word": " we",
+   "start": 1.66,
+   "end": 2.08
+  },
+  {
+   "word": " all",
+   "start": 2.08,
+   "end": 2.54
+  },
+  {
+   "word": " stand",
+   "start": 2.54,
+   "end": 2.84
+  },
+  {
+   "word": " here,",
+   "start": 2.84,
+   "end": 3.32
+  },
+  {
+   "word": " continue",
+   "start": 3.64,
+   "end": 3.78
+  },
+  {
+   "word": " with",
+   "start": 3.78,
+   "end": 4.02
+  },
+  {
+   "word": " his",
+   "start": 4.02,
+   "end": 4.12
+  },
+  {
+   "word": " competitions,",
+   "start": 4.12,
+   "end": 4.6
+  },
+  {
+   "word": " charging,",
+   "start": 5.56,
+   "end": 5.8
+  },
+  {
+   "word": " applying",
+   "start": 7.66,
+   "end": 7.82
+  },
+  {
+   "word": " deer,",
+   "start": 7.82,
+   "end": 9.0
+  },
+  {
+   "word": " stop,",
+   "start": 11.48,
+   "end": 12.72
+  },
+  {
+   "word": " start.",
+   "start": 12.74,
+   "end": 16.72
+  }
+ ]
+}

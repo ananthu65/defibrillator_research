@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.7759590148925781,
+ "audio_s": 18.624,
+ "kept_s": 8.75,
+ "text": " My name is Maria Charging. Applying gel. Stop. See. What kind of music?",
+ "words": [
+  {
+   "word": " My",
+   "start": 0.0,
+   "end": 0.26,
+   "prob": 0.137
+  },
+  {
+   "word": " name",
+   "start": 0.26,
+   "end": 0.42,
+   "prob": 0.507
+  },
+  {
+   "word": " is",
+   "start": 0.42,
+   "end": 1.12,
+   "prob": 0.897
+  },
+  {
+   "word": " Maria",
+   "start": 1.12,
+   "end": 1.32,
+   "prob": 0.023
+  },
+  {
+   "word": " Charging.",
+   "start": 1.32,
+   "end": 2.1,
+   "prob": 0.455
+  },
+  {
+   "word": " Applying",
+   "start": 3.6,
+   "end": 4.24,
+   "prob": 0.552
+  },
+  {
+   "word": " gel.",
+   "start": 4.24,
+   "end": 4.64,
+   "prob": 0.001
+  },
+  {
+   "word": " Stop.",
+   "start": 4.94,
+   "end": 5.48,
+   "prob": 0.952
+  },
+  {
+   "word": " See.",
+   "start": 5.74,
+   "end": 5.74,
+   "prob": 0.216
+  },
+  {
+   "word": " What",
+   "start": 6.24,
+   "end": 6.88,
+   "prob": 0.301
+  },
+  {
+   "word": " kind",
+   "start": 6.88,
+   "end": 7.66,
+   "prob": 0.919
+  },
+  {
+   "word": " of",
+   "start": 7.66,
+   "end": 7.82,
+   "prob": 0.973
+  },
+  {
+   "word": " music?",
+   "start": 7.82,
+   "end": 7.98,
+   "prob": 0.991
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "proc_s": 4.094773530960083,
+ "audio_s": 19.63,
+ "text": " One. Continue CPR. Exit and awake. Everyone awake. Start. Applying gen. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "word": " Continue",
+   "start": 0.94,
+   "end": 1.16
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.66
+  },
+  {
+   "word": " Exit",
+   "start": 1.98,
+   "end": 2.16
+  },
+  {
+   "word": " and",
+   "start": 2.16,
+   "end": 2.34
+  },
+  {
+   "word": " awake.",
+   "start": 2.34,
+   "end": 2.5
+  },
+  {
+   "word": " Everyone",
+   "start": 2.66,
+   "end": 2.9
+  },
+  {
+   "word": " awake.",
+   "start": 2.9,
+   "end": 4.36
+  },
+  {
+   "word": " Start.",
+   "start": 5.44,
+   "end": 5.68
+  },
+  {
+   "word": " Applying",
+   "start": 7.32,
+   "end": 8.02
+  },
+  {
+   "word": " gen.",
+   "start": 8.02,
+   "end": 8.34
+  },
+  {
+   "word": " Stop",
+   "start": 10.3,
+   "end": 10.64
+  },
+  {
+   "word": " CPR.",
+   "start": 10.64,
+   "end": 11.72
+  },
+  {
+   "word": " Start.",
+   "start": 16.82,
+   "end": 16.98
+  }
+ ]
+}

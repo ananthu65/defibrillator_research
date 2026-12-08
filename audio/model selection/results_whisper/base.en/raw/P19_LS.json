@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.579503059387207,
+ "audio_s": 15.065,
+ "text": " Continue the seat here, oxygen away, other side. Charge. Beep. Seat away. Take it easy.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " the",
+   "start": 0.3,
+   "end": 0.46
+  },
+  {
+   "word": " seat",
+   "start": 0.46,
+   "end": 0.58
+  },
+  {
+   "word": " here,",
+   "start": 0.58,
+   "end": 0.8
+  },
+  {
+   "word": " oxygen",
+   "start": 0.94,
+   "end": 1.18
+  },
+  {
+   "word": " away,",
+   "start": 1.18,
+   "end": 1.52
+  },
+  {
+   "word": " other",
+   "start": 1.74,
+   "end": 1.9
+  },
+  {
+   "word": " side.",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "word": " Charge.",
+   "start": 2.7,
+   "end": 3.1
+  },
+  {
+   "word": " Beep.",
+   "start": 4.62,
+   "end": 5.16
+  },
+  {
+   "word": " Seat",
+   "start": 7.08,
+   "end": 7.3
+  },
+  {
+   "word": " away.",
+   "start": 7.3,
+   "end": 7.7
+  },
+  {
+   "word": " Take",
+   "start": 12.56,
+   "end": 13.1
+  },
+  {
+   "word": " it",
+   "start": 13.1,
+   "end": 13.26
+  },
+  {
+   "word": " easy.",
+   "start": 13.26,
+   "end": 13.4
+  }
+ ]
+}

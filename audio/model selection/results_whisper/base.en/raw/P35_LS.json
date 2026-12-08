@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.9598264694213867,
+ "audio_s": 22.9950625,
+ "text": " Exogenous, you know, we continue CPR, yes, we are playing jail. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Exogenous,",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": " you",
+   "start": 0.68,
+   "end": 0.68
+  },
+  {
+   "word": " know,",
+   "start": 0.68,
+   "end": 0.68
+  },
+  {
+   "word": " we",
+   "start": 0.84,
+   "end": 0.84
+  },
+  {
+   "word": " continue",
+   "start": 0.84,
+   "end": 1.26
+  },
+  {
+   "word": " CPR,",
+   "start": 1.26,
+   "end": 1.72
+  },
+  {
+   "word": " yes,",
+   "start": 2.04,
+   "end": 2.2
+  },
+  {
+   "word": " we",
+   "start": 2.48,
+   "end": 2.48
+  },
+  {
+   "word": " are",
+   "start": 2.48,
+   "end": 2.78
+  },
+  {
+   "word": " playing",
+   "start": 2.78,
+   "end": 4.92
+  },
+  {
+   "word": " jail.",
+   "start": 4.92,
+   "end": 5.22
+  },
+  {
+   "word": " Stop",
+   "start": 9.6,
+   "end": 10.48
+  },
+  {
+   "word": " CPR.",
+   "start": 10.48,
+   "end": 11.0
+  },
+  {
+   "word": " Start",
+   "start": 19.74,
+   "end": 20.18
+  },
+  {
+   "word": " CPR.",
+   "start": 20.18,
+   "end": 20.58
+  }
+ ]
+}

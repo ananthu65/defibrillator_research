@@ -1,0 +1,107 @@
+{
+ "proc_s": 1.3956422805786133,
+ "audio_s": 25.3966875,
+ "text": " Let's go. Continue to this competition. Prepare your hands and then they will already charge you. Applying to you. Stop.",
+ "words": [
+  {
+   "word": " Let's",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": " go.",
+   "start": 0.48,
+   "end": 0.84
+  },
+  {
+   "word": " Continue",
+   "start": 1.22,
+   "end": 1.22
+  },
+  {
+   "word": " to",
+   "start": 1.22,
+   "end": 1.5
+  },
+  {
+   "word": " this",
+   "start": 1.5,
+   "end": 1.62
+  },
+  {
+   "word": " competition.",
+   "start": 1.62,
+   "end": 2.04
+  },
+  {
+   "word": " Prepare",
+   "start": 2.52,
+   "end": 2.62
+  },
+  {
+   "word": " your",
+   "start": 2.62,
+   "end": 3.0
+  },
+  {
+   "word": " hands",
+   "start": 3.0,
+   "end": 3.0
+  },
+  {
+   "word": " and",
+   "start": 3.0,
+   "end": 3.12
+  },
+  {
+   "word": " then",
+   "start": 3.12,
+   "end": 3.3
+  },
+  {
+   "word": " they",
+   "start": 3.3,
+   "end": 3.54
+  },
+  {
+   "word": " will",
+   "start": 3.54,
+   "end": 3.64
+  },
+  {
+   "word": " already",
+   "start": 3.64,
+   "end": 4.18
+  },
+  {
+   "word": " charge",
+   "start": 4.18,
+   "end": 5.76
+  },
+  {
+   "word": " you.",
+   "start": 5.76,
+   "end": 7.14
+  },
+  {
+   "word": " Applying",
+   "start": 7.96,
+   "end": 8.28
+  },
+  {
+   "word": " to",
+   "start": 8.28,
+   "end": 9.12
+  },
+  {
+   "word": " you.",
+   "start": 9.12,
+   "end": 13.0
+  },
+  {
+   "word": " Stop.",
+   "start": 13.94,
+   "end": 14.14
+  }
+ ]
+}

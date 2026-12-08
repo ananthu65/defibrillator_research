@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.7657375335693359,
+ "audio_s": 16.1966875,
+ "kept_s": 16.1966875,
+ "text": " One, start. Oxygen negative, continuous CPR, others, other, charge, applying gel, stop CPR, start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.3,
+   "prob": 0.295
+  },
+  {
+   "word": " start.",
+   "start": 0.4,
+   "end": 0.7,
+   "prob": 0.632
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.96,
+   "end": 1.56,
+   "prob": 0.766
+  },
+  {
+   "word": " negative,",
+   "start": 1.56,
+   "end": 1.86,
+   "prob": 0.05
+  },
+  {
+   "word": " continuous",
+   "start": 2.02,
+   "end": 2.32,
+   "prob": 0.72
+  },
+  {
+   "word": " CPR,",
+   "start": 2.32,
+   "end": 2.84,
+   "prob": 0.948
+  },
+  {
+   "word": " others,",
+   "start": 3.04,
+   "end": 3.32,
+   "prob": 0.081
+  },
+  {
+   "word": " other,",
+   "start": 3.5,
+   "end": 3.6,
+   "prob": 0.078
+  },
+  {
+   "word": " charge,",
+   "start": 3.82,
+   "end": 4.36,
+   "prob": 0.891
+  },
+  {
+   "word": " applying",
+   "start": 5.24,
+   "end": 6.42,
+   "prob": 0.86
+  },
+  {
+   "word": " gel,",
+   "start": 6.42,
+   "end": 6.8,
+   "prob": 0.939
+  },
+  {
+   "word": " stop",
+   "start": 8.46,
+   "end": 8.62,
+   "prob": 0.92
+  },
+  {
+   "word": " CPR,",
+   "start": 8.62,
+   "end": 9.06,
+   "prob": 0.997
+  },
+  {
+   "word": " start.",
+   "start": 9.06,
+   "end": 14.22,
+   "prob": 0.862
+  }
+ ]
+}

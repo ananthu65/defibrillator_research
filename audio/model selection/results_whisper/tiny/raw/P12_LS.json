@@ -1,0 +1,137 @@
+{
+ "proc_s": 2.0059993267059326,
+ "audio_s": 17.1633125,
+ "text": " I'm going to put it on. I'll just put it on. Can you see the light? It's not so good. I'm going to put it on.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " going",
+   "start": 0.0,
+   "end": 0.0
+  },
+  {
+   "word": " to",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "word": " put",
+   "start": 0.72,
+   "end": 0.72
+  },
+  {
+   "word": " it",
+   "start": 0.72,
+   "end": 0.72
+  },
+  {
+   "word": " on.",
+   "start": 0.72,
+   "end": 0.72
+  },
+  {
+   "word": " I'll",
+   "start": 0.72,
+   "end": 0.9
+  },
+  {
+   "word": " just",
+   "start": 0.9,
+   "end": 0.98
+  },
+  {
+   "word": " put",
+   "start": 0.98,
+   "end": 1.16
+  },
+  {
+   "word": " it",
+   "start": 1.16,
+   "end": 1.18
+  },
+  {
+   "word": " on.",
+   "start": 1.18,
+   "end": 1.44
+  },
+  {
+   "word": " Can",
+   "start": 2.22,
+   "end": 2.4
+  },
+  {
+   "word": " you",
+   "start": 2.4,
+   "end": 2.62
+  },
+  {
+   "word": " see",
+   "start": 2.62,
+   "end": 2.8
+  },
+  {
+   "word": " the",
+   "start": 2.8,
+   "end": 3.04
+  },
+  {
+   "word": " light?",
+   "start": 3.04,
+   "end": 3.3
+  },
+  {
+   "word": " It's",
+   "start": 7.9,
+   "end": 8.42
+  },
+  {
+   "word": " not",
+   "start": 8.42,
+   "end": 8.54
+  },
+  {
+   "word": " so",
+   "start": 8.54,
+   "end": 8.7
+  },
+  {
+   "word": " good.",
+   "start": 8.7,
+   "end": 8.96
+  },
+  {
+   "word": " I'm",
+   "start": 13.26,
+   "end": 13.78
+  },
+  {
+   "word": " going",
+   "start": 13.78,
+   "end": 13.78
+  },
+  {
+   "word": " to",
+   "start": 13.78,
+   "end": 13.78
+  },
+  {
+   "word": " put",
+   "start": 13.78,
+   "end": 13.78
+  },
+  {
+   "word": " it",
+   "start": 13.78,
+   "end": 14.38
+  },
+  {
+   "word": " on.",
+   "start": 14.38,
+   "end": 14.38
+  }
+ ]
+}

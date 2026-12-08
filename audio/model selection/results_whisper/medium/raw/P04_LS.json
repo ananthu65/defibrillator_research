@@ -1,0 +1,72 @@
+{
+ "proc_s": 1.0443906784057617,
+ "audio_s": 18.03,
+ "text": " Oxygen away. Continue CPR. Applying gel. It's working. Stop. You're very short. Continue.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " away.",
+   "start": 0.38,
+   "end": 0.8
+  },
+  {
+   "word": " Continue",
+   "start": 1.12,
+   "end": 1.32
+  },
+  {
+   "word": " CPR.",
+   "start": 1.32,
+   "end": 1.84
+  },
+  {
+   "word": " Applying",
+   "start": 3.26,
+   "end": 3.5
+  },
+  {
+   "word": " gel.",
+   "start": 3.5,
+   "end": 4.0
+  },
+  {
+   "word": " It's",
+   "start": 6.1,
+   "end": 6.12
+  },
+  {
+   "word": " working.",
+   "start": 6.12,
+   "end": 6.34
+  },
+  {
+   "word": " Stop.",
+   "start": 9.86,
+   "end": 10.16
+  },
+  {
+   "word": " You're",
+   "start": 13.56,
+   "end": 13.92
+  },
+  {
+   "word": " very",
+   "start": 13.92,
+   "end": 14.08
+  },
+  {
+   "word": " short.",
+   "start": 14.08,
+   "end": 14.42
+  },
+  {
+   "word": " Continue.",
+   "start": 15.44,
+   "end": 15.62
+  }
+ ]
+}

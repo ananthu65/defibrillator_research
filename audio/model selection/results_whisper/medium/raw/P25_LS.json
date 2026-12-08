@@ -1,0 +1,77 @@
+{
+ "proc_s": 3.176129102706909,
+ "audio_s": 18.865,
+ "text": " One step. Oxygen away. Can you CPR? Charge. Apply in jail. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " step.",
+   "start": 0.4,
+   "end": 0.74
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.92,
+   "end": 1.3
+  },
+  {
+   "word": " away.",
+   "start": 1.3,
+   "end": 1.82
+  },
+  {
+   "word": " Can",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "word": " you",
+   "start": 2.22,
+   "end": 2.38
+  },
+  {
+   "word": " CPR?",
+   "start": 2.38,
+   "end": 2.8
+  },
+  {
+   "word": " Charge.",
+   "start": 5.1,
+   "end": 5.66
+  },
+  {
+   "word": " Apply",
+   "start": 5.92,
+   "end": 6.04
+  },
+  {
+   "word": " in",
+   "start": 6.04,
+   "end": 6.3
+  },
+  {
+   "word": " jail.",
+   "start": 6.3,
+   "end": 6.44
+  },
+  {
+   "word": " Stop",
+   "start": 9.2,
+   "end": 9.4
+  },
+  {
+   "word": " CPR.",
+   "start": 9.4,
+   "end": 10.24
+  },
+  {
+   "word": " Start.",
+   "start": 16.5,
+   "end": 16.72
+  }
+ ]
+}

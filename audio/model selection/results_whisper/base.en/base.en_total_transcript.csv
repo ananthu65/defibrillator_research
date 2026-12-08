@@ -1,0 +1,339 @@
+file,group,manual_text,whisper_text,words,wrong,missing,extra,word_errors,WER_%,char_errors,CER_%
+P01_LS,P,continue cpr,continue cpr,2,0,0,0,0,0.0,0,0.0
+P01_LS,P,free flowing oxygen away,pre going oxygen away,4,2,0,0,2,50.0,5,20.83
+P01_LS,P,others away,other away,2,1,0,0,1,50.0,1,9.09
+P01_LS,P,charging,charging,1,0,0,0,0,0.0,0,0.0
+P01_LS,P,applying gel,applying to,2,1,0,0,1,50.0,3,25.0
+P01_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P01_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P02_LS,P,stop cpr,stop,2,0,1,0,1,50.0,4,50.0
+P02_LS,P,free flowing oxygen away,,4,0,4,0,4,100.0,24,100.0
+P02_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P02_LS,P,charge,,1,0,1,0,1,100.0,6,100.0
+P02_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P02_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P02_LS,P,stop cpr,stop sleeping,2,1,0,0,1,50.0,7,87.5
+P03_LS,P,free flowing oxygen away,pre flowing oxygen in,4,2,0,0,2,50.0,6,25.0
+P03_LS,P,continue cpr,continuing cpr,2,1,0,0,1,50.0,3,25.0
+P03_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P03_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P03_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P03_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P03_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P04_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P04_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P04_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P04_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P04_LS,P,stop,,1,0,1,0,1,100.0,4,100.0
+P04_LS,P,delivery shock,,2,0,2,0,2,100.0,14,100.0
+P04_LS,P,continue,,1,0,1,0,1,100.0,8,100.0
+P05_LS,P,one start,one,2,0,1,0,1,50.0,6,66.67
+P05_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P05_LS,P,continue chest compressions,,3,0,3,0,3,100.0,27,100.0
+P05_LS,P,charging,charging,1,0,0,0,0,0.0,0,0.0
+P05_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P05_LS,P,stop cpu,stop,2,0,1,0,1,50.0,4,50.0
+P05_LS,P,delivering shock,,2,0,2,0,2,100.0,16,100.0
+P05_LS,P,continue,,1,0,1,0,1,100.0,8,100.0
+P06_LS,P,one start,one,2,0,1,0,1,50.0,6,66.67
+P06_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P06_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P06_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P06_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P06_LS,P,cpr remaining,,2,0,2,0,2,100.0,13,100.0
+P06_LS,P,point cpu other shock,,4,0,4,0,4,100.0,21,100.0
+P06_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P07_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P07_LS,P,continue chest compressions,continue,3,0,2,0,2,66.67,19,70.37
+P07_LS,P,free flowing oxygen away,,4,0,4,0,4,100.0,24,100.0
+P07_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P07_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P07_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P07_LS,P,delivering shock,,2,0,2,0,2,100.0,16,100.0
+P07_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P08_LS,P,one start,one,2,0,1,0,1,50.0,6,66.67
+P08_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P08_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P08_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P08_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P08_LS,P,stop,,1,0,1,0,1,100.0,4,100.0
+P08_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P09_LS,P,one start,one start,2,0,0,0,0,0.0,0,0.0
+P09_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P09_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P09_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P09_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P09_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P10_LS,P,one start,,2,0,2,0,2,100.0,9,100.0
+P10_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P10_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P10_LS,P,cpr continue,,2,0,2,0,2,100.0,12,100.0
+P10_LS,P,cpr away,,2,0,2,0,2,100.0,8,100.0
+P10_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P11_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P11_LS,P,compressions away,,2,0,2,0,2,100.0,17,100.0
+P11_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P11_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P11_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P11_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P11_LS,P,others continue cpr,,3,0,3,0,3,100.0,19,100.0
+P12_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P12_LS,P,all away,,2,0,2,0,2,100.0,8,100.0
+P12_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P12_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P12_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P13_LS,P,continue chest compressions,continue chest compression,3,1,0,0,1,33.33,1,3.7
+P13_LS,P,free flow oxygen away,block the chain away,4,3,0,0,3,75.0,14,66.67
+P13_LS,P,everyone away,run away,2,1,0,0,1,50.0,6,46.15
+P13_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P13_LS,P,continue,continue,1,0,0,0,0,0.0,0,0.0
+P14_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P14_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P14_LS,P,stop,,1,0,1,0,1,100.0,4,100.0
+P14_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P15_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P15_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P15_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P15_LS,P,stop,,1,0,1,0,1,100.0,4,100.0
+P15_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P16_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P16_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P16_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P16_LS,P,charge,,1,0,1,0,1,100.0,6,100.0
+P16_LS,P,gel,,1,0,1,0,1,100.0,3,100.0
+P16_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P16_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P17_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P17_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P17_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P17_LS,P,stop cpr,stop the,2,1,0,0,1,50.0,3,37.5
+P17_LS,P,start cpr,start the,2,1,0,0,1,50.0,3,33.33
+P18_LS,P,continue cpr,continue in,2,1,0,0,1,50.0,3,25.0
+P18_LS,P,oxygen away,oxygen,2,0,1,0,1,50.0,5,45.45
+P18_LS,P,others away,away,2,0,1,0,1,50.0,7,63.64
+P18_LS,P,charge,charge,1,0,0,0,0,0.0,0,0.0
+P18_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P18_LS,P,stop cpr,stop,2,0,1,0,1,50.0,4,50.0
+P18_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P19_LS,P,continue cpr,continue the,2,1,0,0,1,50.0,3,25.0
+P19_LS,P,oxygen away,oxygen away,2,0,0,0,0,0.0,0,0.0
+P19_LS,P,other away,other side,2,1,0,0,1,50.0,4,40.0
+P19_LS,P,charge,charge,1,0,0,0,0,0.0,0,0.0
+P19_LS,P,cpr away,seat away,2,1,0,0,1,50.0,4,50.0
+P19_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P20_LS,P,continue cpr,continue cpr,2,0,0,0,0,0.0,0,0.0
+P20_LS,P,oxygen away,oxygen away,2,0,0,0,0,0.0,0,0.0
+P20_LS,P,others away,others away,2,0,0,0,0,0.0,0,0.0
+P20_LS,P,stop cpr,stop cpr,2,0,0,0,0,0.0,0,0.0
+P20_LS,P,start cpr,start,2,0,1,0,1,50.0,4,44.44
+P21_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P21_LS,P,continue cpr,continue cpr,2,0,0,0,0,0.0,0,0.0
+P21_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P21_LS,P,charge,charge,1,0,0,0,0,0.0,0,0.0
+P21_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P21_LS,P,stop cpr,stop safety,2,1,0,0,1,50.0,6,75.0
+P21_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P22_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P22_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P22_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P22_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P22_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P22_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P23_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P23_LS,P,continue cpr,continue cpr,2,0,0,0,0,0.0,0,0.0
+P23_LS,P,oxygen away,oxygen,2,0,1,0,1,50.0,5,45.45
+P23_LS,P,everyone away,,2,0,2,0,2,100.0,13,100.0
+P23_LS,P,charging,charging,1,0,0,0,0,0.0,0,0.0
+P23_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P23_LS,P,cpr away,cpr,2,0,1,0,1,50.0,5,62.5
+P23_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P24_LS,P,one start,one stir,2,1,0,0,1,50.0,2,22.22
+P24_LS,P,continue cpr,continue cpr,2,0,0,0,0,0.0,0,0.0
+P24_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P24_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P24_LS,P,charging,charging,1,0,0,0,0,0.0,0,0.0
+P24_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P24_LS,P,stop cpr,stop,2,0,1,0,1,50.0,4,50.0
+P24_LS,P,start cpr,cpr,2,0,1,0,1,50.0,6,66.67
+P25_LS,P,one start,,2,0,2,0,2,100.0,9,100.0
+P25_LS,P,oxygen away,oxygen the,2,1,0,0,1,50.0,4,36.36
+P25_LS,P,continue cpr,you cpr,2,1,0,0,1,50.0,6,50.0
+P25_LS,P,charge,charge,1,0,0,0,0,0.0,0,0.0
+P25_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P25_LS,P,stop cpr,stop cpr,2,0,0,0,0,0.0,0,0.0
+P25_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P26_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P26_LS,P,oxygen,oxygen,1,0,0,0,0,0.0,0,0.0
+P26_LS,P,others away,others,2,0,1,0,1,50.0,5,45.45
+P26_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P26_LS,P,charging,charging,1,0,0,0,0,0.0,0,0.0
+P26_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P26_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P26_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P27_LS,P,one start,,2,0,2,0,2,100.0,9,100.0
+P27_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P27_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P27_LS,P,others away,others,2,0,1,0,1,50.0,5,45.45
+P27_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P27_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P27_LS,P,stop cpr,stop,2,0,1,0,1,50.0,4,50.0
+P27_LS,P,start cpr,,2,0,2,0,2,100.0,9,100.0
+P28_LS,P,one,one,1,0,0,0,0,0.0,0,0.0
+P28_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P28_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P28_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P28_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P28_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P28_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P28_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P29_LS,P,one,one,1,0,0,0,0,0.0,0,0.0
+P29_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P29_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P29_LS,P,everyone away,,2,0,2,0,2,100.0,13,100.0
+P29_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P29_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P29_LS,P,stop cpr,stop see,2,1,0,0,1,50.0,3,37.5
+P29_LS,P,start cpr,start all,2,1,0,0,1,50.0,3,33.33
+P30_LS,P,one,one,1,0,0,0,0,0.0,0,0.0
+P30_LS,P,continue cpr,continue sink,2,1,0,0,1,50.0,4,33.33
+P30_LS,P,oxygen away,oxygen,2,0,1,0,1,50.0,5,45.45
+P30_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P30_LS,P,charging,charging,1,0,0,0,0,0.0,0,0.0
+P30_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P30_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P30_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P31_LS,P,away,,1,0,1,0,1,100.0,4,100.0
+P31_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P31_LS,P,continue chest compression,,3,0,3,0,3,100.0,26,100.0
+P31_LS,P,i am going to charge,way were going to charge,5,2,0,0,2,40.0,7,35.0
+P31_LS,P,i am applying gel,,4,0,4,0,4,100.0,17,100.0
+P31_LS,P,stop,,1,0,1,0,1,100.0,4,100.0
+P31_LS,P,start,start,1,0,0,0,0,0.0,0,0.0
+P32_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P32_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P32_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P32_LS,P,i am going to charge,mic im going to charge,5,2,0,0,2,40.0,3,15.0
+P32_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P32_LS,P,stop,stop,1,0,0,0,0,0.0,0,0.0
+P32_LS,P,start,,1,0,1,0,1,100.0,5,100.0
+P33_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P33_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P33_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P33_LS,P,i am going to charge,other im going to charge,5,2,0,0,2,40.0,6,30.0
+P33_LS,P,i am applying the gel,,5,0,5,0,5,100.0,21,100.0
+P33_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P33_LS,P,start cpr,,2,0,2,0,2,100.0,9,100.0
+P34_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P34_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P34_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P34_LS,P,i am going to charge,im going to,5,1,2,0,3,60.0,9,45.0
+P34_LS,P,cpr stop,,2,0,2,0,2,100.0,8,100.0
+P34_LS,P,i am going to,video im going to,4,2,0,0,2,50.0,5,38.46
+P34_LS,P,start cpr,,2,0,2,0,2,100.0,9,100.0
+P35_LS,P,oxygen away,,2,0,2,0,2,100.0,11,100.0
+P35_LS,P,continue cpr,continue cpr,2,0,0,0,0,0.0,0,0.0
+P35_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P35_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P35_LS,P,stop cpr,stop cpr,2,0,0,0,0,0.0,0,0.0
+P35_LS,P,start cpr,start cpr,2,0,0,0,0,0.0,0,0.0
+P36_LS,P,free flowing oxygen away,,4,0,4,0,4,100.0,24,100.0
+P36_LS,P,others away,,2,0,2,0,2,100.0,11,100.0
+P36_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P36_LS,P,charging,,1,0,1,0,1,100.0,8,100.0
+P36_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P36_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P36_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P37_LS,P,continue cpr,continue to,2,1,0,0,1,50.0,3,25.0
+P37_LS,P,others away,others,2,0,1,0,1,50.0,5,45.45
+P37_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P37_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P37_LS,P,continue cpr,continue to,2,1,0,0,1,50.0,3,25.0
+P38_LS,P,everyone else away,everyone else,3,0,1,0,1,33.33,5,27.78
+P38_LS,P,continue cpr,,2,0,2,0,2,100.0,12,100.0
+P38_LS,P,i am gonna charge,,4,0,4,0,4,100.0,17,100.0
+P38_LS,P,applying gel,,2,0,2,0,2,100.0,12,100.0
+P38_LS,P,stop cpr,,2,0,2,0,2,100.0,8,100.0
+P38_LS,P,continue cpr,continue see,2,1,0,0,1,50.0,3,25.0
+GT01_LS,GT,free flowing oxygen away,free filling oxygen away,4,1,0,0,1,25.0,3,12.5
+GT01_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT01_LS,GT,continue chest compressions,continue chest compressions,3,0,0,0,0,0.0,0,0.0
+GT01_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT01_LS,GT,applying gel,applying and,2,1,0,0,1,50.0,3,25.0
+GT01_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT01_LS,GT,start,,1,0,1,0,1,100.0,5,100.0
+GT02_LS,GT,free flowing oxygen away,pre playing oxygen away,4,2,0,0,2,50.0,5,20.83
+GT02_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT02_LS,GT,continue chest compressions,,3,0,3,0,3,100.0,27,100.0
+GT02_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT02_LS,GT,applying gel,applying dew,2,1,0,0,1,50.0,2,16.67
+GT02_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT02_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT03_LS,GT,free flowing oxygen away,pre play oxygen away,4,2,0,0,2,50.0,8,33.33
+GT03_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT03_LS,GT,continue chest compressions,continue chest compressions,3,0,0,0,0,0.0,0,0.0
+GT03_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT03_LS,GT,applying gel,applying gel,2,0,0,0,0,0.0,0,0.0
+GT03_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT03_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,free flowing oxygen away,free flowing oxygen away,4,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,continue chest compressions,continue chest compressions,3,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,applying gel,applying gel,2,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT04_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT05_LS,GT,free flowing oxygen away,three flow oxygen away,4,2,0,0,2,50.0,5,20.83
+GT05_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT05_LS,GT,continue chest compressions,continue chest operations,3,1,0,0,1,33.33,6,22.22
+GT05_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT05_LS,GT,applying gel,applying gel,2,0,0,0,0,0.0,0,0.0
+GT05_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT05_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT06_LS,GT,free flowing oxygen away,free clear oxygen away,4,1,0,0,1,25.0,6,25.0
+GT06_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT06_LS,GT,continue chest compressions,continue chest compressions,3,0,0,0,0,0.0,0,0.0
+GT06_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT06_LS,GT,applying gel,applying gel,2,0,0,0,0,0.0,0,0.0
+GT06_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT06_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT07_LS,GT,free flowing oxygen away,free flaring oxygen away,4,1,0,0,1,25.0,2,8.33
+GT07_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT07_LS,GT,continue chest compressions,continuity of compressions,3,2,0,0,2,66.67,7,25.93
+GT07_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT07_LS,GT,applying gel,applying gel,2,0,0,0,0,0.0,0,0.0
+GT07_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT07_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT08_LS,GT,free flowing oxygen away,preflowing oxygen away,4,1,1,0,2,50.0,3,12.5
+GT08_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT08_LS,GT,continue chest compressions,continue chest compressions,3,0,0,0,0,0.0,0,0.0
+GT08_LS,GT,charging,,1,0,1,0,1,100.0,8,100.0
+GT08_LS,GT,applying gel,in gel,2,1,0,0,1,50.0,6,50.0
+GT08_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT08_LS,GT,start,,1,0,1,0,1,100.0,5,100.0
+GT09_LS,GT,free flowing oxygen away,pre flowing oxygen away,4,1,0,0,1,25.0,2,8.33
+GT09_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT09_LS,GT,continue chest compressions,continue chest coefficients,3,1,0,0,1,33.33,8,29.63
+GT09_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT09_LS,GT,applying gel,applying jail,2,1,0,0,1,50.0,3,25.0
+GT09_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT09_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT10_LS,GT,free flowing oxygen away,free flight oxygen away,4,1,0,0,1,25.0,5,20.83
+GT10_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT10_LS,GT,continue chest compressions,do chest,3,1,1,0,2,66.67,20,74.07
+GT10_LS,GT,charging,,1,0,1,0,1,100.0,8,100.0
+GT10_LS,GT,applying gel,,2,0,2,0,2,100.0,12,100.0
+GT10_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT10_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+GT11_LS,GT,free flowing oxygen away,three flowing oxygen away,4,1,0,0,1,25.0,2,8.33
+GT11_LS,GT,all stand clear,all stand clear,3,0,0,0,0,0.0,0,0.0
+GT11_LS,GT,continue chest compressions,continue chest competitions,3,1,0,0,1,33.33,4,14.81
+GT11_LS,GT,charging,charging,1,0,0,0,0,0.0,0,0.0
+GT11_LS,GT,applying gel,applying dew,2,1,0,0,1,50.0,2,16.67
+GT11_LS,GT,stop,stop,1,0,0,0,0,0.0,0,0.0
+GT11_LS,GT,start,start,1,0,0,0,0,0.0,0,0.0
+
+TOTALS,,,,words,wrong,missing,extra,WER_%,,CER_%,phrase_correct_%
+ALL files,,332 phrases,,651,62,338,0,61.44,,57.77,28.92
+P files,,255 phrases,,486,38,327,0,75.1,,74.12,17.65
+GT files,,77 phrases,,165,24,11,0,21.21,,15.98,66.23
+real_time_factor,,,,0.12

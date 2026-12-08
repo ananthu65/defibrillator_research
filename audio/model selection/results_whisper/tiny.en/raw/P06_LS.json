@@ -1,0 +1,132 @@
+{
+ "proc_s": 1.5047786235809326,
+ "audio_s": 26.7633125,
+ "text": " one. Sir. See, gentlemen, we continue to see the map. Two. Two. See the other way. Going to do the other song. Continue the seat.",
+ "words": [
+  {
+   "word": " one.",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": " Sir.",
+   "start": 0.8,
+   "end": 1.16
+  },
+  {
+   "word": " See,",
+   "start": 1.72,
+   "end": 1.72
+  },
+  {
+   "word": " gentlemen,",
+   "start": 2.04,
+   "end": 2.04
+  },
+  {
+   "word": " we",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": " continue",
+   "start": 2.32,
+   "end": 2.72
+  },
+  {
+   "word": " to",
+   "start": 2.72,
+   "end": 3.06
+  },
+  {
+   "word": " see",
+   "start": 3.06,
+   "end": 3.16
+  },
+  {
+   "word": " the",
+   "start": 3.16,
+   "end": 3.36
+  },
+  {
+   "word": " map.",
+   "start": 3.36,
+   "end": 4.5
+  },
+  {
+   "word": " Two.",
+   "start": 5.9,
+   "end": 6.12
+  },
+  {
+   "word": " Two.",
+   "start": 8.1,
+   "end": 8.16
+  },
+  {
+   "word": " See",
+   "start": 10.48,
+   "end": 10.92
+  },
+  {
+   "word": " the",
+   "start": 10.92,
+   "end": 11.16
+  },
+  {
+   "word": " other",
+   "start": 11.16,
+   "end": 11.38
+  },
+  {
+   "word": " way.",
+   "start": 11.38,
+   "end": 13.86
+  },
+  {
+   "word": " Going",
+   "start": 19.18,
+   "end": 19.48
+  },
+  {
+   "word": " to",
+   "start": 19.48,
+   "end": 19.66
+  },
+  {
+   "word": " do",
+   "start": 19.66,
+   "end": 19.98
+  },
+  {
+   "word": " the",
+   "start": 19.98,
+   "end": 20.14
+  },
+  {
+   "word": " other",
+   "start": 20.14,
+   "end": 20.38
+  },
+  {
+   "word": " song.",
+   "start": 20.38,
+   "end": 21.74
+  },
+  {
+   "word": " Continue",
+   "start": 23.16,
+   "end": 24.06
+  },
+  {
+   "word": " the",
+   "start": 24.06,
+   "end": 24.34
+  },
+  {
+   "word": " seat.",
+   "start": 24.34,
+   "end": 24.5
+  }
+ ]
+}

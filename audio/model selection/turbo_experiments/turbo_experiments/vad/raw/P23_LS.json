@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.7429485321044922,
+ "audio_s": 19.765,
+ "kept_s": 13.128,
+ "text": " Continue CPR, oxygen away, everyone away, charging, attenient, CPR away, start.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.94,
+   "prob": 0.269
+  },
+  {
+   "word": " CPR,",
+   "start": 0.94,
+   "end": 1.4,
+   "prob": 0.967
+  },
+  {
+   "word": " oxygen",
+   "start": 1.62,
+   "end": 2.2,
+   "prob": 0.559
+  },
+  {
+   "word": " away,",
+   "start": 2.2,
+   "end": 2.58,
+   "prob": 0.726
+  },
+  {
+   "word": " everyone",
+   "start": 3.18,
+   "end": 3.42,
+   "prob": 0.524
+  },
+  {
+   "word": " away,",
+   "start": 3.42,
+   "end": 3.86,
+   "prob": 0.966
+  },
+  {
+   "word": " charging,",
+   "start": 5.0,
+   "end": 5.32,
+   "prob": 0.88
+  },
+  {
+   "word": " attenient,",
+   "start": 6.4,
+   "end": 6.9,
+   "prob": 0.171
+  },
+  {
+   "word": " CPR",
+   "start": 7.54,
+   "end": 8.3,
+   "prob": 0.987
+  },
+  {
+   "word": " away,",
+   "start": 8.3,
+   "end": 8.66,
+   "prob": 0.984
+  },
+  {
+   "word": " start.",
+   "start": 8.84,
+   "end": 10.82,
+   "prob": 0.511
+  }
+ ]
+}

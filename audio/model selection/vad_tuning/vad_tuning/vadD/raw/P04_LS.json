@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.054598093032837,
+ "audio_s": 18.03,
+ "kept_s": 15.15,
+ "kept_ranges": [
+  [
+   0.0,
+   2.88
+  ],
+  [
+   2.88,
+   4.85
+  ],
+  [
+   4.85,
+   6.93
+  ],
+  [
+   9.32,
+   10.71
+  ],
+  [
+   13.2,
+   14.85
+  ],
+  [
+   14.85,
+   16.34
+  ],
+  [
+   16.34,
+   17.31
+  ],
+  [
+   17.31,
+   18.03
+  ]
+ ],
+ "text": " Continue CPR. Applying gel. Stop. Keep it in shock. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.16,
+   "prob": 0.002
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.68,
+   "prob": 0.927
+  },
+  {
+   "word": " Applying",
+   "start": 2.64,
+   "end": 3.68,
+   "prob": 0.482
+  },
+  {
+   "word": " gel.",
+   "start": 3.68,
+   "end": 3.92,
+   "prob": 0.64
+  },
+  {
+   "word": " Stop.",
+   "start": 7.28,
+   "end": 8.32,
+   "prob": 0.463
+  },
+  {
+   "word": " Keep",
+   "start": 9.04,
+   "end": 9.88,
+   "prob": 0.145
+  },
+  {
+   "word": " it",
+   "start": 9.88,
+   "end": 10.0,
+   "prob": 0.25
+  },
+  {
+   "word": " in",
+   "start": 10.0,
+   "end": 10.1,
+   "prob": 0.484
+  },
+  {
+   "word": " shock.",
+   "start": 10.1,
+   "end": 10.32,
+   "prob": 0.437
+  },
+  {
+   "word": " Continue.",
+   "start": 11.02,
+   "end": 11.88,
+   "prob": 0.966
+  }
+ ]
+}

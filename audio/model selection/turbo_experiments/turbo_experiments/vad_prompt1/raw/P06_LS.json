@@ -1,0 +1,20 @@
+{
+ "proc_s": 0.4502267837524414,
+ "audio_s": 26.7633125,
+ "kept_s": 16.736,
+ "text": " Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 2.48,
+   "prob": 0.001
+  },
+  {
+   "word": " CPR.",
+   "start": 2.48,
+   "end": 3.36,
+   "prob": 0.65
+  }
+ ]
+}

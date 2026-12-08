@@ -1,0 +1,97 @@
+{
+ "proc_s": 8.979220151901245,
+ "audio_s": 17.5983125,
+ "text": " One. Continue CPR. Exit in the lane. Other side. Charging. Applying J. Stop CPR. Stop. Stop. Stop. you",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " Continue",
+   "start": 0.78,
+   "end": 1.18
+  },
+  {
+   "word": " CPR.",
+   "start": 1.18,
+   "end": 1.66
+  },
+  {
+   "word": " Exit",
+   "start": 2.08,
+   "end": 2.24
+  },
+  {
+   "word": " in",
+   "start": 2.24,
+   "end": 2.36
+  },
+  {
+   "word": " the",
+   "start": 2.36,
+   "end": 2.44
+  },
+  {
+   "word": " lane.",
+   "start": 2.44,
+   "end": 2.62
+  },
+  {
+   "word": " Other",
+   "start": 2.8,
+   "end": 2.92
+  },
+  {
+   "word": " side.",
+   "start": 2.92,
+   "end": 3.16
+  },
+  {
+   "word": " Charging.",
+   "start": 4.1,
+   "end": 4.74
+  },
+  {
+   "word": " Applying",
+   "start": 5.4,
+   "end": 5.62
+  },
+  {
+   "word": " J.",
+   "start": 5.62,
+   "end": 5.92
+  },
+  {
+   "word": " Stop",
+   "start": 8.72,
+   "end": 9.08
+  },
+  {
+   "word": " CPR.",
+   "start": 9.08,
+   "end": 9.94
+  },
+  {
+   "word": " Stop.",
+   "start": 15.34,
+   "end": 15.48
+  },
+  {
+   "word": " Stop.",
+   "start": 15.9,
+   "end": 16.32
+  },
+  {
+   "word": " Stop.",
+   "start": 16.76,
+   "end": 17.56
+  },
+  {
+   "word": " you",
+   "start": 17.54,
+   "end": 17.56
+  }
+ ]
+}

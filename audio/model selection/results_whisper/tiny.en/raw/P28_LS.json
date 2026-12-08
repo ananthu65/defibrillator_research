@@ -1,0 +1,132 @@
+{
+ "proc_s": 3.571800708770752,
+ "audio_s": 22.2983125,
+ "text": " One. You see the vehicle to use it here and I'll do this again. Charlie. Charlie. I'm playing Jieb. I stopped singing. I'm playing Jieb.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " You",
+   "start": 1.06,
+   "end": 1.06
+  },
+  {
+   "word": " see",
+   "start": 1.06,
+   "end": 1.06
+  },
+  {
+   "word": " the",
+   "start": 1.06,
+   "end": 1.28
+  },
+  {
+   "word": " vehicle",
+   "start": 1.28,
+   "end": 1.58
+  },
+  {
+   "word": " to",
+   "start": 1.58,
+   "end": 1.78
+  },
+  {
+   "word": " use",
+   "start": 1.78,
+   "end": 2.08
+  },
+  {
+   "word": " it",
+   "start": 2.08,
+   "end": 2.2
+  },
+  {
+   "word": " here",
+   "start": 2.2,
+   "end": 2.36
+  },
+  {
+   "word": " and",
+   "start": 2.36,
+   "end": 2.46
+  },
+  {
+   "word": " I'll",
+   "start": 2.46,
+   "end": 2.54
+  },
+  {
+   "word": " do",
+   "start": 2.54,
+   "end": 2.64
+  },
+  {
+   "word": " this",
+   "start": 2.64,
+   "end": 2.76
+  },
+  {
+   "word": " again.",
+   "start": 2.76,
+   "end": 3.38
+  },
+  {
+   "word": " Charlie.",
+   "start": 5.66,
+   "end": 5.86
+  },
+  {
+   "word": " Charlie.",
+   "start": 8.18,
+   "end": 8.3
+  },
+  {
+   "word": " I'm",
+   "start": 8.3,
+   "end": 8.52
+  },
+  {
+   "word": " playing",
+   "start": 8.52,
+   "end": 8.58
+  },
+  {
+   "word": " Jieb.",
+   "start": 8.58,
+   "end": 9.18
+  },
+  {
+   "word": " I",
+   "start": 10.98,
+   "end": 11.06
+  },
+  {
+   "word": " stopped",
+   "start": 11.06,
+   "end": 11.28
+  },
+  {
+   "word": " singing.",
+   "start": 11.28,
+   "end": 11.54
+  },
+  {
+   "word": " I'm",
+   "start": 14.92,
+   "end": 14.92
+  },
+  {
+   "word": " playing",
+   "start": 14.92,
+   "end": 14.92
+  },
+  {
+   "word": " Jieb.",
+   "start": 14.92,
+   "end": 14.94
+  }
+ ]
+}

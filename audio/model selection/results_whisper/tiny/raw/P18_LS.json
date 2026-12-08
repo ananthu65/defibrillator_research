@@ -1,0 +1,107 @@
+{
+ "proc_s": 1.702233076095581,
+ "audio_s": 16.6633125,
+ "text": " Let's go. Look at the new Zagware. Oxygen level obviously. So, it's all right. Applancia. Let's stop Zagware. Let's stop.",
+ "words": [
+  {
+   "word": " Let's",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "word": " go.",
+   "start": 0.68,
+   "end": 1.04
+  },
+  {
+   "word": " Look",
+   "start": 1.1,
+   "end": 1.2
+  },
+  {
+   "word": " at",
+   "start": 1.2,
+   "end": 1.28
+  },
+  {
+   "word": " the",
+   "start": 1.28,
+   "end": 1.46
+  },
+  {
+   "word": " new",
+   "start": 1.46,
+   "end": 1.48
+  },
+  {
+   "word": " Zagware.",
+   "start": 1.48,
+   "end": 1.88
+  },
+  {
+   "word": " Oxygen",
+   "start": 2.02,
+   "end": 2.38
+  },
+  {
+   "word": " level",
+   "start": 2.38,
+   "end": 2.6
+  },
+  {
+   "word": " obviously.",
+   "start": 2.6,
+   "end": 3.12
+  },
+  {
+   "word": " So,",
+   "start": 4.08,
+   "end": 4.4
+  },
+  {
+   "word": " it's",
+   "start": 4.58,
+   "end": 4.58
+  },
+  {
+   "word": " all",
+   "start": 4.58,
+   "end": 4.58
+  },
+  {
+   "word": " right.",
+   "start": 4.58,
+   "end": 6.48
+  },
+  {
+   "word": " Applancia.",
+   "start": 6.74,
+   "end": 7.24
+  },
+  {
+   "word": " Let's",
+   "start": 9.42,
+   "end": 10.14
+  },
+  {
+   "word": " stop",
+   "start": 10.14,
+   "end": 10.32
+  },
+  {
+   "word": " Zagware.",
+   "start": 10.32,
+   "end": 11.0
+  },
+  {
+   "word": " Let's",
+   "start": 14.52,
+   "end": 15.24
+  },
+  {
+   "word": " stop.",
+   "start": 15.24,
+   "end": 15.54
+  }
+ ]
+}

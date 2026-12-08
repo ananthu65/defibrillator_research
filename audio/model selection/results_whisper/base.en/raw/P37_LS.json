@@ -1,0 +1,107 @@
+{
+ "proc_s": 2.16340970993042,
+ "audio_s": 22.4426875,
+ "text": " Continue to see where others are lit. I'll leave you in jail. Stay seated. Continue to see where you are.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": " to",
+   "start": 0.42,
+   "end": 0.64
+  },
+  {
+   "word": " see",
+   "start": 0.64,
+   "end": 0.74
+  },
+  {
+   "word": " where",
+   "start": 0.74,
+   "end": 0.98
+  },
+  {
+   "word": " others",
+   "start": 0.98,
+   "end": 1.3
+  },
+  {
+   "word": " are",
+   "start": 1.3,
+   "end": 1.56
+  },
+  {
+   "word": " lit.",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "word": " I'll",
+   "start": 4.88,
+   "end": 5.54
+  },
+  {
+   "word": " leave",
+   "start": 5.54,
+   "end": 5.6
+  },
+  {
+   "word": " you",
+   "start": 5.6,
+   "end": 5.82
+  },
+  {
+   "word": " in",
+   "start": 5.82,
+   "end": 6.02
+  },
+  {
+   "word": " jail.",
+   "start": 6.02,
+   "end": 6.02
+  },
+  {
+   "word": " Stay",
+   "start": 7.9,
+   "end": 8.7
+  },
+  {
+   "word": " seated.",
+   "start": 8.7,
+   "end": 9.1
+  },
+  {
+   "word": " Continue",
+   "start": 11.6,
+   "end": 12.4
+  },
+  {
+   "word": " to",
+   "start": 12.4,
+   "end": 12.4
+  },
+  {
+   "word": " see",
+   "start": 12.4,
+   "end": 12.4
+  },
+  {
+   "word": " where",
+   "start": 12.4,
+   "end": 12.4
+  },
+  {
+   "word": " you",
+   "start": 12.4,
+   "end": 12.4
+  },
+  {
+   "word": " are.",
+   "start": 12.4,
+   "end": 17.92
+  }
+ ]
+}

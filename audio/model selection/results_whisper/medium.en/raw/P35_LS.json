@@ -1,0 +1,77 @@
+{
+ "proc_s": 2.4788708686828613,
+ "audio_s": 22.9950625,
+ "text": " Oxygen ame, continue CPR, I'm here survey. You're playing, Jim. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.6
+  },
+  {
+   "word": " ame,",
+   "start": 0.6,
+   "end": 0.94
+  },
+  {
+   "word": " continue",
+   "start": 1.04,
+   "end": 1.38
+  },
+  {
+   "word": " CPR,",
+   "start": 1.38,
+   "end": 1.92
+  },
+  {
+   "word": " I'm",
+   "start": 2.12,
+   "end": 2.24
+  },
+  {
+   "word": " here",
+   "start": 2.24,
+   "end": 2.34
+  },
+  {
+   "word": " survey.",
+   "start": 2.34,
+   "end": 3.06
+  },
+  {
+   "word": " You're",
+   "start": 4.6,
+   "end": 4.72
+  },
+  {
+   "word": " playing,",
+   "start": 4.72,
+   "end": 5.0
+  },
+  {
+   "word": " Jim.",
+   "start": 5.44,
+   "end": 5.44
+  },
+  {
+   "word": " Stop",
+   "start": 10.22,
+   "end": 10.6
+  },
+  {
+   "word": " CPR.",
+   "start": 10.6,
+   "end": 11.14
+  },
+  {
+   "word": " Start",
+   "start": 19.52,
+   "end": 20.34
+  },
+  {
+   "word": " CPR.",
+   "start": 20.34,
+   "end": 20.7
+  }
+ ]
+}

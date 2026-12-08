@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.6873905658721924,
+ "audio_s": 16.6633125,
+ "kept_s": 13.184,
+ "text": " Continue CPR, oxygen away, other select, charge, apply and change, stop CPR, start.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.32,
+   "prob": 0.151
+  },
+  {
+   "word": " CPR,",
+   "start": 1.32,
+   "end": 1.8,
+   "prob": 0.934
+  },
+  {
+   "word": " oxygen",
+   "start": 1.92,
+   "end": 2.26,
+   "prob": 0.658
+  },
+  {
+   "word": " away,",
+   "start": 2.26,
+   "end": 2.62,
+   "prob": 0.862
+  },
+  {
+   "word": " other",
+   "start": 2.7,
+   "end": 2.92,
+   "prob": 0.61
+  },
+  {
+   "word": " select,",
+   "start": 2.92,
+   "end": 3.22,
+   "prob": 0.439
+  },
+  {
+   "word": " charge,",
+   "start": 4.4,
+   "end": 4.68,
+   "prob": 0.963
+  },
+  {
+   "word": " apply",
+   "start": 6.36,
+   "end": 6.56,
+   "prob": 0.316
+  },
+  {
+   "word": " and",
+   "start": 6.56,
+   "end": 6.72,
+   "prob": 0.195
+  },
+  {
+   "word": " change,",
+   "start": 6.72,
+   "end": 6.82,
+   "prob": 0.54
+  },
+  {
+   "word": " stop",
+   "start": 8.22,
+   "end": 9.32,
+   "prob": 0.905
+  },
+  {
+   "word": " CPR,",
+   "start": 9.32,
+   "end": 9.74,
+   "prob": 0.993
+  },
+  {
+   "word": " start.",
+   "start": 10.22,
+   "end": 12.14,
+   "prob": 0.58
+  }
+ ]
+}

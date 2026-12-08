@@ -1,0 +1,267 @@
+{
+ "proc_s": 5.243698358535767,
+ "audio_s": 32.1706875,
+ "text": " What's in the room? Are there some 8th or can you see if we had I'm going to touch I'm going to touch I'm going to touch I'm going to touch I'm going to touch I'm going to touch I'm going to touch I'm going to touch I'm going to touch Tasty.",
+ "words": [
+  {
+   "word": " What's",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " in",
+   "start": 0.52,
+   "end": 0.68
+  },
+  {
+   "word": " the",
+   "start": 0.68,
+   "end": 0.94
+  },
+  {
+   "word": " room?",
+   "start": 0.94,
+   "end": 1.26
+  },
+  {
+   "word": " Are",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "word": " there",
+   "start": 1.6,
+   "end": 1.78
+  },
+  {
+   "word": " some",
+   "start": 1.78,
+   "end": 1.98
+  },
+  {
+   "word": " 8th",
+   "start": 1.98,
+   "end": 2.22
+  },
+  {
+   "word": " or",
+   "start": 2.22,
+   "end": 2.3
+  },
+  {
+   "word": " can",
+   "start": 2.3,
+   "end": 2.4
+  },
+  {
+   "word": " you",
+   "start": 2.4,
+   "end": 2.58
+  },
+  {
+   "word": " see",
+   "start": 2.58,
+   "end": 2.74
+  },
+  {
+   "word": " if",
+   "start": 2.74,
+   "end": 2.88
+  },
+  {
+   "word": " we",
+   "start": 2.88,
+   "end": 2.94
+  },
+  {
+   "word": " had",
+   "start": 2.94,
+   "end": 3.08
+  },
+  {
+   "word": " I'm",
+   "start": 3.08,
+   "end": 3.5
+  },
+  {
+   "word": " going",
+   "start": 3.5,
+   "end": 3.64
+  },
+  {
+   "word": " to",
+   "start": 3.64,
+   "end": 3.9
+  },
+  {
+   "word": " touch",
+   "start": 3.9,
+   "end": 4.36
+  },
+  {
+   "word": " I'm",
+   "start": 13.74,
+   "end": 14.06
+  },
+  {
+   "word": " going",
+   "start": 14.06,
+   "end": 14.14
+  },
+  {
+   "word": " to",
+   "start": 14.14,
+   "end": 14.14
+  },
+  {
+   "word": " touch",
+   "start": 14.14,
+   "end": 14.14
+  },
+  {
+   "word": " I'm",
+   "start": 14.14,
+   "end": 14.3
+  },
+  {
+   "word": " going",
+   "start": 14.3,
+   "end": 14.3
+  },
+  {
+   "word": " to",
+   "start": 14.3,
+   "end": 14.3
+  },
+  {
+   "word": " touch",
+   "start": 14.3,
+   "end": 14.3
+  },
+  {
+   "word": " I'm",
+   "start": 25.3,
+   "end": 25.62
+  },
+  {
+   "word": " going",
+   "start": 25.62,
+   "end": 25.62
+  },
+  {
+   "word": " to",
+   "start": 25.62,
+   "end": 28.68
+  },
+  {
+   "word": " touch",
+   "start": 28.68,
+   "end": 28.68
+  },
+  {
+   "word": " I'm",
+   "start": 28.68,
+   "end": 28.68
+  },
+  {
+   "word": " going",
+   "start": 28.68,
+   "end": 28.68
+  },
+  {
+   "word": " to",
+   "start": 28.68,
+   "end": 28.78
+  },
+  {
+   "word": " touch",
+   "start": 28.78,
+   "end": 28.78
+  },
+  {
+   "word": " I'm",
+   "start": 28.78,
+   "end": 28.78
+  },
+  {
+   "word": " going",
+   "start": 28.78,
+   "end": 28.78
+  },
+  {
+   "word": " to",
+   "start": 28.78,
+   "end": 28.92
+  },
+  {
+   "word": " touch",
+   "start": 28.92,
+   "end": 28.92
+  },
+  {
+   "word": " I'm",
+   "start": 29.44,
+   "end": 29.76
+  },
+  {
+   "word": " going",
+   "start": 29.76,
+   "end": 29.76
+  },
+  {
+   "word": " to",
+   "start": 29.76,
+   "end": 29.76
+  },
+  {
+   "word": " touch",
+   "start": 29.76,
+   "end": 29.76
+  },
+  {
+   "word": " I'm",
+   "start": 29.76,
+   "end": 29.76
+  },
+  {
+   "word": " going",
+   "start": 29.76,
+   "end": 29.76
+  },
+  {
+   "word": " to",
+   "start": 29.76,
+   "end": 29.78
+  },
+  {
+   "word": " touch",
+   "start": 29.78,
+   "end": 29.78
+  },
+  {
+   "word": " I'm",
+   "start": 29.78,
+   "end": 29.78
+  },
+  {
+   "word": " going",
+   "start": 29.78,
+   "end": 29.78
+  },
+  {
+   "word": " to",
+   "start": 29.78,
+   "end": 29.88
+  },
+  {
+   "word": " touch",
+   "start": 29.88,
+   "end": 29.9
+  },
+  {
+   "word": " Tasty.",
+   "start": 29.9,
+   "end": 30.56
+  }
+ ]
+}

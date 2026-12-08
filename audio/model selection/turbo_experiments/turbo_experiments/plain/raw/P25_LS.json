@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.9234659671783447,
+ "audio_s": 18.865,
+ "kept_s": 18.865,
+ "text": " One, start. Oxygen away. Can do CPR. Charge. Apply angel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.26,
+   "prob": 0.282
+  },
+  {
+   "word": " start.",
+   "start": 0.4,
+   "end": 0.7,
+   "prob": 0.171
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.76,
+   "end": 1.18,
+   "prob": 0.707
+  },
+  {
+   "word": " away.",
+   "start": 1.18,
+   "end": 1.46,
+   "prob": 0.511
+  },
+  {
+   "word": " Can",
+   "start": 2.02,
+   "end": 2.12,
+   "prob": 0.35
+  },
+  {
+   "word": " do",
+   "start": 2.12,
+   "end": 2.26,
+   "prob": 0.522
+  },
+  {
+   "word": " CPR.",
+   "start": 2.26,
+   "end": 2.68,
+   "prob": 0.988
+  },
+  {
+   "word": " Charge.",
+   "start": 4.78,
+   "end": 5.5,
+   "prob": 0.936
+  },
+  {
+   "word": " Apply",
+   "start": 5.84,
+   "end": 5.96,
+   "prob": 0.907
+  },
+  {
+   "word": " angel.",
+   "start": 5.96,
+   "end": 6.22,
+   "prob": 0.222
+  },
+  {
+   "word": " Stop",
+   "start": 8.58,
+   "end": 9.3,
+   "prob": 0.991
+  },
+  {
+   "word": " CPR.",
+   "start": 9.3,
+   "end": 9.82,
+   "prob": 0.994
+  },
+  {
+   "word": " Start.",
+   "start": 15.82,
+   "end": 16.54,
+   "prob": 0.97
+  }
+ ]
+}

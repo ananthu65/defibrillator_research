@@ -1,0 +1,128 @@
+{
+ "proc_s": 0.892280101776123,
+ "audio_s": 18.624,
+ "kept_s": 18.624,
+ "text": " Hello, I'm going to be here. I'm going to be here. Charging. Applying gel. Stop CPR. I can't use it.",
+ "words": [
+  {
+   "word": " Hello,",
+   "start": 0.0,
+   "end": 0.28,
+   "prob": 0.035
+  },
+  {
+   "word": " I'm",
+   "start": 0.6,
+   "end": 0.7,
+   "prob": 0.498
+  },
+  {
+   "word": " going",
+   "start": 0.7,
+   "end": 0.7,
+   "prob": 0.057
+  },
+  {
+   "word": " to",
+   "start": 0.7,
+   "end": 0.7,
+   "prob": 0.93
+  },
+  {
+   "word": " be",
+   "start": 0.7,
+   "end": 0.7,
+   "prob": 0.187
+  },
+  {
+   "word": " here.",
+   "start": 0.7,
+   "end": 1.02,
+   "prob": 0.342
+  },
+  {
+   "word": " I'm",
+   "start": 1.36,
+   "end": 1.68,
+   "prob": 0.759
+  },
+  {
+   "word": " going",
+   "start": 1.68,
+   "end": 1.72,
+   "prob": 0.359
+  },
+  {
+   "word": " to",
+   "start": 1.72,
+   "end": 2.26,
+   "prob": 0.964
+  },
+  {
+   "word": " be",
+   "start": 2.26,
+   "end": 2.42,
+   "prob": 0.437
+  },
+  {
+   "word": " here.",
+   "start": 2.42,
+   "end": 2.94,
+   "prob": 0.499
+  },
+  {
+   "word": " Charging.",
+   "start": 3.1,
+   "end": 3.62,
+   "prob": 0.649
+  },
+  {
+   "word": " Applying",
+   "start": 5.18,
+   "end": 5.84,
+   "prob": 0.639
+  },
+  {
+   "word": " gel.",
+   "start": 5.84,
+   "end": 6.2,
+   "prob": 0.005
+  },
+  {
+   "word": " Stop",
+   "start": 9.16,
+   "end": 9.82,
+   "prob": 0.977
+  },
+  {
+   "word": " CPR.",
+   "start": 9.82,
+   "end": 10.32,
+   "prob": 0.123
+  },
+  {
+   "word": " I",
+   "start": 14.98,
+   "end": 15.64,
+   "prob": 0.215
+  },
+  {
+   "word": " can't",
+   "start": 15.64,
+   "end": 15.86,
+   "prob": 0.908
+  },
+  {
+   "word": " use",
+   "start": 15.86,
+   "end": 16.04,
+   "prob": 0.754
+  },
+  {
+   "word": " it.",
+   "start": 16.04,
+   "end": 16.2,
+   "prob": 0.905
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "proc_s": 2.544137716293335,
+ "audio_s": 40.9283125,
+ "text": " One, this way. Oxygen away. Continue CPR, orders away. Charging. Stop CPR. I'm going to go get some coffee.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": " this",
+   "start": 0.34,
+   "end": 0.52
+  },
+  {
+   "word": " way.",
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.2,
+   "end": 1.86
+  },
+  {
+   "word": " away.",
+   "start": 1.86,
+   "end": 2.4
+  },
+  {
+   "word": " Continue",
+   "start": 3.22,
+   "end": 3.7
+  },
+  {
+   "word": " CPR,",
+   "start": 3.7,
+   "end": 4.12
+  },
+  {
+   "word": " orders",
+   "start": 4.34,
+   "end": 4.6
+  },
+  {
+   "word": " away.",
+   "start": 4.6,
+   "end": 5.2
+  },
+  {
+   "word": " Charging.",
+   "start": 9.84,
+   "end": 10.38
+  },
+  {
+   "word": " Stop",
+   "start": 19.74,
+   "end": 20.28
+  },
+  {
+   "word": " CPR.",
+   "start": 20.28,
+   "end": 20.66
+  },
+  {
+   "word": " I'm",
+   "start": 35.24,
+   "end": 36.64
+  },
+  {
+   "word": " going",
+   "start": 36.64,
+   "end": 38.04
+  },
+  {
+   "word": " to",
+   "start": 38.04,
+   "end": 38.04
+  },
+  {
+   "word": " go",
+   "start": 38.04,
+   "end": 38.58
+  },
+  {
+   "word": " get",
+   "start": 38.58,
+   "end": 40.18
+  },
+  {
+   "word": " some",
+   "start": 40.18,
+   "end": 40.24
+  },
+  {
+   "word": " coffee.",
+   "start": 40.24,
+   "end": 40.24
+  }
+ ]
+}

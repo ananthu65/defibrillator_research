@@ -1,0 +1,92 @@
+{
+ "proc_s": 3.053269624710083,
+ "audio_s": 19.63,
+ "text": " 1 Can you see PR? It's here, it's here, it's here Sarti Applying then Stop CPR Start",
+ "words": [
+  {
+   "word": " 1",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " Can",
+   "start": 0.34,
+   "end": 0.94
+  },
+  {
+   "word": " you",
+   "start": 0.94,
+   "end": 1.1
+  },
+  {
+   "word": " see",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": " PR?",
+   "start": 1.28,
+   "end": 1.6
+  },
+  {
+   "word": " It's",
+   "start": 1.86,
+   "end": 1.98
+  },
+  {
+   "word": " here,",
+   "start": 1.98,
+   "end": 2.14
+  },
+  {
+   "word": " it's",
+   "start": 2.22,
+   "end": 2.42
+  },
+  {
+   "word": " here,",
+   "start": 2.42,
+   "end": 2.42
+  },
+  {
+   "word": " it's",
+   "start": 2.42,
+   "end": 2.82
+  },
+  {
+   "word": " here",
+   "start": 2.82,
+   "end": 3.0
+  },
+  {
+   "word": " Sarti",
+   "start": 5.46,
+   "end": 6.12
+  },
+  {
+   "word": " Applying",
+   "start": 7.6,
+   "end": 8.26
+  },
+  {
+   "word": " then",
+   "start": 8.26,
+   "end": 8.92
+  },
+  {
+   "word": " Stop",
+   "start": 9.9,
+   "end": 10.56
+  },
+  {
+   "word": " CPR",
+   "start": 10.56,
+   "end": 11.04
+  },
+  {
+   "word": " Start",
+   "start": 16.2,
+   "end": 16.86
+  }
+ ]
+}

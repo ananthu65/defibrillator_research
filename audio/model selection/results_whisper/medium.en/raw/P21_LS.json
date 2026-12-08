@@ -1,0 +1,77 @@
+{
+ "proc_s": 3.5684144496917725,
+ "audio_s": 16.1966875,
+ "text": " What? Stop. Oxygen away. Contour CPR. Abbess array. Charge. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": " Stop.",
+   "start": 0.74,
+   "end": 0.74
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.24,
+   "end": 1.64
+  },
+  {
+   "word": " away.",
+   "start": 1.64,
+   "end": 1.94
+  },
+  {
+   "word": " Contour",
+   "start": 2.1,
+   "end": 2.38
+  },
+  {
+   "word": " CPR.",
+   "start": 2.38,
+   "end": 2.88
+  },
+  {
+   "word": " Abbess",
+   "start": 3.26,
+   "end": 3.38
+  },
+  {
+   "word": " array.",
+   "start": 3.38,
+   "end": 3.7
+  },
+  {
+   "word": " Charge.",
+   "start": 4.1,
+   "end": 4.54
+  },
+  {
+   "word": " Applying",
+   "start": 6.12,
+   "end": 6.46
+  },
+  {
+   "word": " gel.",
+   "start": 6.46,
+   "end": 6.84
+  },
+  {
+   "word": " Stop",
+   "start": 8.4,
+   "end": 8.68
+  },
+  {
+   "word": " CPR.",
+   "start": 8.68,
+   "end": 9.14
+  },
+  {
+   "word": " Start.",
+   "start": 13.62,
+   "end": 14.34
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "proc_s": 4.153435468673706,
+ "audio_s": 24.896,
+ "text": " Wait, everyone else might continue CPR. I'm gonna charge them. Applying gel. It stops CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Wait,",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": " everyone",
+   "start": 0.32,
+   "end": 0.7
+  },
+  {
+   "word": " else",
+   "start": 0.7,
+   "end": 0.98
+  },
+  {
+   "word": " might",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "word": " continue",
+   "start": 1.14,
+   "end": 1.54
+  },
+  {
+   "word": " CPR.",
+   "start": 1.54,
+   "end": 1.96
+  },
+  {
+   "word": " I'm",
+   "start": 2.62,
+   "end": 3.38
+  },
+  {
+   "word": " gonna",
+   "start": 3.38,
+   "end": 3.52
+  },
+  {
+   "word": " charge",
+   "start": 3.52,
+   "end": 3.88
+  },
+  {
+   "word": " them.",
+   "start": 3.88,
+   "end": 4.12
+  },
+  {
+   "word": " Applying",
+   "start": 6.46,
+   "end": 7.22
+  },
+  {
+   "word": " gel.",
+   "start": 7.22,
+   "end": 7.48
+  },
+  {
+   "word": " It",
+   "start": 10.8,
+   "end": 11.56
+  },
+  {
+   "word": " stops",
+   "start": 11.56,
+   "end": 11.88
+  },
+  {
+   "word": " CPR.",
+   "start": 11.88,
+   "end": 12.2
+  },
+  {
+   "word": " Continue",
+   "start": 19.92,
+   "end": 20.68
+  },
+  {
+   "word": " CPR.",
+   "start": 20.68,
+   "end": 21.18
+  }
+ ]
+}

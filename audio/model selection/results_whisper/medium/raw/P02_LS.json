@@ -1,0 +1,87 @@
+{
+ "proc_s": 1.1605000495910645,
+ "audio_s": 22.8633125,
+ "text": " Start signal. 3, 4 oxygen coming. I'm just holding it. Recharge. Upline gen. Stop. Start signal.",
+ "words": [
+  {
+   "word": " Start",
+   "start": 0.0,
+   "end": 0.74
+  },
+  {
+   "word": " signal.",
+   "start": 0.74,
+   "end": 1.12
+  },
+  {
+   "word": " 3,",
+   "start": 2.48,
+   "end": 2.74
+  },
+  {
+   "word": " 4",
+   "start": 2.86,
+   "end": 2.92
+  },
+  {
+   "word": " oxygen",
+   "start": 2.92,
+   "end": 3.26
+  },
+  {
+   "word": " coming.",
+   "start": 3.26,
+   "end": 3.7
+  },
+  {
+   "word": " I'm",
+   "start": 4.24,
+   "end": 4.46
+  },
+  {
+   "word": " just",
+   "start": 4.46,
+   "end": 4.62
+  },
+  {
+   "word": " holding",
+   "start": 4.62,
+   "end": 4.84
+  },
+  {
+   "word": " it.",
+   "start": 4.84,
+   "end": 5.88
+  },
+  {
+   "word": " Recharge.",
+   "start": 5.96,
+   "end": 6.7
+  },
+  {
+   "word": " Upline",
+   "start": 7.6,
+   "end": 7.96
+  },
+  {
+   "word": " gen.",
+   "start": 7.96,
+   "end": 8.32
+  },
+  {
+   "word": " Stop.",
+   "start": 10.82,
+   "end": 11.3
+  },
+  {
+   "word": " Start",
+   "start": 19.64,
+   "end": 20.24
+  },
+  {
+   "word": " signal.",
+   "start": 20.24,
+   "end": 20.64
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.6490159034729004,
+ "audio_s": 19.63,
+ "kept_s": 13.422,
+ "text": " One. Continue CPR. Oxygen away. Salting. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.34,
+   "prob": 0.052
+  },
+  {
+   "word": " Continue",
+   "start": 0.56,
+   "end": 1.04,
+   "prob": 0.007
+  },
+  {
+   "word": " CPR.",
+   "start": 1.04,
+   "end": 1.6,
+   "prob": 0.956
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.76,
+   "end": 2.16,
+   "prob": 0.406
+  },
+  {
+   "word": " away.",
+   "start": 2.16,
+   "end": 2.42,
+   "prob": 0.081
+  },
+  {
+   "word": " Salting.",
+   "start": 4.72,
+   "end": 5.76,
+   "prob": 0.108
+  },
+  {
+   "word": " Applying",
+   "start": 6.34,
+   "end": 7.14,
+   "prob": 0.447
+  },
+  {
+   "word": " gel.",
+   "start": 7.14,
+   "end": 7.38,
+   "prob": 0.002
+  },
+  {
+   "word": " Stop",
+   "start": 8.56,
+   "end": 8.7,
+   "prob": 0.989
+  },
+  {
+   "word": " CPR.",
+   "start": 8.7,
+   "end": 9.26,
+   "prob": 0.998
+  },
+  {
+   "word": " Start.",
+   "start": 10.34,
+   "end": 11.38,
+   "prob": 0.979
+  }
+ ]
+}

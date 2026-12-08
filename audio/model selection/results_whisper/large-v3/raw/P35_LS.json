@@ -1,0 +1,72 @@
+{
+ "proc_s": 3.680964231491089,
+ "audio_s": 22.9950625,
+ "text": " Oxygen away, continue CPR, other side way. Applying gel. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " away,",
+   "start": 0.52,
+   "end": 0.74
+  },
+  {
+   "word": " continue",
+   "start": 0.84,
+   "end": 1.24
+  },
+  {
+   "word": " CPR,",
+   "start": 1.24,
+   "end": 1.66
+  },
+  {
+   "word": " other",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "word": " side",
+   "start": 2.08,
+   "end": 2.4
+  },
+  {
+   "word": " way.",
+   "start": 2.4,
+   "end": 2.78
+  },
+  {
+   "word": " Applying",
+   "start": 4.12,
+   "end": 4.9
+  },
+  {
+   "word": " gel.",
+   "start": 4.9,
+   "end": 5.2
+  },
+  {
+   "word": " Stop",
+   "start": 9.6,
+   "end": 10.38
+  },
+  {
+   "word": " CPR.",
+   "start": 10.38,
+   "end": 10.94
+  },
+  {
+   "word": " Start",
+   "start": 19.79,
+   "end": 20.18
+  },
+  {
+   "word": " CPR.",
+   "start": 20.18,
+   "end": 20.58
+  }
+ ]
+}

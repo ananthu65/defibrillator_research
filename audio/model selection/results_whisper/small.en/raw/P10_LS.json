@@ -1,0 +1,22 @@
+{
+ "proc_s": 0.2982771396636963,
+ "audio_s": 16.53,
+ "text": " one this time.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " this",
+   "start": 0.18,
+   "end": 0.54
+  },
+  {
+   "word": " time.",
+   "start": 0.54,
+   "end": 0.74
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "proc_s": 1.3054594993591309,
+ "audio_s": 16.1966875,
+ "kept_s": 14.2326875,
+ "kept_ranges": [
+  [
+   0.0,
+   5.12
+  ],
+  [
+   5.12,
+   7.54
+  ],
+  [
+   7.95,
+   9.92
+  ],
+  [
+   9.92,
+   11.16
+  ],
+  [
+   13.64,
+   14.93
+  ],
+  [
+   15.5,
+   16.2
+  ]
+ ],
+ "text": " One. Start. Oxygen away. Continue CPR. Address. Charge. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.3,
+   "prob": 0.183
+  },
+  {
+   "word": " Start.",
+   "start": 0.48,
+   "end": 0.7,
+   "prob": 0.836
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.96,
+   "end": 1.56,
+   "prob": 0.849
+  },
+  {
+   "word": " away.",
+   "start": 1.56,
+   "end": 1.82,
+   "prob": 0.002
+  },
+  {
+   "word": " Continue",
+   "start": 2.02,
+   "end": 2.26,
+   "prob": 0.244
+  },
+  {
+   "word": " CPR.",
+   "start": 2.26,
+   "end": 2.88,
+   "prob": 0.954
+  },
+  {
+   "word": " Address.",
+   "start": 3.04,
+   "end": 3.38,
+   "prob": 0.563
+  },
+  {
+   "word": " Charge.",
+   "start": 3.76,
+   "end": 4.54,
+   "prob": 0.902
+  },
+  {
+   "word": " Applying",
+   "start": 5.92,
+   "end": 6.7,
+   "prob": 0.76
+  },
+  {
+   "word": " gel.",
+   "start": 6.7,
+   "end": 7.02,
+   "prob": 0.77
+  },
+  {
+   "word": " Stop",
+   "start": 7.94,
+   "end": 8.72,
+   "prob": 0.988
+  },
+  {
+   "word": " CPR.",
+   "start": 8.72,
+   "end": 9.16,
+   "prob": 0.987
+  },
+  {
+   "word": " Start.",
+   "start": 11.58,
+   "end": 12.36,
+   "prob": 0.966
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.3120949268341064,
+ "audio_s": 18.865,
+ "text": " What? It's the oxygen array. Can you see PR? Charge of an engine. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": " It's",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "word": " the",
+   "start": 0.6,
+   "end": 0.7
+  },
+  {
+   "word": " oxygen",
+   "start": 0.7,
+   "end": 1.1
+  },
+  {
+   "word": " array.",
+   "start": 1.1,
+   "end": 1.4
+  },
+  {
+   "word": " Can",
+   "start": 1.78,
+   "end": 2.12
+  },
+  {
+   "word": " you",
+   "start": 2.12,
+   "end": 2.22
+  },
+  {
+   "word": " see",
+   "start": 2.22,
+   "end": 2.38
+  },
+  {
+   "word": " PR?",
+   "start": 2.38,
+   "end": 2.68
+  },
+  {
+   "word": " Charge",
+   "start": 4.86,
+   "end": 5.52
+  },
+  {
+   "word": " of",
+   "start": 5.52,
+   "end": 5.84
+  },
+  {
+   "word": " an",
+   "start": 5.84,
+   "end": 5.96
+  },
+  {
+   "word": " engine.",
+   "start": 5.96,
+   "end": 6.2
+  },
+  {
+   "word": " Stop",
+   "start": 8.62,
+   "end": 9.28
+  },
+  {
+   "word": " CPR.",
+   "start": 9.28,
+   "end": 9.74
+  },
+  {
+   "word": " Start.",
+   "start": 15.84,
+   "end": 16.5
+  }
+ ]
+}

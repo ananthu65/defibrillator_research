@@ -1,0 +1,80 @@
+{
+ "proc_s": 0.45169925689697266,
+ "audio_s": 17.1633125,
+ "kept_s": 7.192,
+ "text": " I want oxygen to all of it. Continue CPR. Charging. Stop CPR.",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.04,
+   "prob": 0.039
+  },
+  {
+   "word": " want",
+   "start": 0.04,
+   "end": 0.12,
+   "prob": 0.3
+  },
+  {
+   "word": " oxygen",
+   "start": 0.12,
+   "end": 0.96,
+   "prob": 0.211
+  },
+  {
+   "word": " to",
+   "start": 0.96,
+   "end": 1.24,
+   "prob": 0.212
+  },
+  {
+   "word": " all",
+   "start": 1.24,
+   "end": 1.5,
+   "prob": 0.101
+  },
+  {
+   "word": " of",
+   "start": 1.5,
+   "end": 1.66,
+   "prob": 0.494
+  },
+  {
+   "word": " it.",
+   "start": 1.66,
+   "end": 1.9,
+   "prob": 0.908
+  },
+  {
+   "word": " Continue",
+   "start": 2.0,
+   "end": 2.54,
+   "prob": 0.376
+  },
+  {
+   "word": " CPR.",
+   "start": 2.54,
+   "end": 3.02,
+   "prob": 0.96
+  },
+  {
+   "word": " Charging.",
+   "start": 3.62,
+   "end": 4.22,
+   "prob": 0.558
+  },
+  {
+   "word": " Stop",
+   "start": 5.66,
+   "end": 6.26,
+   "prob": 0.898
+  },
+  {
+   "word": " CPR.",
+   "start": 6.26,
+   "end": 6.58,
+   "prob": 0.963
+  }
+ ]
+}

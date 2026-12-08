@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.0654420852661133,
+ "audio_s": 17.984,
+ "text": " Pre-flow oxygen away, all stand clear. Continue chest compressions. Charging. Applying gel. Stop. Start.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": "-flow",
+   "start": 0.58,
+   "end": 0.72
+  },
+  {
+   "word": " oxygen",
+   "start": 0.72,
+   "end": 1.18
+  },
+  {
+   "word": " away,",
+   "start": 1.18,
+   "end": 1.64
+  },
+  {
+   "word": " all",
+   "start": 2.16,
+   "end": 2.16
+  },
+  {
+   "word": " stand",
+   "start": 2.16,
+   "end": 2.4
+  },
+  {
+   "word": " clear.",
+   "start": 2.4,
+   "end": 3.06
+  },
+  {
+   "word": " Continue",
+   "start": 3.52,
+   "end": 3.82
+  },
+  {
+   "word": " chest",
+   "start": 3.82,
+   "end": 4.06
+  },
+  {
+   "word": " compressions.",
+   "start": 4.06,
+   "end": 5.0
+  },
+  {
+   "word": " Charging.",
+   "start": 6.04,
+   "end": 7.08
+  },
+  {
+   "word": " Applying",
+   "start": 7.72,
+   "end": 8.2
+  },
+  {
+   "word": " gel.",
+   "start": 8.2,
+   "end": 8.8
+  },
+  {
+   "word": " Stop.",
+   "start": 10.76,
+   "end": 11.12
+  },
+  {
+   "word": " Start.",
+   "start": 15.76,
+   "end": 16.7
+  }
+ ]
+}

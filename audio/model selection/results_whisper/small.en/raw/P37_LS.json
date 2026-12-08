@@ -1,0 +1,67 @@
+{
+ "proc_s": 1.4299437999725342,
+ "audio_s": 22.4426875,
+ "text": " Continue CPR, others are weak. Claryne and Cherry. Stay CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " CPR,",
+   "start": 0.5,
+   "end": 1.0
+  },
+  {
+   "word": " others",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "word": " are",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " weak.",
+   "start": 1.62,
+   "end": 2.48
+  },
+  {
+   "word": " Claryne",
+   "start": 5.18,
+   "end": 5.74
+  },
+  {
+   "word": " and",
+   "start": 5.74,
+   "end": 6.02
+  },
+  {
+   "word": " Cherry.",
+   "start": 6.02,
+   "end": 6.06
+  },
+  {
+   "word": " Stay",
+   "start": 8.46,
+   "end": 8.76
+  },
+  {
+   "word": " CPR.",
+   "start": 8.76,
+   "end": 9.2
+  },
+  {
+   "word": " Continue",
+   "start": 18.92,
+   "end": 19.92
+  },
+  {
+   "word": " CPR.",
+   "start": 19.92,
+   "end": 20.26
+  }
+ ]
+}

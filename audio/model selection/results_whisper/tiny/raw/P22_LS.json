@@ -1,0 +1,202 @@
+{
+ "proc_s": 2.6049368381500244,
+ "audio_s": 40.9283125,
+ "text": " One, let's go. Excuse me, I think. I don't think I can see the other side of it. I think I can see the other side of it. I think I can see the other side of it. So...",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": " let's",
+   "start": 0.36,
+   "end": 0.6
+  },
+  {
+   "word": " go.",
+   "start": 0.6,
+   "end": 1.24
+  },
+  {
+   "word": " Excuse",
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "word": " me,",
+   "start": 1.8,
+   "end": 2.08
+  },
+  {
+   "word": " I",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "word": " think.",
+   "start": 2.32,
+   "end": 2.78
+  },
+  {
+   "word": " I",
+   "start": 3.42,
+   "end": 3.52
+  },
+  {
+   "word": " don't",
+   "start": 3.52,
+   "end": 3.66
+  },
+  {
+   "word": " think",
+   "start": 3.66,
+   "end": 3.78
+  },
+  {
+   "word": " I",
+   "start": 3.78,
+   "end": 3.84
+  },
+  {
+   "word": " can",
+   "start": 3.84,
+   "end": 3.84
+  },
+  {
+   "word": " see",
+   "start": 3.84,
+   "end": 4.0
+  },
+  {
+   "word": " the",
+   "start": 4.0,
+   "end": 4.24
+  },
+  {
+   "word": " other",
+   "start": 4.24,
+   "end": 4.52
+  },
+  {
+   "word": " side",
+   "start": 4.52,
+   "end": 4.94
+  },
+  {
+   "word": " of",
+   "start": 4.94,
+   "end": 5.08
+  },
+  {
+   "word": " it.",
+   "start": 5.08,
+   "end": 5.56
+  },
+  {
+   "word": " I",
+   "start": 7.94,
+   "end": 8.42
+  },
+  {
+   "word": " think",
+   "start": 8.42,
+   "end": 8.9
+  },
+  {
+   "word": " I",
+   "start": 8.9,
+   "end": 9.06
+  },
+  {
+   "word": " can",
+   "start": 9.06,
+   "end": 9.06
+  },
+  {
+   "word": " see",
+   "start": 9.06,
+   "end": 9.34
+  },
+  {
+   "word": " the",
+   "start": 9.34,
+   "end": 9.34
+  },
+  {
+   "word": " other",
+   "start": 9.34,
+   "end": 9.34
+  },
+  {
+   "word": " side",
+   "start": 9.34,
+   "end": 9.34
+  },
+  {
+   "word": " of",
+   "start": 9.34,
+   "end": 9.48
+  },
+  {
+   "word": " it.",
+   "start": 9.48,
+   "end": 9.48
+  },
+  {
+   "word": " I",
+   "start": 9.48,
+   "end": 9.48
+  },
+  {
+   "word": " think",
+   "start": 9.48,
+   "end": 10.12
+  },
+  {
+   "word": " I",
+   "start": 10.12,
+   "end": 10.12
+  },
+  {
+   "word": " can",
+   "start": 10.12,
+   "end": 10.18
+  },
+  {
+   "word": " see",
+   "start": 10.18,
+   "end": 10.26
+  },
+  {
+   "word": " the",
+   "start": 10.26,
+   "end": 10.3
+  },
+  {
+   "word": " other",
+   "start": 10.3,
+   "end": 10.3
+  },
+  {
+   "word": " side",
+   "start": 10.3,
+   "end": 10.3
+  },
+  {
+   "word": " of",
+   "start": 10.3,
+   "end": 10.3
+  },
+  {
+   "word": " it.",
+   "start": 10.3,
+   "end": 10.3
+  },
+  {
+   "word": " So...",
+   "start": 26.28,
+   "end": 27.68
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "proc_s": 0.9129607677459717,
+ "audio_s": 17.065,
+ "text": " One, start. And ready, continue CPR. Charging. Stop. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": " start.",
+   "start": 0.52,
+   "end": 1.02
+  },
+  {
+   "word": " And",
+   "start": 1.44,
+   "end": 1.5
+  },
+  {
+   "word": " ready,",
+   "start": 1.5,
+   "end": 1.94
+  },
+  {
+   "word": " continue",
+   "start": 2.1,
+   "end": 2.34
+  },
+  {
+   "word": " CPR.",
+   "start": 2.34,
+   "end": 2.78
+  },
+  {
+   "word": " Charging.",
+   "start": 4.54,
+   "end": 5.26
+  },
+  {
+   "word": " Stop.",
+   "start": 8.64,
+   "end": 9.24
+  },
+  {
+   "word": " Start.",
+   "start": 13.94,
+   "end": 14.36
+  }
+ ]
+}

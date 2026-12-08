@@ -1,0 +1,82 @@
+{
+ "proc_s": 5.340710163116455,
+ "audio_s": 17.5983125,
+ "text": " What? This is the new ZBR. It's the only other ZBR. Charging. Stops. Stops. Stops.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.66
+  },
+  {
+   "word": " This",
+   "start": 0.76,
+   "end": 0.76
+  },
+  {
+   "word": " is",
+   "start": 0.76,
+   "end": 1.0
+  },
+  {
+   "word": " the",
+   "start": 1.0,
+   "end": 1.0
+  },
+  {
+   "word": " new",
+   "start": 1.0,
+   "end": 1.18
+  },
+  {
+   "word": " ZBR.",
+   "start": 1.18,
+   "end": 1.76
+  },
+  {
+   "word": " It's",
+   "start": 2.06,
+   "end": 2.12
+  },
+  {
+   "word": " the",
+   "start": 2.12,
+   "end": 2.2
+  },
+  {
+   "word": " only",
+   "start": 2.2,
+   "end": 2.38
+  },
+  {
+   "word": " other",
+   "start": 2.38,
+   "end": 2.9
+  },
+  {
+   "word": " ZBR.",
+   "start": 2.9,
+   "end": 3.32
+  },
+  {
+   "word": " Charging.",
+   "start": 4.06,
+   "end": 4.78
+  },
+  {
+   "word": " Stops.",
+   "start": 8.2,
+   "end": 9.14
+  },
+  {
+   "word": " Stops.",
+   "start": 15.08,
+   "end": 15.4
+  },
+  {
+   "word": " Stops.",
+   "start": 16.62,
+   "end": 17.56
+  }
+ ]
+}

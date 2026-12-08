@@ -1,0 +1,38 @@
+{
+ "proc_s": 0.7816994190216064,
+ "audio_s": 40.9283125,
+ "kept_s": 40.9283125,
+ "text": " One, let's go. I'm sorry.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 29.9,
+   "end": 29.94,
+   "prob": 0.172
+  },
+  {
+   "word": " let's",
+   "start": 29.96,
+   "end": 29.98,
+   "prob": 0.679
+  },
+  {
+   "word": " go.",
+   "start": 29.98,
+   "end": 29.98,
+   "prob": 0.338
+  },
+  {
+   "word": " I'm",
+   "start": 33.42,
+   "end": 34.82,
+   "prob": 0.134
+  },
+  {
+   "word": " sorry.",
+   "start": 34.82,
+   "end": 36.22,
+   "prob": 0.263
+  }
+ ]
+}

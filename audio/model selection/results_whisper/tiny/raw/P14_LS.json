@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.7578861713409424,
+ "audio_s": 18.83,
+ "text": " What's going on here? Can I do this here? Stop. Stop.",
+ "words": [
+  {
+   "word": " What's",
+   "start": 0.52,
+   "end": 0.92
+  },
+  {
+   "word": " going",
+   "start": 0.92,
+   "end": 1.08
+  },
+  {
+   "word": " on",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "word": " here?",
+   "start": 1.24,
+   "end": 1.42
+  },
+  {
+   "word": " Can",
+   "start": 1.5,
+   "end": 1.6
+  },
+  {
+   "word": " I",
+   "start": 1.6,
+   "end": 1.6
+  },
+  {
+   "word": " do",
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "word": " this",
+   "start": 1.8,
+   "end": 1.98
+  },
+  {
+   "word": " here?",
+   "start": 1.98,
+   "end": 2.18
+  },
+  {
+   "word": " Stop.",
+   "start": 9.28,
+   "end": 9.68
+  },
+  {
+   "word": " Stop.",
+   "start": 15.84,
+   "end": 16.14
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "proc_s": 0.6846787929534912,
+ "audio_s": 19.9966875,
+ "kept_s": 19.9966875,
+ "text": " Stop oxygen, other cells, continue CPR, charging, plunger, stop CPR, continue CPR.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.96,
+   "prob": 0.259
+  },
+  {
+   "word": " oxygen,",
+   "start": 0.96,
+   "end": 1.32,
+   "prob": 0.679
+  },
+  {
+   "word": " other",
+   "start": 1.52,
+   "end": 1.7,
+   "prob": 0.188
+  },
+  {
+   "word": " cells,",
+   "start": 1.7,
+   "end": 1.88,
+   "prob": 0.105
+  },
+  {
+   "word": " continue",
+   "start": 2.04,
+   "end": 2.26,
+   "prob": 0.164
+  },
+  {
+   "word": " CPR,",
+   "start": 2.26,
+   "end": 2.76,
+   "prob": 0.92
+  },
+  {
+   "word": " charging,",
+   "start": 3.04,
+   "end": 4.46,
+   "prob": 0.76
+  },
+  {
+   "word": " plunger,",
+   "start": 4.9,
+   "end": 5.92,
+   "prob": 0.695
+  },
+  {
+   "word": " stop",
+   "start": 5.98,
+   "end": 9.14,
+   "prob": 0.747
+  },
+  {
+   "word": " CPR,",
+   "start": 9.14,
+   "end": 9.58,
+   "prob": 0.987
+  },
+  {
+   "word": " continue",
+   "start": 9.98,
+   "end": 16.96,
+   "prob": 0.927
+  },
+  {
+   "word": " CPR.",
+   "start": 16.96,
+   "end": 17.38,
+   "prob": 0.995
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "proc_s": 0.6891863346099854,
+ "audio_s": 22.4426875,
+ "kept_s": 5.56,
+ "text": " Continue CPR, address of it. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.46,
+   "prob": 0.203
+  },
+  {
+   "word": " CPR,",
+   "start": 0.46,
+   "end": 0.98,
+   "prob": 0.997
+  },
+  {
+   "word": " address",
+   "start": 1.14,
+   "end": 1.4,
+   "prob": 0.226
+  },
+  {
+   "word": " of",
+   "start": 1.4,
+   "end": 1.68,
+   "prob": 0.277
+  },
+  {
+   "word": " it.",
+   "start": 1.68,
+   "end": 1.88,
+   "prob": 0.472
+  },
+  {
+   "word": " Continue",
+   "start": 3.38,
+   "end": 4.0,
+   "prob": 0.973
+  },
+  {
+   "word": " CPR.",
+   "start": 4.0,
+   "end": 4.46,
+   "prob": 0.998
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "proc_s": 3.1280264854431152,
+ "audio_s": 15.33,
+ "text": " 1, 2 Continue CPR, Oxygen and heavy, other side Stop CPR Stop CPR",
+ "words": [
+  {
+   "word": " 1,",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " 2",
+   "start": 0.2,
+   "end": 0.52
+  },
+  {
+   "word": " Continue",
+   "start": 0.52,
+   "end": 0.98
+  },
+  {
+   "word": " CPR,",
+   "start": 0.98,
+   "end": 1.42
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "word": " and",
+   "start": 1.78,
+   "end": 1.9
+  },
+  {
+   "word": " heavy,",
+   "start": 1.9,
+   "end": 2.02
+  },
+  {
+   "word": " other",
+   "start": 2.1,
+   "end": 2.22
+  },
+  {
+   "word": " side",
+   "start": 2.22,
+   "end": 2.42
+  },
+  {
+   "word": " Stop",
+   "start": 7.06,
+   "end": 7.48
+  },
+  {
+   "word": " CPR",
+   "start": 7.48,
+   "end": 7.9
+  },
+  {
+   "word": " Stop",
+   "start": 12.72,
+   "end": 13.14
+  },
+  {
+   "word": " CPR",
+   "start": 13.14,
+   "end": 13.42
+  }
+ ]
+}

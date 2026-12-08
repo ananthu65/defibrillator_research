@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.7375690937042236,
+ "audio_s": 16.965,
+ "text": " one stop continuous VPR still away as I say charging flying in stop CPR stops",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": " stop",
+   "start": 0.36,
+   "end": 1.04
+  },
+  {
+   "word": " continuous",
+   "start": 1.04,
+   "end": 1.6
+  },
+  {
+   "word": " VPR",
+   "start": 1.6,
+   "end": 2.18
+  },
+  {
+   "word": " still",
+   "start": 2.18,
+   "end": 2.6
+  },
+  {
+   "word": " away",
+   "start": 2.6,
+   "end": 3.2
+  },
+  {
+   "word": " as",
+   "start": 3.2,
+   "end": 3.44
+  },
+  {
+   "word": " I",
+   "start": 3.44,
+   "end": 3.62
+  },
+  {
+   "word": " say",
+   "start": 3.62,
+   "end": 4.5
+  },
+  {
+   "word": " charging",
+   "start": 4.5,
+   "end": 4.92
+  },
+  {
+   "word": " flying",
+   "start": 4.92,
+   "end": 6.3
+  },
+  {
+   "word": " in",
+   "start": 6.3,
+   "end": 7.16
+  },
+  {
+   "word": " stop",
+   "start": 7.16,
+   "end": 8.9
+  },
+  {
+   "word": " CPR",
+   "start": 8.9,
+   "end": 9.82
+  },
+  {
+   "word": " stops",
+   "start": 9.82,
+   "end": 14.62
+  }
+ ]
+}

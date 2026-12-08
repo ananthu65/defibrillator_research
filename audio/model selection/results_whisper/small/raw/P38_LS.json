@@ -1,0 +1,112 @@
+{
+ "proc_s": 2.25089693069458,
+ "audio_s": 24.896,
+ "text": " Anyway, everyone else away. Continue CPR. I'm going to charge them. Maybe a friend jail. I stopped CPR. Continue CPR. Love.",
+ "words": [
+  {
+   "word": " Anyway,",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "word": " everyone",
+   "start": 0.5,
+   "end": 0.78
+  },
+  {
+   "word": " else",
+   "start": 0.78,
+   "end": 1.06
+  },
+  {
+   "word": " away.",
+   "start": 1.06,
+   "end": 1.28
+  },
+  {
+   "word": " Continue",
+   "start": 1.38,
+   "end": 1.62
+  },
+  {
+   "word": " CPR.",
+   "start": 1.62,
+   "end": 2.18
+  },
+  {
+   "word": " I'm",
+   "start": 3.32,
+   "end": 3.44
+  },
+  {
+   "word": " going",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "word": " to",
+   "start": 3.6,
+   "end": 3.68
+  },
+  {
+   "word": " charge",
+   "start": 3.68,
+   "end": 3.96
+  },
+  {
+   "word": " them.",
+   "start": 3.96,
+   "end": 4.38
+  },
+  {
+   "word": " Maybe",
+   "start": 6.16,
+   "end": 6.42
+  },
+  {
+   "word": " a",
+   "start": 6.42,
+   "end": 6.6
+  },
+  {
+   "word": " friend",
+   "start": 6.6,
+   "end": 7.26
+  },
+  {
+   "word": " jail.",
+   "start": 7.26,
+   "end": 7.66
+  },
+  {
+   "word": " I",
+   "start": 11.02,
+   "end": 11.7
+  },
+  {
+   "word": " stopped",
+   "start": 11.7,
+   "end": 11.9
+  },
+  {
+   "word": " CPR.",
+   "start": 11.9,
+   "end": 12.36
+  },
+  {
+   "word": " Continue",
+   "start": 20.08,
+   "end": 20.76
+  },
+  {
+   "word": " CPR.",
+   "start": 20.76,
+   "end": 21.32
+  },
+  {
+   "word": " Love.",
+   "start": 23.78,
+   "end": 24.12
+  }
+ ]
+}

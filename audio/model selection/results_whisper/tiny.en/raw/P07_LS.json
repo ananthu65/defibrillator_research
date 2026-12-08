@@ -1,0 +1,197 @@
+{
+ "proc_s": 1.7814173698425293,
+ "audio_s": 25.3966875,
+ "text": " Let's go. You're connecting your two's company, and you're bringing us in and out of there, all the way. Uh, Tar-zi. And playing too. I'm going to stop. I'm going to do a new shot. Let's start.",
+ "words": [
+  {
+   "word": " Let's",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": " go.",
+   "start": 0.46,
+   "end": 0.94
+  },
+  {
+   "word": " You're",
+   "start": 0.96,
+   "end": 0.96
+  },
+  {
+   "word": " connecting",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": " your",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "word": " two's",
+   "start": 1.44,
+   "end": 1.74
+  },
+  {
+   "word": " company,",
+   "start": 1.74,
+   "end": 1.9
+  },
+  {
+   "word": " and",
+   "start": 2.08,
+   "end": 2.38
+  },
+  {
+   "word": " you're",
+   "start": 2.38,
+   "end": 2.76
+  },
+  {
+   "word": " bringing",
+   "start": 2.76,
+   "end": 2.76
+  },
+  {
+   "word": " us",
+   "start": 2.76,
+   "end": 3.02
+  },
+  {
+   "word": " in",
+   "start": 3.02,
+   "end": 3.18
+  },
+  {
+   "word": " and",
+   "start": 3.18,
+   "end": 3.36
+  },
+  {
+   "word": " out",
+   "start": 3.36,
+   "end": 3.48
+  },
+  {
+   "word": " of",
+   "start": 3.48,
+   "end": 3.68
+  },
+  {
+   "word": " there,",
+   "start": 3.68,
+   "end": 3.68
+  },
+  {
+   "word": " all",
+   "start": 3.68,
+   "end": 3.68
+  },
+  {
+   "word": " the",
+   "start": 3.68,
+   "end": 3.86
+  },
+  {
+   "word": " way.",
+   "start": 3.86,
+   "end": 4.52
+  },
+  {
+   "word": " Uh,",
+   "start": 5.66,
+   "end": 5.7
+  },
+  {
+   "word": " Tar",
+   "start": 5.76,
+   "end": 5.82
+  },
+  {
+   "word": "-zi.",
+   "start": 5.82,
+   "end": 6.14
+  },
+  {
+   "word": " And",
+   "start": 8.02,
+   "end": 8.08
+  },
+  {
+   "word": " playing",
+   "start": 8.08,
+   "end": 8.34
+  },
+  {
+   "word": " too.",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "word": " I'm",
+   "start": 13.8,
+   "end": 14.06
+  },
+  {
+   "word": " going",
+   "start": 14.06,
+   "end": 14.12
+  },
+  {
+   "word": " to",
+   "start": 14.12,
+   "end": 14.12
+  },
+  {
+   "word": " stop.",
+   "start": 14.12,
+   "end": 14.12
+  },
+  {
+   "word": " I'm",
+   "start": 19.82,
+   "end": 20.12
+  },
+  {
+   "word": " going",
+   "start": 20.12,
+   "end": 20.2
+  },
+  {
+   "word": " to",
+   "start": 20.2,
+   "end": 20.22
+  },
+  {
+   "word": " do",
+   "start": 20.22,
+   "end": 20.24
+  },
+  {
+   "word": " a",
+   "start": 20.24,
+   "end": 20.38
+  },
+  {
+   "word": " new",
+   "start": 20.38,
+   "end": 20.44
+  },
+  {
+   "word": " shot.",
+   "start": 20.44,
+   "end": 20.64
+  },
+  {
+   "word": " Let's",
+   "start": 23.3,
+   "end": 23.34
+  },
+  {
+   "word": " start.",
+   "start": 23.34,
+   "end": 23.54
+  }
+ ]
+}

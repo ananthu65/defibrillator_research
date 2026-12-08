@@ -1,0 +1,20 @@
+{
+ "proc_s": 0.5446252822875977,
+ "audio_s": 25.43,
+ "kept_s": 8.162,
+ "text": " One, stop.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.2,
+   "prob": 0.162
+  },
+  {
+   "word": " stop.",
+   "start": 0.3,
+   "end": 0.54,
+   "prob": 0.733
+  }
+ ]
+}

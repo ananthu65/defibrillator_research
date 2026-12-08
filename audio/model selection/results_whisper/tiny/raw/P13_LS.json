@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.1370396614074707,
+ "audio_s": 16.7966875,
+ "text": " This is the country'sestimetrician, speed block is in the way, in the one in the way. Stop. Continue.",
+ "words": [
+  {
+   "word": " This",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " is",
+   "start": 0.58,
+   "end": 0.76
+  },
+  {
+   "word": " the",
+   "start": 0.76,
+   "end": 0.76
+  },
+  {
+   "word": " country'sestimetrician,",
+   "start": 0.76,
+   "end": 1.6
+  },
+  {
+   "word": " speed",
+   "start": 1.7,
+   "end": 1.84
+  },
+  {
+   "word": " block",
+   "start": 1.84,
+   "end": 2.04
+  },
+  {
+   "word": " is",
+   "start": 2.04,
+   "end": 2.14
+  },
+  {
+   "word": " in",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": " the",
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "word": " way,",
+   "start": 2.52,
+   "end": 2.68
+  },
+  {
+   "word": " in",
+   "start": 2.78,
+   "end": 2.82
+  },
+  {
+   "word": " the",
+   "start": 2.82,
+   "end": 2.94
+  },
+  {
+   "word": " one",
+   "start": 2.94,
+   "end": 3.04
+  },
+  {
+   "word": " in",
+   "start": 3.04,
+   "end": 3.26
+  },
+  {
+   "word": " the",
+   "start": 3.26,
+   "end": 3.42
+  },
+  {
+   "word": " way.",
+   "start": 3.42,
+   "end": 3.64
+  },
+  {
+   "word": " Stop.",
+   "start": 8.96,
+   "end": 9.18
+  },
+  {
+   "word": " Continue.",
+   "start": 14.16,
+   "end": 14.46
+  }
+ ]
+}

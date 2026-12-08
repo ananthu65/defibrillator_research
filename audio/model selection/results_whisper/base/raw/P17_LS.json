@@ -1,0 +1,97 @@
+{
+ "proc_s": 0.8418173789978027,
+ "audio_s": 15.33,
+ "text": " one. Continue to see here. Option in the way. Other semi. List of CDR. Let's trust you here.",
+ "words": [
+  {
+   "word": " one.",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": " Continue",
+   "start": 0.76,
+   "end": 1.04
+  },
+  {
+   "word": " to",
+   "start": 1.04,
+   "end": 1.18
+  },
+  {
+   "word": " see",
+   "start": 1.18,
+   "end": 1.3
+  },
+  {
+   "word": " here.",
+   "start": 1.3,
+   "end": 1.5
+  },
+  {
+   "word": " Option",
+   "start": 1.62,
+   "end": 1.8
+  },
+  {
+   "word": " in",
+   "start": 1.8,
+   "end": 1.96
+  },
+  {
+   "word": " the",
+   "start": 1.96,
+   "end": 2.0
+  },
+  {
+   "word": " way.",
+   "start": 2.0,
+   "end": 2.12
+  },
+  {
+   "word": " Other",
+   "start": 2.16,
+   "end": 2.32
+  },
+  {
+   "word": " semi.",
+   "start": 2.32,
+   "end": 2.6
+  },
+  {
+   "word": " List",
+   "start": 7.16,
+   "end": 7.5
+  },
+  {
+   "word": " of",
+   "start": 7.5,
+   "end": 7.6
+  },
+  {
+   "word": " CDR.",
+   "start": 7.6,
+   "end": 8.02
+  },
+  {
+   "word": " Let's",
+   "start": 12.82,
+   "end": 13.16
+  },
+  {
+   "word": " trust",
+   "start": 13.16,
+   "end": 13.24
+  },
+  {
+   "word": " you",
+   "start": 13.24,
+   "end": 13.4
+  },
+  {
+   "word": " here.",
+   "start": 13.4,
+   "end": 13.56
+  }
+ ]
+}

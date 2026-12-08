@@ -1,0 +1,102 @@
+{
+ "proc_s": 3.8628408908843994,
+ "audio_s": 40.9283125,
+ "text": " one beep beep beep beep beep beep beep beep beep beep beep beep beep beep beep beep beep beep",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " beep",
+   "start": 30.7,
+   "end": 31.34
+  },
+  {
+   "word": " beep",
+   "start": 31.34,
+   "end": 31.98
+  },
+  {
+   "word": " beep",
+   "start": 31.98,
+   "end": 33.08
+  },
+  {
+   "word": " beep",
+   "start": 33.08,
+   "end": 36.34
+  },
+  {
+   "word": " beep",
+   "start": 36.34,
+   "end": 37.02
+  },
+  {
+   "word": " beep",
+   "start": 37.02,
+   "end": 37.66
+  },
+  {
+   "word": " beep",
+   "start": 37.66,
+   "end": 37.74
+  },
+  {
+   "word": " beep",
+   "start": 37.74,
+   "end": 37.96
+  },
+  {
+   "word": " beep",
+   "start": 37.96,
+   "end": 38.22
+  },
+  {
+   "word": " beep",
+   "start": 38.22,
+   "end": 38.3
+  },
+  {
+   "word": " beep",
+   "start": 38.3,
+   "end": 38.62
+  },
+  {
+   "word": " beep",
+   "start": 38.62,
+   "end": 38.72
+  },
+  {
+   "word": " beep",
+   "start": 38.72,
+   "end": 39.04
+  },
+  {
+   "word": " beep",
+   "start": 39.04,
+   "end": 39.14
+  },
+  {
+   "word": " beep",
+   "start": 39.14,
+   "end": 39.14
+  },
+  {
+   "word": " beep",
+   "start": 39.14,
+   "end": 39.14
+  },
+  {
+   "word": " beep",
+   "start": 39.14,
+   "end": 39.6
+  },
+  {
+   "word": " beep",
+   "start": 39.6,
+   "end": 39.6
+  }
+ ]
+}

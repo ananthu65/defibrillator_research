@@ -1,0 +1,77 @@
+{
+ "proc_s": 4.241032361984253,
+ "audio_s": 33.024,
+ "text": " I'm going to do a continuous CPR. I'm going to charge. CPR stop. Oh!",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "word": " going",
+   "start": 0.08,
+   "end": 0.18
+  },
+  {
+   "word": " to",
+   "start": 0.18,
+   "end": 0.18
+  },
+  {
+   "word": " do",
+   "start": 0.18,
+   "end": 0.32
+  },
+  {
+   "word": " a",
+   "start": 0.32,
+   "end": 0.54
+  },
+  {
+   "word": " continuous",
+   "start": 0.54,
+   "end": 0.96
+  },
+  {
+   "word": " CPR.",
+   "start": 0.96,
+   "end": 2.68
+  },
+  {
+   "word": " I'm",
+   "start": 3.0,
+   "end": 3.6
+  },
+  {
+   "word": " going",
+   "start": 3.6,
+   "end": 3.68
+  },
+  {
+   "word": " to",
+   "start": 3.68,
+   "end": 3.78
+  },
+  {
+   "word": " charge.",
+   "start": 3.78,
+   "end": 4.2
+  },
+  {
+   "word": " CPR",
+   "start": 9.22,
+   "end": 9.86
+  },
+  {
+   "word": " stop.",
+   "start": 9.86,
+   "end": 10.4
+  },
+  {
+   "word": " Oh!",
+   "start": 31.58,
+   "end": 32.98
+  }
+ ]
+}

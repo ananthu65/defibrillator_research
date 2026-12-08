@@ -1,0 +1,124 @@
+{
+ "proc_s": 8.782175064086914,
+ "audio_s": 23.13,
+ "kept_s": 13.92,
+ "kept_ranges": [
+  [
+   0.0,
+   3.72
+  ],
+  [
+   3.89,
+   6.06
+  ],
+  [
+   6.2,
+   7.72
+  ],
+  [
+   10.16,
+   12.88
+  ],
+  [
+   17.27,
+   18.57
+  ],
+  [
+   20.47,
+   21.45
+  ]
+ ],
+ "text": " One. Start. Oxygen away. Continue chest compressions. Charging. Applying gel. Stop. CBR. Reliant shop. Continue.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.32,
+   "prob": 0.274
+  },
+  {
+   "word": " Start.",
+   "start": 0.72,
+   "end": 0.84,
+   "prob": 0.16
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.08,
+   "end": 1.68,
+   "prob": 0.755
+  },
+  {
+   "word": " away.",
+   "start": 1.68,
+   "end": 1.92,
+   "prob": 0.286
+  },
+  {
+   "word": " Continue",
+   "start": 2.14,
+   "end": 2.44,
+   "prob": 0.074
+  },
+  {
+   "word": " chest",
+   "start": 2.44,
+   "end": 2.66,
+   "prob": 0.049
+  },
+  {
+   "word": " compressions.",
+   "start": 2.66,
+   "end": 3.3,
+   "prob": 0.932
+  },
+  {
+   "word": " Charging.",
+   "start": 3.86,
+   "end": 4.66,
+   "prob": 0.72
+  },
+  {
+   "word": " Applying",
+   "start": 6.14,
+   "end": 6.86,
+   "prob": 0.015
+  },
+  {
+   "word": " gel.",
+   "start": 6.86,
+   "end": 7.12,
+   "prob": 0.039
+  },
+  {
+   "word": " Stop.",
+   "start": 8.12,
+   "end": 8.64,
+   "prob": 0.97
+  },
+  {
+   "word": " CBR.",
+   "start": 8.86,
+   "end": 9.04,
+   "prob": 0.59
+  },
+  {
+   "word": " Reliant",
+   "start": 10.96,
+   "end": 11.72,
+   "prob": 0.501
+  },
+  {
+   "word": " shop.",
+   "start": 11.72,
+   "end": 11.98,
+   "prob": 0.373
+  },
+  {
+   "word": " Continue.",
+   "start": 12.66,
+   "end": 13.16,
+   "prob": 0.119
+  }
+ ]
+}

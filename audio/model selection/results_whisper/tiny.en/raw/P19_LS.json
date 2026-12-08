@@ -1,0 +1,112 @@
+{
+ "proc_s": 0.8283891677856445,
+ "audio_s": 15.065,
+ "text": " Continue to see if we are oxygen away at this room. It's hard. See if we are away. Continue to see.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " to",
+   "start": 0.38,
+   "end": 0.56
+  },
+  {
+   "word": " see",
+   "start": 0.56,
+   "end": 0.68
+  },
+  {
+   "word": " if",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "word": " we",
+   "start": 0.8,
+   "end": 0.88
+  },
+  {
+   "word": " are",
+   "start": 0.88,
+   "end": 1.02
+  },
+  {
+   "word": " oxygen",
+   "start": 1.02,
+   "end": 1.38
+  },
+  {
+   "word": " away",
+   "start": 1.38,
+   "end": 1.78
+  },
+  {
+   "word": " at",
+   "start": 1.78,
+   "end": 1.98
+  },
+  {
+   "word": " this",
+   "start": 1.98,
+   "end": 2.2
+  },
+  {
+   "word": " room.",
+   "start": 2.2,
+   "end": 2.54
+  },
+  {
+   "word": " It's",
+   "start": 2.98,
+   "end": 3.06
+  },
+  {
+   "word": " hard.",
+   "start": 3.06,
+   "end": 3.58
+  },
+  {
+   "word": " See",
+   "start": 7.02,
+   "end": 7.46
+  },
+  {
+   "word": " if",
+   "start": 7.46,
+   "end": 7.64
+  },
+  {
+   "word": " we",
+   "start": 7.64,
+   "end": 7.7
+  },
+  {
+   "word": " are",
+   "start": 7.7,
+   "end": 7.84
+  },
+  {
+   "word": " away.",
+   "start": 7.84,
+   "end": 8.32
+  },
+  {
+   "word": " Continue",
+   "start": 13.06,
+   "end": 13.28
+  },
+  {
+   "word": " to",
+   "start": 13.28,
+   "end": 13.46
+  },
+  {
+   "word": " see.",
+   "start": 13.46,
+   "end": 13.66
+  }
+ ]
+}

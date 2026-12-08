@@ -1,0 +1,136 @@
+{
+ "proc_s": 1.445993423461914,
+ "audio_s": 19.2,
+ "kept_s": 14.288,
+ "kept_ranges": [
+  [
+   0.0,
+   4.94
+  ],
+  [
+   4.94,
+   6.8
+  ],
+  [
+   9.26,
+   11.06
+  ],
+  [
+   14.16,
+   15.51
+  ],
+  [
+   15.56,
+   16.88
+  ],
+  [
+   17.32,
+   18.84
+  ]
+ ],
+ "text": " Turning your CPR. Exygen away. Others away. I am going to charge. My Hepatine G. Stop. Start.",
+ "words": [
+  {
+   "word": " Turning",
+   "start": 0.0,
+   "end": 0.18,
+   "prob": 0.24
+  },
+  {
+   "word": " your",
+   "start": 0.18,
+   "end": 0.36,
+   "prob": 0.425
+  },
+  {
+   "word": " CPR.",
+   "start": 0.36,
+   "end": 0.72,
+   "prob": 0.866
+  },
+  {
+   "word": " Exygen",
+   "start": 1.06,
+   "end": 1.58,
+   "prob": 0.266
+  },
+  {
+   "word": " away.",
+   "start": 1.58,
+   "end": 1.86,
+   "prob": 0.284
+  },
+  {
+   "word": " Others",
+   "start": 2.08,
+   "end": 2.38,
+   "prob": 0.409
+  },
+  {
+   "word": " away.",
+   "start": 2.38,
+   "end": 2.72,
+   "prob": 0.933
+  },
+  {
+   "word": " I",
+   "start": 3.0,
+   "end": 3.24,
+   "prob": 0.953
+  },
+  {
+   "word": " am",
+   "start": 3.24,
+   "end": 3.34,
+   "prob": 0.751
+  },
+  {
+   "word": " going",
+   "start": 3.34,
+   "end": 3.44,
+   "prob": 0.989
+  },
+  {
+   "word": " to",
+   "start": 3.44,
+   "end": 3.54,
+   "prob": 0.999
+  },
+  {
+   "word": " charge.",
+   "start": 3.54,
+   "end": 3.86,
+   "prob": 0.973
+  },
+  {
+   "word": " My",
+   "start": 5.06,
+   "end": 5.58,
+   "prob": 0.247
+  },
+  {
+   "word": " Hepatine",
+   "start": 5.58,
+   "end": 5.94,
+   "prob": 0.279
+  },
+  {
+   "word": " G.",
+   "start": 5.94,
+   "end": 6.14,
+   "prob": 0.554
+  },
+  {
+   "word": " Stop.",
+   "start": 7.4,
+   "end": 8.06,
+   "prob": 0.866
+  },
+  {
+   "word": " Start.",
+   "start": 9.3,
+   "end": 9.96,
+   "prob": 0.672
+  }
+ ]
+}

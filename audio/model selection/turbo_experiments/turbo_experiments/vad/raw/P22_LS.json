@@ -1,0 +1,26 @@
+{
+ "proc_s": 0.5687549114227295,
+ "audio_s": 40.9283125,
+ "kept_s": 15.744,
+ "text": " one is done.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.16,
+   "prob": 0.163
+  },
+  {
+   "word": " is",
+   "start": 0.16,
+   "end": 0.52,
+   "prob": 0.29
+  },
+  {
+   "word": " done.",
+   "start": 0.52,
+   "end": 0.68,
+   "prob": 0.916
+  }
+ ]
+}

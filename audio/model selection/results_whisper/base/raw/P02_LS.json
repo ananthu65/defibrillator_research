@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.8563203811645508,
+ "audio_s": 22.8633125,
+ "text": " Start sitting here. People sitting here. On this way. Start. Applying gel. Start. Start sitting here.",
+ "words": [
+  {
+   "word": " Start",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " sitting",
+   "start": 0.58,
+   "end": 0.88
+  },
+  {
+   "word": " here.",
+   "start": 0.88,
+   "end": 1.54
+  },
+  {
+   "word": " People",
+   "start": 1.82,
+   "end": 2.7
+  },
+  {
+   "word": " sitting",
+   "start": 2.7,
+   "end": 3.14
+  },
+  {
+   "word": " here.",
+   "start": 3.14,
+   "end": 3.42
+  },
+  {
+   "word": " On",
+   "start": 3.9,
+   "end": 4.32
+  },
+  {
+   "word": " this",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "word": " way.",
+   "start": 4.48,
+   "end": 4.7
+  },
+  {
+   "word": " Start.",
+   "start": 5.56,
+   "end": 6.24
+  },
+  {
+   "word": " Applying",
+   "start": 6.92,
+   "end": 7.8
+  },
+  {
+   "word": " gel.",
+   "start": 7.8,
+   "end": 8.1
+  },
+  {
+   "word": " Start.",
+   "start": 10.38,
+   "end": 10.92
+  },
+  {
+   "word": " Start",
+   "start": 19.2,
+   "end": 20.08
+  },
+  {
+   "word": " sitting",
+   "start": 20.08,
+   "end": 20.42
+  },
+  {
+   "word": " here.",
+   "start": 20.42,
+   "end": 20.6
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "proc_s": 2.4816720485687256,
+ "audio_s": 19.2,
+ "text": " I am going to see if we are sitting in the middle or there is the mic I am going to charge in the plane G Stop Stop",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "word": " am",
+   "start": 0.08,
+   "end": 0.26
+  },
+  {
+   "word": " going",
+   "start": 0.26,
+   "end": 0.26
+  },
+  {
+   "word": " to",
+   "start": 0.26,
+   "end": 0.26
+  },
+  {
+   "word": " see",
+   "start": 0.26,
+   "end": 0.42
+  },
+  {
+   "word": " if",
+   "start": 0.42,
+   "end": 0.58
+  },
+  {
+   "word": " we",
+   "start": 0.58,
+   "end": 0.64
+  },
+  {
+   "word": " are",
+   "start": 0.64,
+   "end": 0.86
+  },
+  {
+   "word": " sitting",
+   "start": 0.86,
+   "end": 1.48
+  },
+  {
+   "word": " in",
+   "start": 1.48,
+   "end": 1.72
+  },
+  {
+   "word": " the",
+   "start": 1.72,
+   "end": 1.82
+  },
+  {
+   "word": " middle",
+   "start": 1.82,
+   "end": 1.88
+  },
+  {
+   "word": " or",
+   "start": 1.88,
+   "end": 2.22
+  },
+  {
+   "word": " there",
+   "start": 2.22,
+   "end": 2.36
+  },
+  {
+   "word": " is",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "word": " the",
+   "start": 2.48,
+   "end": 2.58
+  },
+  {
+   "word": " mic",
+   "start": 2.58,
+   "end": 2.72
+  },
+  {
+   "word": " I",
+   "start": 2.72,
+   "end": 3.24
+  },
+  {
+   "word": " am",
+   "start": 3.24,
+   "end": 3.34
+  },
+  {
+   "word": " going",
+   "start": 3.34,
+   "end": 3.42
+  },
+  {
+   "word": " to",
+   "start": 3.42,
+   "end": 3.56
+  },
+  {
+   "word": " charge",
+   "start": 3.56,
+   "end": 3.84
+  },
+  {
+   "word": " in",
+   "start": 5.02,
+   "end": 5.34
+  },
+  {
+   "word": " the",
+   "start": 5.34,
+   "end": 5.4
+  },
+  {
+   "word": " plane",
+   "start": 5.4,
+   "end": 5.62
+  },
+  {
+   "word": " G",
+   "start": 5.62,
+   "end": 6.22
+  },
+  {
+   "word": " Stop",
+   "start": 9.64,
+   "end": 9.96
+  },
+  {
+   "word": " Stop",
+   "start": 14.4,
+   "end": 14.72
+  }
+ ]
+}

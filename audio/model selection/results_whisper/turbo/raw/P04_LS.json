@@ -1,0 +1,67 @@
+{
+ "proc_s": 0.5260276794433594,
+ "audio_s": 18.03,
+ "text": " oxygen away, continue CPR, applying gel, stop, keep it in shock, continue.",
+ "words": [
+  {
+   "word": " oxygen",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " away,",
+   "start": 0.22,
+   "end": 0.52
+  },
+  {
+   "word": " continue",
+   "start": 0.72,
+   "end": 1.24
+  },
+  {
+   "word": " CPR,",
+   "start": 1.24,
+   "end": 1.64
+  },
+  {
+   "word": " applying",
+   "start": 1.98,
+   "end": 3.38
+  },
+  {
+   "word": " gel,",
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "word": " stop,",
+   "start": 3.88,
+   "end": 9.94
+  },
+  {
+   "word": " keep",
+   "start": 10.52,
+   "end": 13.78
+  },
+  {
+   "word": " it",
+   "start": 13.78,
+   "end": 13.9
+  },
+  {
+   "word": " in",
+   "start": 13.9,
+   "end": 13.98
+  },
+  {
+   "word": " shock,",
+   "start": 13.98,
+   "end": 14.2
+  },
+  {
+   "word": " continue.",
+   "start": 14.72,
+   "end": 15.5
+  }
+ ]
+}

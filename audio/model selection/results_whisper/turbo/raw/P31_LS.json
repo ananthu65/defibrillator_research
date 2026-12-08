@@ -1,0 +1,137 @@
+{
+ "proc_s": 3.0814521312713623,
+ "audio_s": 20.6933125,
+ "text": " In a way, others are ready to continue testing the pressure. I am going to charge. I am going to apply in jail. Stop. Start. Alright.",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "word": " a",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "word": " way,",
+   "start": 0.2,
+   "end": 0.38
+  },
+  {
+   "word": " others",
+   "start": 0.56,
+   "end": 0.96
+  },
+  {
+   "word": " are",
+   "start": 0.96,
+   "end": 1.16
+  },
+  {
+   "word": " ready",
+   "start": 1.16,
+   "end": 1.3
+  },
+  {
+   "word": " to",
+   "start": 1.3,
+   "end": 1.44
+  },
+  {
+   "word": " continue",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "word": " testing",
+   "start": 1.68,
+   "end": 1.98
+  },
+  {
+   "word": " the",
+   "start": 1.98,
+   "end": 2.2
+  },
+  {
+   "word": " pressure.",
+   "start": 2.2,
+   "end": 2.4
+  },
+  {
+   "word": " I",
+   "start": 3.0,
+   "end": 3.14
+  },
+  {
+   "word": " am",
+   "start": 3.14,
+   "end": 3.18
+  },
+  {
+   "word": " going",
+   "start": 3.18,
+   "end": 3.28
+  },
+  {
+   "word": " to",
+   "start": 3.28,
+   "end": 3.4
+  },
+  {
+   "word": " charge.",
+   "start": 3.4,
+   "end": 3.72
+  },
+  {
+   "word": " I",
+   "start": 5.3,
+   "end": 5.3
+  },
+  {
+   "word": " am",
+   "start": 5.3,
+   "end": 5.38
+  },
+  {
+   "word": " going",
+   "start": 5.38,
+   "end": 5.62
+  },
+  {
+   "word": " to",
+   "start": 5.62,
+   "end": 5.62
+  },
+  {
+   "word": " apply",
+   "start": 5.62,
+   "end": 5.66
+  },
+  {
+   "word": " in",
+   "start": 5.66,
+   "end": 5.82
+  },
+  {
+   "word": " jail.",
+   "start": 5.82,
+   "end": 6.04
+  },
+  {
+   "word": " Stop.",
+   "start": 10.18,
+   "end": 10.62
+  },
+  {
+   "word": " Start.",
+   "start": 15.1,
+   "end": 15.54
+  },
+  {
+   "word": " Alright.",
+   "start": 19.2,
+   "end": 19.64
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.9789092540740967,
+ "audio_s": 20.33,
+ "kept_s": 11.762,
+ "text": " to continue CPR, free flowing oxygen away, others away, charging, applying jail, stop, start.",
+ "words": [
+  {
+   "word": " to",
+   "start": 0.0,
+   "end": 0.98,
+   "prob": 0.056
+  },
+  {
+   "word": " continue",
+   "start": 0.98,
+   "end": 1.26,
+   "prob": 0.433
+  },
+  {
+   "word": " CPR,",
+   "start": 1.26,
+   "end": 1.82,
+   "prob": 0.529
+  },
+  {
+   "word": " free",
+   "start": 2.06,
+   "end": 2.94,
+   "prob": 0.589
+  },
+  {
+   "word": " flowing",
+   "start": 2.94,
+   "end": 3.22,
+   "prob": 0.777
+  },
+  {
+   "word": " oxygen",
+   "start": 3.22,
+   "end": 3.6,
+   "prob": 0.954
+  },
+  {
+   "word": " away,",
+   "start": 3.6,
+   "end": 3.98,
+   "prob": 0.975
+  },
+  {
+   "word": " others",
+   "start": 4.32,
+   "end": 4.72,
+   "prob": 0.853
+  },
+  {
+   "word": " away,",
+   "start": 4.72,
+   "end": 5.14,
+   "prob": 0.991
+  },
+  {
+   "word": " charging,",
+   "start": 6.28,
+   "end": 6.64,
+   "prob": 0.942
+  },
+  {
+   "word": " applying",
+   "start": 7.62,
+   "end": 8.32,
+   "prob": 0.924
+  },
+  {
+   "word": " jail,",
+   "start": 8.32,
+   "end": 8.66,
+   "prob": 0.403
+  },
+  {
+   "word": " stop,",
+   "start": 9.66,
+   "end": 9.84,
+   "prob": 0.96
+  },
+  {
+   "word": " start.",
+   "start": 10.6,
+   "end": 11.0,
+   "prob": 0.927
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "proc_s": 0.638282060623169,
+ "audio_s": 18.03,
+ "kept_s": 13.678,
+ "kept_ranges": [
+  [
+   0.0,
+   2.83
+  ],
+  [
+   2.93,
+   4.75
+  ],
+  [
+   4.95,
+   6.73
+  ],
+  [
+   9.52,
+   10.51
+  ],
+  [
+   13.4,
+   14.67
+  ],
+  [
+   15.03,
+   16.33
+  ],
+  [
+   16.34,
+   17.31
+  ],
+  [
+   17.31,
+   18.03
+  ]
+ ],
+ "text": " Continue CPR. Applying gel. Stop. Leave a very short. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.16,
+   "prob": 0.004
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.68,
+   "prob": 0.9
+  },
+  {
+   "word": " Applying",
+   "start": 2.52,
+   "end": 3.56,
+   "prob": 0.631
+  },
+  {
+   "word": " gel.",
+   "start": 3.56,
+   "end": 3.82,
+   "prob": 0.661
+  },
+  {
+   "word": " Stop.",
+   "start": 6.56,
+   "end": 7.6,
+   "prob": 0.466
+  },
+  {
+   "word": " Leave",
+   "start": 8.2,
+   "end": 8.8,
+   "prob": 0.094
+  },
+  {
+   "word": " a",
+   "start": 8.8,
+   "end": 8.88,
+   "prob": 0.343
+  },
+  {
+   "word": " very",
+   "start": 8.88,
+   "end": 8.98,
+   "prob": 0.172
+  },
+  {
+   "word": " short.",
+   "start": 8.98,
+   "end": 9.22,
+   "prob": 0.954
+  },
+  {
+   "word": " Continue.",
+   "start": 9.82,
+   "end": 10.42,
+   "prob": 0.956
+  }
+ ]
+}

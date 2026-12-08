@@ -1,0 +1,50 @@
+{
+ "proc_s": 0.6334295272827148,
+ "audio_s": 18.83,
+ "kept_s": 6.472,
+ "text": " Oxygen and air. Continue CPR. Stop. Stand.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.5,
+   "prob": 0.575
+  },
+  {
+   "word": " and",
+   "start": 0.5,
+   "end": 0.68,
+   "prob": 0.155
+  },
+  {
+   "word": " air.",
+   "start": 0.68,
+   "end": 0.82,
+   "prob": 0.07
+  },
+  {
+   "word": " Continue",
+   "start": 0.9,
+   "end": 1.16,
+   "prob": 0.017
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.68,
+   "prob": 0.165
+  },
+  {
+   "word": " Stop.",
+   "start": 3.54,
+   "end": 4.14,
+   "prob": 0.288
+  },
+  {
+   "word": " Stand.",
+   "start": 5.26,
+   "end": 5.86,
+   "prob": 0.317
+  }
+ ]
+}

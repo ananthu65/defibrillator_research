@@ -1,0 +1,102 @@
+{
+ "proc_s": 4.207056999206543,
+ "audio_s": 25.43,
+ "text": " One. Stop. The other side. You can change the video. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " Stop.",
+   "start": 0.32,
+   "end": 0.58
+  },
+  {
+   "word": " The",
+   "start": 0.88,
+   "end": 0.9
+  },
+  {
+   "word": " other",
+   "start": 0.9,
+   "end": 1.4
+  },
+  {
+   "word": " side.",
+   "start": 1.4,
+   "end": 1.68
+  },
+  {
+   "word": " You",
+   "start": 1.88,
+   "end": 1.96
+  },
+  {
+   "word": " can",
+   "start": 1.96,
+   "end": 1.96
+  },
+  {
+   "word": " change",
+   "start": 1.96,
+   "end": 2.1
+  },
+  {
+   "word": " the",
+   "start": 2.1,
+   "end": 2.26
+  },
+  {
+   "word": " video.",
+   "start": 2.26,
+   "end": 2.48
+  },
+  {
+   "word": " Okay.",
+   "start": 3.58,
+   "end": 4.02
+  },
+  {
+   "word": " Okay.",
+   "start": 5.28,
+   "end": 5.76
+  },
+  {
+   "word": " Okay.",
+   "start": 6.6,
+   "end": 7.48
+  },
+  {
+   "word": " Okay.",
+   "start": 8.04,
+   "end": 8.48
+  },
+  {
+   "word": " Okay.",
+   "start": 9.34,
+   "end": 9.8
+  },
+  {
+   "word": " Okay.",
+   "start": 17.42,
+   "end": 18.3
+  },
+  {
+   "word": " Okay.",
+   "start": 21.24,
+   "end": 21.8
+  },
+  {
+   "word": " Okay.",
+   "start": 22.58,
+   "end": 23.24
+  },
+  {
+   "word": " Okay.",
+   "start": 25.14,
+   "end": 25.4
+  }
+ ]
+}

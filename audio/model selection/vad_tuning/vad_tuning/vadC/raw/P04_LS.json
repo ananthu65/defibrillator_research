@@ -1,0 +1,88 @@
+{
+ "proc_s": 0.592278003692627,
+ "audio_s": 18.03,
+ "kept_s": 12.264,
+ "kept_ranges": [
+  [
+   0.0,
+   2.85
+  ],
+  [
+   2.85,
+   4.31
+  ],
+  [
+   4.75,
+   6.9
+  ],
+  [
+   9.39,
+   10.68
+  ],
+  [
+   13.2,
+   14.83
+  ],
+  [
+   14.83,
+   16.21
+  ]
+ ],
+ "text": " Continue CPR. Applying gel. Stop. Keep the pressure. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.16,
+   "prob": 0.004
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.68,
+   "prob": 0.901
+  },
+  {
+   "word": " Applying",
+   "start": 2.46,
+   "end": 3.68,
+   "prob": 0.469
+  },
+  {
+   "word": " gel.",
+   "start": 3.68,
+   "end": 3.92,
+   "prob": 0.618
+  },
+  {
+   "word": " Stop.",
+   "start": 6.54,
+   "end": 7.15,
+   "prob": 0.447
+  },
+  {
+   "word": " Keep",
+   "start": 8.5,
+   "end": 9.32,
+   "prob": 0.046
+  },
+  {
+   "word": " the",
+   "start": 9.32,
+   "end": 9.44,
+   "prob": 0.17
+  },
+  {
+   "word": " pressure.",
+   "start": 9.44,
+   "end": 9.64,
+   "prob": 0.281
+  },
+  {
+   "word": " Continue.",
+   "start": 10.58,
+   "end": 11.28,
+   "prob": 0.967
+  }
+ ]
+}

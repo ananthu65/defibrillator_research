@@ -1,0 +1,92 @@
+{
+ "proc_s": 1.2459404468536377,
+ "audio_s": 16.6633125,
+ "text": " Stop. Continue in the safe way. Oxygen away. Other select. Charge. Applanger. Stop safe way. Stop. Stop.",
+ "words": [
+  {
+   "word": " Stop.",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "word": " Continue",
+   "start": 0.96,
+   "end": 1.22
+  },
+  {
+   "word": " in",
+   "start": 1.22,
+   "end": 1.44
+  },
+  {
+   "word": " the",
+   "start": 1.44,
+   "end": 1.48
+  },
+  {
+   "word": " safe",
+   "start": 1.48,
+   "end": 1.58
+  },
+  {
+   "word": " way.",
+   "start": 1.58,
+   "end": 1.72
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.86,
+   "end": 2.34
+  },
+  {
+   "word": " away.",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "word": " Other",
+   "start": 2.76,
+   "end": 2.84
+  },
+  {
+   "word": " select.",
+   "start": 2.84,
+   "end": 3.06
+  },
+  {
+   "word": " Charge.",
+   "start": 3.98,
+   "end": 4.3
+  },
+  {
+   "word": " Applanger.",
+   "start": 6.6,
+   "end": 7.1
+  },
+  {
+   "word": " Stop",
+   "start": 9.64,
+   "end": 10.14
+  },
+  {
+   "word": " safe",
+   "start": 10.14,
+   "end": 10.34
+  },
+  {
+   "word": " way.",
+   "start": 10.34,
+   "end": 10.54
+  },
+  {
+   "word": " Stop.",
+   "start": 12.98,
+   "end": 13.48
+  },
+  {
+   "word": " Stop.",
+   "start": 13.48,
+   "end": 15.42
+  }
+ ]
+}

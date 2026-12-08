@@ -1,0 +1,156 @@
+{
+ "proc_s": 0.8985087871551514,
+ "audio_s": 26.7633125,
+ "kept_s": 17.614,
+ "kept_ranges": [
+  [
+   0.0,
+   4.36
+  ],
+  [
+   5.14,
+   8.88
+  ],
+  [
+   10.29,
+   13.55
+  ],
+  [
+   18.93,
+   21.45
+  ],
+  [
+   23.06,
+   25.55
+  ]
+ ],
+ "text": " One. This time. Oxygen away. Continue CPR. Charging. Applying gel. CPR away. I am going to deliver the shock. Continue CPR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.16,
+   "prob": 0.037
+  },
+  {
+   "word": " This",
+   "start": 0.32,
+   "end": 0.72,
+   "prob": 0.234
+  },
+  {
+   "word": " time.",
+   "start": 0.72,
+   "end": 0.9,
+   "prob": 0.609
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.56,
+   "end": 1.84,
+   "prob": 0.695
+  },
+  {
+   "word": " away.",
+   "start": 1.84,
+   "end": 2.12,
+   "prob": 0.595
+  },
+  {
+   "word": " Continue",
+   "start": 2.26,
+   "end": 2.54,
+   "prob": 0.729
+  },
+  {
+   "word": " CPR.",
+   "start": 2.54,
+   "end": 3.26,
+   "prob": 0.57
+  },
+  {
+   "word": " Charging.",
+   "start": 4.7,
+   "end": 5.52,
+   "prob": 0.487
+  },
+  {
+   "word": " Applying",
+   "start": 6.4,
+   "end": 7.22,
+   "prob": 0.484
+  },
+  {
+   "word": " gel.",
+   "start": 7.22,
+   "end": 7.62,
+   "prob": 0.001
+  },
+  {
+   "word": " CPR",
+   "start": 8.58,
+   "end": 9.4,
+   "prob": 0.987
+  },
+  {
+   "word": " away.",
+   "start": 9.4,
+   "end": 9.78,
+   "prob": 0.981
+  },
+  {
+   "word": " I",
+   "start": 11.34,
+   "end": 12.16,
+   "prob": 0.519
+  },
+  {
+   "word": " am",
+   "start": 12.16,
+   "end": 12.3,
+   "prob": 0.92
+  },
+  {
+   "word": " going",
+   "start": 12.3,
+   "end": 12.5,
+   "prob": 0.995
+  },
+  {
+   "word": " to",
+   "start": 12.5,
+   "end": 12.7,
+   "prob": 0.984
+  },
+  {
+   "word": " deliver",
+   "start": 12.7,
+   "end": 13.22,
+   "prob": 0.378
+  },
+  {
+   "word": " the",
+   "start": 13.22,
+   "end": 13.48,
+   "prob": 0.961
+  },
+  {
+   "word": " shock.",
+   "start": 13.48,
+   "end": 13.7,
+   "prob": 0.598
+  },
+  {
+   "word": " Continue",
+   "start": 15.02,
+   "end": 15.84,
+   "prob": 0.992
+  },
+  {
+   "word": " CPR.",
+   "start": 15.84,
+   "end": 16.36,
+   "prob": 0.994
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "proc_s": 0.319683313369751,
+ "audio_s": 16.1966875,
+ "text": " What step?",
+ "words": [
+  {
+   "word": " What",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": " step?",
+   "start": 0.36,
+   "end": 0.9
+  }
+ ]
+}

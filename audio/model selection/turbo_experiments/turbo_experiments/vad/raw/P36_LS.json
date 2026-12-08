@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.7599966526031494,
+ "audio_s": 18.624,
+ "kept_s": 8.75,
+ "text": " My name is Shadi I'm playing Jack Stop CPR What kind of music?",
+ "words": [
+  {
+   "word": " My",
+   "start": 0.0,
+   "end": 0.26,
+   "prob": 0.137
+  },
+  {
+   "word": " name",
+   "start": 0.26,
+   "end": 0.42,
+   "prob": 0.507
+  },
+  {
+   "word": " is",
+   "start": 0.42,
+   "end": 1.12,
+   "prob": 0.897
+  },
+  {
+   "word": " Shadi",
+   "start": 1.12,
+   "end": 2.0,
+   "prob": 0.248
+  },
+  {
+   "word": " I'm",
+   "start": 3.16,
+   "end": 3.9,
+   "prob": 0.326
+  },
+  {
+   "word": " playing",
+   "start": 3.9,
+   "end": 4.24,
+   "prob": 0.977
+  },
+  {
+   "word": " Jack",
+   "start": 4.24,
+   "end": 4.64,
+   "prob": 0.294
+  },
+  {
+   "word": " Stop",
+   "start": 4.64,
+   "end": 5.46,
+   "prob": 0.43
+  },
+  {
+   "word": " CPR",
+   "start": 5.46,
+   "end": 6.02,
+   "prob": 0.107
+  },
+  {
+   "word": " What",
+   "start": 6.8,
+   "end": 7.54,
+   "prob": 0.233
+  },
+  {
+   "word": " kind",
+   "start": 7.54,
+   "end": 7.66,
+   "prob": 0.923
+  },
+  {
+   "word": " of",
+   "start": 7.66,
+   "end": 7.82,
+   "prob": 0.984
+  },
+  {
+   "word": " music?",
+   "start": 7.82,
+   "end": 8.0,
+   "prob": 0.984
+  }
+ ]
+}

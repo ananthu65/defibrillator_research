@@ -1,0 +1,57 @@
+{
+ "proc_s": 0.25282883644104004,
+ "audio_s": 18.065,
+ "text": " 1, start. Oxygen, continue CPR, charge, apply J, stop, start.",
+ "words": [
+  {
+   "word": " 1,",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": " start.",
+   "start": 0.32,
+   "end": 0.64
+  },
+  {
+   "word": " Oxygen,",
+   "start": 0.8,
+   "end": 1.24
+  },
+  {
+   "word": " continue",
+   "start": 1.42,
+   "end": 1.86
+  },
+  {
+   "word": " CPR,",
+   "start": 1.86,
+   "end": 2.38
+  },
+  {
+   "word": " charge,",
+   "start": 3.04,
+   "end": 3.28
+  },
+  {
+   "word": " apply",
+   "start": 3.82,
+   "end": 5.12
+  },
+  {
+   "word": " J,",
+   "start": 5.12,
+   "end": 5.38
+  },
+  {
+   "word": " stop,",
+   "start": 6.34,
+   "end": 9.22
+  },
+  {
+   "word": " start.",
+   "start": 10.24,
+   "end": 15.94
+  }
+ ]
+}

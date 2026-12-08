@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.5353281497955322,
+ "audio_s": 16.7966875,
+ "text": " Continue to chest compression, speed floccigenate, ure-one-leave. Stop. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "word": " to",
+   "start": 0.7,
+   "end": 0.84
+  },
+  {
+   "word": " chest",
+   "start": 0.84,
+   "end": 0.98
+  },
+  {
+   "word": " compression,",
+   "start": 0.98,
+   "end": 1.38
+  },
+  {
+   "word": " speed",
+   "start": 1.66,
+   "end": 1.76
+  },
+  {
+   "word": " floccigenate,",
+   "start": 1.76,
+   "end": 2.34
+  },
+  {
+   "word": " ure",
+   "start": 2.62,
+   "end": 2.88
+  },
+  {
+   "word": "-one",
+   "start": 2.88,
+   "end": 2.98
+  },
+  {
+   "word": "-leave.",
+   "start": 2.98,
+   "end": 3.72
+  },
+  {
+   "word": " Stop.",
+   "start": 8.28,
+   "end": 9.08
+  },
+  {
+   "word": " Continue.",
+   "start": 13.62,
+   "end": 14.42
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "proc_s": 2.7916054725646973,
+ "audio_s": 20.6933125,
+ "text": " Now we are going to add the other side, continue to stir the stir, we are going to chop it and add the other side and stir stir stir stir",
+ "words": [
+  {
+   "word": " Now",
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "word": " we",
+   "start": 0.16,
+   "end": 0.3
+  },
+  {
+   "word": " are",
+   "start": 0.3,
+   "end": 0.78
+  },
+  {
+   "word": " going",
+   "start": 0.78,
+   "end": 0.86
+  },
+  {
+   "word": " to",
+   "start": 0.86,
+   "end": 0.86
+  },
+  {
+   "word": " add",
+   "start": 0.86,
+   "end": 0.86
+  },
+  {
+   "word": " the",
+   "start": 0.86,
+   "end": 0.92
+  },
+  {
+   "word": " other",
+   "start": 0.92,
+   "end": 0.92
+  },
+  {
+   "word": " side,",
+   "start": 0.92,
+   "end": 1.16
+  },
+  {
+   "word": " continue",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " to",
+   "start": 1.62,
+   "end": 1.82
+  },
+  {
+   "word": " stir",
+   "start": 1.82,
+   "end": 2.06
+  },
+  {
+   "word": " the",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": " stir,",
+   "start": 2.26,
+   "end": 2.5
+  },
+  {
+   "word": " we",
+   "start": 2.76,
+   "end": 3.16
+  },
+  {
+   "word": " are",
+   "start": 3.16,
+   "end": 3.18
+  },
+  {
+   "word": " going",
+   "start": 3.18,
+   "end": 3.28
+  },
+  {
+   "word": " to",
+   "start": 3.28,
+   "end": 3.38
+  },
+  {
+   "word": " chop",
+   "start": 3.38,
+   "end": 3.56
+  },
+  {
+   "word": " it",
+   "start": 3.56,
+   "end": 4.12
+  },
+  {
+   "word": " and",
+   "start": 4.92,
+   "end": 5.36
+  },
+  {
+   "word": " add",
+   "start": 5.36,
+   "end": 5.54
+  },
+  {
+   "word": " the",
+   "start": 5.54,
+   "end": 5.62
+  },
+  {
+   "word": " other",
+   "start": 5.62,
+   "end": 5.8
+  },
+  {
+   "word": " side",
+   "start": 5.8,
+   "end": 5.94
+  },
+  {
+   "word": " and",
+   "start": 5.94,
+   "end": 6.46
+  },
+  {
+   "word": " stir",
+   "start": 6.46,
+   "end": 9.76
+  },
+  {
+   "word": " stir",
+   "start": 9.76,
+   "end": 10.56
+  },
+  {
+   "word": " stir",
+   "start": 11.8,
+   "end": 12.24
+  },
+  {
+   "word": " stir",
+   "start": 15.06,
+   "end": 15.5
+  }
+ ]
+}

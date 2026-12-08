@@ -1,0 +1,77 @@
+{
+ "proc_s": 2.8364620208740234,
+ "audio_s": 18.865,
+ "text": " What? Stop Oxygen away You can do CPR Charge Applying gel Stop CPR Start",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " Stop",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.72,
+   "end": 1.22
+  },
+  {
+   "word": " away",
+   "start": 1.22,
+   "end": 1.54
+  },
+  {
+   "word": " You",
+   "start": 1.54,
+   "end": 2.08
+  },
+  {
+   "word": " can",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "word": " do",
+   "start": 2.16,
+   "end": 2.3
+  },
+  {
+   "word": " CPR",
+   "start": 2.3,
+   "end": 2.8
+  },
+  {
+   "word": " Charge",
+   "start": 4.58,
+   "end": 5.54
+  },
+  {
+   "word": " Applying",
+   "start": 5.54,
+   "end": 6.02
+  },
+  {
+   "word": " gel",
+   "start": 6.02,
+   "end": 6.32
+  },
+  {
+   "word": " Stop",
+   "start": 8.88,
+   "end": 9.36
+  },
+  {
+   "word": " CPR",
+   "start": 9.36,
+   "end": 10.32
+  },
+  {
+   "word": " Start",
+   "start": 15.68,
+   "end": 16.64
+  }
+ ]
+}

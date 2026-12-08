@@ -1,0 +1,147 @@
+{
+ "proc_s": 1.5124855041503906,
+ "audio_s": 22.8633125,
+ "text": " Stop for the hour. People are sitting at me. I'm just waiting for you. I'm just a bunch of. Applying to you. Let's go. Stop for the hour.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "word": " for",
+   "start": 0.68,
+   "end": 0.94
+  },
+  {
+   "word": " the",
+   "start": 0.94,
+   "end": 1.1
+  },
+  {
+   "word": " hour.",
+   "start": 1.1,
+   "end": 1.88
+  },
+  {
+   "word": " People",
+   "start": 2.6,
+   "end": 2.76
+  },
+  {
+   "word": " are",
+   "start": 2.76,
+   "end": 3.1
+  },
+  {
+   "word": " sitting",
+   "start": 3.1,
+   "end": 3.28
+  },
+  {
+   "word": " at",
+   "start": 3.28,
+   "end": 3.46
+  },
+  {
+   "word": " me.",
+   "start": 3.46,
+   "end": 4.02
+  },
+  {
+   "word": " I'm",
+   "start": 4.3,
+   "end": 4.56
+  },
+  {
+   "word": " just",
+   "start": 4.56,
+   "end": 4.56
+  },
+  {
+   "word": " waiting",
+   "start": 4.56,
+   "end": 5.0
+  },
+  {
+   "word": " for",
+   "start": 5.0,
+   "end": 5.54
+  },
+  {
+   "word": " you.",
+   "start": 5.54,
+   "end": 5.54
+  },
+  {
+   "word": " I'm",
+   "start": 6.08,
+   "end": 6.12
+  },
+  {
+   "word": " just",
+   "start": 6.12,
+   "end": 6.42
+  },
+  {
+   "word": " a",
+   "start": 6.42,
+   "end": 6.62
+  },
+  {
+   "word": " bunch",
+   "start": 6.62,
+   "end": 6.62
+  },
+  {
+   "word": " of.",
+   "start": 6.62,
+   "end": 7.0
+  },
+  {
+   "word": " Applying",
+   "start": 7.56,
+   "end": 7.96
+  },
+  {
+   "word": " to",
+   "start": 7.96,
+   "end": 8.72
+  },
+  {
+   "word": " you.",
+   "start": 8.72,
+   "end": 9.06
+  },
+  {
+   "word": " Let's",
+   "start": 10.74,
+   "end": 10.88
+  },
+  {
+   "word": " go.",
+   "start": 10.88,
+   "end": 11.46
+  },
+  {
+   "word": " Stop",
+   "start": 19.5,
+   "end": 20.18
+  },
+  {
+   "word": " for",
+   "start": 20.18,
+   "end": 20.4
+  },
+  {
+   "word": " the",
+   "start": 20.4,
+   "end": 20.62
+  },
+  {
+   "word": " hour.",
+   "start": 20.62,
+   "end": 20.7
+  }
+ ]
+}

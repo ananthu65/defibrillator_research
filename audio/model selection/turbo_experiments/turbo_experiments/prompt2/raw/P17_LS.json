@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.7741231918334961,
+ "audio_s": 15.33,
+ "kept_s": 15.33,
+ "text": " One. Stop. Continue to CPR. Oxygen away. Other survey. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.2,
+   "prob": 0.098
+  },
+  {
+   "word": " Stop.",
+   "start": 0.36,
+   "end": 0.62,
+   "prob": 0.062
+  },
+  {
+   "word": " Continue",
+   "start": 0.74,
+   "end": 1.06,
+   "prob": 0.588
+  },
+  {
+   "word": " to",
+   "start": 1.06,
+   "end": 1.18,
+   "prob": 0.942
+  },
+  {
+   "word": " CPR.",
+   "start": 1.18,
+   "end": 1.52,
+   "prob": 0.512
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.62,
+   "end": 1.86,
+   "prob": 0.823
+  },
+  {
+   "word": " away.",
+   "start": 1.86,
+   "end": 2.08,
+   "prob": 0.084
+  },
+  {
+   "word": " Other",
+   "start": 2.2,
+   "end": 2.32,
+   "prob": 0.315
+  },
+  {
+   "word": " survey.",
+   "start": 2.32,
+   "end": 2.58,
+   "prob": 0.451
+  },
+  {
+   "word": " Stop",
+   "start": 7.02,
+   "end": 7.54,
+   "prob": 0.873
+  },
+  {
+   "word": " CPR.",
+   "start": 7.54,
+   "end": 7.92,
+   "prob": 0.912
+  },
+  {
+   "word": " Start",
+   "start": 12.66,
+   "end": 13.18,
+   "prob": 0.19
+  },
+  {
+   "word": " CPR.",
+   "start": 13.18,
+   "end": 13.54,
+   "prob": 0.973
+  }
+ ]
+}

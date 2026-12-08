@@ -1,0 +1,22 @@
+{
+ "proc_s": 0.5777838230133057,
+ "audio_s": 16.1966875,
+ "text": " What is that?",
+ "words": [
+  {
+   "word": " What",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " is",
+   "start": 0.28,
+   "end": 0.62
+  },
+  {
+   "word": " that?",
+   "start": 0.62,
+   "end": 0.74
+  }
+ ]
+}

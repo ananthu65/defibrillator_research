@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.1225523948669434,
+ "audio_s": 18.03,
+ "text": " It's a good idea. It's a plane jet. It's a plane jet. Here you are. Can you do it?",
+ "words": [
+  {
+   "word": " It's",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " a",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": " good",
+   "start": 0.34,
+   "end": 0.52
+  },
+  {
+   "word": " idea.",
+   "start": 0.52,
+   "end": 0.52
+  },
+  {
+   "word": " It's",
+   "start": 3.02,
+   "end": 3.2
+  },
+  {
+   "word": " a",
+   "start": 3.2,
+   "end": 3.22
+  },
+  {
+   "word": " plane",
+   "start": 3.22,
+   "end": 3.44
+  },
+  {
+   "word": " jet.",
+   "start": 3.44,
+   "end": 4.06
+  },
+  {
+   "word": " It's",
+   "start": 5.96,
+   "end": 6.18
+  },
+  {
+   "word": " a",
+   "start": 6.18,
+   "end": 6.18
+  },
+  {
+   "word": " plane",
+   "start": 6.18,
+   "end": 6.26
+  },
+  {
+   "word": " jet.",
+   "start": 6.26,
+   "end": 7.0
+  },
+  {
+   "word": " Here",
+   "start": 10.84,
+   "end": 11.64
+  },
+  {
+   "word": " you",
+   "start": 11.64,
+   "end": 12.44
+  },
+  {
+   "word": " are.",
+   "start": 12.44,
+   "end": 14.04
+  },
+  {
+   "word": " Can",
+   "start": 14.72,
+   "end": 15.48
+  },
+  {
+   "word": " you",
+   "start": 15.48,
+   "end": 15.56
+  },
+  {
+   "word": " do",
+   "start": 15.56,
+   "end": 15.96
+  },
+  {
+   "word": " it?",
+   "start": 15.96,
+   "end": 16.36
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "proc_s": 2.0962462425231934,
+ "audio_s": 33.024,
+ "text": " I am going to check out the other screen. I will show you the screen. Let's now see.",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " am",
+   "start": 0.28,
+   "end": 3.46
+  },
+  {
+   "word": " going",
+   "start": 3.46,
+   "end": 4.04
+  },
+  {
+   "word": " to",
+   "start": 4.04,
+   "end": 4.2
+  },
+  {
+   "word": " check",
+   "start": 4.2,
+   "end": 4.38
+  },
+  {
+   "word": " out",
+   "start": 4.38,
+   "end": 5.24
+  },
+  {
+   "word": " the",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "word": " other",
+   "start": 5.3,
+   "end": 7.44
+  },
+  {
+   "word": " screen.",
+   "start": 7.44,
+   "end": 7.44
+  },
+  {
+   "word": " I",
+   "start": 8.44,
+   "end": 9.02
+  },
+  {
+   "word": " will",
+   "start": 9.02,
+   "end": 9.06
+  },
+  {
+   "word": " show",
+   "start": 9.06,
+   "end": 9.88
+  },
+  {
+   "word": " you",
+   "start": 9.88,
+   "end": 11.28
+  },
+  {
+   "word": " the",
+   "start": 11.28,
+   "end": 11.28
+  },
+  {
+   "word": " screen.",
+   "start": 11.28,
+   "end": 11.28
+  },
+  {
+   "word": " Let's",
+   "start": 28.92,
+   "end": 29.64
+  },
+  {
+   "word": " now",
+   "start": 29.64,
+   "end": 29.8
+  },
+  {
+   "word": " see.",
+   "start": 29.8,
+   "end": 30.04
+  }
+ ]
+}

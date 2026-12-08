@@ -1,0 +1,102 @@
+{
+ "proc_s": 3.2888777256011963,
+ "audio_s": 19.63,
+ "text": " 1 Continue CPR, see an airway, get in an airway Start it Applying the airway Stop CPR Start sir",
+ "words": [
+  {
+   "word": " 1",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " Continue",
+   "start": 0.4,
+   "end": 1.1
+  },
+  {
+   "word": " CPR,",
+   "start": 1.1,
+   "end": 1.64
+  },
+  {
+   "word": " see",
+   "start": 1.82,
+   "end": 2.06
+  },
+  {
+   "word": " an",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "word": " airway,",
+   "start": 2.24,
+   "end": 2.46
+  },
+  {
+   "word": " get",
+   "start": 2.7,
+   "end": 2.7
+  },
+  {
+   "word": " in",
+   "start": 2.7,
+   "end": 2.82
+  },
+  {
+   "word": " an",
+   "start": 2.82,
+   "end": 3.0
+  },
+  {
+   "word": " airway",
+   "start": 3.0,
+   "end": 3.8
+  },
+  {
+   "word": " Start",
+   "start": 5.0,
+   "end": 5.58
+  },
+  {
+   "word": " it",
+   "start": 5.58,
+   "end": 6.24
+  },
+  {
+   "word": " Applying",
+   "start": 7.39,
+   "end": 7.94
+  },
+  {
+   "word": " the",
+   "start": 7.94,
+   "end": 8.2
+  },
+  {
+   "word": " airway",
+   "start": 8.2,
+   "end": 8.75
+  },
+  {
+   "word": " Stop",
+   "start": 10.0,
+   "end": 10.6
+  },
+  {
+   "word": " CPR",
+   "start": 10.6,
+   "end": 11.62
+  },
+  {
+   "word": " Start",
+   "start": 16.37,
+   "end": 16.92
+  },
+  {
+   "word": " sir",
+   "start": 16.92,
+   "end": 17.48
+  }
+ ]
+}

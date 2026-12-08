@@ -1,0 +1,98 @@
+{
+ "proc_s": 1.3432903289794922,
+ "audio_s": 22.4426875,
+ "kept_s": 10.292,
+ "kept_ranges": [
+  [
+   0.0,
+   3.73
+  ],
+  [
+   5.04,
+   6.84
+  ],
+  [
+   8.62,
+   10.07
+  ],
+  [
+   19.28,
+   21.59
+  ]
+ ],
+ "text": " Continue CPR. Address of the air. Lay in cherry. CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.48,
+   "prob": 0.103
+  },
+  {
+   "word": " CPR.",
+   "start": 0.48,
+   "end": 1.02,
+   "prob": 0.995
+  },
+  {
+   "word": " Address",
+   "start": 1.16,
+   "end": 1.52,
+   "prob": 0.647
+  },
+  {
+   "word": " of",
+   "start": 1.52,
+   "end": 1.7,
+   "prob": 0.51
+  },
+  {
+   "word": " the",
+   "start": 1.7,
+   "end": 1.82,
+   "prob": 0.149
+  },
+  {
+   "word": " air.",
+   "start": 1.82,
+   "end": 1.96,
+   "prob": 0.036
+  },
+  {
+   "word": " Lay",
+   "start": 3.92,
+   "end": 4.48,
+   "prob": 0.147
+  },
+  {
+   "word": " in",
+   "start": 4.48,
+   "end": 4.64,
+   "prob": 0.317
+  },
+  {
+   "word": " cherry.",
+   "start": 4.64,
+   "end": 5.04,
+   "prob": 0.183
+  },
+  {
+   "word": " CPR.",
+   "start": 5.9,
+   "end": 6.64,
+   "prob": 0.931
+  },
+  {
+   "word": " Continue",
+   "start": 7.5,
+   "end": 8.38,
+   "prob": 0.995
+  },
+  {
+   "word": " CPR.",
+   "start": 8.38,
+   "end": 8.82,
+   "prob": 0.999
+  }
+ ]
+}

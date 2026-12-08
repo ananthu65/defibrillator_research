@@ -1,0 +1,102 @@
+{
+ "proc_s": 2.706249475479126,
+ "audio_s": 16.965,
+ "text": " one stir. Continue CPR, put it in the other side, charging, flying june, stop CPR. Now, stop sitting there.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " stir.",
+   "start": 0.22,
+   "end": 0.56
+  },
+  {
+   "word": " Continue",
+   "start": 0.92,
+   "end": 1.4
+  },
+  {
+   "word": " CPR,",
+   "start": 1.4,
+   "end": 1.92
+  },
+  {
+   "word": " put",
+   "start": 2.16,
+   "end": 2.24
+  },
+  {
+   "word": " it",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "word": " in",
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "word": " the",
+   "start": 2.52,
+   "end": 2.62
+  },
+  {
+   "word": " other",
+   "start": 2.62,
+   "end": 2.74
+  },
+  {
+   "word": " side,",
+   "start": 2.74,
+   "end": 3.5
+  },
+  {
+   "word": " charging,",
+   "start": 4.24,
+   "end": 4.8
+  },
+  {
+   "word": " flying",
+   "start": 5.32,
+   "end": 6.12
+  },
+  {
+   "word": " june,",
+   "start": 6.12,
+   "end": 6.42
+  },
+  {
+   "word": " stop",
+   "start": 6.92,
+   "end": 8.7
+  },
+  {
+   "word": " CPR.",
+   "start": 8.7,
+   "end": 9.16
+  },
+  {
+   "word": " Now,",
+   "start": 9.16,
+   "end": 9.26
+  },
+  {
+   "word": " stop",
+   "start": 9.48,
+   "end": 14.54
+  },
+  {
+   "word": " sitting",
+   "start": 14.54,
+   "end": 14.74
+  },
+  {
+   "word": " there.",
+   "start": 14.74,
+   "end": 14.94
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "proc_s": 0.6755969524383545,
+ "audio_s": 31.2966875,
+ "text": " one this time. Thank you.",
+ "words": [
+  {
+   "word": " one",
+   "start": 22.82,
+   "end": 23.64
+  },
+  {
+   "word": " this",
+   "start": 23.64,
+   "end": 23.78
+  },
+  {
+   "word": " time.",
+   "start": 23.78,
+   "end": 24.46
+  },
+  {
+   "word": " Thank",
+   "start": 30.0,
+   "end": 30.98
+  },
+  {
+   "word": " you.",
+   "start": 30.98,
+   "end": 30.98
+  }
+ ]
+}

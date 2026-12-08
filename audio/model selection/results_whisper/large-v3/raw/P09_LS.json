@@ -1,0 +1,47 @@
+{
+ "proc_s": 2.572821617126465,
+ "audio_s": 17.065,
+ "text": " 1 start generate, continue CPR charging stop start",
+ "words": [
+  {
+   "word": " 1",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": " start",
+   "start": 0.12,
+   "end": 0.46
+  },
+  {
+   "word": " generate,",
+   "start": 0.92,
+   "end": 1.4
+  },
+  {
+   "word": " continue",
+   "start": 1.66,
+   "end": 2.1
+  },
+  {
+   "word": " CPR",
+   "start": 2.1,
+   "end": 2.58
+  },
+  {
+   "word": " charging",
+   "start": 3.64,
+   "end": 4.6
+  },
+  {
+   "word": " stop",
+   "start": 7.68,
+   "end": 8.64
+  },
+  {
+   "word": " start",
+   "start": 13.54,
+   "end": 14.02
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.5302321910858154,
+ "audio_s": 19.369125,
+ "text": " Pre-ploying oxygen away, all stand clear, continue chest compressions, charging, applying do. Stop. Start.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 0.76
+  },
+  {
+   "word": "-ploying",
+   "start": 0.76,
+   "end": 1.08
+  },
+  {
+   "word": " oxygen",
+   "start": 1.08,
+   "end": 1.34
+  },
+  {
+   "word": " away,",
+   "start": 1.34,
+   "end": 1.76
+  },
+  {
+   "word": " all",
+   "start": 2.18,
+   "end": 2.36
+  },
+  {
+   "word": " stand",
+   "start": 2.36,
+   "end": 2.66
+  },
+  {
+   "word": " clear,",
+   "start": 2.66,
+   "end": 3.08
+  },
+  {
+   "word": " continue",
+   "start": 3.4,
+   "end": 3.72
+  },
+  {
+   "word": " chest",
+   "start": 3.72,
+   "end": 4.0
+  },
+  {
+   "word": " compressions,",
+   "start": 4.0,
+   "end": 4.58
+  },
+  {
+   "word": " charging,",
+   "start": 5.18,
+   "end": 5.58
+  },
+  {
+   "word": " applying",
+   "start": 6.9,
+   "end": 7.86
+  },
+  {
+   "word": " do.",
+   "start": 7.86,
+   "end": 8.14
+  },
+  {
+   "word": " Stop.",
+   "start": 10.1,
+   "end": 11.5
+  },
+  {
+   "word": " Start.",
+   "start": 15.22,
+   "end": 16.62
+  }
+ ]
+}

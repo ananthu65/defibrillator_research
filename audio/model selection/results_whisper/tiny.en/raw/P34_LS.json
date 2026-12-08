@@ -1,0 +1,257 @@
+{
+ "proc_s": 5.171618700027466,
+ "audio_s": 33.024,
+ "text": " I'm going to be a bit scared. I can't even see it. I'm going to turn it. I'm going to see it. I'm going to see it. I'm going to see it. I'm going to see it. I'm going to see it. I'm going to see it. It's not easy.",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " going",
+   "start": 0.22,
+   "end": 0.4
+  },
+  {
+   "word": " to",
+   "start": 0.4,
+   "end": 0.4
+  },
+  {
+   "word": " be",
+   "start": 0.4,
+   "end": 0.72
+  },
+  {
+   "word": " a",
+   "start": 0.72,
+   "end": 0.96
+  },
+  {
+   "word": " bit",
+   "start": 0.96,
+   "end": 1.32
+  },
+  {
+   "word": " scared.",
+   "start": 1.32,
+   "end": 1.7
+  },
+  {
+   "word": " I",
+   "start": 2.14,
+   "end": 2.14
+  },
+  {
+   "word": " can't",
+   "start": 2.14,
+   "end": 2.58
+  },
+  {
+   "word": " even",
+   "start": 2.58,
+   "end": 2.58
+  },
+  {
+   "word": " see",
+   "start": 2.58,
+   "end": 2.8
+  },
+  {
+   "word": " it.",
+   "start": 2.8,
+   "end": 3.18
+  },
+  {
+   "word": " I'm",
+   "start": 3.54,
+   "end": 3.66
+  },
+  {
+   "word": " going",
+   "start": 3.66,
+   "end": 4.1
+  },
+  {
+   "word": " to",
+   "start": 4.1,
+   "end": 4.44
+  },
+  {
+   "word": " turn",
+   "start": 4.44,
+   "end": 4.46
+  },
+  {
+   "word": " it.",
+   "start": 4.46,
+   "end": 4.7
+  },
+  {
+   "word": " I'm",
+   "start": 8.34,
+   "end": 9.1
+  },
+  {
+   "word": " going",
+   "start": 9.1,
+   "end": 9.86
+  },
+  {
+   "word": " to",
+   "start": 9.86,
+   "end": 9.86
+  },
+  {
+   "word": " see",
+   "start": 9.86,
+   "end": 9.88
+  },
+  {
+   "word": " it.",
+   "start": 9.88,
+   "end": 10.32
+  },
+  {
+   "word": " I'm",
+   "start": 11.52,
+   "end": 11.78
+  },
+  {
+   "word": " going",
+   "start": 11.78,
+   "end": 12.48
+  },
+  {
+   "word": " to",
+   "start": 12.48,
+   "end": 12.8
+  },
+  {
+   "word": " see",
+   "start": 12.8,
+   "end": 12.8
+  },
+  {
+   "word": " it.",
+   "start": 12.8,
+   "end": 12.8
+  },
+  {
+   "word": " I'm",
+   "start": 12.8,
+   "end": 12.8
+  },
+  {
+   "word": " going",
+   "start": 12.8,
+   "end": 12.96
+  },
+  {
+   "word": " to",
+   "start": 12.96,
+   "end": 12.96
+  },
+  {
+   "word": " see",
+   "start": 12.96,
+   "end": 14.04
+  },
+  {
+   "word": " it.",
+   "start": 14.04,
+   "end": 14.04
+  },
+  {
+   "word": " I'm",
+   "start": 14.04,
+   "end": 14.04
+  },
+  {
+   "word": " going",
+   "start": 14.04,
+   "end": 14.04
+  },
+  {
+   "word": " to",
+   "start": 14.04,
+   "end": 14.04
+  },
+  {
+   "word": " see",
+   "start": 14.04,
+   "end": 16.94
+  },
+  {
+   "word": " it.",
+   "start": 16.94,
+   "end": 16.94
+  },
+  {
+   "word": " I'm",
+   "start": 19.1,
+   "end": 19.1
+  },
+  {
+   "word": " going",
+   "start": 19.1,
+   "end": 19.1
+  },
+  {
+   "word": " to",
+   "start": 19.1,
+   "end": 19.1
+  },
+  {
+   "word": " see",
+   "start": 19.1,
+   "end": 24.02
+  },
+  {
+   "word": " it.",
+   "start": 24.02,
+   "end": 24.02
+  },
+  {
+   "word": " I'm",
+   "start": 24.42,
+   "end": 24.42
+  },
+  {
+   "word": " going",
+   "start": 24.42,
+   "end": 24.42
+  },
+  {
+   "word": " to",
+   "start": 24.42,
+   "end": 27.5
+  },
+  {
+   "word": " see",
+   "start": 27.5,
+   "end": 28.36
+  },
+  {
+   "word": " it.",
+   "start": 28.36,
+   "end": 28.36
+  },
+  {
+   "word": " It's",
+   "start": 28.36,
+   "end": 29.78
+  },
+  {
+   "word": " not",
+   "start": 29.78,
+   "end": 29.98
+  },
+  {
+   "word": " easy.",
+   "start": 29.98,
+   "end": 30.32
+  }
+ ]
+}

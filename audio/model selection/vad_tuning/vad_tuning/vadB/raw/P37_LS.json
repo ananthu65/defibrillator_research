@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.7268786430358887,
+ "audio_s": 22.4426875,
+ "kept_s": 8.892,
+ "kept_ranges": [
+  [
+   0.0,
+   3.53
+  ],
+  [
+   5.24,
+   6.64
+  ],
+  [
+   8.82,
+   9.87
+  ],
+  [
+   19.48,
+   21.39
+  ]
+ ],
+ "text": " Continue CPR. Address of the air. Laying in. CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.48,
+   "prob": 0.09
+  },
+  {
+   "word": " CPR.",
+   "start": 0.48,
+   "end": 1.02,
+   "prob": 0.994
+  },
+  {
+   "word": " Address",
+   "start": 1.16,
+   "end": 1.52,
+   "prob": 0.461
+  },
+  {
+   "word": " of",
+   "start": 1.52,
+   "end": 1.7,
+   "prob": 0.439
+  },
+  {
+   "word": " the",
+   "start": 1.7,
+   "end": 1.82,
+   "prob": 0.099
+  },
+  {
+   "word": " air.",
+   "start": 1.82,
+   "end": 1.98,
+   "prob": 0.029
+  },
+  {
+   "word": " Laying",
+   "start": 3.68,
+   "end": 4.24,
+   "prob": 0.425
+  },
+  {
+   "word": " in.",
+   "start": 4.24,
+   "end": 4.42,
+   "prob": 0.556
+  },
+  {
+   "word": " CPR.",
+   "start": 5.0,
+   "end": 5.84,
+   "prob": 0.921
+  },
+  {
+   "word": " Continue",
+   "start": 6.34,
+   "end": 7.18,
+   "prob": 0.993
+  },
+  {
+   "word": " CPR.",
+   "start": 7.18,
+   "end": 7.64,
+   "prob": 0.997
+  }
+ ]
+}

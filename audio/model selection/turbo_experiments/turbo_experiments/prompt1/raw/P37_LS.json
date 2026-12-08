@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.6230556964874268,
+ "audio_s": 22.4426875,
+ "kept_s": 22.4426875,
+ "text": " Continue CPR. Others away. Charging in cherry. Stop CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.44,
+   "prob": 0.41
+  },
+  {
+   "word": " CPR.",
+   "start": 0.44,
+   "end": 1.02,
+   "prob": 0.988
+  },
+  {
+   "word": " Others",
+   "start": 1.16,
+   "end": 1.36,
+   "prob": 0.009
+  },
+  {
+   "word": " away.",
+   "start": 1.36,
+   "end": 1.78,
+   "prob": 0.126
+  },
+  {
+   "word": " Charging",
+   "start": 4.68,
+   "end": 5.64,
+   "prob": 0.079
+  },
+  {
+   "word": " in",
+   "start": 5.64,
+   "end": 5.84,
+   "prob": 0.404
+  },
+  {
+   "word": " cherry.",
+   "start": 5.84,
+   "end": 6.16,
+   "prob": 0.373
+  },
+  {
+   "word": " Stop",
+   "start": 8.06,
+   "end": 8.72,
+   "prob": 0.264
+  },
+  {
+   "word": " CPR.",
+   "start": 8.72,
+   "end": 9.22,
+   "prob": 0.996
+  },
+  {
+   "word": " Continue",
+   "start": 18.94,
+   "end": 19.9,
+   "prob": 0.986
+  },
+  {
+   "word": " CPR.",
+   "start": 19.9,
+   "end": 20.36,
+   "prob": 0.999
+  }
+ ]
+}

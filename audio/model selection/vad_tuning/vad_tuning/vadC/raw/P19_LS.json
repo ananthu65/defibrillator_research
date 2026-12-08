@@ -1,0 +1,88 @@
+{
+ "proc_s": 1.2245473861694336,
+ "audio_s": 15.065,
+ "kept_s": 10.866,
+ "kept_ranges": [
+  [
+   0.0,
+   5.91
+  ],
+  [
+   6.22,
+   7.99
+  ],
+  [
+   12.56,
+   15.0
+  ]
+ ],
+ "text": " Continue CPR. Oxygen away. Other survey. Charging. CPR away. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.34,
+   "prob": 0.197
+  },
+  {
+   "word": " CPR.",
+   "start": 0.34,
+   "end": 0.8,
+   "prob": 0.976
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.94,
+   "end": 1.36,
+   "prob": 0.981
+  },
+  {
+   "word": " away.",
+   "start": 1.36,
+   "end": 1.6,
+   "prob": 0.021
+  },
+  {
+   "word": " Other",
+   "start": 1.74,
+   "end": 1.94,
+   "prob": 0.755
+  },
+  {
+   "word": " survey.",
+   "start": 1.94,
+   "end": 2.3,
+   "prob": 0.235
+  },
+  {
+   "word": " Charging.",
+   "start": 2.66,
+   "end": 3.3,
+   "prob": 0.151
+  },
+  {
+   "word": " CPR",
+   "start": 6.72,
+   "end": 7.48,
+   "prob": 0.677
+  },
+  {
+   "word": " away.",
+   "start": 7.48,
+   "end": 7.82,
+   "prob": 0.555
+  },
+  {
+   "word": " Continue",
+   "start": 8.34,
+   "end": 8.88,
+   "prob": 0.969
+  },
+  {
+   "word": " CPR.",
+   "start": 8.88,
+   "end": 9.3,
+   "prob": 0.984
+  }
+ ]
+}

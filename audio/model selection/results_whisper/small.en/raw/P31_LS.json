@@ -1,0 +1,117 @@
+{
+ "proc_s": 2.8089866638183594,
+ "audio_s": 20.6933125,
+ "text": " In a way, another c continue to test the vision I'm going to charge it and I'll turn it on Stop Stop",
+ "words": [
+  {
+   "word": " In",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "word": " a",
+   "start": 0.08,
+   "end": 0.2
+  },
+  {
+   "word": " way,",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "word": " another",
+   "start": 0.78,
+   "end": 0.94
+  },
+  {
+   "word": " c",
+   "start": 0.94,
+   "end": 1.14
+  },
+  {
+   "word": " continue",
+   "start": 1.14,
+   "end": 1.42
+  },
+  {
+   "word": " to",
+   "start": 1.42,
+   "end": 1.86
+  },
+  {
+   "word": " test",
+   "start": 1.86,
+   "end": 1.96
+  },
+  {
+   "word": " the",
+   "start": 1.96,
+   "end": 2.16
+  },
+  {
+   "word": " vision",
+   "start": 2.16,
+   "end": 2.42
+  },
+  {
+   "word": " I'm",
+   "start": 2.42,
+   "end": 3.16
+  },
+  {
+   "word": " going",
+   "start": 3.16,
+   "end": 3.32
+  },
+  {
+   "word": " to",
+   "start": 3.32,
+   "end": 3.46
+  },
+  {
+   "word": " charge",
+   "start": 3.46,
+   "end": 3.62
+  },
+  {
+   "word": " it",
+   "start": 3.62,
+   "end": 4.0
+  },
+  {
+   "word": " and",
+   "start": 5.08,
+   "end": 5.34
+  },
+  {
+   "word": " I'll",
+   "start": 5.34,
+   "end": 5.54
+  },
+  {
+   "word": " turn",
+   "start": 5.54,
+   "end": 5.68
+  },
+  {
+   "word": " it",
+   "start": 5.68,
+   "end": 5.86
+  },
+  {
+   "word": " on",
+   "start": 5.86,
+   "end": 6.32
+  },
+  {
+   "word": " Stop",
+   "start": 10.14,
+   "end": 10.54
+  },
+  {
+   "word": " Stop",
+   "start": 15.2,
+   "end": 15.6
+  }
+ ]
+}

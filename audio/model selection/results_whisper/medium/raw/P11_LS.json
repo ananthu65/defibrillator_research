@@ -1,0 +1,77 @@
+{
+ "proc_s": 1.4208509922027588,
+ "audio_s": 31.2966875,
+ "text": " One, stop. Oxygen away, put this away, continue CPR, charging. Applying gel. Stop CPR.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " stop.",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.8,
+   "end": 1.24
+  },
+  {
+   "word": " away,",
+   "start": 1.24,
+   "end": 1.48
+  },
+  {
+   "word": " put",
+   "start": 1.76,
+   "end": 1.76
+  },
+  {
+   "word": " this",
+   "start": 1.76,
+   "end": 1.96
+  },
+  {
+   "word": " away,",
+   "start": 1.96,
+   "end": 2.3
+  },
+  {
+   "word": " continue",
+   "start": 2.52,
+   "end": 2.84
+  },
+  {
+   "word": " CPR,",
+   "start": 2.84,
+   "end": 3.22
+  },
+  {
+   "word": " charging.",
+   "start": 3.8,
+   "end": 4.2
+  },
+  {
+   "word": " Applying",
+   "start": 7.08,
+   "end": 7.54
+  },
+  {
+   "word": " gel.",
+   "start": 7.54,
+   "end": 8.42
+  },
+  {
+   "word": " Stop",
+   "start": 12.68,
+   "end": 12.86
+  },
+  {
+   "word": " CPR.",
+   "start": 12.86,
+   "end": 13.32
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "proc_s": 5.119530916213989,
+ "audio_s": 18.624,
+ "text": " Play the music. Play the music. Play the music. Play the music. Play the music. Play the music.",
+ "words": [
+  {
+   "word": " Play",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " the",
+   "start": 0.3,
+   "end": 0.4
+  },
+  {
+   "word": " music.",
+   "start": 0.4,
+   "end": 0.76
+  },
+  {
+   "word": " Play",
+   "start": 1.06,
+   "end": 1.32
+  },
+  {
+   "word": " the",
+   "start": 1.32,
+   "end": 1.42
+  },
+  {
+   "word": " music.",
+   "start": 1.42,
+   "end": 2.38
+  },
+  {
+   "word": " Play",
+   "start": 4.18,
+   "end": 5.34
+  },
+  {
+   "word": " the",
+   "start": 5.34,
+   "end": 6.14
+  },
+  {
+   "word": " music.",
+   "start": 6.14,
+   "end": 6.52
+  },
+  {
+   "word": " Play",
+   "start": 6.52,
+   "end": 6.52
+  },
+  {
+   "word": " the",
+   "start": 6.52,
+   "end": 6.52
+  },
+  {
+   "word": " music.",
+   "start": 6.52,
+   "end": 8.0
+  },
+  {
+   "word": " Play",
+   "start": 8.96,
+   "end": 9.8
+  },
+  {
+   "word": " the",
+   "start": 9.8,
+   "end": 9.8
+  },
+  {
+   "word": " music.",
+   "start": 9.8,
+   "end": 10.38
+  },
+  {
+   "word": " Play",
+   "start": 14.52,
+   "end": 15.68
+  },
+  {
+   "word": " the",
+   "start": 15.68,
+   "end": 15.88
+  },
+  {
+   "word": " music.",
+   "start": 15.88,
+   "end": 15.98
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "proc_s": 2.3026888370513916,
+ "audio_s": 25.3966875,
+ "text": " Let's start. Continue to his competitions. Pre-playing in Cinevieve all the way. Starting. At playing stage. Stop. Lilluring shop. Start. There you go. .",
+ "words": [
+  {
+   "word": " Let's",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " start.",
+   "start": 0.34,
+   "end": 0.5
+  },
+  {
+   "word": " Continue",
+   "start": 0.72,
+   "end": 1.18
+  },
+  {
+   "word": " to",
+   "start": 1.18,
+   "end": 1.4
+  },
+  {
+   "word": " his",
+   "start": 1.4,
+   "end": 1.5
+  },
+  {
+   "word": " competitions.",
+   "start": 1.5,
+   "end": 1.96
+  },
+  {
+   "word": " Pre",
+   "start": 2.38,
+   "end": 2.46
+  },
+  {
+   "word": "-playing",
+   "start": 2.46,
+   "end": 2.68
+  },
+  {
+   "word": " in",
+   "start": 2.68,
+   "end": 2.82
+  },
+  {
+   "word": " Cinevieve",
+   "start": 2.82,
+   "end": 3.34
+  },
+  {
+   "word": " all",
+   "start": 3.34,
+   "end": 3.54
+  },
+  {
+   "word": " the",
+   "start": 3.54,
+   "end": 3.66
+  },
+  {
+   "word": " way.",
+   "start": 3.66,
+   "end": 3.82
+  },
+  {
+   "word": " Starting.",
+   "start": 5.14,
+   "end": 5.74
+  },
+  {
+   "word": " At",
+   "start": 7.28,
+   "end": 7.88
+  },
+  {
+   "word": " playing",
+   "start": 7.88,
+   "end": 8.08
+  },
+  {
+   "word": " stage.",
+   "start": 8.08,
+   "end": 8.32
+  },
+  {
+   "word": " Stop.",
+   "start": 13.36,
+   "end": 13.96
+  },
+  {
+   "word": " Lilluring",
+   "start": 19.66,
+   "end": 20.26
+  },
+  {
+   "word": " shop.",
+   "start": 20.26,
+   "end": 20.5
+  },
+  {
+   "word": " Start.",
+   "start": 22.74,
+   "end": 23.34
+  },
+  {
+   "word": " There",
+   "start": 24.74,
+   "end": 25.04
+  },
+  {
+   "word": " you",
+   "start": 25.04,
+   "end": 25.12
+  },
+  {
+   "word": " go.",
+   "start": 25.12,
+   "end": 25.24
+  },
+  {
+   "word": " .",
+   "start": 25.24,
+   "end": 25.36
+  }
+ ]
+}

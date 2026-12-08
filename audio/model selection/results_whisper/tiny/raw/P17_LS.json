@@ -1,0 +1,162 @@
+{
+ "proc_s": 1.3427274227142334,
+ "audio_s": 15.33,
+ "text": " one. Continue to see the other side of the other side of the other side of the other side. Let's stop see the other side. Let's stop see the other side.",
+ "words": [
+  {
+   "word": " one.",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "word": " Continue",
+   "start": 0.98,
+   "end": 1.08
+  },
+  {
+   "word": " to",
+   "start": 1.08,
+   "end": 1.28
+  },
+  {
+   "word": " see",
+   "start": 1.28,
+   "end": 1.38
+  },
+  {
+   "word": " the",
+   "start": 1.38,
+   "end": 1.56
+  },
+  {
+   "word": " other",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "word": " side",
+   "start": 1.78,
+   "end": 1.88
+  },
+  {
+   "word": " of",
+   "start": 1.88,
+   "end": 2.26
+  },
+  {
+   "word": " the",
+   "start": 2.26,
+   "end": 2.26
+  },
+  {
+   "word": " other",
+   "start": 2.26,
+   "end": 2.28
+  },
+  {
+   "word": " side",
+   "start": 2.28,
+   "end": 2.6
+  },
+  {
+   "word": " of",
+   "start": 2.6,
+   "end": 2.78
+  },
+  {
+   "word": " the",
+   "start": 2.78,
+   "end": 3.36
+  },
+  {
+   "word": " other",
+   "start": 3.36,
+   "end": 3.36
+  },
+  {
+   "word": " side",
+   "start": 3.36,
+   "end": 3.92
+  },
+  {
+   "word": " of",
+   "start": 3.92,
+   "end": 3.92
+  },
+  {
+   "word": " the",
+   "start": 3.92,
+   "end": 4.4
+  },
+  {
+   "word": " other",
+   "start": 4.4,
+   "end": 4.4
+  },
+  {
+   "word": " side.",
+   "start": 4.4,
+   "end": 6.48
+  },
+  {
+   "word": " Let's",
+   "start": 7.16,
+   "end": 7.6
+  },
+  {
+   "word": " stop",
+   "start": 7.6,
+   "end": 7.68
+  },
+  {
+   "word": " see",
+   "start": 7.68,
+   "end": 7.82
+  },
+  {
+   "word": " the",
+   "start": 7.82,
+   "end": 7.98
+  },
+  {
+   "word": " other",
+   "start": 7.98,
+   "end": 8.48
+  },
+  {
+   "word": " side.",
+   "start": 8.48,
+   "end": 12.28
+  },
+  {
+   "word": " Let's",
+   "start": 12.9,
+   "end": 13.2
+  },
+  {
+   "word": " stop",
+   "start": 13.2,
+   "end": 13.32
+  },
+  {
+   "word": " see",
+   "start": 13.32,
+   "end": 13.5
+  },
+  {
+   "word": " the",
+   "start": 13.5,
+   "end": 13.72
+  },
+  {
+   "word": " other",
+   "start": 13.72,
+   "end": 13.72
+  },
+  {
+   "word": " side.",
+   "start": 13.72,
+   "end": 13.72
+  }
+ ]
+}

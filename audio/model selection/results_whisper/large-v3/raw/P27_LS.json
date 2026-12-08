@@ -1,0 +1,57 @@
+{
+ "proc_s": 3.1417646408081055,
+ "audio_s": 17.5983125,
+ "text": " one stop cbr additionally charging charging stop cbr stop cbr",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " stop",
+   "start": 0.3,
+   "end": 0.7
+  },
+  {
+   "word": " cbr",
+   "start": 0.7,
+   "end": 1.46
+  },
+  {
+   "word": " additionally",
+   "start": 1.46,
+   "end": 1.98
+  },
+  {
+   "word": " charging",
+   "start": 1.98,
+   "end": 3.46
+  },
+  {
+   "word": " charging",
+   "start": 3.46,
+   "end": 4.66
+  },
+  {
+   "word": " stop",
+   "start": 7.56,
+   "end": 8.84
+  },
+  {
+   "word": " cbr",
+   "start": 8.84,
+   "end": 9.34
+  },
+  {
+   "word": " stop",
+   "start": 13.96,
+   "end": 15.24
+  },
+  {
+   "word": " cbr",
+   "start": 15.24,
+   "end": 15.64
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "proc_s": 1.1029338836669922,
+ "audio_s": 23.63,
+ "kept_s": 16.168,
+ "kept_ranges": [
+  [
+   0.0,
+   7.31
+  ],
+  [
+   7.38,
+   9.1
+  ],
+  [
+   11.48,
+   13.02
+  ],
+  [
+   13.02,
+   14.86
+  ],
+  [
+   15.73,
+   16.49
+  ],
+  [
+   20.92,
+   22.41
+  ]
+ ],
+ "text": " One stop. Stop. Oxygen. Air. Oxygen away. Continue. Save your. Applying gel. Conduct air. Stop. Cut. Continue. Save your.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.32,
+   "prob": 0.155
+  },
+  {
+   "word": " stop.",
+   "start": 0.32,
+   "end": 0.76,
+   "prob": 0.115
+  },
+  {
+   "word": " Stop.",
+   "start": 0.92,
+   "end": 1.24,
+   "prob": 0.018
+  },
+  {
+   "word": " Oxygen.",
+   "start": 1.7,
+   "end": 2.08,
+   "prob": 0.541
+  },
+  {
+   "word": " Air.",
+   "start": 2.24,
+   "end": 2.4,
+   "prob": 0.037
+  },
+  {
+   "word": " Oxygen",
+   "start": 3.06,
+   "end": 3.7,
+   "prob": 0.916
+  },
+  {
+   "word": " away.",
+   "start": 3.7,
+   "end": 3.98,
+   "prob": 0.598
+  },
+  {
+   "word": " Continue.",
+   "start": 4.2,
+   "end": 4.44,
+   "prob": 0.472
+  },
+  {
+   "word": " Save",
+   "start": 4.62,
+   "end": 4.82,
+   "prob": 0.108
+  },
+  {
+   "word": " your.",
+   "start": 4.82,
+   "end": 5.06,
+   "prob": 0.215
+  },
+  {
+   "word": " Applying",
+   "start": 7.44,
+   "end": 8.08,
+   "prob": 0.066
+  },
+  {
+   "word": " gel.",
+   "start": 8.08,
+   "end": 8.38,
+   "prob": 0.005
+  },
+  {
+   "word": " Conduct",
+   "start": 9.58,
+   "end": 10.16,
+   "prob": 0.292
+  },
+  {
+   "word": " air.",
+   "start": 10.16,
+   "end": 10.56,
+   "prob": 0.647
+  },
+  {
+   "word": " Stop.",
+   "start": 11.48,
+   "end": 11.8,
+   "prob": 0.859
+  },
+  {
+   "word": " Cut.",
+   "start": 12.28,
+   "end": 12.5,
+   "prob": 0.224
+  },
+  {
+   "word": " Continue.",
+   "start": 14.3,
+   "end": 14.94,
+   "prob": 0.912
+  },
+  {
+   "word": " Save",
+   "start": 15.3,
+   "end": 15.3,
+   "prob": 0.915
+  },
+  {
+   "word": " your.",
+   "start": 15.3,
+   "end": 15.46,
+   "prob": 0.816
+  }
+ ]
+}

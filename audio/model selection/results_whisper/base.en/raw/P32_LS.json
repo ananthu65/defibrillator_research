@@ -1,0 +1,132 @@
+{
+ "proc_s": 2.420445203781128,
+ "audio_s": 19.2,
+ "text": " I'm going to say that if you're not instantly attached to the mic, I'm going to charge and I'm going to bring G Stop Stop",
+ "words": [
+  {
+   "word": " I'm",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " going",
+   "start": 0.22,
+   "end": 0.22
+  },
+  {
+   "word": " to",
+   "start": 0.22,
+   "end": 0.3
+  },
+  {
+   "word": " say",
+   "start": 0.3,
+   "end": 0.4
+  },
+  {
+   "word": " that",
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "word": " if",
+   "start": 0.58,
+   "end": 0.58
+  },
+  {
+   "word": " you're",
+   "start": 0.58,
+   "end": 0.88
+  },
+  {
+   "word": " not",
+   "start": 0.88,
+   "end": 0.88
+  },
+  {
+   "word": " instantly",
+   "start": 0.88,
+   "end": 1.52
+  },
+  {
+   "word": " attached",
+   "start": 1.52,
+   "end": 2.24
+  },
+  {
+   "word": " to",
+   "start": 2.24,
+   "end": 2.6
+  },
+  {
+   "word": " the",
+   "start": 2.6,
+   "end": 2.66
+  },
+  {
+   "word": " mic,",
+   "start": 2.66,
+   "end": 2.78
+  },
+  {
+   "word": " I'm",
+   "start": 3.12,
+   "end": 3.3
+  },
+  {
+   "word": " going",
+   "start": 3.3,
+   "end": 3.4
+  },
+  {
+   "word": " to",
+   "start": 3.4,
+   "end": 3.48
+  },
+  {
+   "word": " charge",
+   "start": 3.48,
+   "end": 3.72
+  },
+  {
+   "word": " and",
+   "start": 4.92,
+   "end": 5.28
+  },
+  {
+   "word": " I'm",
+   "start": 5.28,
+   "end": 5.44
+  },
+  {
+   "word": " going",
+   "start": 5.44,
+   "end": 5.54
+  },
+  {
+   "word": " to",
+   "start": 5.54,
+   "end": 5.54
+  },
+  {
+   "word": " bring",
+   "start": 5.54,
+   "end": 5.64
+  },
+  {
+   "word": " G",
+   "start": 5.64,
+   "end": 5.82
+  },
+  {
+   "word": " Stop",
+   "start": 9.62,
+   "end": 9.98
+  },
+  {
+   "word": " Stop",
+   "start": 14.44,
+   "end": 14.8
+  }
+ ]
+}

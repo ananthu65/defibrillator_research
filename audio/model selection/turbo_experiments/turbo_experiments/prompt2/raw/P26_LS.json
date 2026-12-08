@@ -1,0 +1,86 @@
+{
+ "proc_s": 0.692448616027832,
+ "audio_s": 19.9966875,
+ "kept_s": 19.9966875,
+ "text": " Stop oxygen. Other cells. Continue CPR. Charging. Applying gel. Stop CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.96,
+   "prob": 0.259
+  },
+  {
+   "word": " oxygen.",
+   "start": 0.96,
+   "end": 1.32,
+   "prob": 0.677
+  },
+  {
+   "word": " Other",
+   "start": 1.64,
+   "end": 1.68,
+   "prob": 0.033
+  },
+  {
+   "word": " cells.",
+   "start": 1.68,
+   "end": 1.88,
+   "prob": 0.09
+  },
+  {
+   "word": " Continue",
+   "start": 2.06,
+   "end": 2.26,
+   "prob": 0.075
+  },
+  {
+   "word": " CPR.",
+   "start": 2.26,
+   "end": 2.74,
+   "prob": 0.917
+  },
+  {
+   "word": " Charging.",
+   "start": 3.68,
+   "end": 4.5,
+   "prob": 0.934
+  },
+  {
+   "word": " Applying",
+   "start": 5.02,
+   "end": 5.58,
+   "prob": 0.038
+  },
+  {
+   "word": " gel.",
+   "start": 5.58,
+   "end": 5.82,
+   "prob": 0.024
+  },
+  {
+   "word": " Stop",
+   "start": 8.3,
+   "end": 9.12,
+   "prob": 0.917
+  },
+  {
+   "word": " CPR.",
+   "start": 9.12,
+   "end": 9.54,
+   "prob": 0.993
+  },
+  {
+   "word": " Continue",
+   "start": 16.14,
+   "end": 16.96,
+   "prob": 0.961
+  },
+  {
+   "word": " CPR.",
+   "start": 16.96,
+   "end": 17.36,
+   "prob": 0.996
+  }
+ ]
+}

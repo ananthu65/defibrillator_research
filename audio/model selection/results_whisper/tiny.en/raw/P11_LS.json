@@ -1,0 +1,17 @@
+{
+ "proc_s": 0.4395003318786621,
+ "audio_s": 31.2966875,
+ "text": " One step.",
+ "words": [
+  {
+   "word": " One",
+   "start": 19.06,
+   "end": 20.46
+  },
+  {
+   "word": " step.",
+   "start": 20.46,
+   "end": 20.92
+  }
+ ]
+}

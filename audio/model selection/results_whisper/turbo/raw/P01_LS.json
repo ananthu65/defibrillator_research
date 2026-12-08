@@ -1,0 +1,72 @@
+{
+ "proc_s": 0.7014615535736084,
+ "audio_s": 20.33,
+ "text": " Contains CPR, free flowing oxygen away, others away, charging, applying gel, stop, start.",
+ "words": [
+  {
+   "word": " Contains",
+   "start": 1.1,
+   "end": 1.96
+  },
+  {
+   "word": " CPR,",
+   "start": 1.96,
+   "end": 2.4
+  },
+  {
+   "word": " free",
+   "start": 2.76,
+   "end": 4.3
+  },
+  {
+   "word": " flowing",
+   "start": 4.3,
+   "end": 4.56
+  },
+  {
+   "word": " oxygen",
+   "start": 4.56,
+   "end": 4.92
+  },
+  {
+   "word": " away,",
+   "start": 4.92,
+   "end": 5.3
+  },
+  {
+   "word": " others",
+   "start": 5.8,
+   "end": 6.06
+  },
+  {
+   "word": " away,",
+   "start": 6.06,
+   "end": 6.48
+  },
+  {
+   "word": " charging,",
+   "start": 7.86,
+   "end": 8.2
+  },
+  {
+   "word": " applying",
+   "start": 9.1,
+   "end": 10.16
+  },
+  {
+   "word": " gel,",
+   "start": 10.16,
+   "end": 10.48
+  },
+  {
+   "word": " stop,",
+   "start": 11.82,
+   "end": 12.24
+  },
+  {
+   "word": " start.",
+   "start": 12.54,
+   "end": 18.06
+  }
+ ]
+}

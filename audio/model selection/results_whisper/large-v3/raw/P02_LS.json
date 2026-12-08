@@ -1,0 +1,77 @@
+{
+ "proc_s": 4.8479485511779785,
+ "audio_s": 22.8633125,
+ "text": " Start CPR. Free for oxygen honey. Others honey. Recharge. Applying gel. Stop. Start CPR.",
+ "words": [
+  {
+   "word": " Start",
+   "start": 0.0,
+   "end": 0.6
+  },
+  {
+   "word": " CPR.",
+   "start": 0.6,
+   "end": 0.96
+  },
+  {
+   "word": " Free",
+   "start": 1.84,
+   "end": 2.52
+  },
+  {
+   "word": " for",
+   "start": 2.52,
+   "end": 2.68
+  },
+  {
+   "word": " oxygen",
+   "start": 2.68,
+   "end": 3.1
+  },
+  {
+   "word": " honey.",
+   "start": 3.1,
+   "end": 3.38
+  },
+  {
+   "word": " Others",
+   "start": 3.64,
+   "end": 4.32
+  },
+  {
+   "word": " honey.",
+   "start": 4.32,
+   "end": 4.58
+  },
+  {
+   "word": " Recharge.",
+   "start": 5.52,
+   "end": 6.2
+  },
+  {
+   "word": " Applying",
+   "start": 7.1,
+   "end": 7.78
+  },
+  {
+   "word": " gel.",
+   "start": 7.78,
+   "end": 8.02
+  },
+  {
+   "word": " Stop.",
+   "start": 10.26,
+   "end": 10.94
+  },
+  {
+   "word": " Start",
+   "start": 19.32,
+   "end": 20.0
+  },
+  {
+   "word": " CPR.",
+   "start": 20.0,
+   "end": 20.38
+  }
+ ]
+}

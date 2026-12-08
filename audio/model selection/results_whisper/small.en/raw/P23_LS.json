@@ -1,0 +1,72 @@
+{
+ "proc_s": 1.73667573928833,
+ "audio_s": 19.765,
+ "text": " continue CPR, oxygen away, everyone away, charging, up the engine, CPR away, stopped",
+ "words": [
+  {
+   "word": " continue",
+   "start": 0.0,
+   "end": 0.94
+  },
+  {
+   "word": " CPR,",
+   "start": 0.94,
+   "end": 1.44
+  },
+  {
+   "word": " oxygen",
+   "start": 1.88,
+   "end": 2.2
+  },
+  {
+   "word": " away,",
+   "start": 2.2,
+   "end": 2.58
+  },
+  {
+   "word": " everyone",
+   "start": 3.24,
+   "end": 3.46
+  },
+  {
+   "word": " away,",
+   "start": 3.46,
+   "end": 4.16
+  },
+  {
+   "word": " charging,",
+   "start": 4.24,
+   "end": 5.34
+  },
+  {
+   "word": " up",
+   "start": 6.36,
+   "end": 6.4
+  },
+  {
+   "word": " the",
+   "start": 6.4,
+   "end": 6.56
+  },
+  {
+   "word": " engine,",
+   "start": 6.56,
+   "end": 6.84
+  },
+  {
+   "word": " CPR",
+   "start": 7.82,
+   "end": 10.78
+  },
+  {
+   "word": " away,",
+   "start": 10.78,
+   "end": 11.74
+  },
+  {
+   "word": " stopped",
+   "start": 13.12,
+   "end": 17.38
+  }
+ ]
+}

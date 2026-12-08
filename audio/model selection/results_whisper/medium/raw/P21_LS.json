@@ -1,0 +1,77 @@
+{
+ "proc_s": 3.143378257751465,
+ "audio_s": 16.1966875,
+ "text": " One, start. Oxygen ahead, control CPR, others away. Charge. Apply engine. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.44
+  },
+  {
+   "word": " start.",
+   "start": 0.66,
+   "end": 1.04
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.38,
+   "end": 1.7
+  },
+  {
+   "word": " ahead,",
+   "start": 1.7,
+   "end": 2.0
+  },
+  {
+   "word": " control",
+   "start": 2.24,
+   "end": 2.46
+  },
+  {
+   "word": " CPR,",
+   "start": 2.46,
+   "end": 2.94
+  },
+  {
+   "word": " others",
+   "start": 3.08,
+   "end": 3.4
+  },
+  {
+   "word": " away.",
+   "start": 3.4,
+   "end": 3.9
+  },
+  {
+   "word": " Charge.",
+   "start": 4.34,
+   "end": 5.1
+  },
+  {
+   "word": " Apply",
+   "start": 6.24,
+   "end": 6.42
+  },
+  {
+   "word": " engine.",
+   "start": 6.42,
+   "end": 7.08
+  },
+  {
+   "word": " Stop",
+   "start": 8.56,
+   "end": 8.74
+  },
+  {
+   "word": " CPR.",
+   "start": 8.74,
+   "end": 9.12
+  },
+  {
+   "word": " Start.",
+   "start": 14.24,
+   "end": 14.4
+  }
+ ]
+}

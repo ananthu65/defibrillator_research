@@ -1,0 +1,68 @@
+{
+ "proc_s": 0.8194379806518555,
+ "audio_s": 17.5983125,
+ "kept_s": 12.8643125,
+ "text": " Continue CPR. Exygenary. Adolesary. Charging. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.04,
+   "prob": 0.009
+  },
+  {
+   "word": " CPR.",
+   "start": 1.04,
+   "end": 1.56,
+   "prob": 0.271
+  },
+  {
+   "word": " Exygenary.",
+   "start": 1.78,
+   "end": 2.46,
+   "prob": 0.394
+  },
+  {
+   "word": " Adolesary.",
+   "start": 2.64,
+   "end": 3.18,
+   "prob": 0.508
+  },
+  {
+   "word": " Charging.",
+   "start": 3.52,
+   "end": 4.52,
+   "prob": 0.971
+  },
+  {
+   "word": " Applying",
+   "start": 5.22,
+   "end": 5.56,
+   "prob": 0.497
+  },
+  {
+   "word": " gel.",
+   "start": 5.56,
+   "end": 5.76,
+   "prob": 0.018
+  },
+  {
+   "word": " Stop",
+   "start": 7.12,
+   "end": 8.2,
+   "prob": 0.965
+  },
+  {
+   "word": " CPR.",
+   "start": 8.2,
+   "end": 8.58,
+   "prob": 0.938
+  },
+  {
+   "word": " Start.",
+   "start": 9.56,
+   "end": 10.36,
+   "prob": 0.493
+  }
+ ]
+}

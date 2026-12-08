@@ -1,0 +1,27 @@
+{
+ "proc_s": 0.6422715187072754,
+ "audio_s": 18.83,
+ "text": " Continue, CBR. Stop. Stop.",
+ "words": [
+  {
+   "word": " Continue,",
+   "start": 0.0,
+   "end": 1.74
+  },
+  {
+   "word": " CBR.",
+   "start": 1.88,
+   "end": 2.58
+  },
+  {
+   "word": " Stop.",
+   "start": 9.48,
+   "end": 9.96
+  },
+  {
+   "word": " Stop.",
+   "start": 15.82,
+   "end": 16.24
+  }
+ ]
+}

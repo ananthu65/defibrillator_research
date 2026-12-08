@@ -1,0 +1,62 @@
+{
+ "proc_s": 1.1282153129577637,
+ "audio_s": 17.065,
+ "text": " One, start. You should know it. Continue CPR. Jiaji. Stop. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " start.",
+   "start": 0.36,
+   "end": 0.56
+  },
+  {
+   "word": " You",
+   "start": 1.26,
+   "end": 1.28
+  },
+  {
+   "word": " should",
+   "start": 1.28,
+   "end": 1.4
+  },
+  {
+   "word": " know",
+   "start": 1.4,
+   "end": 1.58
+  },
+  {
+   "word": " it.",
+   "start": 1.58,
+   "end": 1.78
+  },
+  {
+   "word": " Continue",
+   "start": 2.06,
+   "end": 2.18
+  },
+  {
+   "word": " CPR.",
+   "start": 2.18,
+   "end": 2.68
+  },
+  {
+   "word": " Jiaji.",
+   "start": 4.52,
+   "end": 4.74
+  },
+  {
+   "word": " Stop.",
+   "start": 8.22,
+   "end": 8.72
+  },
+  {
+   "word": " Start.",
+   "start": 13.74,
+   "end": 14.24
+  }
+ ]
+}

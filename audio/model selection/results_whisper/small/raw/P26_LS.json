@@ -1,0 +1,72 @@
+{
+ "proc_s": 1.6401660442352295,
+ "audio_s": 19.9966875,
+ "text": " Stop oxygen, other severe, continue severe, charge in, uplander, stop severe, continue severe.",
+ "words": [
+  {
+   "word": " Stop",
+   "start": 0.0,
+   "end": 0.98
+  },
+  {
+   "word": " oxygen,",
+   "start": 0.98,
+   "end": 1.32
+  },
+  {
+   "word": " other",
+   "start": 1.56,
+   "end": 1.66
+  },
+  {
+   "word": " severe,",
+   "start": 1.66,
+   "end": 1.92
+  },
+  {
+   "word": " continue",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": " severe,",
+   "start": 2.26,
+   "end": 2.6
+  },
+  {
+   "word": " charge",
+   "start": 3.26,
+   "end": 4.32
+  },
+  {
+   "word": " in,",
+   "start": 4.32,
+   "end": 4.7
+  },
+  {
+   "word": " uplander,",
+   "start": 5.18,
+   "end": 6.26
+  },
+  {
+   "word": " stop",
+   "start": 7.82,
+   "end": 9.1
+  },
+  {
+   "word": " severe,",
+   "start": 9.1,
+   "end": 9.54
+  },
+  {
+   "word": " continue",
+   "start": 12.46,
+   "end": 16.96
+  },
+  {
+   "word": " severe.",
+   "start": 16.96,
+   "end": 17.28
+  }
+ ]
+}

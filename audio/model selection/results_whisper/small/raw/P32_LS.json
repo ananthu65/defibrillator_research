@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.2238001823425293,
+ "audio_s": 19.2,
+ "text": " Turning the CPU on, it's generally address the way. I'm going to charge the network in J. Stop. Start.",
+ "words": [
+  {
+   "word": " Turning",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": " the",
+   "start": 0.18,
+   "end": 0.34
+  },
+  {
+   "word": " CPU",
+   "start": 0.34,
+   "end": 0.52
+  },
+  {
+   "word": " on,",
+   "start": 0.52,
+   "end": 0.9
+  },
+  {
+   "word": " it's",
+   "start": 1.14,
+   "end": 1.4
+  },
+  {
+   "word": " generally",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " address",
+   "start": 1.62,
+   "end": 2.38
+  },
+  {
+   "word": " the",
+   "start": 2.38,
+   "end": 2.6
+  },
+  {
+   "word": " way.",
+   "start": 2.6,
+   "end": 2.8
+  },
+  {
+   "word": " I'm",
+   "start": 3.22,
+   "end": 3.34
+  },
+  {
+   "word": " going",
+   "start": 3.34,
+   "end": 3.46
+  },
+  {
+   "word": " to",
+   "start": 3.46,
+   "end": 3.5
+  },
+  {
+   "word": " charge",
+   "start": 3.5,
+   "end": 3.86
+  },
+  {
+   "word": " the",
+   "start": 3.86,
+   "end": 5.32
+  },
+  {
+   "word": " network",
+   "start": 5.32,
+   "end": 5.5
+  },
+  {
+   "word": " in",
+   "start": 5.5,
+   "end": 5.7
+  },
+  {
+   "word": " J.",
+   "start": 5.7,
+   "end": 5.88
+  },
+  {
+   "word": " Stop.",
+   "start": 9.5,
+   "end": 9.96
+  },
+  {
+   "word": " Start.",
+   "start": 14.3,
+   "end": 14.76
+  }
+ ]
+}

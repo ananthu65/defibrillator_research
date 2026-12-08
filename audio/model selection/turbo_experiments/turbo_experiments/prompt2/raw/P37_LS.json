@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.7432541847229004,
+ "audio_s": 22.4426875,
+ "kept_s": 22.4426875,
+ "text": " Continue CPR. Add a little bit. Add in the cherry. Start CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.46,
+   "prob": 0.41
+  },
+  {
+   "word": " CPR.",
+   "start": 0.46,
+   "end": 1.02,
+   "prob": 0.988
+  },
+  {
+   "word": " Add",
+   "start": 1.24,
+   "end": 1.3,
+   "prob": 0.697
+  },
+  {
+   "word": " a",
+   "start": 1.3,
+   "end": 1.48,
+   "prob": 0.166
+  },
+  {
+   "word": " little",
+   "start": 1.48,
+   "end": 1.66,
+   "prob": 0.091
+  },
+  {
+   "word": " bit.",
+   "start": 1.66,
+   "end": 1.86,
+   "prob": 0.596
+  },
+  {
+   "word": " Add",
+   "start": 4.96,
+   "end": 5.46,
+   "prob": 0.161
+  },
+  {
+   "word": " in",
+   "start": 5.46,
+   "end": 5.64,
+   "prob": 0.23
+  },
+  {
+   "word": " the",
+   "start": 5.64,
+   "end": 5.88,
+   "prob": 0.408
+  },
+  {
+   "word": " cherry.",
+   "start": 5.88,
+   "end": 6.12,
+   "prob": 0.322
+  },
+  {
+   "word": " Start",
+   "start": 7.88,
+   "end": 8.72,
+   "prob": 0.6
+  },
+  {
+   "word": " CPR.",
+   "start": 8.72,
+   "end": 9.2,
+   "prob": 0.995
+  },
+  {
+   "word": " Continue",
+   "start": 18.98,
+   "end": 19.9,
+   "prob": 0.98
+  },
+  {
+   "word": " CPR.",
+   "start": 19.9,
+   "end": 20.38,
+   "prob": 0.998
+  }
+ ]
+}

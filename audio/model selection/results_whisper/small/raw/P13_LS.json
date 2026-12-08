@@ -1,0 +1,57 @@
+{
+ "proc_s": 0.6527235507965088,
+ "audio_s": 16.7966875,
+ "text": " Continue chest compression, squeeze oxygen away, everyone away. Stop. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.72
+  },
+  {
+   "word": " chest",
+   "start": 0.72,
+   "end": 0.98
+  },
+  {
+   "word": " compression,",
+   "start": 0.98,
+   "end": 1.44
+  },
+  {
+   "word": " squeeze",
+   "start": 1.62,
+   "end": 1.76
+  },
+  {
+   "word": " oxygen",
+   "start": 1.76,
+   "end": 2.1
+  },
+  {
+   "word": " away,",
+   "start": 2.1,
+   "end": 2.48
+  },
+  {
+   "word": " everyone",
+   "start": 2.66,
+   "end": 2.9
+  },
+  {
+   "word": " away.",
+   "start": 2.9,
+   "end": 4.22
+  },
+  {
+   "word": " Stop.",
+   "start": 8.32,
+   "end": 9.08
+  },
+  {
+   "word": " Continue.",
+   "start": 13.66,
+   "end": 14.42
+  }
+ ]
+}

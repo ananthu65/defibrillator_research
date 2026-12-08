@@ -1,0 +1,92 @@
+{
+ "proc_s": 2.9387600421905518,
+ "audio_s": 18.865,
+ "text": " What? It's got oxygen in it. It can be CPR. Charge. Have an engine. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": " It's",
+   "start": 0.58,
+   "end": 0.6
+  },
+  {
+   "word": " got",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": " oxygen",
+   "start": 0.72,
+   "end": 1.06
+  },
+  {
+   "word": " in",
+   "start": 1.06,
+   "end": 1.3
+  },
+  {
+   "word": " it.",
+   "start": 1.3,
+   "end": 1.48
+  },
+  {
+   "word": " It",
+   "start": 1.9,
+   "end": 2.02
+  },
+  {
+   "word": " can",
+   "start": 2.02,
+   "end": 2.14
+  },
+  {
+   "word": " be",
+   "start": 2.14,
+   "end": 2.3
+  },
+  {
+   "word": " CPR.",
+   "start": 2.3,
+   "end": 2.62
+  },
+  {
+   "word": " Charge.",
+   "start": 4.8,
+   "end": 5.46
+  },
+  {
+   "word": " Have",
+   "start": 5.82,
+   "end": 5.86
+  },
+  {
+   "word": " an",
+   "start": 5.86,
+   "end": 5.98
+  },
+  {
+   "word": " engine.",
+   "start": 5.98,
+   "end": 6.22
+  },
+  {
+   "word": " Stop",
+   "start": 8.64,
+   "end": 9.3
+  },
+  {
+   "word": " CPR.",
+   "start": 9.3,
+   "end": 9.72
+  },
+  {
+   "word": " Start.",
+   "start": 15.88,
+   "end": 16.54
+  }
+ ]
+}

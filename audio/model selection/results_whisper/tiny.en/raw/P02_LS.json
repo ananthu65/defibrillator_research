@@ -1,0 +1,222 @@
+{
+ "proc_s": 3.9349143505096436,
+ "audio_s": 22.8633125,
+ "text": " Stop, Cynthia. People, you see Jim Henny? I'm in the street. I'm in the street. I'm in the street. I'm in the street. I'm in the street. I'm in the street. I'm in the street. I'm in the street. I'm in the street.",
+ "words": [
+  {
+   "word": " Stop,",
+   "start": 0.0,
+   "end": 0.74
+  },
+  {
+   "word": " Cynthia.",
+   "start": 0.82,
+   "end": 1.16
+  },
+  {
+   "word": " People,",
+   "start": 2.52,
+   "end": 2.88
+  },
+  {
+   "word": " you",
+   "start": 3.02,
+   "end": 3.1
+  },
+  {
+   "word": " see",
+   "start": 3.1,
+   "end": 3.2
+  },
+  {
+   "word": " Jim",
+   "start": 3.2,
+   "end": 3.4
+  },
+  {
+   "word": " Henny?",
+   "start": 3.4,
+   "end": 4.0
+  },
+  {
+   "word": " I'm",
+   "start": 4.26,
+   "end": 4.46
+  },
+  {
+   "word": " in",
+   "start": 4.46,
+   "end": 4.6
+  },
+  {
+   "word": " the",
+   "start": 4.6,
+   "end": 4.62
+  },
+  {
+   "word": " street.",
+   "start": 4.62,
+   "end": 4.88
+  },
+  {
+   "word": " I'm",
+   "start": 5.9,
+   "end": 6.16
+  },
+  {
+   "word": " in",
+   "start": 6.16,
+   "end": 6.18
+  },
+  {
+   "word": " the",
+   "start": 6.18,
+   "end": 6.52
+  },
+  {
+   "word": " street.",
+   "start": 6.52,
+   "end": 6.56
+  },
+  {
+   "word": " I'm",
+   "start": 7.54,
+   "end": 7.98
+  },
+  {
+   "word": " in",
+   "start": 7.98,
+   "end": 7.98
+  },
+  {
+   "word": " the",
+   "start": 7.98,
+   "end": 7.98
+  },
+  {
+   "word": " street.",
+   "start": 7.98,
+   "end": 7.98
+  },
+  {
+   "word": " I'm",
+   "start": 7.98,
+   "end": 8.0
+  },
+  {
+   "word": " in",
+   "start": 8.0,
+   "end": 8.04
+  },
+  {
+   "word": " the",
+   "start": 8.04,
+   "end": 8.16
+  },
+  {
+   "word": " street.",
+   "start": 8.16,
+   "end": 8.16
+  },
+  {
+   "word": " I'm",
+   "start": 9.64,
+   "end": 9.64
+  },
+  {
+   "word": " in",
+   "start": 9.64,
+   "end": 9.64
+  },
+  {
+   "word": " the",
+   "start": 9.64,
+   "end": 9.64
+  },
+  {
+   "word": " street.",
+   "start": 9.64,
+   "end": 10.58
+  },
+  {
+   "word": " I'm",
+   "start": 10.58,
+   "end": 11.0
+  },
+  {
+   "word": " in",
+   "start": 11.0,
+   "end": 11.0
+  },
+  {
+   "word": " the",
+   "start": 11.0,
+   "end": 11.0
+  },
+  {
+   "word": " street.",
+   "start": 11.0,
+   "end": 11.0
+  },
+  {
+   "word": " I'm",
+   "start": 16.18,
+   "end": 16.46
+  },
+  {
+   "word": " in",
+   "start": 16.46,
+   "end": 16.46
+  },
+  {
+   "word": " the",
+   "start": 16.46,
+   "end": 16.46
+  },
+  {
+   "word": " street.",
+   "start": 16.46,
+   "end": 16.46
+  },
+  {
+   "word": " I'm",
+   "start": 18.34,
+   "end": 18.34
+  },
+  {
+   "word": " in",
+   "start": 18.34,
+   "end": 18.34
+  },
+  {
+   "word": " the",
+   "start": 18.34,
+   "end": 18.34
+  },
+  {
+   "word": " street.",
+   "start": 18.34,
+   "end": 19.08
+  },
+  {
+   "word": " I'm",
+   "start": 19.62,
+   "end": 20.22
+  },
+  {
+   "word": " in",
+   "start": 20.22,
+   "end": 20.28
+  },
+  {
+   "word": " the",
+   "start": 20.28,
+   "end": 20.28
+  },
+  {
+   "word": " street.",
+   "start": 20.28,
+   "end": 20.28
+  }
+ ]
+}

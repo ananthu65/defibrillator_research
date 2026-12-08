@@ -1,0 +1,382 @@
+{
+ "proc_s": 9.311729907989502,
+ "audio_s": 33.024,
+ "text": " On the way, on the school day, we can do and see if we have a good chat. We can see the rest of it. I'm going to put the I'm going to put the I'm going to put the I'm going to put the I'm going to put the I'm going to put the I'm going to put the I'm going to put the I'm going to put the I'm going to put the",
+ "words": [
+  {
+   "word": " On",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": " the",
+   "start": 0.26,
+   "end": 0.34
+  },
+  {
+   "word": " way,",
+   "start": 0.34,
+   "end": 0.68
+  },
+  {
+   "word": " on",
+   "start": 0.92,
+   "end": 0.98
+  },
+  {
+   "word": " the",
+   "start": 0.98,
+   "end": 1.12
+  },
+  {
+   "word": " school",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "word": " day,",
+   "start": 1.36,
+   "end": 1.8
+  },
+  {
+   "word": " we",
+   "start": 2.22,
+   "end": 2.26
+  },
+  {
+   "word": " can",
+   "start": 2.26,
+   "end": 2.34
+  },
+  {
+   "word": " do",
+   "start": 2.34,
+   "end": 2.46
+  },
+  {
+   "word": " and",
+   "start": 2.46,
+   "end": 2.58
+  },
+  {
+   "word": " see",
+   "start": 2.58,
+   "end": 2.74
+  },
+  {
+   "word": " if",
+   "start": 2.74,
+   "end": 2.92
+  },
+  {
+   "word": " we",
+   "start": 2.92,
+   "end": 3.1
+  },
+  {
+   "word": " have",
+   "start": 3.1,
+   "end": 3.7
+  },
+  {
+   "word": " a",
+   "start": 3.7,
+   "end": 4.08
+  },
+  {
+   "word": " good",
+   "start": 4.08,
+   "end": 4.22
+  },
+  {
+   "word": " chat.",
+   "start": 4.22,
+   "end": 4.64
+  },
+  {
+   "word": " We",
+   "start": 8.92,
+   "end": 9.4
+  },
+  {
+   "word": " can",
+   "start": 9.4,
+   "end": 9.88
+  },
+  {
+   "word": " see",
+   "start": 9.88,
+   "end": 9.94
+  },
+  {
+   "word": " the",
+   "start": 9.94,
+   "end": 10.18
+  },
+  {
+   "word": " rest",
+   "start": 10.18,
+   "end": 10.46
+  },
+  {
+   "word": " of",
+   "start": 10.46,
+   "end": 10.86
+  },
+  {
+   "word": " it.",
+   "start": 10.86,
+   "end": 11.1
+  },
+  {
+   "word": " I'm",
+   "start": 11.1,
+   "end": 11.1
+  },
+  {
+   "word": " going",
+   "start": 11.1,
+   "end": 11.1
+  },
+  {
+   "word": " to",
+   "start": 11.1,
+   "end": 11.1
+  },
+  {
+   "word": " put",
+   "start": 11.1,
+   "end": 19.24
+  },
+  {
+   "word": " the",
+   "start": 19.24,
+   "end": 19.24
+  },
+  {
+   "word": " I'm",
+   "start": 19.24,
+   "end": 19.24
+  },
+  {
+   "word": " going",
+   "start": 19.24,
+   "end": 19.4
+  },
+  {
+   "word": " to",
+   "start": 19.4,
+   "end": 19.4
+  },
+  {
+   "word": " put",
+   "start": 19.4,
+   "end": 19.54
+  },
+  {
+   "word": " the",
+   "start": 19.54,
+   "end": 19.56
+  },
+  {
+   "word": " I'm",
+   "start": 19.56,
+   "end": 19.56
+  },
+  {
+   "word": " going",
+   "start": 19.56,
+   "end": 21.52
+  },
+  {
+   "word": " to",
+   "start": 21.52,
+   "end": 21.52
+  },
+  {
+   "word": " put",
+   "start": 21.52,
+   "end": 22.22
+  },
+  {
+   "word": " the",
+   "start": 22.22,
+   "end": 22.22
+  },
+  {
+   "word": " I'm",
+   "start": 22.22,
+   "end": 22.22
+  },
+  {
+   "word": " going",
+   "start": 22.22,
+   "end": 22.8
+  },
+  {
+   "word": " to",
+   "start": 22.8,
+   "end": 22.8
+  },
+  {
+   "word": " put",
+   "start": 22.8,
+   "end": 23.16
+  },
+  {
+   "word": " the",
+   "start": 23.16,
+   "end": 23.16
+  },
+  {
+   "word": " I'm",
+   "start": 23.16,
+   "end": 23.38
+  },
+  {
+   "word": " going",
+   "start": 23.38,
+   "end": 23.78
+  },
+  {
+   "word": " to",
+   "start": 23.78,
+   "end": 23.78
+  },
+  {
+   "word": " put",
+   "start": 23.78,
+   "end": 23.96
+  },
+  {
+   "word": " the",
+   "start": 23.96,
+   "end": 23.96
+  },
+  {
+   "word": " I'm",
+   "start": 23.96,
+   "end": 24.32
+  },
+  {
+   "word": " going",
+   "start": 24.32,
+   "end": 24.86
+  },
+  {
+   "word": " to",
+   "start": 24.86,
+   "end": 24.86
+  },
+  {
+   "word": " put",
+   "start": 24.86,
+   "end": 25.08
+  },
+  {
+   "word": " the",
+   "start": 25.08,
+   "end": 25.08
+  },
+  {
+   "word": " I'm",
+   "start": 25.08,
+   "end": 25.18
+  },
+  {
+   "word": " going",
+   "start": 25.18,
+   "end": 25.18
+  },
+  {
+   "word": " to",
+   "start": 25.18,
+   "end": 26.32
+  },
+  {
+   "word": " put",
+   "start": 26.32,
+   "end": 26.32
+  },
+  {
+   "word": " the",
+   "start": 26.32,
+   "end": 26.32
+  },
+  {
+   "word": " I'm",
+   "start": 26.32,
+   "end": 26.32
+  },
+  {
+   "word": " going",
+   "start": 26.32,
+   "end": 26.76
+  },
+  {
+   "word": " to",
+   "start": 26.76,
+   "end": 26.76
+  },
+  {
+   "word": " put",
+   "start": 26.76,
+   "end": 27.04
+  },
+  {
+   "word": " the",
+   "start": 27.04,
+   "end": 27.04
+  },
+  {
+   "word": " I'm",
+   "start": 27.04,
+   "end": 27.04
+  },
+  {
+   "word": " going",
+   "start": 27.04,
+   "end": 29.66
+  },
+  {
+   "word": " to",
+   "start": 29.66,
+   "end": 29.68
+  },
+  {
+   "word": " put",
+   "start": 29.68,
+   "end": 29.82
+  },
+  {
+   "word": " the",
+   "start": 29.82,
+   "end": 29.84
+  },
+  {
+   "word": " I'm",
+   "start": 31.42,
+   "end": 32.14
+  },
+  {
+   "word": " going",
+   "start": 32.14,
+   "end": 32.86
+  },
+  {
+   "word": " to",
+   "start": 32.86,
+   "end": 32.86
+  },
+  {
+   "word": " put",
+   "start": 32.86,
+   "end": 32.98
+  },
+  {
+   "word": " the",
+   "start": 32.98,
+   "end": 32.98
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "proc_s": 0.8340442180633545,
+ "audio_s": 16.896,
+ "text": " Free-filling oxygen away all stand clear, continue chest compressions, charging, applying And do... Stop. Stop.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "-filling",
+   "start": 0.22,
+   "end": 0.46
+  },
+  {
+   "word": " oxygen",
+   "start": 0.46,
+   "end": 0.68
+  },
+  {
+   "word": " away",
+   "start": 0.68,
+   "end": 1.12
+  },
+  {
+   "word": " all",
+   "start": 1.12,
+   "end": 1.66
+  },
+  {
+   "word": " stand",
+   "start": 1.66,
+   "end": 1.9
+  },
+  {
+   "word": " clear,",
+   "start": 1.9,
+   "end": 2.34
+  },
+  {
+   "word": " continue",
+   "start": 3.02,
+   "end": 3.08
+  },
+  {
+   "word": " chest",
+   "start": 3.08,
+   "end": 3.32
+  },
+  {
+   "word": " compressions,",
+   "start": 3.32,
+   "end": 3.96
+  },
+  {
+   "word": " charging,",
+   "start": 4.28,
+   "end": 4.8
+  },
+  {
+   "word": " applying",
+   "start": 5.28,
+   "end": 6.44
+  },
+  {
+   "word": " And",
+   "start": 6.44,
+   "end": 6.48
+  },
+  {
+   "word": " do...",
+   "start": 6.48,
+   "end": 7.66
+  },
+  {
+   "word": " Stop.",
+   "start": 9.04,
+   "end": 9.74
+  },
+  {
+   "word": " Stop.",
+   "start": 14.02,
+   "end": 14.72
+  }
+ ]
+}

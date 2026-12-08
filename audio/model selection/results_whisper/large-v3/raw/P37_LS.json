@@ -1,0 +1,77 @@
+{
+ "proc_s": 3.615471124649048,
+ "audio_s": 22.4426875,
+ "text": " Continue CPR. Others are awake. I am in the chair. Start CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.38
+  },
+  {
+   "word": " CPR.",
+   "start": 0.38,
+   "end": 0.84
+  },
+  {
+   "word": " Others",
+   "start": 1.04,
+   "end": 1.32
+  },
+  {
+   "word": " are",
+   "start": 1.32,
+   "end": 1.42
+  },
+  {
+   "word": " awake.",
+   "start": 1.42,
+   "end": 1.78
+  },
+  {
+   "word": " I",
+   "start": 4.74,
+   "end": 5.3
+  },
+  {
+   "word": " am",
+   "start": 5.3,
+   "end": 5.58
+  },
+  {
+   "word": " in",
+   "start": 5.58,
+   "end": 5.72
+  },
+  {
+   "word": " the",
+   "start": 5.72,
+   "end": 5.76
+  },
+  {
+   "word": " chair.",
+   "start": 5.76,
+   "end": 5.96
+  },
+  {
+   "word": " Start",
+   "start": 7.98,
+   "end": 8.54
+  },
+  {
+   "word": " CPR.",
+   "start": 8.54,
+   "end": 9.08
+  },
+  {
+   "word": " Continue",
+   "start": 19.24,
+   "end": 19.8
+  },
+  {
+   "word": " CPR.",
+   "start": 19.8,
+   "end": 20.28
+  }
+ ]
+}

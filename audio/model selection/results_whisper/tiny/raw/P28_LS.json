@@ -1,0 +1,102 @@
+{
+ "proc_s": 1.7133686542510986,
+ "audio_s": 22.2983125,
+ "text": " One. What's in your vehicle, do you see? You're not listening? Charge? A plane to\u2026 Stop, sir. Come on.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "word": " What's",
+   "start": 0.96,
+   "end": 0.96
+  },
+  {
+   "word": " in",
+   "start": 0.96,
+   "end": 1.14
+  },
+  {
+   "word": " your",
+   "start": 1.14,
+   "end": 1.34
+  },
+  {
+   "word": " vehicle,",
+   "start": 1.34,
+   "end": 1.58
+  },
+  {
+   "word": " do",
+   "start": 1.66,
+   "end": 1.8
+  },
+  {
+   "word": " you",
+   "start": 1.8,
+   "end": 1.9
+  },
+  {
+   "word": " see?",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "word": " You're",
+   "start": 2.28,
+   "end": 2.36
+  },
+  {
+   "word": " not",
+   "start": 2.36,
+   "end": 2.48
+  },
+  {
+   "word": " listening?",
+   "start": 2.48,
+   "end": 2.8
+  },
+  {
+   "word": " Charge?",
+   "start": 5.38,
+   "end": 5.7
+  },
+  {
+   "word": " A",
+   "start": 8.0,
+   "end": 8.26
+  },
+  {
+   "word": " plane",
+   "start": 8.26,
+   "end": 8.56
+  },
+  {
+   "word": " to\u2026",
+   "start": 8.56,
+   "end": 9.0
+  },
+  {
+   "word": " Stop,",
+   "start": 10.84,
+   "end": 11.24
+  },
+  {
+   "word": " sir.",
+   "start": 11.42,
+   "end": 11.5
+  },
+  {
+   "word": " Come",
+   "start": 19.88,
+   "end": 20.44
+  },
+  {
+   "word": " on.",
+   "start": 20.44,
+   "end": 20.56
+  }
+ ]
+}

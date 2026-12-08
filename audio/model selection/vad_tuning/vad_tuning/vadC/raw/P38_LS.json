@@ -1,0 +1,106 @@
+{
+ "proc_s": 24.169865369796753,
+ "audio_s": 24.896,
+ "kept_s": 9.926,
+ "kept_ranges": [
+  [
+   0.27,
+   5.78
+  ],
+  [
+   11.18,
+   13.11
+  ],
+  [
+   20.14,
+   21.88
+  ]
+ ],
+ "text": " Okay, everyone else will continue CPR. I'm gonna challenge you. Stop CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Okay,",
+   "start": 0.0,
+   "end": 0.12,
+   "prob": 0.229
+  },
+  {
+   "word": " everyone",
+   "start": 0.18,
+   "end": 0.56,
+   "prob": 0.79
+  },
+  {
+   "word": " else",
+   "start": 0.56,
+   "end": 0.84,
+   "prob": 0.605
+  },
+  {
+   "word": " will",
+   "start": 0.84,
+   "end": 0.9,
+   "prob": 0.143
+  },
+  {
+   "word": " continue",
+   "start": 0.9,
+   "end": 1.34,
+   "prob": 0.713
+  },
+  {
+   "word": " CPR.",
+   "start": 1.34,
+   "end": 1.86,
+   "prob": 0.953
+  },
+  {
+   "word": " I'm",
+   "start": 2.3,
+   "end": 3.18,
+   "prob": 0.854
+  },
+  {
+   "word": " gonna",
+   "start": 3.18,
+   "end": 3.3,
+   "prob": 0.605
+  },
+  {
+   "word": " challenge",
+   "start": 3.3,
+   "end": 3.74,
+   "prob": 0.807
+  },
+  {
+   "word": " you.",
+   "start": 3.74,
+   "end": 3.88,
+   "prob": 0.674
+  },
+  {
+   "word": " Stop",
+   "start": 5.56,
+   "end": 6.44,
+   "prob": 0.743
+  },
+  {
+   "word": " CPR.",
+   "start": 6.44,
+   "end": 6.94,
+   "prob": 0.992
+  },
+  {
+   "word": " Continue",
+   "start": 7.74,
+   "end": 8.62,
+   "prob": 0.989
+  },
+  {
+   "word": " CPR.",
+   "start": 8.62,
+   "end": 9.08,
+   "prob": 0.999
+  }
+ ]
+}

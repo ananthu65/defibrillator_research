@@ -1,0 +1,74 @@
+{
+ "proc_s": 0.6022775173187256,
+ "audio_s": 16.7966875,
+ "kept_s": 9.3886875,
+ "text": " Continue chest compression. Speed flow oxygen away. Everyone away. Stop. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.76,
+   "prob": 0.2
+  },
+  {
+   "word": " chest",
+   "start": 0.76,
+   "end": 0.96,
+   "prob": 0.773
+  },
+  {
+   "word": " compression.",
+   "start": 0.96,
+   "end": 1.4,
+   "prob": 0.86
+  },
+  {
+   "word": " Speed",
+   "start": 1.56,
+   "end": 1.74,
+   "prob": 0.456
+  },
+  {
+   "word": " flow",
+   "start": 1.74,
+   "end": 1.88,
+   "prob": 0.806
+  },
+  {
+   "word": " oxygen",
+   "start": 1.88,
+   "end": 2.16,
+   "prob": 0.8
+  },
+  {
+   "word": " away.",
+   "start": 2.16,
+   "end": 2.46,
+   "prob": 0.907
+  },
+  {
+   "word": " Everyone",
+   "start": 2.62,
+   "end": 2.86,
+   "prob": 0.299
+  },
+  {
+   "word": " away.",
+   "start": 2.86,
+   "end": 3.22,
+   "prob": 0.926
+  },
+  {
+   "word": " Stop.",
+   "start": 4.92,
+   "end": 5.5,
+   "prob": 0.94
+  },
+  {
+   "word": " Continue.",
+   "start": 6.22,
+   "end": 6.8,
+   "prob": 0.989
+  }
+ ]
+}

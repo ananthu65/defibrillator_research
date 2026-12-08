@@ -1,0 +1,108 @@
+{
+ "proc_s": 0.9627196788787842,
+ "audio_s": 19.63,
+ "kept_s": 13.422,
+ "kept_ranges": [
+  [
+   0.0,
+   6.28
+  ],
+  [
+   7.35,
+   8.78
+  ],
+  [
+   10.07,
+   12.49
+  ],
+  [
+   16.4,
+   17.42
+  ],
+  [
+   17.78,
+   18.8
+  ]
+ ],
+ "text": " One. Continue CPR. Oxygen away. Abbey away. Starting. Applying gel. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.34,
+   "prob": 0.052
+  },
+  {
+   "word": " Continue",
+   "start": 0.56,
+   "end": 1.04,
+   "prob": 0.007
+  },
+  {
+   "word": " CPR.",
+   "start": 1.04,
+   "end": 1.6,
+   "prob": 0.956
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.76,
+   "end": 2.16,
+   "prob": 0.406
+  },
+  {
+   "word": " away.",
+   "start": 2.16,
+   "end": 2.42,
+   "prob": 0.081
+  },
+  {
+   "word": " Abbey",
+   "start": 2.58,
+   "end": 2.78,
+   "prob": 0.045
+  },
+  {
+   "word": " away.",
+   "start": 2.78,
+   "end": 3.1,
+   "prob": 0.189
+  },
+  {
+   "word": " Starting.",
+   "start": 5.36,
+   "end": 5.58,
+   "prob": 0.517
+  },
+  {
+   "word": " Applying",
+   "start": 6.78,
+   "end": 7.14,
+   "prob": 0.442
+  },
+  {
+   "word": " gel.",
+   "start": 7.14,
+   "end": 7.38,
+   "prob": 0.002
+  },
+  {
+   "word": " Stop",
+   "start": 8.44,
+   "end": 8.7,
+   "prob": 0.99
+  },
+  {
+   "word": " CPR.",
+   "start": 8.7,
+   "end": 9.24,
+   "prob": 0.998
+  },
+  {
+   "word": " Start.",
+   "start": 10.7,
+   "end": 11.38,
+   "prob": 0.983
+  }
+ ]
+}

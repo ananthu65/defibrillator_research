@@ -1,0 +1,102 @@
+{
+ "proc_s": 2.46162486076355,
+ "audio_s": 19.2,
+ "text": " I am turning my CPR, oxygen away, others away. I am going to charge the hepto engine. Stop. Start.",
+ "words": [
+  {
+   "word": " I",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "word": " am",
+   "start": 0.12,
+   "end": 0.12
+  },
+  {
+   "word": " turning",
+   "start": 0.12,
+   "end": 0.2
+  },
+  {
+   "word": " my",
+   "start": 0.2,
+   "end": 0.36
+  },
+  {
+   "word": " CPR,",
+   "start": 0.36,
+   "end": 0.74
+  },
+  {
+   "word": " oxygen",
+   "start": 1.04,
+   "end": 1.52
+  },
+  {
+   "word": " away,",
+   "start": 1.52,
+   "end": 1.86
+  },
+  {
+   "word": " others",
+   "start": 2.06,
+   "end": 2.4
+  },
+  {
+   "word": " away.",
+   "start": 2.4,
+   "end": 2.72
+  },
+  {
+   "word": " I",
+   "start": 3.04,
+   "end": 3.24
+  },
+  {
+   "word": " am",
+   "start": 3.24,
+   "end": 3.34
+  },
+  {
+   "word": " going",
+   "start": 3.34,
+   "end": 3.44
+  },
+  {
+   "word": " to",
+   "start": 3.44,
+   "end": 3.54
+  },
+  {
+   "word": " charge",
+   "start": 3.54,
+   "end": 3.86
+  },
+  {
+   "word": " the",
+   "start": 3.86,
+   "end": 5.32
+  },
+  {
+   "word": " hepto",
+   "start": 5.32,
+   "end": 5.62
+  },
+  {
+   "word": " engine.",
+   "start": 5.62,
+   "end": 5.74
+  },
+  {
+   "word": " Stop.",
+   "start": 9.36,
+   "end": 10.0
+  },
+  {
+   "word": " Start.",
+   "start": 14.14,
+   "end": 14.78
+  }
+ ]
+}

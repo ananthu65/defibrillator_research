@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.5567564964294434,
+ "audio_s": 15.065,
+ "text": " Continue CPR, oxygen level, address level, charge. CPR level. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": " CPR,",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "word": " oxygen",
+   "start": 1.08,
+   "end": 1.42
+  },
+  {
+   "word": " level,",
+   "start": 1.42,
+   "end": 1.68
+  },
+  {
+   "word": " address",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "word": " level,",
+   "start": 2.1,
+   "end": 2.62
+  },
+  {
+   "word": " charge.",
+   "start": 3.02,
+   "end": 3.54
+  },
+  {
+   "word": " CPR",
+   "start": 8.26,
+   "end": 9.06
+  },
+  {
+   "word": " level.",
+   "start": 9.06,
+   "end": 9.86
+  },
+  {
+   "word": " Continue",
+   "start": 13.06,
+   "end": 13.38
+  },
+  {
+   "word": " CPR.",
+   "start": 13.38,
+   "end": 13.74
+  }
+ ]
+}

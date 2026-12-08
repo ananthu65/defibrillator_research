@@ -1,0 +1,122 @@
+{
+ "proc_s": 1.0257787704467773,
+ "audio_s": 19.765,
+ "text": " But the country's CPR was doing the way. It did not happen. So, today, at the end of the day, CPR is... Start.",
+ "words": [
+  {
+   "word": " But",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "word": " the",
+   "start": 0.42,
+   "end": 0.76
+  },
+  {
+   "word": " country's",
+   "start": 0.76,
+   "end": 1.12
+  },
+  {
+   "word": " CPR",
+   "start": 1.12,
+   "end": 1.44
+  },
+  {
+   "word": " was",
+   "start": 1.44,
+   "end": 2.18
+  },
+  {
+   "word": " doing",
+   "start": 2.18,
+   "end": 2.4
+  },
+  {
+   "word": " the",
+   "start": 2.4,
+   "end": 2.68
+  },
+  {
+   "word": " way.",
+   "start": 2.68,
+   "end": 3.06
+  },
+  {
+   "word": " It",
+   "start": 3.38,
+   "end": 3.38
+  },
+  {
+   "word": " did",
+   "start": 3.38,
+   "end": 3.5
+  },
+  {
+   "word": " not",
+   "start": 3.5,
+   "end": 3.66
+  },
+  {
+   "word": " happen.",
+   "start": 3.66,
+   "end": 3.7
+  },
+  {
+   "word": " So,",
+   "start": 5.04,
+   "end": 5.24
+  },
+  {
+   "word": " today,",
+   "start": 5.32,
+   "end": 5.52
+  },
+  {
+   "word": " at",
+   "start": 6.46,
+   "end": 6.54
+  },
+  {
+   "word": " the",
+   "start": 6.54,
+   "end": 6.58
+  },
+  {
+   "word": " end",
+   "start": 6.58,
+   "end": 6.7
+  },
+  {
+   "word": " of",
+   "start": 6.7,
+   "end": 6.84
+  },
+  {
+   "word": " the",
+   "start": 6.84,
+   "end": 9.56
+  },
+  {
+   "word": " day,",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "word": " CPR",
+   "start": 13.18,
+   "end": 13.8
+  },
+  {
+   "word": " is...",
+   "start": 13.8,
+   "end": 14.42
+  },
+  {
+   "word": " Start.",
+   "start": 16.84,
+   "end": 17.46
+  }
+ ]
+}

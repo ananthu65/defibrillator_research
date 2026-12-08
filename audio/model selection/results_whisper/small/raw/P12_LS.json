@@ -1,0 +1,62 @@
+{
+ "proc_s": 1.1336517333984375,
+ "audio_s": 17.1633125,
+ "text": " One. Oxygen level all the way. Continue CPR. Charge. Stop singing.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.5,
+   "end": 0.98
+  },
+  {
+   "word": " level",
+   "start": 0.98,
+   "end": 1.24
+  },
+  {
+   "word": " all",
+   "start": 1.24,
+   "end": 1.5
+  },
+  {
+   "word": " the",
+   "start": 1.5,
+   "end": 1.62
+  },
+  {
+   "word": " way.",
+   "start": 1.62,
+   "end": 1.8
+  },
+  {
+   "word": " Continue",
+   "start": 2.16,
+   "end": 2.5
+  },
+  {
+   "word": " CPR.",
+   "start": 2.5,
+   "end": 3.02
+  },
+  {
+   "word": " Charge.",
+   "start": 3.8,
+   "end": 4.04
+  },
+  {
+   "word": " Stop",
+   "start": 7.06,
+   "end": 8.42
+  },
+  {
+   "word": " singing.",
+   "start": 8.42,
+   "end": 8.64
+  }
+ ]
+}

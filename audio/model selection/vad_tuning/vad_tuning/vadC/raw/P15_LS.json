@@ -1,0 +1,144 @@
+{
+ "proc_s": 1.1008450984954834,
+ "audio_s": 23.63,
+ "kept_s": 15.91,
+ "kept_ranges": [
+  [
+   0.0,
+   7.31
+  ],
+  [
+   7.31,
+   9.27
+  ],
+  [
+   11.28,
+   12.96
+  ],
+  [
+   12.96,
+   15.0
+  ],
+  [
+   20.72,
+   22.39
+  ]
+ ],
+ "text": " One stop. Stop. Oxygen. Air. Oxygen away. Continue. Save your. Applying gel. Conduct air. Stop. Cut. Continue. Save your.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.32,
+   "prob": 0.18
+  },
+  {
+   "word": " stop.",
+   "start": 0.32,
+   "end": 0.76,
+   "prob": 0.121
+  },
+  {
+   "word": " Stop.",
+   "start": 0.92,
+   "end": 1.24,
+   "prob": 0.008
+  },
+  {
+   "word": " Oxygen.",
+   "start": 1.7,
+   "end": 2.08,
+   "prob": 0.591
+  },
+  {
+   "word": " Air.",
+   "start": 2.22,
+   "end": 2.4,
+   "prob": 0.051
+  },
+  {
+   "word": " Oxygen",
+   "start": 3.06,
+   "end": 3.74,
+   "prob": 0.628
+  },
+  {
+   "word": " away.",
+   "start": 3.74,
+   "end": 3.98,
+   "prob": 0.615
+  },
+  {
+   "word": " Continue.",
+   "start": 4.2,
+   "end": 4.42,
+   "prob": 0.136
+  },
+  {
+   "word": " Save",
+   "start": 4.62,
+   "end": 4.82,
+   "prob": 0.142
+  },
+  {
+   "word": " your.",
+   "start": 4.82,
+   "end": 5.06,
+   "prob": 0.188
+  },
+  {
+   "word": " Applying",
+   "start": 7.48,
+   "end": 8.16,
+   "prob": 0.063
+  },
+  {
+   "word": " gel.",
+   "start": 8.16,
+   "end": 8.46,
+   "prob": 0.004
+  },
+  {
+   "word": " Conduct",
+   "start": 10.28,
+   "end": 10.6,
+   "prob": 0.377
+  },
+  {
+   "word": " air.",
+   "start": 10.6,
+   "end": 10.98,
+   "prob": 0.35
+  },
+  {
+   "word": " Stop.",
+   "start": 11.64,
+   "end": 12.24,
+   "prob": 0.667
+  },
+  {
+   "word": " Cut.",
+   "start": 12.66,
+   "end": 12.94,
+   "prob": 0.178
+  },
+  {
+   "word": " Continue.",
+   "start": 14.04,
+   "end": 14.72,
+   "prob": 0.81
+  },
+  {
+   "word": " Save",
+   "start": 15.06,
+   "end": 15.06,
+   "prob": 0.971
+  },
+  {
+   "word": " your.",
+   "start": 15.06,
+   "end": 15.2,
+   "prob": 0.806
+  }
+ ]
+}

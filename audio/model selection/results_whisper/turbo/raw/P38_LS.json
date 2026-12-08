@@ -1,0 +1,97 @@
+{
+ "proc_s": 2.204192876815796,
+ "audio_s": 24.896,
+ "text": " Anyway, everyone else if I continue CPR, I'm going to charge a prime job. Stop CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Anyway,",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " everyone",
+   "start": 0.58,
+   "end": 0.82
+  },
+  {
+   "word": " else",
+   "start": 0.82,
+   "end": 1.08
+  },
+  {
+   "word": " if",
+   "start": 1.08,
+   "end": 1.22
+  },
+  {
+   "word": " I",
+   "start": 1.22,
+   "end": 1.22
+  },
+  {
+   "word": " continue",
+   "start": 1.22,
+   "end": 1.64
+  },
+  {
+   "word": " CPR,",
+   "start": 1.64,
+   "end": 2.18
+  },
+  {
+   "word": " I'm",
+   "start": 2.34,
+   "end": 3.44
+  },
+  {
+   "word": " going",
+   "start": 3.44,
+   "end": 3.54
+  },
+  {
+   "word": " to",
+   "start": 3.54,
+   "end": 3.62
+  },
+  {
+   "word": " charge",
+   "start": 3.62,
+   "end": 4.0
+  },
+  {
+   "word": " a",
+   "start": 4.0,
+   "end": 7.06
+  },
+  {
+   "word": " prime",
+   "start": 7.06,
+   "end": 7.3
+  },
+  {
+   "word": " job.",
+   "start": 7.3,
+   "end": 7.7
+  },
+  {
+   "word": " Stop",
+   "start": 11.06,
+   "end": 11.84
+  },
+  {
+   "word": " CPR.",
+   "start": 11.84,
+   "end": 12.38
+  },
+  {
+   "word": " Continue",
+   "start": 20.06,
+   "end": 20.84
+  },
+  {
+   "word": " CPR.",
+   "start": 20.84,
+   "end": 21.34
+  }
+ ]
+}

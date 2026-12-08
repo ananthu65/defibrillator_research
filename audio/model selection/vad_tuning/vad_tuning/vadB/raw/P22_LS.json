@@ -1,0 +1,94 @@
+{
+ "proc_s": 0.9111559391021729,
+ "audio_s": 40.9283125,
+ "kept_s": 16.266,
+ "kept_ranges": [
+  [
+   0.0,
+   13.0
+  ],
+  [
+   19.86,
+   21.42
+  ],
+  [
+   37.65,
+   38.6
+  ]
+ ],
+ "text": " One. Start. Oxygen away. Continue CPR. Others away. Charging. Stop CPR. Stop.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.14,
+   "prob": 0.176
+  },
+  {
+   "word": " Start.",
+   "start": 0.32,
+   "end": 0.6,
+   "prob": 0.329
+  },
+  {
+   "word": " Oxygen",
+   "start": 0.98,
+   "end": 1.96,
+   "prob": 0.808
+  },
+  {
+   "word": " away.",
+   "start": 1.96,
+   "end": 2.42,
+   "prob": 0.701
+  },
+  {
+   "word": " Continue",
+   "start": 2.8,
+   "end": 3.64,
+   "prob": 0.545
+  },
+  {
+   "word": " CPR.",
+   "start": 3.64,
+   "end": 4.22,
+   "prob": 0.996
+  },
+  {
+   "word": " Others",
+   "start": 4.36,
+   "end": 4.66,
+   "prob": 0.926
+  },
+  {
+   "word": " away.",
+   "start": 4.66,
+   "end": 5.18,
+   "prob": 0.894
+  },
+  {
+   "word": " Charging.",
+   "start": 11.44,
+   "end": 12.54,
+   "prob": 0.772
+  },
+  {
+   "word": " Stop",
+   "start": 12.54,
+   "end": 13.64,
+   "prob": 0.985
+  },
+  {
+   "word": " CPR.",
+   "start": 13.64,
+   "end": 14.22,
+   "prob": 0.969
+  },
+  {
+   "word": " Stop.",
+   "start": 14.84,
+   "end": 15.44,
+   "prob": 0.714
+  }
+ ]
+}

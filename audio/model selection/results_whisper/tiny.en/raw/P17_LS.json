@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.9589147567749023,
+ "audio_s": 15.33,
+ "text": " one is to come to the CPA of Chelemy other survey. Let's talk CPA. Let's try something.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.5
+  },
+  {
+   "word": " is",
+   "start": 0.5,
+   "end": 0.58
+  },
+  {
+   "word": " to",
+   "start": 0.58,
+   "end": 0.92
+  },
+  {
+   "word": " come",
+   "start": 0.92,
+   "end": 1.06
+  },
+  {
+   "word": " to",
+   "start": 1.06,
+   "end": 1.2
+  },
+  {
+   "word": " the",
+   "start": 1.2,
+   "end": 1.3
+  },
+  {
+   "word": " CPA",
+   "start": 1.3,
+   "end": 1.6
+  },
+  {
+   "word": " of",
+   "start": 1.6,
+   "end": 1.8
+  },
+  {
+   "word": " Chelemy",
+   "start": 1.8,
+   "end": 2.04
+  },
+  {
+   "word": " other",
+   "start": 2.04,
+   "end": 2.38
+  },
+  {
+   "word": " survey.",
+   "start": 2.38,
+   "end": 3.4
+  },
+  {
+   "word": " Let's",
+   "start": 7.0,
+   "end": 7.6
+  },
+  {
+   "word": " talk",
+   "start": 7.6,
+   "end": 7.72
+  },
+  {
+   "word": " CPA.",
+   "start": 7.72,
+   "end": 8.02
+  },
+  {
+   "word": " Let's",
+   "start": 12.04,
+   "end": 13.22
+  },
+  {
+   "word": " try",
+   "start": 13.22,
+   "end": 13.34
+  },
+  {
+   "word": " something.",
+   "start": 13.34,
+   "end": 13.54
+  }
+ ]
+}

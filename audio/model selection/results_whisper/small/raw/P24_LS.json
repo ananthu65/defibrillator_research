@@ -1,0 +1,82 @@
+{
+ "proc_s": 1.2352306842803955,
+ "audio_s": 16.965,
+ "text": " one stop. Continuous CPR, oxygen array, other side, charging, applying gel, stop CPR, stop CPR.",
+ "words": [
+  {
+   "word": " one",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": " stop.",
+   "start": 0.24,
+   "end": 0.64
+  },
+  {
+   "word": " Continuous",
+   "start": 1.02,
+   "end": 1.56
+  },
+  {
+   "word": " CPR,",
+   "start": 1.56,
+   "end": 1.86
+  },
+  {
+   "word": " oxygen",
+   "start": 2.2,
+   "end": 2.44
+  },
+  {
+   "word": " array,",
+   "start": 2.44,
+   "end": 2.82
+  },
+  {
+   "word": " other",
+   "start": 3.14,
+   "end": 3.3
+  },
+  {
+   "word": " side,",
+   "start": 3.3,
+   "end": 3.56
+  },
+  {
+   "word": " charging,",
+   "start": 3.92,
+   "end": 4.84
+  },
+  {
+   "word": " applying",
+   "start": 5.72,
+   "end": 6.14
+  },
+  {
+   "word": " gel,",
+   "start": 6.14,
+   "end": 6.38
+  },
+  {
+   "word": " stop",
+   "start": 8.04,
+   "end": 8.76
+  },
+  {
+   "word": " CPR,",
+   "start": 8.76,
+   "end": 9.14
+  },
+  {
+   "word": " stop",
+   "start": 11.64,
+   "end": 14.54
+  },
+  {
+   "word": " CPR.",
+   "start": 14.54,
+   "end": 14.92
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "proc_s": 3.0813474655151367,
+ "audio_s": 33.024,
+ "text": " One away, others away, continue CPR, and I'm going to charge. CPR stop. I'm going to have a new one.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " away,",
+   "start": 0.14,
+   "end": 0.46
+  },
+  {
+   "word": " others",
+   "start": 0.6,
+   "end": 1.04
+  },
+  {
+   "word": " away,",
+   "start": 1.04,
+   "end": 1.5
+  },
+  {
+   "word": " continue",
+   "start": 1.68,
+   "end": 2.38
+  },
+  {
+   "word": " CPR,",
+   "start": 2.38,
+   "end": 2.96
+  },
+  {
+   "word": " and",
+   "start": 3.2,
+   "end": 3.66
+  },
+  {
+   "word": " I'm",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "word": " going",
+   "start": 3.94,
+   "end": 4.06
+  },
+  {
+   "word": " to",
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "word": " charge.",
+   "start": 4.2,
+   "end": 4.56
+  },
+  {
+   "word": " CPR",
+   "start": 9.28,
+   "end": 10.08
+  },
+  {
+   "word": " stop.",
+   "start": 10.08,
+   "end": 10.54
+  },
+  {
+   "word": " I'm",
+   "start": 11.34,
+   "end": 11.86
+  },
+  {
+   "word": " going",
+   "start": 11.86,
+   "end": 11.86
+  },
+  {
+   "word": " to",
+   "start": 11.86,
+   "end": 11.86
+  },
+  {
+   "word": " have",
+   "start": 11.86,
+   "end": 11.86
+  },
+  {
+   "word": " a",
+   "start": 11.86,
+   "end": 12.06
+  },
+  {
+   "word": " new",
+   "start": 12.06,
+   "end": 12.08
+  },
+  {
+   "word": " one.",
+   "start": 12.08,
+   "end": 12.34
+  }
+ ]
+}

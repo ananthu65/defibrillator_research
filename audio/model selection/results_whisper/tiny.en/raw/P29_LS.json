@@ -1,0 +1,147 @@
+{
+ "proc_s": 2.0031943321228027,
+ "audio_s": 19.63,
+ "text": " One. Can you see it here? Can you see it? It will be in a way. It's a key. Applying then. Stop, see it here. Start. That's it.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.7
+  },
+  {
+   "word": " Can",
+   "start": 1.04,
+   "end": 1.06
+  },
+  {
+   "word": " you",
+   "start": 1.06,
+   "end": 1.22
+  },
+  {
+   "word": " see",
+   "start": 1.22,
+   "end": 1.4
+  },
+  {
+   "word": " it",
+   "start": 1.4,
+   "end": 1.8
+  },
+  {
+   "word": " here?",
+   "start": 1.8,
+   "end": 1.8
+  },
+  {
+   "word": " Can",
+   "start": 2.04,
+   "end": 2.22
+  },
+  {
+   "word": " you",
+   "start": 2.22,
+   "end": 2.4
+  },
+  {
+   "word": " see",
+   "start": 2.4,
+   "end": 2.62
+  },
+  {
+   "word": " it?",
+   "start": 2.62,
+   "end": 2.62
+  },
+  {
+   "word": " It",
+   "start": 2.88,
+   "end": 2.88
+  },
+  {
+   "word": " will",
+   "start": 2.88,
+   "end": 2.88
+  },
+  {
+   "word": " be",
+   "start": 2.88,
+   "end": 2.9
+  },
+  {
+   "word": " in",
+   "start": 2.9,
+   "end": 3.02
+  },
+  {
+   "word": " a",
+   "start": 3.02,
+   "end": 3.14
+  },
+  {
+   "word": " way.",
+   "start": 3.14,
+   "end": 4.34
+  },
+  {
+   "word": " It's",
+   "start": 5.46,
+   "end": 5.66
+  },
+  {
+   "word": " a",
+   "start": 5.66,
+   "end": 5.7
+  },
+  {
+   "word": " key.",
+   "start": 5.7,
+   "end": 6.58
+  },
+  {
+   "word": " Applying",
+   "start": 8.44,
+   "end": 8.92
+  },
+  {
+   "word": " then.",
+   "start": 8.92,
+   "end": 9.4
+  },
+  {
+   "word": " Stop,",
+   "start": 10.5,
+   "end": 10.7
+  },
+  {
+   "word": " see",
+   "start": 10.94,
+   "end": 10.94
+  },
+  {
+   "word": " it",
+   "start": 10.94,
+   "end": 11.06
+  },
+  {
+   "word": " here.",
+   "start": 11.06,
+   "end": 11.86
+  },
+  {
+   "word": " Start.",
+   "start": 16.42,
+   "end": 16.9
+  },
+  {
+   "word": " That's",
+   "start": 16.9,
+   "end": 17.08
+  },
+  {
+   "word": " it.",
+   "start": 17.08,
+   "end": 17.64
+  }
+ ]
+}

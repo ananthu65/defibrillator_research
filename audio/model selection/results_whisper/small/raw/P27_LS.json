@@ -1,0 +1,97 @@
+{
+ "proc_s": 1.6628265380859375,
+ "audio_s": 17.5983125,
+ "text": " What? The second is CPR, precision relief, other surgery, charging, the second is a surgery. Stop CPR. Stop.",
+ "words": [
+  {
+   "word": " What?",
+   "start": 0.0,
+   "end": 0.34
+  },
+  {
+   "word": " The",
+   "start": 0.72,
+   "end": 0.76
+  },
+  {
+   "word": " second",
+   "start": 0.76,
+   "end": 0.98
+  },
+  {
+   "word": " is",
+   "start": 0.98,
+   "end": 1.22
+  },
+  {
+   "word": " CPR,",
+   "start": 1.22,
+   "end": 1.52
+  },
+  {
+   "word": " precision",
+   "start": 1.82,
+   "end": 2.1
+  },
+  {
+   "word": " relief,",
+   "start": 2.1,
+   "end": 2.4
+  },
+  {
+   "word": " other",
+   "start": 2.68,
+   "end": 2.82
+  },
+  {
+   "word": " surgery,",
+   "start": 2.82,
+   "end": 3.08
+  },
+  {
+   "word": " charging,",
+   "start": 4.02,
+   "end": 4.4
+  },
+  {
+   "word": " the",
+   "start": 5.18,
+   "end": 5.32
+  },
+  {
+   "word": " second",
+   "start": 5.32,
+   "end": 5.48
+  },
+  {
+   "word": " is",
+   "start": 5.48,
+   "end": 5.6
+  },
+  {
+   "word": " a",
+   "start": 5.6,
+   "end": 5.78
+  },
+  {
+   "word": " surgery.",
+   "start": 5.78,
+   "end": 5.82
+  },
+  {
+   "word": " Stop",
+   "start": 8.38,
+   "end": 8.98
+  },
+  {
+   "word": " CPR.",
+   "start": 8.98,
+   "end": 9.3
+  },
+  {
+   "word": " Stop.",
+   "start": 14.74,
+   "end": 15.34
+  }
+ ]
+}

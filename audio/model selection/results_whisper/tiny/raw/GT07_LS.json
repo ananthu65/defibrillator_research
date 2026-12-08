@@ -1,0 +1,92 @@
+{
+ "proc_s": 1.100459337234497,
+ "audio_s": 17.473125,
+ "text": " Free fluid oxygen level, all stand clear, continue to test compressions, charging, applying And do? Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " fluid",
+   "start": 0.3,
+   "end": 0.52
+  },
+  {
+   "word": " oxygen",
+   "start": 0.52,
+   "end": 0.86
+  },
+  {
+   "word": " level,",
+   "start": 0.86,
+   "end": 1.44
+  },
+  {
+   "word": " all",
+   "start": 2.26,
+   "end": 2.48
+  },
+  {
+   "word": " stand",
+   "start": 2.48,
+   "end": 2.76
+  },
+  {
+   "word": " clear,",
+   "start": 2.76,
+   "end": 3.14
+  },
+  {
+   "word": " continue",
+   "start": 3.34,
+   "end": 3.52
+  },
+  {
+   "word": " to",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "word": " test",
+   "start": 3.76,
+   "end": 3.9
+  },
+  {
+   "word": " compressions,",
+   "start": 3.9,
+   "end": 5.1
+  },
+  {
+   "word": " charging,",
+   "start": 5.7,
+   "end": 6.02
+  },
+  {
+   "word": " applying",
+   "start": 7.84,
+   "end": 8.02
+  },
+  {
+   "word": " And",
+   "start": 8.02,
+   "end": 8.2
+  },
+  {
+   "word": " do?",
+   "start": 8.2,
+   "end": 8.92
+  },
+  {
+   "word": " Stop.",
+   "start": 10.56,
+   "end": 10.92
+  },
+  {
+   "word": " Start.",
+   "start": 15.5,
+   "end": 15.86
+  }
+ ]
+}

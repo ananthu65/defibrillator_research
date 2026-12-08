@@ -1,0 +1,22 @@
+{
+ "proc_s": 0.437166690826416,
+ "audio_s": 16.53,
+ "text": " Come on, start.",
+ "words": [
+  {
+   "word": " Come",
+   "start": 0.0,
+   "end": 0.08
+  },
+  {
+   "word": " on,",
+   "start": 0.08,
+   "end": 10.5
+  },
+  {
+   "word": " start.",
+   "start": 10.68,
+   "end": 10.68
+  }
+ ]
+}

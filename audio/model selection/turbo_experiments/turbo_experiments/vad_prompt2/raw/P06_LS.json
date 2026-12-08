@@ -1,0 +1,134 @@
+{
+ "proc_s": 1.0876266956329346,
+ "audio_s": 26.7633125,
+ "kept_s": 16.736,
+ "text": " One. This time. Oxygen away. Continue CPR. Charging. The gel. CPR away. I am going to delay the shock. Continue CPR.",
+ "words": [
+  {
+   "word": " One.",
+   "start": 0.0,
+   "end": 0.16,
+   "prob": 0.031
+  },
+  {
+   "word": " This",
+   "start": 0.3,
+   "end": 0.72,
+   "prob": 0.275
+  },
+  {
+   "word": " time.",
+   "start": 0.72,
+   "end": 0.9,
+   "prob": 0.622
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.58,
+   "end": 1.84,
+   "prob": 0.733
+  },
+  {
+   "word": " away.",
+   "start": 1.84,
+   "end": 2.14,
+   "prob": 0.496
+  },
+  {
+   "word": " Continue",
+   "start": 2.28,
+   "end": 2.56,
+   "prob": 0.719
+  },
+  {
+   "word": " CPR.",
+   "start": 2.56,
+   "end": 3.26,
+   "prob": 0.607
+  },
+  {
+   "word": " Charging.",
+   "start": 4.54,
+   "end": 5.4,
+   "prob": 0.667
+  },
+  {
+   "word": " The",
+   "start": 6.2,
+   "end": 6.74,
+   "prob": 0.114
+  },
+  {
+   "word": " gel.",
+   "start": 6.74,
+   "end": 7.2,
+   "prob": 0.791
+  },
+  {
+   "word": " CPR",
+   "start": 7.92,
+   "end": 8.78,
+   "prob": 0.988
+  },
+  {
+   "word": " away.",
+   "start": 8.78,
+   "end": 9.12,
+   "prob": 0.97
+  },
+  {
+   "word": " I",
+   "start": 11.04,
+   "end": 11.42,
+   "prob": 0.645
+  },
+  {
+   "word": " am",
+   "start": 11.42,
+   "end": 11.54,
+   "prob": 0.914
+  },
+  {
+   "word": " going",
+   "start": 11.54,
+   "end": 11.76,
+   "prob": 0.994
+  },
+  {
+   "word": " to",
+   "start": 11.76,
+   "end": 11.92,
+   "prob": 0.991
+  },
+  {
+   "word": " delay",
+   "start": 11.92,
+   "end": 12.4,
+   "prob": 0.438
+  },
+  {
+   "word": " the",
+   "start": 12.4,
+   "end": 12.68,
+   "prob": 0.953
+  },
+  {
+   "word": " shock.",
+   "start": 12.68,
+   "end": 12.94,
+   "prob": 0.713
+  },
+  {
+   "word": " Continue",
+   "start": 14.32,
+   "end": 15.02,
+   "prob": 0.99
+  },
+  {
+   "word": " CPR.",
+   "start": 15.02,
+   "end": 15.58,
+   "prob": 0.993
+  }
+ ]
+}

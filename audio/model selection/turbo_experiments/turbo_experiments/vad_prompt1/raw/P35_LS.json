@@ -1,0 +1,80 @@
+{
+ "proc_s": 0.5267486572265625,
+ "audio_s": 22.9950625,
+ "kept_s": 11.278,
+ "text": " Oxygen away. Continue CPR. Others away. Applying gel. Stop CPR. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.58,
+   "prob": 0.6
+  },
+  {
+   "word": " away.",
+   "start": 0.58,
+   "end": 0.86,
+   "prob": 0.884
+  },
+  {
+   "word": " Continue",
+   "start": 0.98,
+   "end": 1.32,
+   "prob": 0.761
+  },
+  {
+   "word": " CPR.",
+   "start": 1.32,
+   "end": 1.84,
+   "prob": 0.993
+  },
+  {
+   "word": " Others",
+   "start": 2.0,
+   "end": 2.32,
+   "prob": 0.2
+  },
+  {
+   "word": " away.",
+   "start": 2.32,
+   "end": 2.64,
+   "prob": 0.969
+  },
+  {
+   "word": " Applying",
+   "start": 4.46,
+   "end": 5.24,
+   "prob": 0.557
+  },
+  {
+   "word": " gel.",
+   "start": 5.24,
+   "end": 5.56,
+   "prob": 0.853
+  },
+  {
+   "word": " Stop",
+   "start": 7.14,
+   "end": 7.92,
+   "prob": 0.957
+  },
+  {
+   "word": " CPR.",
+   "start": 7.92,
+   "end": 8.48,
+   "prob": 0.998
+  },
+  {
+   "word": " Start",
+   "start": 9.32,
+   "end": 10.1,
+   "prob": 0.986
+  },
+  {
+   "word": " CPR.",
+   "start": 10.1,
+   "end": 10.52,
+   "prob": 0.999
+  }
+ ]
+}

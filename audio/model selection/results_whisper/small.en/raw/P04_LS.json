@@ -1,0 +1,77 @@
+{
+ "proc_s": 1.0764946937561035,
+ "audio_s": 18.03,
+ "text": " Oxygen away. Continue CPR. Apply gel. So, G. Stop. Are you very sure? Continue.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " away.",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "word": " Continue",
+   "start": 1.12,
+   "end": 1.16
+  },
+  {
+   "word": " CPR.",
+   "start": 1.16,
+   "end": 1.66
+  },
+  {
+   "word": " Apply",
+   "start": 3.32,
+   "end": 3.36
+  },
+  {
+   "word": " gel.",
+   "start": 3.36,
+   "end": 3.66
+  },
+  {
+   "word": " So,",
+   "start": 6.0,
+   "end": 6.08
+  },
+  {
+   "word": " G.",
+   "start": 6.14,
+   "end": 6.26
+  },
+  {
+   "word": " Stop.",
+   "start": 9.42,
+   "end": 9.98
+  },
+  {
+   "word": " Are",
+   "start": 13.64,
+   "end": 13.78
+  },
+  {
+   "word": " you",
+   "start": 13.78,
+   "end": 13.8
+  },
+  {
+   "word": " very",
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "word": " sure?",
+   "start": 13.98,
+   "end": 14.18
+  },
+  {
+   "word": " Continue.",
+   "start": 15.34,
+   "end": 15.46
+  }
+ ]
+}

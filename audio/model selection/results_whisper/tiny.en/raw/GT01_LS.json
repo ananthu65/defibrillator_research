@@ -1,0 +1,92 @@
+{
+ "proc_s": 0.47024059295654297,
+ "audio_s": 16.896,
+ "text": " Free fluid oxygen away or stand clear, 30-year chest compressions charging, apply in due. Stop. Start.",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "word": " fluid",
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "word": " oxygen",
+   "start": 0.58,
+   "end": 0.9
+  },
+  {
+   "word": " away",
+   "start": 0.9,
+   "end": 1.48
+  },
+  {
+   "word": " or",
+   "start": 1.48,
+   "end": 1.94
+  },
+  {
+   "word": " stand",
+   "start": 1.94,
+   "end": 2.24
+  },
+  {
+   "word": " clear,",
+   "start": 2.24,
+   "end": 2.74
+  },
+  {
+   "word": " 30",
+   "start": 3.06,
+   "end": 3.14
+  },
+  {
+   "word": "-year",
+   "start": 3.14,
+   "end": 3.34
+  },
+  {
+   "word": " chest",
+   "start": 3.34,
+   "end": 3.54
+  },
+  {
+   "word": " compressions",
+   "start": 3.54,
+   "end": 4.58
+  },
+  {
+   "word": " charging,",
+   "start": 4.58,
+   "end": 5.24
+  },
+  {
+   "word": " apply",
+   "start": 6.28,
+   "end": 6.3
+  },
+  {
+   "word": " in",
+   "start": 6.3,
+   "end": 6.62
+  },
+  {
+   "word": " due.",
+   "start": 6.62,
+   "end": 7.1
+  },
+  {
+   "word": " Stop.",
+   "start": 9.84,
+   "end": 10.32
+  },
+  {
+   "word": " Start.",
+   "start": 14.34,
+   "end": 14.82
+  }
+ ]
+}

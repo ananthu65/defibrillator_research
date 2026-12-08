@@ -1,0 +1,82 @@
+{
+ "proc_s": 0.8822238445281982,
+ "audio_s": 17.9330625,
+ "text": " Pre-flying oxygen away, all stand clear, continue chest compressions, charging, applying gel, stop, start.",
+ "words": [
+  {
+   "word": " Pre",
+   "start": 0.0,
+   "end": 0.76
+  },
+  {
+   "word": "-flying",
+   "start": 0.76,
+   "end": 0.96
+  },
+  {
+   "word": " oxygen",
+   "start": 0.96,
+   "end": 1.34
+  },
+  {
+   "word": " away,",
+   "start": 1.34,
+   "end": 1.78
+  },
+  {
+   "word": " all",
+   "start": 2.18,
+   "end": 2.18
+  },
+  {
+   "word": " stand",
+   "start": 2.18,
+   "end": 2.46
+  },
+  {
+   "word": " clear,",
+   "start": 2.46,
+   "end": 3.0
+  },
+  {
+   "word": " continue",
+   "start": 3.44,
+   "end": 3.62
+  },
+  {
+   "word": " chest",
+   "start": 3.62,
+   "end": 3.82
+  },
+  {
+   "word": " compressions,",
+   "start": 3.82,
+   "end": 4.86
+  },
+  {
+   "word": " charging,",
+   "start": 5.14,
+   "end": 5.66
+  },
+  {
+   "word": " applying",
+   "start": 7.1,
+   "end": 7.36
+  },
+  {
+   "word": " gel,",
+   "start": 7.36,
+   "end": 8.66
+  },
+  {
+   "word": " stop,",
+   "start": 11.04,
+   "end": 11.58
+  },
+  {
+   "word": " start.",
+   "start": 16.52,
+   "end": 16.82
+  }
+ ]
+}

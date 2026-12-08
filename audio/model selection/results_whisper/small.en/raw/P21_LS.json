@@ -1,0 +1,72 @@
+{
+ "proc_s": 3.1432838439941406,
+ "audio_s": 16.1966875,
+ "text": " What is that? Oxygen, continue CPR, Abhos, hurry. Appain, chill. Stop CPR. Start.",
+ "words": [
+  {
+   "word": " What",
+   "start": 0.0,
+   "end": 0.28
+  },
+  {
+   "word": " is",
+   "start": 0.28,
+   "end": 0.56
+  },
+  {
+   "word": " that?",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "word": " Oxygen,",
+   "start": 1.28,
+   "end": 1.58
+  },
+  {
+   "word": " continue",
+   "start": 1.86,
+   "end": 2.28
+  },
+  {
+   "word": " CPR,",
+   "start": 2.28,
+   "end": 2.84
+  },
+  {
+   "word": " Abhos,",
+   "start": 3.14,
+   "end": 3.34
+  },
+  {
+   "word": " hurry.",
+   "start": 3.46,
+   "end": 3.62
+  },
+  {
+   "word": " Appain,",
+   "start": 6.2,
+   "end": 6.4
+  },
+  {
+   "word": " chill.",
+   "start": 6.62,
+   "end": 6.78
+  },
+  {
+   "word": " Stop",
+   "start": 8.4,
+   "end": 8.64
+  },
+  {
+   "word": " CPR.",
+   "start": 8.64,
+   "end": 9.1
+  },
+  {
+   "word": " Start.",
+   "start": 13.66,
+   "end": 14.26
+  }
+ ]
+}

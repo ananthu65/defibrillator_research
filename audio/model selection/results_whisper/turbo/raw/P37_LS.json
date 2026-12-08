@@ -1,0 +1,82 @@
+{
+ "proc_s": 2.19861102104187,
+ "audio_s": 22.4426875,
+ "text": " Continue CPR, add a little bit. Let it in and in. Start CPR. Continue CPR.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.46
+  },
+  {
+   "word": " CPR,",
+   "start": 0.46,
+   "end": 1.02
+  },
+  {
+   "word": " add",
+   "start": 1.14,
+   "end": 1.32
+  },
+  {
+   "word": " a",
+   "start": 1.32,
+   "end": 1.48
+  },
+  {
+   "word": " little",
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "word": " bit.",
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "word": " Let",
+   "start": 4.8,
+   "end": 5.48
+  },
+  {
+   "word": " it",
+   "start": 5.48,
+   "end": 5.62
+  },
+  {
+   "word": " in",
+   "start": 5.62,
+   "end": 5.74
+  },
+  {
+   "word": " and",
+   "start": 5.74,
+   "end": 5.94
+  },
+  {
+   "word": " in.",
+   "start": 5.94,
+   "end": 6.06
+  },
+  {
+   "word": " Start",
+   "start": 7.86,
+   "end": 8.72
+  },
+  {
+   "word": " CPR.",
+   "start": 8.72,
+   "end": 9.2
+  },
+  {
+   "word": " Continue",
+   "start": 19.04,
+   "end": 19.9
+  },
+  {
+   "word": " CPR.",
+   "start": 19.9,
+   "end": 20.38
+  }
+ ]
+}

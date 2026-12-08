@@ -1,0 +1,132 @@
+{
+ "proc_s": 1.3416070938110352,
+ "audio_s": 19.2,
+ "kept_s": 11.83,
+ "kept_ranges": [
+  [
+   0.0,
+   4.56
+  ],
+  [
+   4.75,
+   6.71
+  ],
+  [
+   9.26,
+   10.84
+  ],
+  [
+   14.16,
+   15.48
+  ],
+  [
+   15.56,
+   16.72
+  ]
+ ],
+ "text": " Turning your CPR oxygen away. Others away. I am going to charge. The headphone G. Stop. Start.",
+ "words": [
+  {
+   "word": " Turning",
+   "start": 0.0,
+   "end": 0.18,
+   "prob": 0.214
+  },
+  {
+   "word": " your",
+   "start": 0.18,
+   "end": 0.36,
+   "prob": 0.437
+  },
+  {
+   "word": " CPR",
+   "start": 0.36,
+   "end": 0.72,
+   "prob": 0.847
+  },
+  {
+   "word": " oxygen",
+   "start": 0.72,
+   "end": 1.5,
+   "prob": 0.108
+  },
+  {
+   "word": " away.",
+   "start": 1.5,
+   "end": 1.86,
+   "prob": 0.885
+  },
+  {
+   "word": " Others",
+   "start": 2.08,
+   "end": 2.36,
+   "prob": 0.291
+  },
+  {
+   "word": " away.",
+   "start": 2.36,
+   "end": 2.72,
+   "prob": 0.893
+  },
+  {
+   "word": " I",
+   "start": 3.02,
+   "end": 3.24,
+   "prob": 0.937
+  },
+  {
+   "word": " am",
+   "start": 3.24,
+   "end": 3.32,
+   "prob": 0.77
+  },
+  {
+   "word": " going",
+   "start": 3.32,
+   "end": 3.44,
+   "prob": 0.986
+  },
+  {
+   "word": " to",
+   "start": 3.44,
+   "end": 3.54,
+   "prob": 0.999
+  },
+  {
+   "word": " charge.",
+   "start": 3.54,
+   "end": 3.86,
+   "prob": 0.972
+  },
+  {
+   "word": " The",
+   "start": 4.86,
+   "end": 5.4,
+   "prob": 0.262
+  },
+  {
+   "word": " headphone",
+   "start": 5.4,
+   "end": 5.58,
+   "prob": 0.133
+  },
+  {
+   "word": " G.",
+   "start": 5.58,
+   "end": 5.94,
+   "prob": 0.465
+  },
+  {
+   "word": " Stop.",
+   "start": 7.08,
+   "end": 7.8,
+   "prob": 0.847
+  },
+  {
+   "word": " Start.",
+   "start": 8.74,
+   "end": 9.46,
+   "prob": 0.816
+  }
+ ]
+}

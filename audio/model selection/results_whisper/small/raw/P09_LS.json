@@ -1,0 +1,47 @@
+{
+ "proc_s": 0.8884744644165039,
+ "audio_s": 17.065,
+ "text": " One, start. Henry, continue CPR. Charging. Stop. Start.",
+ "words": [
+  {
+   "word": " One,",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": " start.",
+   "start": 0.3,
+   "end": 0.5
+  },
+  {
+   "word": " Henry,",
+   "start": 1.12,
+   "end": 1.5
+  },
+  {
+   "word": " continue",
+   "start": 1.96,
+   "end": 2.18
+  },
+  {
+   "word": " CPR.",
+   "start": 2.18,
+   "end": 2.62
+  },
+  {
+   "word": " Charging.",
+   "start": 4.22,
+   "end": 4.78
+  },
+  {
+   "word": " Stop.",
+   "start": 7.64,
+   "end": 8.72
+  },
+  {
+   "word": " Start.",
+   "start": 13.66,
+   "end": 14.22
+  }
+ ]
+}

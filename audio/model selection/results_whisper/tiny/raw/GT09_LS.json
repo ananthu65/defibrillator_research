@@ -1,0 +1,97 @@
+{
+ "proc_s": 0.9502100944519043,
+ "audio_s": 17.984,
+ "text": " Free fluid goes down the way all stand here continue to test compressions charging applying gel stop start",
+ "words": [
+  {
+   "word": " Free",
+   "start": 0.0,
+   "end": 0.54
+  },
+  {
+   "word": " fluid",
+   "start": 0.54,
+   "end": 0.74
+  },
+  {
+   "word": " goes",
+   "start": 0.74,
+   "end": 1.02
+  },
+  {
+   "word": " down",
+   "start": 1.02,
+   "end": 1.3
+  },
+  {
+   "word": " the",
+   "start": 1.3,
+   "end": 1.46
+  },
+  {
+   "word": " way",
+   "start": 1.46,
+   "end": 1.74
+  },
+  {
+   "word": " all",
+   "start": 1.74,
+   "end": 2.12
+  },
+  {
+   "word": " stand",
+   "start": 2.12,
+   "end": 2.34
+  },
+  {
+   "word": " here",
+   "start": 2.34,
+   "end": 3.12
+  },
+  {
+   "word": " continue",
+   "start": 3.12,
+   "end": 3.74
+  },
+  {
+   "word": " to",
+   "start": 3.74,
+   "end": 3.98
+  },
+  {
+   "word": " test",
+   "start": 3.98,
+   "end": 4.16
+  },
+  {
+   "word": " compressions",
+   "start": 4.16,
+   "end": 5.0
+  },
+  {
+   "word": " charging",
+   "start": 5.64,
+   "end": 6.36
+  },
+  {
+   "word": " applying",
+   "start": 7.0,
+   "end": 8.08
+  },
+  {
+   "word": " gel",
+   "start": 8.08,
+   "end": 9.0
+  },
+  {
+   "word": " stop",
+   "start": 10.68,
+   "end": 11.6
+  },
+  {
+   "word": " start",
+   "start": 15.7,
+   "end": 16.62
+  }
+ ]
+}

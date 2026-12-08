@@ -1,0 +1,110 @@
+{
+ "proc_s": 0.9263887405395508,
+ "audio_s": 32.1706875,
+ "kept_s": 13.2926875,
+ "text": " Oxygen away. Others away. Continue CPR. I am going to charge. I am applying gel. Start CPR.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.64,
+   "prob": 0.724
+  },
+  {
+   "word": " away.",
+   "start": 0.64,
+   "end": 0.98,
+   "prob": 0.846
+  },
+  {
+   "word": " Others",
+   "start": 1.22,
+   "end": 1.64,
+   "prob": 0.93
+  },
+  {
+   "word": " away.",
+   "start": 1.64,
+   "end": 1.94,
+   "prob": 0.953
+  },
+  {
+   "word": " Continue",
+   "start": 2.06,
+   "end": 2.36,
+   "prob": 0.904
+  },
+  {
+   "word": " CPR.",
+   "start": 2.36,
+   "end": 2.86,
+   "prob": 0.997
+  },
+  {
+   "word": " I",
+   "start": 3.2,
+   "end": 3.28,
+   "prob": 0.977
+  },
+  {
+   "word": " am",
+   "start": 3.28,
+   "end": 3.4,
+   "prob": 0.837
+  },
+  {
+   "word": " going",
+   "start": 3.4,
+   "end": 3.56,
+   "prob": 0.997
+  },
+  {
+   "word": " to",
+   "start": 3.56,
+   "end": 3.68,
+   "prob": 0.999
+  },
+  {
+   "word": " charge.",
+   "start": 3.68,
+   "end": 4.08,
+   "prob": 0.991
+  },
+  {
+   "word": " I",
+   "start": 8.78,
+   "end": 9.46,
+   "prob": 0.845
+  },
+  {
+   "word": " am",
+   "start": 9.46,
+   "end": 9.6,
+   "prob": 0.907
+  },
+  {
+   "word": " applying",
+   "start": 9.6,
+   "end": 9.9,
+   "prob": 0.984
+  },
+  {
+   "word": " gel.",
+   "start": 9.9,
+   "end": 10.24,
+   "prob": 0.097
+  },
+  {
+   "word": " Start",
+   "start": 10.86,
+   "end": 11.2,
+   "prob": 0.94
+  },
+  {
+   "word": " CPR.",
+   "start": 11.2,
+   "end": 11.56,
+   "prob": 0.995
+  }
+ ]
+}

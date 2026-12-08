@@ -1,0 +1,97 @@
+{
+ "proc_s": 2.1537811756134033,
+ "audio_s": 32.1706875,
+ "text": " Oxygen away, others away, continue CPR, I'm going to charge. I must fly in general. Stop CPR. Taxi.",
+ "words": [
+  {
+   "word": " Oxygen",
+   "start": 0.0,
+   "end": 0.66
+  },
+  {
+   "word": " away,",
+   "start": 0.66,
+   "end": 0.98
+  },
+  {
+   "word": " others",
+   "start": 1.46,
+   "end": 1.62
+  },
+  {
+   "word": " away,",
+   "start": 1.62,
+   "end": 1.96
+  },
+  {
+   "word": " continue",
+   "start": 2.12,
+   "end": 2.36
+  },
+  {
+   "word": " CPR,",
+   "start": 2.36,
+   "end": 2.8
+  },
+  {
+   "word": " I'm",
+   "start": 3.12,
+   "end": 3.42
+  },
+  {
+   "word": " going",
+   "start": 3.42,
+   "end": 3.54
+  },
+  {
+   "word": " to",
+   "start": 3.54,
+   "end": 5.92
+  },
+  {
+   "word": " charge.",
+   "start": 5.92,
+   "end": 5.92
+  },
+  {
+   "word": " I",
+   "start": 12.88,
+   "end": 13.52
+  },
+  {
+   "word": " must",
+   "start": 13.52,
+   "end": 13.7
+  },
+  {
+   "word": " fly",
+   "start": 13.7,
+   "end": 13.9
+  },
+  {
+   "word": " in",
+   "start": 13.9,
+   "end": 14.06
+  },
+  {
+   "word": " general.",
+   "start": 14.06,
+   "end": 14.3
+  },
+  {
+   "word": " Stop",
+   "start": 19.22,
+   "end": 19.86
+  },
+  {
+   "word": " CPR.",
+   "start": 19.86,
+   "end": 20.18
+  },
+  {
+   "word": " Taxi.",
+   "start": 30.0,
+   "end": 30.4
+  }
+ ]
+}

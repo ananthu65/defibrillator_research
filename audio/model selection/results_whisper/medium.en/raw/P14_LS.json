@@ -1,0 +1,47 @@
+{
+ "proc_s": 0.8427698612213135,
+ "audio_s": 18.83,
+ "text": " I'll introduce you to the lady. Stop. Stop.",
+ "words": [
+  {
+   "word": " I'll",
+   "start": 0.0,
+   "end": 1.44
+  },
+  {
+   "word": " introduce",
+   "start": 1.44,
+   "end": 1.7
+  },
+  {
+   "word": " you",
+   "start": 1.7,
+   "end": 2.0
+  },
+  {
+   "word": " to",
+   "start": 2.0,
+   "end": 2.18
+  },
+  {
+   "word": " the",
+   "start": 2.18,
+   "end": 2.18
+  },
+  {
+   "word": " lady.",
+   "start": 2.18,
+   "end": 2.18
+  },
+  {
+   "word": " Stop.",
+   "start": 8.88,
+   "end": 9.58
+  },
+  {
+   "word": " Stop.",
+   "start": 14.7,
+   "end": 16.1
+  }
+ ]
+}

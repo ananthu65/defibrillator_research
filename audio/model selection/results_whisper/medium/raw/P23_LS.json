@@ -1,0 +1,67 @@
+{
+ "proc_s": 2.4761085510253906,
+ "audio_s": 19.765,
+ "text": " Continue CPR, Oxygen away, FD1 away, Charging, Opti engine, CPR away, Stopped.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 1.0
+  },
+  {
+   "word": " CPR,",
+   "start": 1.0,
+   "end": 1.58
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.92,
+   "end": 2.42
+  },
+  {
+   "word": " away,",
+   "start": 2.42,
+   "end": 2.92
+  },
+  {
+   "word": " FD1",
+   "start": 3.36,
+   "end": 3.6
+  },
+  {
+   "word": " away,",
+   "start": 3.6,
+   "end": 4.62
+  },
+  {
+   "word": " Charging,",
+   "start": 5.24,
+   "end": 6.0
+  },
+  {
+   "word": " Opti",
+   "start": 6.48,
+   "end": 6.64
+  },
+  {
+   "word": " engine,",
+   "start": 6.64,
+   "end": 7.56
+  },
+  {
+   "word": " CPR",
+   "start": 10.6,
+   "end": 10.86
+  },
+  {
+   "word": " away,",
+   "start": 10.86,
+   "end": 13.56
+  },
+  {
+   "word": " Stopped.",
+   "start": 17.36,
+   "end": 18.22
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "proc_s": 0.3714776039123535,
+ "audio_s": 23.13,
+ "text": " One star.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "word": " star.",
+   "start": 0.36,
+   "end": 0.96
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "proc_s": 0.16527128219604492,
+ "audio_s": 17.065,
+ "text": " One star. You know, it's continuous EBR. Charge me. Stop. Stop.",
+ "words": [
+  {
+   "word": " One",
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "word": " star.",
+   "start": 0.3,
+   "end": 1.0
+  },
+  {
+   "word": " You",
+   "start": 1.38,
+   "end": 1.38
+  },
+  {
+   "word": " know,",
+   "start": 1.38,
+   "end": 1.66
+  },
+  {
+   "word": " it's",
+   "start": 2.06,
+   "end": 2.32
+  },
+  {
+   "word": " continuous",
+   "start": 2.32,
+   "end": 2.36
+  },
+  {
+   "word": " EBR.",
+   "start": 2.36,
+   "end": 3.0
+  },
+  {
+   "word": " Charge",
+   "start": 5.06,
+   "end": 5.84
+  },
+  {
+   "word": " me.",
+   "start": 5.84,
+   "end": 6.62
+  },
+  {
+   "word": " Stop.",
+   "start": 8.64,
+   "end": 8.78
+  },
+  {
+   "word": " Stop.",
+   "start": 13.94,
+   "end": 14.32
+  }
+ ]
+}

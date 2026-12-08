@@ -1,0 +1,72 @@
+{
+ "proc_s": 0.6297440528869629,
+ "audio_s": 16.7966875,
+ "text": " Continue chest compression, please block the chain away, you run away. Stop. Continue.",
+ "words": [
+  {
+   "word": " Continue",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "word": " chest",
+   "start": 0.68,
+   "end": 0.92
+  },
+  {
+   "word": " compression,",
+   "start": 0.92,
+   "end": 1.2
+  },
+  {
+   "word": " please",
+   "start": 1.62,
+   "end": 1.74
+  },
+  {
+   "word": " block",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "word": " the",
+   "start": 1.92,
+   "end": 2.04
+  },
+  {
+   "word": " chain",
+   "start": 2.04,
+   "end": 2.18
+  },
+  {
+   "word": " away,",
+   "start": 2.18,
+   "end": 2.34
+  },
+  {
+   "word": " you",
+   "start": 2.68,
+   "end": 2.74
+  },
+  {
+   "word": " run",
+   "start": 2.74,
+   "end": 2.92
+  },
+  {
+   "word": " away.",
+   "start": 2.92,
+   "end": 3.16
+  },
+  {
+   "word": " Stop.",
+   "start": 8.54,
+   "end": 9.06
+  },
+  {
+   "word": " Continue.",
+   "start": 13.86,
+   "end": 14.38
+  }
+ ]
+}

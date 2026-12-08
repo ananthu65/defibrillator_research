@@ -1,0 +1,87 @@
+{
+ "proc_s": 2.910245656967163,
+ "audio_s": 16.6633125,
+ "text": " Let's go. You can't do anything. Oxygen away. Are they silly? Sorry. Applanger. Stop. Stop. Stop.",
+ "words": [
+  {
+   "word": " Let's",
+   "start": 0.0,
+   "end": 0.68
+  },
+  {
+   "word": " go.",
+   "start": 0.68,
+   "end": 1.06
+  },
+  {
+   "word": " You",
+   "start": 1.26,
+   "end": 1.26
+  },
+  {
+   "word": " can't",
+   "start": 1.26,
+   "end": 1.34
+  },
+  {
+   "word": " do",
+   "start": 1.34,
+   "end": 1.4
+  },
+  {
+   "word": " anything.",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": " Oxygen",
+   "start": 1.94,
+   "end": 2.48
+  },
+  {
+   "word": " away.",
+   "start": 2.48,
+   "end": 2.72
+  },
+  {
+   "word": " Are",
+   "start": 2.88,
+   "end": 2.9
+  },
+  {
+   "word": " they",
+   "start": 2.9,
+   "end": 3.1
+  },
+  {
+   "word": " silly?",
+   "start": 3.1,
+   "end": 3.5
+  },
+  {
+   "word": " Sorry.",
+   "start": 4.3,
+   "end": 4.52
+  },
+  {
+   "word": " Applanger.",
+   "start": 6.78,
+   "end": 7.2
+  },
+  {
+   "word": " Stop.",
+   "start": 9.46,
+   "end": 10.26
+  },
+  {
+   "word": " Stop.",
+   "start": 13.12,
+   "end": 13.92
+  },
+  {
+   "word": " Stop.",
+   "start": 14.98,
+   "end": 15.38
+  }
+ ]
+}
