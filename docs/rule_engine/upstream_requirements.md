@@ -80,6 +80,18 @@ agree; it can be a small wrapper around the event list, so the `Event` schema do
 
 ## From video postprocessing (Ananth)
 
+### Top priority: visibility intervals for every region (2026-11-24, D-128)
+The video pipeline must provide **visibility intervals for each region**: both placement zones
+(`region:apical_zone`, `region:sternal_zone`), the defibrillator screen (`region:screen`), each paddle
+(`region:apical_paddle`, `region:sternal_paddle`) and the learner's hand (`region:hand`, proposed
+name). Use the same header format the annotation adapter uses: `"visibility": {"region:apical_zone":
+[[start, end], ...]}` in seconds, sorted and not overlapping (see "Timeline header" above).
+- **Why:** a "wrong place" Fail also claims the step was not done in the right place, so it needs
+  the region in view over the window where the correct occurrence would have been (D-128). Without
+  visibility intervals, **every video wrong-place Fail (R1, R2, R3, R4, R6, R8) becomes Unable to
+  Verify**, and every missing-step Fail too (D-092).
+- **Priority:** top, alongside Sanjeevan's clear-audio intervals (the same requirement for audio).
+
 ### Action events
 
 | Canonical name | Meaning | Used by | Priority |
@@ -180,9 +192,63 @@ provisional** until the medical-faculty supervisor confirms them.
   to the shock.
 - **Current state:** `configs/pipeline.yaml` emits only `oxygen_away_command`,
   `stand_clear_command` and `resume_compressions_command`. Stop and shock are missing.
-- **Audio coverage (nice to have; format to agree):** marking where audio was missing or
-  unclear lets the rule engine say Unable to Verify instead of guessing. Without it, audio
-  coverage is `unknown`.
+### Requests from the rule engine (2026-11-09, D-125)
+The command events from `detect_commands` are the rule engine's audio input (D-125; please confirm
+it is final, OQ-067). The phrase list in `configs/pipeline.yaml` is the single list (OQ-069).
+1. **Top priority: a separate start command, and word timestamps** (updated 2026-11-24).
+   - **Why:** today "continue", "resume" and "start" are merged into `resume_compressions_command`,
+     and each event carries its Whisper segment. The engine resolves such a command only when its
+     whole segment is certainly before or after the shock, beyond the 1.0 s cross-modal tolerance
+     (D-125). So a restart said within about that tolerance of the shock stays unresolved, and
+     **R7/A6 gives Unable to Verify even when the learner was correct**.
+   - **Asked:** emit `start_compressions_command` for start phrases (and `continue_compressions_command`
+     for an unambiguous continue), and the command's own start time from word timestamps
+     (faster-whisper `word_timestamps=True`). That also lets the engine order two commands said in
+     one segment.
+2. **Detect the other missing commands:** stop compressions and the shock command (OQ-009). Until
+   they are detected, **A4, A5 and A8 give Unable to Verify**.
+3. **Top priority, alongside Ananth's region visibility: clear-audio intervals** (OQ-068; details
+   below). Without them every missing command and every audio "wrong place" Fail (D-128) is Unable
+   to Verify.
+4. **Single-word phrases** (such as "shock", "discharge"): match whole words only, with a guard
+   against phrases such as "no shock" or "shock advised". Phrases such as **"shock delivered"** and
+   **"no shock advised"** (often read from or spoken by the defibrillator) must not be detected as the
+   shock command (2026-11-24).
+5. **Unrecognised speech:** keep it for review. It is what learners said, so it is data: under the
+   gitignored `data/` folder, never committed.
+6. **Confirm the input format** is final (OQ-067). Strict or lenient phrasing is an open question
+   about your matching (OQ-066).
+
+### Phrases from the lecturer's ground-truth video (2026-11-24; proposed, for supervisor approval)
+The rule engine keeps no phrase list (D-125): these are for `configs/pipeline.yaml`. Everything below
+is **proposed** until the supervisor approves the phrases (OQ-010, OQ-065). Single words ("stop",
+"start", "shock") need exact, whole-word matching; prefer the longer forms. Charging and "applying
+gel" are new, optional commands (`charging_command`, `gel_announcement_command`, placeholder names
+until you confirm them, D-127).
+
+| Command | Lecturer said | Candidate variants |
+|---|---|---|
+| Oxygen away | "free flowing oxygen away" | oxygen away, O2 away, move the oxygen away, remove the oxygen, oxygen off |
+| All stand clear | "all stand clear" | stand clear, everyone clear, everybody clear, all clear, everyone stand back, everybody away |
+| Continue compressions | "continue chest compressions" | continue compressions, continue CPR, keep going with compressions, carry on compressions |
+| Charging | "charging" | charging the defibrillator, charging now, charging to [N] joules |
+| Applying gel | "applying gel" | gel applied, putting gel, applying the gel |
+| Stop CPR | "stop" / "stop CPR" | stop compressions, hands off, stop chest compressions, pause compressions |
+| Shock command | (not said) | shocking, shock now, delivering shock, shocking now, discharge |
+| Start CPR | "start" / "start CPR" | start compressions, resume compressions, resume CPR, restart CPR, continue CPR (after the shock) |
+
+- **Clear-audio intervals (requested, OQ-068; format to agree):** the intervals where a spoken
+  command would have been recognised, for example from Whisper's per-segment confidence
+  (`avg_logprob`) and `no_speech_prob`, plus noise or silence handling; the thresholds are your
+  engineering choice. Without them, a missing command is `unknown`: Unable to Verify, never Fail
+  (D-122).
+- **Input format (OQ-067):** detected command events are preferred. If the audio branch can only
+  send a raw transcript (segments with text, times, confidence and, ideally, word timestamps), the
+  rule engine's fallback adapter turns it into command events (D-124). Command detection stays
+  your area; the adapter is only a fallback.
+- **Learner speech is data:** the fallback adapter's review list of unrecognised speech
+  (`unrecognised_speech.csv`) contains what learners said. It is written only under the
+  gitignored `data/` folder and never committed (D-124).
 
 ## Open items to agree
 
@@ -195,8 +261,10 @@ provisional** until the medical-faculty supervisor confirms them.
 3. **Per-paddle taken events:** whether they are feasible, and their final names.
 4. **Command names:** the audio stop/shock commands and the final names after supervisor
    confirmation.
-5. **Audio coverage:** the signal format.
+5. **Audio coverage:** the clear-audio intervals and their format (OQ-068).
 6. **Confidence thresholds:** which side applies them (upstream, the rule engine, or both with
    the same values), so they are not applied twice with different values.
 7. **Timeline header:** whether upstream can provide `recording_id`, `camera_angle`,
    `duration_seconds` and `analyses_run`, and in what format.
+8. **Audio input format:** command events or a raw transcript (OQ-067), and which phrase list is
+   the single source (OQ-069).

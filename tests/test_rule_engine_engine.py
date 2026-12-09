@@ -159,11 +159,13 @@ class RegisteredRulesUseTheContext(unittest.TestCase):
         self.assertEqual(caught.exception.code, "unknown_required_event")
 
     def test_header_reaches_coverage(self):
+        from rules.config import load_rules_config
         from rules.coverage import TimelineHeader
 
         def a3(ctx, definition, results):
             return checks.missing("A3", ctx, "stand_clear_command", what="stand clear")
-        header = TimelineHeader.from_dict({"analyses_run": {"audio": True}})
+        header = TimelineHeader.from_dict({"analyses_run": {"audio": True}, "coverage": {"region:audio": "covered"}},
+                                          regions=tuple(load_rules_config().engine.regions))
         result = assess([SHOCK], config(rule("A3")), header=header, registry=spec("A3", a3))
         self.assertEqual(result.outcomes[0].kind, FAIL)
 
@@ -310,11 +312,11 @@ class PipelineOutputUnchanged(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertEqual(report[key], golden[key])
 
-    def test_real_config_gives_sixteen_pending_rules(self):
+    def test_real_config_gives_seventeen_pending_rules(self):   # S1 added in Increment 27
         events = merge_timeline([Event.from_dict(e) for e in
                                  json.loads((ROOT / "tests/fixtures/sample_timeline.json").read_text())])
         result = assess(events, RULES)
-        self.assertEqual(len(result.outcomes), 16)
+        self.assertEqual(len(result.outcomes), 17)
         self.assertTrue(all(o.kind == PENDING and o.reason == PENDING_REASON for o in result.outcomes))
 
 

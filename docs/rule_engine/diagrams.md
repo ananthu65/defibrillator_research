@@ -119,12 +119,14 @@ flowchart TD
 
 Every start command goes through these checks **on its own**. Commands that do not count are
 set aside, and the **earliest remaining** one is the restart, so a later start can still be
-the restart. The shock time is either from the screen or absent (D-093, D-115).
+the restart. Since Increment 25 a segment overlapping the shock, or within the
+cross-modal tolerance, is a tie and counts (D-125). R7/A6 and A8 use this one picker, so they
+always judge the same restart. The shock time is either from the screen or absent (D-093, D-115).
 
 ```mermaid
 flowchart TD
     K{"For each start command:<br/>is there a shock time? P-009"} -->|"no shock time<br/>(no shock on screen, D-093;<br/>or two shocks)"| A0["Ambiguous, not a mistake<br/>no_shock_time<br/>no restart time; R7/A6, A8, A7<br/>Not evaluable because of R5"]
-    K -->|shock on screen| B{"This command at or<br/>before the shock?"}
+    K -->|shock on screen| B{"This command's whole segment<br/>certainly before the shock?<br/>(beyond the tolerance, D-125)"}
     B -->|yes| B1["Does not count: a mistake<br/>start_command_before_shock<br/>(A7 reports it)"]
     B -->|no| RS["Candidate: after the shock"]
     RS --> E["Restart = earliest candidate"]
@@ -302,7 +304,7 @@ the discharge, D-105).
 
 ```mermaid
 flowchart TD
-    S{"Shock time?<br/>(screen only, D-093)"} -->|"none, or several shocks"| NE["Not evaluable<br/>because of R5<br/>(even with a removal:<br/>it doesn't show a shock, D-115)"]
+    S{"Shock time?<br/>(screen only, D-093)"} -->|"none, or several shocks"| NE["Not evaluable because of R5<br/>(even with a removal: it doesn't<br/>show a shock, D-115), naming any<br/>removal or placement seen; never<br/>a Fail without a shock time (D-121)"]
     S -->|yes| RB{"Removal tagged more than<br/>w before the shock?"}
     RB -->|yes| F1["Fail<br/>removed_before_shock"]
     RB -->|no| DE{"Past the gate: a derived placement<br/>ended by a real exit more than w<br/>before the shock, that paddle<br/>not on again at the shock?"}
@@ -327,7 +329,7 @@ screen; a paddle removal never infers (D-115).
 
 ```mermaid
 flowchart TD
-    S{"Shock time?<br/>(screen only, D-093)"} -->|"no (even with a removal, D-115)"| NE["Not evaluable<br/>because of R5"]
+    S{"Shock time?<br/>(screen only, D-093)"} -->|"no (even with a removal, D-115)"| NE["Not evaluable because of R5,<br/>naming the placement if seen;<br/>none while both zones visible<br/>to the end: Fail missing (D-121)"]
     S -->|yes| T{"paddles_firmly_on_chest<br/>at or before shock + w?"}
     T -->|yes| P1["Pass – Direct"]
     T -->|no| D{"Past the gate: both derived<br/>placements before shock + w?"}
@@ -367,7 +369,7 @@ flowchart TD
     Z -->|"no: partly, never, no track"| U2["Unable to Verify"]
     S -->|"no (even with a removal, D-115)"| E0{"A press clearly before the<br/>placement, and none after it?"}
     E0 -->|yes| F1
-    E0 -->|no| NE["Not evaluable<br/>because of R5"]
+    E0 -->|no| NE["Not evaluable because of R5,<br/>naming the press if seen; placed,<br/>none while both paddles visible<br/>to the end: Fail not_pressed (D-121);<br/>no placement: because of R3 (D-119)"]
 ```
 
 ## (n) Step 9d: derived per-zone gel application (P-037; D-111, D-112)
@@ -437,3 +439,193 @@ flowchart TD
     P2 -.-> UO
     UO -->|yes| U3["Unable to Verify<br/>placement_time_unknown (D-118)"]
 ```
+
+## (p) A1 and A3: a command before the shock (P-040, built in Increment 21; pending until approved)
+
+The input is Sanjeevan's command events (D-125); a command lies somewhere in its Whisper segment.
+A missing command can fail only within clear-audio intervals (D-122).
+
+```mermaid
+flowchart TD
+    S{"Shock time?<br/>(screen only, D-093)"} -->|yes| V{"A command not certainly<br/>after the shock?<br/>(tie: tolerance or segment overlap)"}
+    V -->|yes| P["Pass – Direct<br/>timing not checked (limit unset);<br/>approved no limit: passes fully"]
+    V -->|"no, but commands after it"| F1["Fail after_shock"]
+    V -->|no command| C{"Audio clear from the<br/>start to the shock?"}
+    C -->|yes| F2["Fail missing"]
+    C -->|"no / low confidence"| U["Unable to Verify"]
+    S -->|no| N{"A command seen?"}
+    N -->|yes| NE1["Not evaluable because of R5,<br/>naming the command (D-121)"]
+    N -->|no| C2{"Audio clear throughout<br/>the recording?"}
+    C2 -->|yes| F3["Fail missing (D-121)"]
+    C2 -->|no| NE2["Not evaluable because of R5"]
+```
+
+## (q) The procedure order (the lecturer's interim order, D-127; NOT clinically approved, OQ-062)
+
+The same flowchart as [procedure.md](procedure.md), which also has the step table. Audio steps are
+rounded, video steps square, optional steps dashed; the gel phase is one box; inferable steps are
+marked; the shock command's position is unknown (OQ-075).
+
+```mermaid
+flowchart TD
+    A1(["1 Oxygen away"]) --> A3(["2 All stand clear"]) --> A2(["3 Continue compressions"])
+    A2 --> CHARGE(["4 Charging (optional)"])
+    subgraph GEL["5 Gel phase (together, no order inside)"]
+        R1["Gel on both zones (R1)"]
+        GELCMD(["'Applying gel' (optional)"])
+    end
+    CHARGE --> GEL --> A4(["6 Stop CPR"])
+    subgraph SHOCKING["Shocking actions (one video sequence)"]
+        R2A["7 First paddle taken"] --> PLACE["8 First paddle firmly on chest"] --> R2B["9 Second paddle taken"]
+        R2B --> R3["10 Both firmly on chest (may be inferred)"] --> R4["11 Both buttons pressed (may be inferred)"]
+        R4 --> R5["12 Shock on screen (LS)"] --> R6["13 Paddles removed"]
+    end
+    A4 --> R2A
+    R6 --> R7(["14 Start CPR"])
+    A5(["Shock command: position unknown (OQ-075)"])
+    A4 -.-> A5
+    A5 -.-> R5
+    classDef audio fill:#e8f0fe,stroke:#3b6fd8
+    classDef video fill:#eef7ee,stroke:#3a8a3a
+    classDef audioOptional fill:#e8f0fe,stroke:#3b6fd8,stroke-dasharray: 5 5
+    classDef unknown fill:#fff4e5,stroke:#c77700,stroke-dasharray: 3 3
+    class A1,A3,A2,A4,R7 audio
+    class CHARGE,GELCMD audioOptional
+    class R1,R2A,PLACE,R2B,R3,R4,R5,R6 video
+    class A5 unknown
+```
+
+## (r) A2 continue and A4 stop (P-041, built in Increment 22; pending until approved)
+
+A2 owns "continue before the shock"; A4 owns "continue before stop" and "stop before the shock".
+Commands are Whisper segments (D-125).
+
+```mermaid
+flowchart TD
+    subgraph A2["A2 continue compressions"]
+        C0{"Shock time?"} -->|yes| C1{"A continue not certainly<br/>after the shock?"}
+        C1 -->|yes| CP["Pass"]
+        C1 -->|"no; an unresolved resume<br/>overlaps the shock"| CU["Unable to Verify<br/>(continue or start?)"]
+        C1 -->|"no; continue only after"| CF["Fail wrong_stage"]
+        C1 -->|no command| CM{"Audio clear to<br/>the shock?"}
+        CM -->|yes| CF2["Fail missing"]
+        CM -->|no| CU2["Unable to Verify"]
+        C0 -->|no| CN["Not evaluable because of R5<br/>(or Fail missing with clear audio)"]
+    end
+    subgraph A4["A4 stop compressions"]
+        S0{"A stop not certainly<br/>after the shock?"} -->|"no; stops only after"| SF1["Fail after_shock"]
+        S0 -->|yes| S1{"A continue not certainly<br/>after the stop?"}
+        S1 -->|yes| SP["Pass<br/>timing not checked"]
+        S1 -->|"one segment"| SPP["Pass, not ordered<br/>order_partially_checked"]
+        S1 -->|"continues only after"| SF2["Fail wrong_order (D-027)"]
+        S1 -->|"no continue, or only unresolved"| SN["Not evaluable because of A2"]
+    end
+```
+
+## (s) A5 the verbal shock command (P-042, built in Increment 23; pending, OQ-075)
+
+```mermaid
+flowchart TD
+    S{"Shock time?"} -->|yes| C{"A shock command?"}
+    C -->|"within the cross-modal tie"| P1["Pass, at the shock"]
+    C -->|"before the shock"| P2["Pass<br/>how long before: not checked (tolerance unset)"]
+    C -->|"only after the shock"| F2["Fail after_shock"]
+    C -->|none| M{"Audio clear throughout?"}
+    M -->|yes| F["Fail missing"]
+    M -->|no| U["Unable to Verify"]
+    S -->|no| N["Not evaluable because of R5<br/>(Fail missing with clear audio and no command)"]
+    R5["R5 shock on screen"] -.-|"never affected by A5"| S
+```
+
+## (t) R7/A6 restart compressions after the shock (P-043, built in Increment 24; pending until approved)
+
+One check, reported under both IDs (D-044). R7 owns only shock → restart; removal → restart is S1's.
+
+```mermaid
+flowchart TD
+    S{"Shock on the screen?<br/>(never the removal, D-093)"} -->|yes| V{"A start not certainly<br/>before the shock?"}
+    V -->|yes| T{"Limit approved?"}
+    T -->|"no (null)"| P["Pass<br/>timing not checked"]
+    T -->|yes| L["shortest/longest time:<br/>within → Pass; over → Fail too_late;<br/>straddled → Unable (timing_uncertain)"]
+    V -->|no| U1{"A continue/resume<br/>unresolved near the shock?"}
+    U1 -->|yes| U["Unable to Verify<br/>names the likely cause"]
+    U1 -->|no| M{"Audio clear from the shock to the end?"}
+    M -->|yes| B{"Start only before<br/>the shock?"}
+    B -->|yes| FB["Fail before_shock"]
+    B -->|no| FM["Fail missing"]
+    M -->|"no (or low confidence)"| UM["Unable to Verify<br/>(the restart may not have been heard)"]
+    S -->|no| N["Not evaluable because of R5<br/>(Fail missing with clear audio and no command)"]
+```
+
+## (u) A8 the pre-shock pause (P-044, built in Increment 25; pending until approved)
+
+The end event is a config value (`end_event`, OQ-076): start (the restart, as approved) or shock.
+
+```mermaid
+flowchart TD
+    C{"end_event start or shock?"} -->|other| E["engine_error"]
+    C -->|ok| S{"Shock on the screen?"}
+    S -->|no| N5["Not evaluable because of R5"]
+    S -->|yes| P{"A stop not after the shock,<br/>not followed by continue?"}
+    P -->|no| N4["Not evaluable because of A4"]
+    P -->|yes| R{"End event"}
+    R -->|shock| T["stop → shock"]
+    R -->|start| X{"A restart?<br/>(the same one as R7)"}
+    X -->|no| N7["Not evaluable because of R7"]
+    X -->|yes| T2["stop → restart"]
+    T --> L{"shortest / longest pause vs 5 s"}
+    T2 --> L
+    L -->|"longest ≤ 5 s"| OK["Pass"]
+    L -->|"shortest > 5 s"| F["Fail pre_shock_pause"]
+    L -->|between| U["Unable to Verify<br/>timing_uncertain"]
+```
+
+## (v) A7 the order of the audio commands (P-045, built in Increment 26; pending until approved)
+
+Only the audio–audio relations A7 owns in `procedure_order.yaml` (D-123); A2 → A4 is A4's.
+
+```mermaid
+flowchart TD
+    N{"Two or more commands<br/>of the order heard?"} -->|no| U0["Unable to Verify"]
+    N -->|yes| M{"Minimum set of misplaced commands<br/>(any occurrence in the right place;<br/>ties and one segment not ordered)"}
+    M -->|none| P{"A command unseen, or<br/>two in one segment?"}
+    P -->|no| OK["Pass"]
+    P -->|yes| OKP["Pass<br/>order_partially_checked"]
+    M -->|some| W{"Could a low-confidence or<br/>unresolved command fix it?"}
+    W -->|yes| U1["Unable to Verify<br/>order_partially_checked"]
+    W -->|no| C{"Audio clear where each reported<br/>command's correct occurrence<br/>would have been? (D-128)"}
+    C -->|no| U2["Unable to Verify<br/>order_partially_checked"]
+    C -->|yes| F["Fail wrong_order<br/>misplaced, or one mistake between them"]
+```
+
+## (w) A wrong place needs clear evidence where the right place was (D-128, D-129)
+
+Every wrong-order or wrong-time Fail (audio and video) goes through this check.
+
+```mermaid
+flowchart TD
+    W["A step seen only in a wrong place or time"] --> C{"R3/R4: the shock confirmed on the<br/>screen as an inference source?"}
+    C -->|yes| U1["Unable to Verify<br/>contradictory (D-129)"]
+    C -->|"no, or another rule"| V{"Window of the correct occurrence<br/>clear (audio) or in view (video),<br/>no low-confidence event there?"}
+    V -->|yes| F["Fail with the rule's code"]
+    V -->|no| U2["Unable to Verify<br/>correct_occurrence_unseen<br/>(the window named)"]
+```
+
+## (x) S1 the procedure order (P-046, built in Increment 27; pending, OQ-064)
+
+```mermaid
+flowchart TD
+    O["Observed steps"] --> R["S1's relations: the transitive reduction<br/>over the observed steps, minus every<br/>relation another rule owns (OQ-078)"]
+    R --> N{"Two or more observed<br/>steps in them?"}
+    N -->|no| U0["Unable to Verify"]
+    N -->|yes| M{"Minimum set of misplaced steps"}
+    M -->|none| P{"A step unseen?"}
+    P -->|no| OK["Pass"]
+    P -->|yes| OKP["Pass<br/>order_partially_checked"]
+    M -->|some| E{"Also breaks a relation<br/>another rule owns?"}
+    E -->|yes| L["Left to that rule (named)"]
+    E -->|no| W{"Correct place clearly<br/>observed? (D-128)"}
+    W -->|no| U["Unable to Verify<br/>correct_occurrence_unseen"]
+    W -->|yes| F["Fail wrong_order"]
+```
+

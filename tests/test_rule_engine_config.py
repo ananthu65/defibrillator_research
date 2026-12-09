@@ -12,7 +12,7 @@ from rules.errors import ConfigError
 
 RULES = yaml.safe_load((ROOT / "configs/rules.yaml").read_text(encoding="utf-8"))
 ENGINE = yaml.safe_load((ROOT / "configs/rule_engine/engine.yaml").read_text(encoding="utf-8"))
-DISPLAY = ["R1", "R2", "R8", "R3", "R4", "R5", "R6", "A1", "A2", "A3", "A4", "A5", "R7", "A6", "A7", "A8"]
+DISPLAY = ["R1", "R2", "R8", "R3", "R4", "R5", "R6", "A1", "A2", "A3", "A4", "A5", "R7", "A6", "A7", "A8", "S1"]
 
 
 def rules_config(**changes):
@@ -35,10 +35,12 @@ class RepositoryConfig(unittest.TestCase):
     def test_every_rule_is_pending_until_supervisor_approval(self):
         self.assertTrue(all(r.status == "pending" for r in self.config.rules))
 
-    def test_a6_reuses_r7_and_a7_depends_on_a1_to_a5(self):
+    def test_a6_reuses_r7_and_a7_has_no_depends_on(self):
+        """D-123 (Increment 26): A7 owns its own relations in procedure_order.yaml; no rule-result dependency."""
         self.assertEqual(self.config.rule("A6").same_as, "R7")
         self.assertIsNone(self.config.rule("A6").implementation)
-        self.assertEqual(self.config.rule("A7").depends_on, ("A1", "A2", "A3", "A4", "A5"))
+        self.assertEqual(self.config.rule("A7").depends_on, ())
+        self.assertEqual(self.config.rule("R5").parameters, {})   # preceding_steps retired
 
     def test_a8_limit_is_approved_by_the_supervisor(self):
         limit = self.config.limit("pre_shock_pause_seconds")

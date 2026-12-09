@@ -5,12 +5,60 @@ exists), `tested` (built and covered by the scenario tests). Every rule is also 
 `configs/rules.yaml` until the supervisor approves its definition, and it is not counted until
 then (D-043).
 
+**The whole engine (2026-11-24, Increment 28):** every rule is built and tested, video (R1–R8), audio
+(A1–A8, R7/A6) and the procedure order (S1), on one merged timeline. All are `pending` in
+`configs/rules.yaml`; A5, A8 and S1 are also held back in the demo (OQ-075, OQ-076, OQ-064). A combined
+scenario matrix (`tests/test_rule_engine_combined.py`, 19 scenarios) checks that every mistake is
+reported by exactly one rule. The design policies, including D-128 to D-132, are in
+[supervisor_briefing.md](supervisor_briefing.md#the-design-policies); every open question for the
+supervisor, Sanjeevan and Ananth is in
+[one list](supervisor_briefing.md#4-every-open-question-in-one-list).
+
 Shared steps used by every rule: P-014 (rule decision ladder) and P-008 (what a missing event
 means). Failure codes are listed in [anomalies.md](anomalies.md).
 
 **Paddle tags (A-027):** under the team's working definition (A-027), `first_paddle_*` means the apical paddle and `second_paddle_*` the sternal paddle. The names give identity only; whenever a
 rule needs "first" or "second" in time, it computes it from the event times (`paddle_order`,
 D-118). Untested on reversed-order recordings.
+
+**Without a shock time (D-121, Increment 18):** R3, R4 and R6 still judge the part that needs none.
+- If that part shows a mistake, it is a Fail on the rule's own evidence: R3 `missing` (nothing
+  placed while both zones were visible to the end), R4 `not_pressed` (placed, and no press while
+  both paddles were visible to the end).
+- **R6 never fails without a shock time:** "removed after the shock" means nothing without a
+  shock, and a shock off screen can't be ruled out. It is Not evaluable because of R5, naming any
+  removal or placement seen.
+- **No firm placement observed (R3's step), and R3 not passing by inference:** R4 and R6 are Not
+  evaluable because of R3, never `not_pressed` or `missing` (D-119), with or without a shock time.
+  When R3 passes by inference from the shock on screen (D-102), R4 keeps its inferred pass and R6 is
+  judged normally against the shock time.
+- Otherwise the rule is Not evaluable because of R5, and its reason names what was checked.
+
+**Procedure order (D-120, D-123):** `configs/rule_engine/procedure_order.yaml` gives every step's
+expected position and the owner of each order relation (validated at load; Increment 20). It is
+NOT clinically approved (OQ-062). Since 2026-11-24 it is the interim order from the lecturer's
+ground-truth video (D-127), with charging and the spoken "applying gel" as optional steps. S1
+"Procedure order" (built in Increment 27, pending) judges the relations no other rule owns, derived per
+recording from the observed steps (D-126, OQ-078); A7 owns the audio pairs.
+
+**Audio (D-122, D-125):** the audio rules read Sanjeevan's command events. A missing command can
+fail only inside stated clear-audio intervals; otherwise it is Unable to Verify. Until stop,
+shock command, start and an unambiguous continue are detected (OQ-009), A4, A5, A8 and R7/A6 give
+Unable to Verify.
+- **Restart near the shock:** while Sanjeevan's detector merges continue, resume and start into
+  `resume_compressions_command`, a restart said within about the cross-modal tolerance (1.0 s) of the
+  shock stays unresolved (D-125, P-011). R7/A6 then gives Unable to Verify even when the learner was
+  correct. A separate start command and word timestamps are the top-priority requests to Sanjeevan
+  (`upstream_requirements.md`).
+
+**Wrong-place Fails (D-128, 2026-11-24):** a wrong-order or wrong-time Fail also claims the step
+was not done in the right place, so it needs clear evidence where the right place was; otherwise
+Unable to Verify, `correct_occurrence_unseen`. Applied to every audio rule (A1–A5, A7, A8, R7/A6)
+and every video rule (R1, R2, R3, R4, R6, R8); the windows are in pathways.md ("D-128 and D-129
+across the rules"). **D-129:** R3 `placed_after_shock` and R4 `before_placement` with the shock
+confirmed on the screen as an inference source are Unable to Verify, `contradictory`. **D-130,
+D-132:** a Pass that rests on an absence (A8, R1, R2, R6, R8) needs that window clear or in view;
+R5's Pass is only flagged (`second_shock_not_ruled_out`), since a second shock is a data anomaly.
 
 | Rule | Logic in plain words | Events and key times used | Decision points | Failure codes | Increment | Status | Waiting on |
 |---|---|---|---|---|---|---|---|
@@ -19,17 +67,18 @@ D-118). Untested on reversed-order recordings.
 | **R8** Apical before sternal | Apical placed before sternal, judged only when both placements are observed. With one zone visible, Unable to Verify, `one_zone_in_view`: no inference, because the first-placement tag is the apical placement under the team's working definition (A-027, D-116); a missing placement gives Unable to Verify, `placement_missing` (D-058); the apical-first fallback gives an assumed result that blocks an overall Pass (D-060) | apical and sternal placements (derived ones past the gate), zone coverage over the placement phase (D-099) | P-015, P-012, P-007 | `wrong_order`, `simultaneous` (a parallel placement, with the cause flag shared with R2, D-098) | 12 | **implemented** (Increment 12); pending until the supervisor confirms its definition | OQ-004, OQ-006, OQ-015, OQ-059 |
 | **R3** Paddles firmly on chest | Paddles firmly on chest at or before the shock on the screen, or (past the gate) both derived placements before it → Pass – Direct; only after the shock → `placed_after_shock`. Otherwise Pass – Inferred if the shock on screen is confirmed; a paddle removal never infers (D-115). Then no shock time → Not evaluable because of R5; a missing tag fails only if both zones were visible from first paddle taken to the shock (the tag isn't made with one paddle visible, A-019). **Placement timing and presence only** until the chest regions are approved (D-106) | paddles firmly on chest, derived placements, shock time, `inference_sources`, zone coverage over the placement phase | P-035, P-016, P-009, P-007 | `placed_after_shock`, `missing` (D-106; unreachable while the shock is an inference source, OQ-061); `not_in_zone` not produced until OQ-012 | 15 | **implemented** (Increment 15); pending until the supervisor confirms its definition | OQ-012, OQ-022, OQ-061 |
 | **R4** Both discharge buttons pressed | Both buttons pressed after the placement (the firm-placement tag, or past the gate the later derived placement) and at or before the shock → Pass – Direct; clearly before the placement → `before_placement`. Otherwise inferred from the shock on screen as for R3; never from a removal (D-115). Then no shock time → Not evaluable because of R5; no press fails `not_pressed` only if both paddles were visible from the placement to the shock (unreachable while the shock is an inference source). Repeated presses undecided (OQ-023) (D-108) | buttons pressed, placement, shock time, `inference_sources`, paddle visibility (regions `apical_paddle`, `sternal_paddle`) | P-036, P-016, P-009, P-007 | `before_placement`, `not_pressed` | 16 | **implemented** (Increment 16); pending until the supervisor confirms its definition | OQ-023, OQ-061 |
-| **R5** Shock confirmed on screen | One new shock indication after the preceding steps (a setting, unset until OQ-013: presence only, `order_not_checked`, D-100); a missing shock fails only if the screen was visible throughout paddles firmly on chest → paddles removed (D-101) | shock on screen, preceding steps, screen coverage | P-033, P-005, P-007 | `missing`, `wrong_order` | 13 | **implemented** (Increment 13); pending until the supervisor confirms its definition | OQ-013 |
+| **R5** Shock confirmed on screen | One new shock indication. Since Increment 26 R5 judges only the shock indication: its `preceding_steps` is retired, and each "X before the shock" relation is owned by X's rule (D-123). A missing shock fails only if the screen was visible throughout paddles firmly on chest → paddles removed (D-101) | shock on screen, screen coverage | P-033, P-005, P-007 | `missing` | 13 | **implemented** (Increment 13); pending until the supervisor confirms its definition | — |
 | **R6** Paddles removed after shock | Removal after the shock on the screen; within `removal_before_screen_tolerance_seconds` before it counts as at the shock (the screen may lag the discharge, D-105). A removal doesn't prove a shock, so without a shock time R6 is Not evaluable because of R5. Past the gate, a derived placement ending before the shock is also `removed_before_shock`. A missing removal fails only if both placement zones were visible from the shock to the end of the recording. The removal limit is unset (`timing_not_checked`); the answer may be "no limit" (D-103, D-104) | paddle removal, shock time (screen only), derived placements with their end, placement zone coverage after the shock | P-034, P-009, P-024, P-007 | `removed_before_shock`, `missing`, `too_late` (only with an approved limit) | 14 | **implemented** (Increment 14); pending until the supervisor confirms its definition | OQ-016 (limit, or no limit), OQ-057 |
-| **A1** Oxygen away | Command given before the shock. Any time limit is for the supervisor, and the answer may be "no limit" (D-103) | oxygen-away command, shock time | P-010, P-014, P-008 | `missing`, `after_shock` | 18 | pending | OQ-010, OQ-016 |
-| **A2** Continue compressions | Command given during preparation, before "stop" (A4 owns stop-before-continue, D-027) | continue command (including resolved "resume"), stop time | P-011, P-012, P-008 | `missing`, `wrong_stage` | 19 | pending | OQ-009, OQ-010 |
-| **A3** All stand clear | Command given before the shock. Any time limit is for the supervisor, and the answer may be "no limit" (D-103) | stand-clear command, shock time | P-010, P-014, P-008 | `missing`, `after_shock` | 18 | pending | OQ-010, OQ-016 |
-| **A4** Stop compressions | Command before the shock, after "continue" | stop command, continue time, shock time | P-012, P-010, P-008 | `missing`, `after_shock`, `wrong_order` | 19 | pending | OQ-009, OQ-010, OQ-016 |
-| **A5** Shock command | Verbal shock command before or at the shock | shock command, shock time | P-010, P-014, P-008 | `missing` | 20 | pending | OQ-009, OQ-010, OQ-016 |
-| **R7** Compressions restarted promptly | The restart command (the earliest start after the shock, D-025) within the approved delay. No shock time (the screen only, never the removal, D-115) → Not evaluable because of R5 | restart time, shock time | P-012, P-011, P-009, P-008 | `missing`, `before_shock`, `too_late` | 21 | pending | OQ-016, OQ-009 |
-| **A6** Start or resume compressions promptly | The same check as R7, reported under A6 (D-044) | as R7 | as R7 | as R7 | 21 | pending | as R7 |
-| **A7** Command sequence | Order: oxygen away → continue → stand clear → stop → shock → start. A missing command is "not evaluable because of Ax" (D-027); a start before a confirmed on-screen shock is a sequence problem (D-025), but a timing-ambiguous one is not (D-053, D-054) | all commands; results of A1–A5 | P-014, P-011, P-012 | `wrong_order` | 22 | pending | OQ-010 |
-| **A8** Pre-shock pause | "Stop CPR" to the restart within **5 s** (approved, D-016). If the restart is timing-ambiguous (no shock time, D-054), Unable to Verify | stop time, restart time | P-012, P-008 | `pre_shock_pause` | 23 | pending | OQ-009, OQ-015 |
+| **A1** Oxygen away | Command given before the shock (not certainly after it: a tie within the cross-modal tolerance or a segment overlap counts, D-125). A missing command fails only within clear-audio intervals (D-122); without a shock time the presence is still judged (D-121). Any time limit is for the supervisor (`oxygen_away_before_shock_seconds`, unset), and the answer may be "no limit" (D-103) | oxygen-away command (Sanjeevan's events, D-125), shock time, clear-audio intervals | P-040, P-024, P-025, P-007 | `missing`, `after_shock` | 21 | **implemented** (Increment 21); pending until the supervisor confirms its definition | OQ-010, OQ-016 |
+| **A2** Continue compressions | Command given in the preparation stage, before the shock. A2 owns only "continue before the shock"; after stand clear is A7's, before stop is A4's (D-027). A resume phrase is resolved by its segment's position (P-011, D-125); one overlapping the shock is Unable to Verify | continue command (Sanjeevan's events, including resolved "resume"), shock time, clear-audio intervals | P-041, P-011, P-007 | `missing`, `wrong_stage` | 22 | **implemented** (Increment 22); pending until the supervisor confirms its definition | OQ-009, OQ-010 |
+| **A3** All stand clear | As A1, for "all stand clear" (`stand_clear_before_shock_seconds`, unset) | stand-clear command (Sanjeevan's events), shock time, clear-audio intervals | P-040, P-024, P-025, P-007 | `missing`, `after_shock` | 21 | **implemented** (Increment 21); pending until the supervisor confirms its definition | OQ-010, OQ-016 |
+| **A4** Stop compressions | Command after "continue" (D-027) and before the shock. No continue observed → Not evaluable because of A2 (D-121); stop and continue in one segment → not ordered. Stop-to-shock limit unset (timing not checked) | stop command, continue command, shock time, clear-audio intervals | P-041, P-024, P-025 | `missing`, `after_shock`, `wrong_order` | 22 | **implemented** (Increment 22); pending until the supervisor confirms its definition | OQ-009, OQ-010, OQ-016, OQ-076 |
+| **A5** Shock command | Verbal shock command before or at the shock (A5 owns only that; its place among the shocking actions is unknown, OQ-075). Said only certainly after the shock → `after_shock` (A5's own order relation); before or at it (any one occurrence) → Pass, and how long before is not checked while the tolerance is unset. Never affects R5. Kept pending and held back in the demo: whether it is required is open (the lecturer gave none) | shock command (Sanjeevan's events), shock time, clear-audio intervals | P-042, P-024, P-025 | `missing`, `after_shock` | 23 | **implemented** (Increment 23); pending, and held back in the demo until OQ-075 | OQ-009, OQ-010, OQ-016 |
+| **R7** Compressions restarted promptly | The restart command: the earliest start (or a resume phrase resolved after the shock) not certainly before the shock (D-025). R7 owns only shock → restart; removal → restart is S1's. Start only before the shock → `before_shock`, only with clear audio from the shock to the end (else Unable to Verify, D-122). A continue/resume left unresolved near the shock → Unable to Verify, naming the likely cause (merged command, segment timing). Shock-to-restart limit unset (timing not checked). No shock time (the screen only, never the removal, D-115) → Not evaluable because of R5 | start command, resolved resume commands, shock time, clear-audio intervals | P-043, P-011, P-024, P-025 | `missing`, `before_shock`, `too_late` | 24 | **implemented** (Increment 24); pending until approved | OQ-016, OQ-009 |
+| **A6** Start or resume compressions promptly | The same check as R7, reported under A6 (D-044) | as R7 | as R7 | as R7 | 24 | **implemented** (as R7); pending until approved | as R7 |
+| **A7** Command order | Only the audio–audio relations A7 owns in `procedure_order.yaml` (interim: oxygen away → stand clear → continue → charging → "applying gel" → stop → shock command → start); A2 → A4 stays A4's. The minimum set of misplaced commands (plan section 4): any occurrence in the right place counts; ties and one-segment pairs are not ordered; missing commands left out; optional steps checked only if said. Unseen commands (unclear audio, low confidence, unresolved continue/resume) → `order_partially_checked`; a misplacement they could remove, or one with unclear audio, is Unable to Verify. Fewer than two commands → Unable to Verify. No `depends_on` (D-123) | the audio commands, the procedure order, clear-audio intervals | P-045, P-025, P-011 | `wrong_order` | 26 | **implemented** (Increment 26); pending until approved | OQ-062, OQ-075, OQ-077 |
+| **A8** Pre-shock pause | "Stop CPR" to the end of the pause within **5 s** (approved, D-016), judged on the shortest and longest possible pause (D-125): uncertain → Unable to Verify (`timing_uncertain`). A Fail needs clear audio over the pause (D-128); a Pass needs clear audio from the latest continue (or the start) to the stop (D-130). The end event is a config value (`end_event`): start (the restart, as approved; default) or shock (OQ-076). The restart is the same one R7 judges. No shock time → Not evaluable because of R5; no stop → because of A4; no restart → because of R7 | stop command, continue command, restart (start anchor), shock time | P-044, P-012, P-024, P-025 | `pre_shock_pause` | 25 | **implemented** (Increment 25); pending until approved | OQ-009, OQ-015, OQ-076 |
+| **S1** Procedure order | The order of the whole procedure on the relations no other rule owns, derived per recording: the transitive reduction of the order over the observed steps, minus other rules' relations, so a relation bridging a missing or unseen step is still judged once (OQ-078). The minimum set of misplaced steps (as A7); a step also misplaced on another rule's relation is left to that rule. D-128 for each reported step; unseen steps → `order_partially_checked` | every step's events, the procedure order, region visibility and clear-audio intervals | P-046, P-025 | `wrong_order` | 27 | **implemented** (Increment 27); pending, and held back in the demo until OQ-064 | OQ-062, OQ-064 |
 
 ## What is built so far (Increments 0–17, with 9a to 9d)
 
@@ -92,8 +141,8 @@ evidence on the annotations, in any view, and R2 can't detect a parallel placeme
   both (D-098; one or two mistakes: OQ-059).
 
 - **R5 (Increment 13, P-033):** implemented and tested; pending until the supervisor confirms its
-  definition. Until the preceding steps are set (OQ-013), it checks presence only, and the
-  overall result cannot be Pass (D-100).
+  definition. Since Increment 26 it judges only the shock indication (its preceding steps are
+  retired, D-123).
 
 - **R6 (Increment 14, P-034):** implemented and tested; pending until the supervisor confirms its
   definition. A removal is judged against the shock on the screen; it doesn't prove a shock

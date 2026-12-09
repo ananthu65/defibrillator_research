@@ -26,7 +26,7 @@ first, so that section can be printed for supervisor meetings.
 | OQ-005 | E-3a | supervisor | Arnikan | closed | Does an inferred Fail count as Fail? (no longer applicable, D-116) |
 | OQ-010 | E-4a | supervisor | Sanjeevan, Arnikan | open | Confirm the command names, accepted phrases and order |
 | OQ-012 | E-6 | supervisor | Ananth | open | Approve the chest regions; evidence of a paddle outside its zone (R3) |
-| OQ-013 | E-7 | supervisor | Arnikan | open | Which steps must precede the shock indication (R5)? |
+| OQ-013 | E-7 | supervisor | Arnikan | closed | Which steps must precede the shock indication (R5)? |
 | OQ-016 | E-9 | supervisor | Arnikan | open | Missing clinical time limits |
 | OQ-021 | E-14a | supervisor | Ananth, Arnikan | open | Gel applied more than twice |
 | OQ-022 | E-14b | supervisor | Ananth, Arnikan | open | Paddles lifted and placed again before the shock |
@@ -35,6 +35,17 @@ first, so that section can be printed for supervisor meetings.
 | OQ-059 | new (2026-10-17) | supervisor | Arnikan, Sanjeevan | open | Does a parallel placement count as one mistake or two? |
 | OQ-060 | new (2026-10-17) | supervisor | Arnikan | answered | Should paddle removal still support an inferred Pass for R3 and R4? |
 | OQ-061 | new (2026-10-17) | supervisor | Arnikan | open | Should the shock-on-screen inference apply when the direct evidence was visible but absent? |
+| OQ-062 | new (2026-10-20) | supervisor | Arnikan | open | The approved full order of audio and video steps |
+| OQ-063 | new (2026-10-20) | supervisor | Arnikan | open | Which steps, if any, may swap? |
+| OQ-064 | new (2026-10-20) | supervisor | Arnikan | open | Is the procedure-order rule (S1) its own checklist item? |
+| OQ-065 | new (2026-10-20) | supervisor | Sanjeevan, Arnikan | open | The accepted phrases per command |
+| OQ-070 | new (2026-11-09) | supervisor | Sanjeevan, Arnikan | answered | Should charging be a step in the procedure order? |
+| OQ-072 | new (2026-11-24) | supervisor | Arnikan | open | Is the spoken "charging" a compulsory command? |
+| OQ-073 | new (2026-11-24) | supervisor | Arnikan | open | Is the spoken "applying gel" compulsory? |
+| OQ-074 | new (2026-11-24) | supervisor | Sanjeevan, Arnikan | open | Does the `charging_sound` event count as evidence for charging? |
+| OQ-075 | new (2026-11-24) | supervisor | Arnikan | open | Is the shock command (A5) required, and where does it go? |
+| OQ-076 | new (2026-11-24) | supervisor | Arnikan | open | A8 pre-shock pause: stop to start, or stop to the shock? |
+| OQ-077 | new (2026-11-24) | supervisor | Arnikan | open | Must oxygen away, stand clear and continue be in exactly this order? |
 | OQ-001 | E-1 | team | supervisor | open | Final policy when coverage is unknown |
 | OQ-006 | E-3b | team | supervisor | open | Is the apical-first fallback clinically acceptable? (the R8 window part no longer applies, D-116) |
 | OQ-036 | Brief §9 | team | supervisor | open | Evaluator checklist format and its mapping to rules |
@@ -47,11 +58,17 @@ first, so that section can be printed for supervisor meetings.
 | OQ-055 | new (2026-10-16) | Ananth | Arnikan | open | Does anything take the camera view from the backup file name? |
 | OQ-009 | E-4 | Sanjeevan | Arnikan | open | Missing audio command events |
 | OQ-045 | new (2026-10-14) | Sanjeevan | Arnikan | open | Confirm the output contract's versioning rule |
+| OQ-066 | new (2026-10-20) | Sanjeevan | supervisor, Arnikan | open | Non-standard phrasing in command matching: strict or lenient? |
+| OQ-067 | new (2026-10-20) | Sanjeevan | Arnikan | answered | Audio input format: command events or a raw transcript? |
+| OQ-068 | new (2026-10-20) | Sanjeevan | Arnikan | open | Clear-audio intervals: signal and format |
+| OQ-069 | new (2026-10-20) | Sanjeevan | Arnikan | answered | Which phrase list is the single source? |
 | OQ-015 | E-8 | team | supervisor | open | Final IDs for R8 and A8 |
 | OQ-018 | E-11 | team | Ananth, Sanjeevan, Arnikan | open | Engineering placeholder values |
 | OQ-019 | E-12 | team | Ananth, Sanjeevan, Arnikan | open | Which side applies confidence thresholds? |
 | OQ-037 | Brief §9 | team | Ananth, Sanjeevan | open | Model output formats and the meaning of confidence |
 | OQ-038 | Brief §9 | team | Ananth | open | Final camera angle |
+| OQ-078 | new (2026-11-24) | Arnikan | — | answered | S1: how to judge implied relations across a missing or unseen step? |
+| OQ-071 | new (2026-11-10) | Arnikan | — | answered | Should S1 own relations already implied by other rules' relations? |
 | OQ-007 | E-3c | Arnikan | — | answered | Zone visibility for annotation timelines |
 | OQ-008 | E-3d | Arnikan | — | answered | Annotation label lists that drop the first-placement tag |
 | OQ-046 | new (2026-10-14) | Arnikan | — | answered | Do count anomalies block an overall Pass? Zero found = missing? |
@@ -145,7 +162,9 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 
 ### OQ-013 Which steps must come before the shock indication (R5)?
 - **Old no.:** E-7 · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
-  2026-10-10 · **Status:** open
+  2026-10-10 · **Status:** closed (2026-11-24, Increment 26): superseded by D-123. R5 judges only the
+  shock indication; which steps come before the shock is part of the procedure order
+  (`procedure_order.yaml`, OQ-062), and each "X before the shock" relation is judged by X's rule.
 - **Question:** R5 passes when a new shock indication appears "after the preceding steps".
   Which steps: paddle placement only, or placement and pressing both buttons?
 - **Affects:** R5.
@@ -316,7 +335,7 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 - **Old no.:** Brief §9 · **Owner:** team · **Also involves:** supervisor (the checklist mirrors
   the faculty's evaluation rubric) · **Raised:** 2026-10-10 · **Status:** open
 - **Question:** What does the evaluator checklist look like, and which rules feed each item?
-- **Affects:** P-018; Increment 25.
+- **Affects:** P-018; the evaluator checklist output (planned, not built).
 - **Interim behaviour:** A one-item-per-rule placeholder mapping (planned).
 
 ### OQ-014 Approval of the A8 5-second limit — *answered*
@@ -327,6 +346,143 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 - **Answered:** 2026-10-10 → **D-016**.
 
 ---
+
+### OQ-062 The approved full order of audio and video steps
+- **Old no.:** new (2026-10-20) · **Owner:** supervisor · **Also involves:** Arnikan ·
+  **Raised:** 2026-10-20 · **Status:** open
+- **Question:** confirm the combined order drafted from the proposal
+  ([audio_integration_plan.md](audio_integration_plan.md), section 2):
+  1. Video: gel → paddle taken first → first placement → second paddle → firm placement → both
+     buttons → shock on the screen → paddles removed → restart command.
+  2. Commands: O₂ away → continue → stand clear → stop → shock command → shock → restart.
+  3. **Shock command before the button press:** proposed, to confirm.
+  4. **Paddles removed before the restart command:** from the proposal's Figure 2, to confirm.
+  5. **Unknown positions:** where do O₂ away, continue, stand clear, stop and the shock command
+     belong relative to gel, the paddles and firm placement? The proposal doesn't say.
+- **Affects:** S1, A7 and every rule's order relations (D-120, D-123).
+- **Interim behaviour:** the draft is used, marked NOT clinically approved; unknown pairs are
+  not checked.
+- **Status (2026-11-10):** Arnikan has asked the medical supervisor for the complete procedure order
+  (audio and video interleaved). Until it arrives, `procedure_order.yaml` uses only what the
+  proposal states:
+  - the visual sequence (Figure 2);
+  - the audio command sequence (section 5.2.2);
+  - their links before and after the shock;
+  - A5 before R4 (pending confirmation).
+
+  Every pair the proposal doesn't order stays "unknown" and unchecked. Applying the complete order
+  is a change to `procedure_order.yaml` only ([audio_integration_plan.md](audio_integration_plan.md),
+  section 11).
+- **Status (2026-11-24, D-127):** the interim order now comes from the lecturer's ground-truth video
+  (reported by Arnikan): A1 → A3 → A2 → charging → the gel phase (gel and the spoken "applying gel",
+  interchangeable) → A4 → the paddles → R3 → R4 → R5 → R6 → R7/A6. It is still NOT clinically
+  approved: `approved_by` stays null until the supervisor confirms it. Only A5 against the shocking actions (the paddles, firm placement, the buttons)
+  stays unknown (OQ-075).
+
+### OQ-063 Which steps, if any, may swap?
+- **Old no.:** new (2026-10-20) · **Owner:** supervisor · **Also involves:** Arnikan ·
+  **Raised:** 2026-10-20 · **Status:** open
+- **Question:** are any steps interchangeable (their mutual order free)?
+- **Affects:** S1, A7 (config only: interchangeable groups).
+- **Interim behaviour:** none.
+
+### OQ-064 Is the procedure-order rule (S1) its own checklist item?
+- **Old no.:** new (2026-10-20) · **Owner:** supervisor · **Also involves:** Arnikan ·
+  **Raised:** 2026-10-20 · **Status:** open
+- **Question:** should the overall order be a separate checklist item, or map onto existing
+  items?
+- **Affects:** S1; the checklist (P-018).
+- **Interim behaviour:** S1 is built as its own rule (Increment 27, P-046), pending in `rules.yaml` and held back in the demo.
+
+### OQ-065 The accepted phrases per command
+- **Old no.:** new (2026-10-20) · **Owner:** supervisor · **Also involves:** Sanjeevan, Arnikan
+  · **Raised:** 2026-10-20 · **Status:** open
+- **Question:** approve the phrases for each command (proposal §8 item 5). Seed list: the
+  proposal's examples. Note that "continue CPR" appears under both A2 and A6.
+- **Affects:** the transcript adapter (D-124); OQ-010.
+- **Interim behaviour:** the proposal's examples, provisional.
+
+### OQ-070 Should charging be a step in the procedure order?
+- **Old no.:** new (2026-11-09) · **Owner:** supervisor · **Also involves:** Sanjeevan, Arnikan ·
+  **Raised:** 2026-11-09 · **Status:** answered
+- **Question:** the proposal places "continue compressions" (A2) "during the preparation or
+  charging stage". The audio branch already detects a `charging_sound` event (unused by any rule).
+  Should charging be a step in the order (for example, continue before or during charging), and
+  can its detection be relied on?
+- **Affects:** A2, S1, the procedure order (D-120); the vocabulary (charging is listed as unused).
+- **Answered:** 2026-11-24 → **D-127**: charging is a step of the interim order (from the
+  lecturer's ground-truth video), placed after "continue" and before the gel phase. It is optional:
+  checked for its position when present, never reported missing. Whether it is compulsory is
+  OQ-072; whether `charging_sound` counts as evidence is OQ-074.
+
+### OQ-072 Is the spoken "charging" a compulsory command?
+- **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
+  2026-11-24 · **Status:** open
+- **Question:** the lecturer said "charging". Must every learner say it? If yes, a presence rule (A9)
+  will be added.
+- **Affects:** the optional step charging (D-127); a possible A9.
+- **Interim behaviour:** optional: checked for its position when said, never reported missing.
+
+### OQ-073 Is the spoken "applying gel" compulsory?
+- **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
+  2026-11-24 · **Status:** open
+- **Question:** the lecturer said "applying gel" while applying it. Must every learner say it? The gel
+  itself stays judged visually by R1.
+- **Affects:** the optional step "applying gel" (D-127).
+- **Interim behaviour:** optional, as charging.
+
+### OQ-074 Does the `charging_sound` event count as evidence for charging?
+- **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Sanjeevan, Arnikan ·
+  **Raised:** 2026-11-24 · **Status:** open
+- **Question:** Sanjeevan's audio branch detects the defibrillator's charging sound. Does that sound
+  count as the charging step, or only the spoken command?
+- **Affects:** the charging step (D-127); the vocabulary (`charging_sound` is listed as unused).
+- **Interim behaviour:** only the spoken command (`charging_command`) is the step.
+
+### OQ-075 Is the shock command (A5) required, and where does it go?
+- **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
+  2026-11-24 · **Status:** open
+- **Question:** the lecturer gave no shock command. Is A5 required, and where does it go in the
+  shocking process (against taking the paddles, the placements and the firm placement)?
+- **Affects:** A5, A7, S1; `procedure_order.yaml`.
+- **Interim behaviour:** only stop → shock command (A7) and shock command → shock (A5's own rule)
+  are kept, as in the proposal. A5 against every shocking action (taking the paddles, the placements,
+  firm placement, the buttons) is unknown and unchecked. The suggested shock command → buttons was
+  dropped on 2026-11-24.
+
+### OQ-076 A8 pre-shock pause: stop to start, or stop to the shock?
+- **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
+  2026-11-24 · **Status:** open
+- **Question:** in the lecturer's order the whole shocking process (the paddles, placement, buttons,
+  shock and removal) lies between "stop" and "start". "Stop to start within 5 s" may then fail every
+  correct learner. The pre-shock pause is usually measured from stopping compressions to the shock.
+  Which end event is meant?
+- **Affects:** A8 (Increment 25).
+- **Interim behaviour:** the approved definition stays (stop → start, 5 s, D-016). A8 is built
+  (Increment 25) with its end event as a config value, `end_event` in `rules.yaml` (start or shock),
+  so a change needs no code. `rules.yaml` keeps `end_event: start`. A8 is held back in the demo
+  config until this is answered (as A5 for OQ-075).
+- **Evidence for the supervisor (synthetic lecturer-like timeline, Increment 25):** stop 10–11 s →
+  paddles taken 11.5 and 12 s → firmly on the chest 13 s → shock on the screen 14 s → removal 15 s →
+  start 17–18 s (segment-timed commands, judged on the shortest and longest possible pause, D-125):
+
+  | End event | Pause | A8 |
+  |---|---|---|
+  | `start` (stop → restart, the approved definition) | 6–8 s | Fail `pre_shock_pause` |
+  | `shock` (stop → the shock on the screen) | 3–4 s | Pass |
+
+  With the whole shocking process between stop and start, "stop to start within 5 s" may fail a
+  correct learner. Arnikan may measure both intervals (stop → shock and stop → start) in the
+  lecturer's video.
+
+### OQ-077 Must oxygen away, stand clear and continue be in exactly this order?
+- **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
+  2026-11-24 · **Status:** open
+- **Question:** one demonstration shows one correct order, not necessarily the only one; the COACHED
+  sequence, for example, puts "continue" first. Must the opening commands be in exactly this order?
+- **Affects:** A7, S1; `procedure_order.yaml`.
+- **Interim behaviour:** strict (A1 → A3 → A2). If not, they become an interchangeable group (config
+  only).
 
 ## For Ananth (video and pipeline)
 
@@ -421,6 +577,44 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 
 ---
 
+### OQ-066 Non-standard phrasing in command matching: strict or lenient?
+- **Old no.:** new (2026-10-20) · **Owner:** Sanjeevan (moved from the supervisor on 2026-11-09,
+  D-125) · **Also involves:** supervisor, Arnikan · **Raised:** 2026-10-20 · **Status:** open
+- **Question:** when a learner says a command in non-approved words, should Sanjeevan's command
+  matching ignore it (strict: only approved phrases count) or emit a flagged candidate that the
+  engine reports as Unable to Verify (lenient)? The clinical part (which wordings are acceptable)
+  is the supervisor's.
+- **Affects:** `detect_commands` (the single phrase list is `configs/pipeline.yaml`, D-125);
+  A1–A8, R7/A6.
+- **Interim behaviour:** today's matching is strict (approved phrases only, exact).
+
+### OQ-067 Audio input format: command events or a raw transcript?
+- **Old no.:** new (2026-10-20) · **Owner:** Sanjeevan · **Also involves:** Arnikan ·
+  **Raised:** 2026-10-20 · **Status:** answered (2026-11-09, D-125); Sanjeevan to confirm it is final
+- **Question:** will the audio branch send detected command events, or a raw transcript (with
+  word timestamps)?
+- **Answered:** 2026-11-09 → **D-125**: the command events produced by Sanjeevan's pipeline (Whisper → `detect_commands`,
+  the shared `Event` schema). The transcript adapter is deferred, a fallback only if this changes.
+- **Affects:** P-001; the transcript adapter (D-124).
+
+### OQ-068 Clear-audio intervals: signal and format
+- **Old no.:** new (2026-10-20) · **Owner:** Sanjeevan · **Also involves:** Arnikan ·
+  **Raised:** 2026-10-20 · **Status:** open
+- **Question:** can the audio branch mark where a spoken command would have been recognised (for
+  example from Whisper's `avg_logprob` and `no_speech_prob`, plus noise handling)? In what format?
+- **Affects:** every missing-command result (D-122).
+- **Interim behaviour:** without the intervals, a missing command is unknown: Unable to Verify,
+  never Fail.
+
+### OQ-069 Which phrase list is the single source?
+- **Old no.:** new (2026-10-20) · **Owner:** Sanjeevan · **Also involves:** Arnikan ·
+  **Raised:** 2026-10-20 · **Status:** answered (2026-11-09, D-125)
+- **Question:** `configs/pipeline.yaml` (Sanjeevan's) or `configs/rule_engine/command_phrases.yaml`
+  (the fallback adapter's)? Two lists could drift apart.
+- **Answered:** 2026-11-09 → **D-125**: `configs/pipeline.yaml`. The engine keeps no phrase list of its own; the rule
+  engine never edits that file (D-028).
+- **Affects:** the transcript adapter (D-124).
+
 ## For the team
 
 ### OQ-015 Final IDs for R8 and A8
@@ -497,6 +691,49 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 ---
 
 ## For Arnikan (rule engine and annotation)
+
+### OQ-078 S1: how to judge implied relations across a missing or unseen step?
+- **Old no.:** new (2026-11-24) · **Owner:** Arnikan · **Raised:** 2026-11-24 · **Status:** answered
+  (2026-11-24, Arnikan): the proposal below, built in Increment 27. **Correction:** the example's
+  "charging → stop" is A7's relation (both are audio commands, A7's audio scope), so A7 already catches
+  "charging" said after "stop". The case S1 catches is a cross-modal bridge, for example "charging" said
+  after the first paddle is taken while the gel phase and stop are unseen.
+- **Answered:** 2026-11-24 → **D-131**
+- **Question:** under option B (D-126), an implied relation has no owner and is judged only through
+  the relations that imply it. If an intermediate step is missing or unseen, the implied relation is
+  never judged.
+  - **Example:** the gel phase isn't visible. S1 can't judge "charging → gel phase" or "gel phase →
+    stop", and "charging → stop" has no owner, so "charging" said after "stop" is caught by no rule.
+- **Proposed for Increment 27:** S1 derives its relations per recording from the observed steps: the
+  transitive reduction of the order restricted to the steps observed in that recording, excluding
+  relations owned by other rules. A relation that bridges a missing or unseen step (here "charging →
+  stop") is then checked by S1 unless another rule owns it. Each mistake is still judged only once,
+  because a bridging relation is S1's only when its intermediate steps weren't observed.
+- **Affects:** S1 (Increment 27), D-126; the Increment 28 matrix (scenario 14).
+- **Interim behaviour:** none: no rule reads the order yet. The loader's static ownership (D-126)
+  stays as the default for the observed-everything case.
+
+### OQ-071 Should S1 own relations already implied by other rules' relations?
+- **Old no.:** new (2026-11-10) · **Owner:** Arnikan · **Raised:** 2026-11-10 · **Status:** answered
+- **Question:** with the transitive closure, S1 owns long-range relations that other rules' relations
+  already imply. For example, "O₂ away before removal" follows from A1's "O₂ away before the shock"
+  and R6's "shock before removal". A late command would then fail both its own rule and S1, for the
+  same fact.
+- **Option A (proposed):** at load time, S1 owns only the relations NOT implied by the closure of the
+  relations owned by other rules, so S1 never reads rule results.
+  - On today's order this leaves **21 of S1's 31** relations: R1→R3, R1→R4, R1→R5, R1→R6, R1→R7, R2A→R3, R2A→R4, R2A→R5, R2A→R6, R2A→R7, PLACE→R3, PLACE→R4, PLACE→R5, PLACE→R6, PLACE→R7, R6→R7, A1→R4, A2→R4, A3→R4, A4→R4, A5→R4.
+  - It drops 10: R1→R2B, R3→R6, R3→R7, R4→R6, R4→R7, and A1…A5→R6.
+  - **Limit:** most of the 21 are implied by mixing other rules' relations with S1's own direct
+    ones. For example, R1→R3 follows from R1→PLACE (R1's) and PLACE→R3 (S1's). Gel after firm
+    placement would still fail both R1 (`after_placement`) and S1.
+- **Option B:** S1 owns only the relations not implied by the closure of all other relations
+  (other rules' plus S1's own direct ones).
+  - On today's order this leaves **3**: PLACE→R3, R6→R7, A5→R4.
+  - Those 3 together with the other rules' relations already imply all 31. A step misplaced
+    against another rule's relation is then judged once, by that rule.
+- **Affects:** S1 (Increment 27), the loader (`rules/procedure.py`), D-123.
+- **Answered:** 2026-11-24 → **D-126**: option B. S1 owns only relations no other relation implies;
+  on the interim order (D-127) it keeps 5 (6 before the suggested A5→R4 was dropped).
 
 
 

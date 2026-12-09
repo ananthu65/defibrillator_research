@@ -59,6 +59,159 @@ decision points (P) in [decision_flow.yaml](decision_flow.yaml) and [pathways.md
   not changed yet.
 - **Affects:** every rule; P-014, P-019; D-027, D-056, D-098; OQ-059.
 
+### D-120 The procedure is one combined flow of audio and video steps
+- **Date / by / status:** 2026-10-20 · Arnikan · approved
+- **Decision:** the procedure is ONE combined flow. Audio and video steps follow a fixed relative
+  order: every step has a defined position relative to every other step. Any mistake, in any step
+  or in the order, fails the procedure. The audio rules (A1–A8, R7/A6) are not a separate system:
+  they run in the same engine, over the same merged timeline, in the same evaluation order as the
+  video rules, and use the same procedure context (shock time, placement times, phases, coverage).
+- **The order is config:** "X before Y" relations (a precedence graph), so steps can later be
+  grouped as interchangeable without code changes. The draft follows the ARTS proposal (Figure 2
+  and the audio command sequence) and is **NOT clinically approved** (OQ-062, OQ-063).
+- **Plan:** [audio_integration_plan.md](audio_integration_plan.md).
+- **Affects:** every rule; the new rule S1 "Procedure order"; A7. **Related:** D-119, D-121 to D-124.
+
+### D-121 Partial-result convention: judge every part that can be judged
+- **Date / by / status:** 2026-10-20 · Arnikan · approved
+- **Decision:** a rule with several parts reports:
+  - **Fail** if any part that can be judged shows a mistake;
+  - otherwise, if a part can't be judged because a step it depends on failed or wasn't observed,
+    **Not evaluable because of X**, with the parts that were checked named in the reason and
+    evidence;
+  - otherwise **Pass**.
+- **Applies D-119.** It settles the open item on R3, R4 and R6 (progress.md, 2026-10-20): without
+  a shock time they still judge the part that needs none (R3: whether the paddles were placed;
+  R4: the press and its order against the placement; R6: whether the paddles were removed, never
+  as evidence of a shock, D-115). Applied in the plan's Increment 18.
+- **Corrected on 2026-11-09 (Arnikan's review of Increment 18):** two shock-free Fails used one
+  step's mistake as evidence for another, against D-119:
+  - **R6 never fails without a shock time:** "removed after the shock" means nothing without a
+    shock, and a shock off screen can't be ruled out. It is Not evaluable because of R5, naming
+    any removal or placement seen.
+  - **No firm placement observed (R3's step):** R4 and R6 are Not evaluable because of R3, never
+    `not_pressed` or `missing`, with or without a shock time; those would follow from R3's missing
+    placement. **Only when R3 doesn't pass** (Fail or Unable to Verify): when the shock is on screen
+    and R3 is Pass – Inferred (D-102), R4 keeps its inferred pass and R6 is judged normally against
+    the shock time (Arnikan, 2026-11-09).
+
+  Kept: R3 `missing` when nothing was placed while the zones were visible to the end; R4
+  `not_pressed` when the paddles were placed and stayed visible to the end with no press.
+- **Affects:** R3, R4, R6 and every audio rule; P-014.
+
+### D-122 Audio coverage: without clear-audio intervals a missing command is unknown
+- **Date / by / status:** 2026-10-20 · Arnikan · approved
+- **Decision:** a missing command can Fail only inside an interval where the audio was clear
+  (the header's `region:audio` intervals). Without such intervals its coverage is **unknown**, so
+  the result is Unable to Verify, never Fail. Audio not run → not covered.
+- **Upstream:** Sanjeevan is asked to provide the clear-audio intervals (OQ-068).
+- **Affects:** A1–A8, R7/A6, S1; P-007, P-008.
+
+### D-123 One owner per order relation
+- **Date / by / status:** 2026-10-20 · Arnikan · approved
+- **Decision:** every "X before Y" relation of the procedure order is judged by exactly one rule.
+  The existing rules keep the relations they already check (R1, R2, R3, R4, R6, R8, and the
+  planned A1–A5, R7/A6). A7 owns the remaining audio–audio pairs, and a new rule, **S1
+  "Procedure order"**, owns every remaining pair.
+  - **One step may break two relations** owned by different rules. Each rule then fails on its
+    own evidence (D-119); no relation is judged twice.
+  - **R5's `preceding_steps` is retired** (each X → R5 pair is owned by X's rule), and **A7's
+    `depends_on` is removed** (the dependency step would block a whole rule, against D-119).
+    Both are applied in the plan's increments.
+  - **Order check:** the misplaced steps are the minimum set whose removal leaves the rest
+    consistent. Ties between equal solutions are reported as one ordering mistake between the
+    steps involved, never broken arbitrarily.
+  - **Cross-modal tolerance:** `cross_modal_tolerance_seconds` = 1.0 s (placeholder, A-002) for
+    audio–video comparisons.
+- **Affects:** R5, A7, S1; P-019.
+
+### D-124 A command-recognition adapter for raw transcripts (fallback)
+- **Date / by / status:** 2026-10-20 · Arnikan · approved; **deferred, not built** (D-125,
+  2026-11-09): it is built only if the input format changes. The engine keeps no phrase list of
+  its own
+- **Decision:** the audio input may be command events (preferred) or a raw transcript (OQ-067).
+  An input adapter, `rules/adapters/transcript.py`, turns a transcript into the same command
+  events and is skipped for command events, so the engine core doesn't change. Command detection
+  stays Sanjeevan's area; the adapter is only a fallback.
+  - **Phrases** are config with provenance (several phrasings per command). Matching uses
+    normalisation and fuzzy matching with placeholder thresholds. **Single-word phrases (for
+    example "shock", "discharge") are matched exactly, never fuzzily.**
+  - **Ambiguous phrases** are resolved by context (as "continue CPR" by the shock) or flagged,
+    never guessed. Below the confidence threshold a match is not evidence and never absence
+    (D-010). Word timestamps are used where available.
+  - **Non-standard phrasing:** `lenient` (a near-match gives Unable to Verify, flagged) until the
+    supervisor decides; `strict` counts approved phrases only (OQ-066).
+  - **Unrecognised speech** is kept for review, never dropped. It contains what learners said,
+    so it is data: it is written only under the gitignored `data/` folder and never committed.
+- **Affects:** the audio input path; P-001.
+
+### D-125 The audio input is Sanjeevan's command events
+- **Date / by / status:** 2026-11-09 · Arnikan · approved (the Step 0 re-sync of the audio plan)
+- **Decision:**
+  - **The input:** the command events produced by Sanjeevan's pipeline (Whisper →
+    `detect_commands`, the shared `Event` schema) are THE audio input. The engine reads them and
+    never imports `audio/`. This answers OQ-067; Sanjeevan is to confirm it is final.
+  - **The transcript adapter** (Increment 19, D-124) is deferred, not built: it is a fallback only
+    if the input format changes. The engine keeps no phrase list of its own.
+  - **The single phrase list** is `configs/pipeline.yaml` (Sanjeevan's). This answers OQ-069.
+    Strict or lenient phrasing (OQ-066) becomes a question about his matching.
+  - **Segment-timed audio** (today's events carry the Whisper segment's start and end):
+    - an order is broken only when one event is certainly after the other;
+    - commands in the same segment are not ordered;
+    - time limits are judged on the shortest and longest possible durations, with Unable to
+      Verify, flag `timing_uncertain`, in between.
+
+    Built in Increment 18.
+  - **Charging as a step** is an open question for the supervisor and Sanjeevan (OQ-070).
+  - **Six requests to Sanjeevan** are in `upstream_requirements.md`. The top priority is the
+    missing commands (stop, shock command, start, unambiguous continue); until they are detected,
+    A4, A5, A8 and R7/A6 give Unable to Verify.
+- **Applied to command resolution (Increment 22, 2026-11-24):** a continue/resume phrase is resolved by
+  its whole segment: continue only when the segment is certainly before the shock, start only when
+  certainly after, beyond the cross-modal tolerance. Otherwise it stays unresolved (P-011). Before, the
+  segment's start time and the 0.5 s window decided, so a segment overlapping the shock could be
+  resolved wrongly.
+- **Affects:** every audio rule, S1; the audio input path. **Related:** D-120 to D-124.
+
+### D-126 S1 owns only relations no other relation implies
+- **Date / by / status:** 2026-11-24 · Arnikan · approved. **Answers OQ-071** (option B).
+- **Decision:** at load time, S1 "Procedure order" owns only relations that are not implied by any
+  other relation (the closure of every other relation: other rules' and S1's own). A relation with an
+  intermediate step has no owner. It is judged through the relations that imply it, so each mistake
+  is judged by exactly one rule, and S1 never reads rule results. Only the default owner is reduced:
+  explicit owners keep their relations, and A7 keeps its audio pairs.
+- **On the interim order (D-127):** S1 keeps 5 relations: charging → gel phase (CHARGE→R1), gel phase → stop (R1→A4), stop → first paddle taken (A4→R2A), second paddle taken → both firmly on the chest (R2B→R3), removal → restart (R6→R7). 67 relations are
+  implied and have no owner. (6 before 2026-11-24, when the suggested A5→R4 was dropped.)
+- **Affects:** S1 (Increment 27), `rules/procedure.py`, P-039. **Related:** D-123.
+
+### D-127 Interim procedure order from the lecturer's ground-truth video
+- **Date / by / status:** 2026-11-24 · Arnikan · approved as the interim order; **NOT clinically
+  approved** (`approved_by: null`), pending the supervisor's confirmation (OQ-062). **Answers OQ-070**
+  (charging is a step, optional).
+- **Decision:** the order in `procedure_order.yaml` comes from the lecturer's ground-truth video,
+  reported by Arnikan on 2026-11-24:
+  - A1 oxygen away → A3 all stand clear → A2 continue compressions → charging → the gel phase → A4
+    stop CPR → the paddle taken first → the first firm placement → the paddle taken second → R3 both
+    firmly on the chest → R4 buttons → R5 shock on the screen → R6 removal → R7/A6 start CPR.
+  - **The gel phase:** R1 (gel on both zones, as R1 defines) and the spoken "applying gel", which is
+    said while the gel is applied. They are an interchangeable group with no order between them,
+    after charging and before stop.
+  - **Opening order:** it reverses the proposal's "continue → stand clear"; A7 follows the config.
+  - **The shock command (A5):** the lecturer said none. Only A4 → A5 (A7) and A5 → R5 (A5's own
+    rule) are kept, as in the proposal. A5 against every shocking action (R2A, PLACE, R2B, R3, R4)
+    stays unknown (OQ-075). **Corrected 2026-11-24 (Arnikan):** the suggested A5 → R4 was removed. The
+    shocking actions are one video sequence: first paddle taken → first paddle firmly on the chest →
+    second paddle taken → both firmly on the chest → both buttons pressed (may be inferred, D-102) →
+    shock on the screen (LS) → paddles removed.
+  - **Readable form:** [procedure.md](procedure.md), kept in sync with the config by a docs test.
+  - **Two optional steps:** new vocabulary entries `charging_command` and `gel_announcement_command`
+    (additive; placeholder names until Sanjeevan confirms them). If present, a step must be in the
+    right place (A7 or S1 checks it); if absent, nothing is reported missing. There is no presence
+    rule yet (OQ-072, OQ-073).
+- **Applied by config only** (plan section 11), apart from the S1 change of D-126.
+- **Affects:** `procedure_order.yaml`, the vocabulary, `engine.yaml` (audio region, expected counts),
+  A7, S1. **Open questions:** OQ-062, OQ-072 to OQ-077.
+
 ### D-004 Never blame the learner for missing data
 - **Date / by / status:** 2026-10-10 · Arnikan · approved
 - **Decision:** A rule fails only when the evidence clearly shows the mistake. Missing or
@@ -260,6 +413,99 @@ decision points (P) in [decision_flow.yaml](decision_flow.yaml) and [pathways.md
 - **Affects:** R7, A6; Increments 2 and 21.
 
 ---
+
+### D-128 A wrong-place Fail needs clear evidence over the window of the correct occurrence
+- **Date / by / status:** 2026-11-24 · Arnikan · approved
+- **Decision:** a wrong-order or wrong-time Fail claims two things: the step was observed in a wrong
+  place, **and** it was not done in the right place. The second claim is an absence, so it needs
+  clear evidence (stated clear audio, D-122, for audio; visibility for video) over the window where
+  a correctly placed occurrence would have had to be. Otherwise the result is Unable to Verify: the
+  correct occurrence may have happened but not been observed.
+- **First case:** R7/A6 `before_shock` (the Increment 24 review fix, 2026-11-24): a start heard only
+  before the shock fails only if the audio was clear from the shock to the end of the recording.
+- **Applied (Increment 26 review, 2026-11-24):** the audio rules, through one helper that asks the
+  same question as `missing` over the window (clear audio and no low-confidence command):
+  - A1, A3, A5 `after_shock` and A2 `wrong_stage`: from the start of the recording to the shock;
+  - A4 `after_shock`: from the first continue (or the recording start) to the shock; A4
+    `wrong_order` (stop before continue): from the continue to the shock (the recording end
+    without a shock time);
+  - A7: for each command reported, from its latest observed required predecessor to its earliest
+    observed required successor (the recording start or end where none).
+- **Extended (2026-11-24, Arnikan, after the agent's audit):** the video rules and the timing Fails,
+  with the windows below. Every withheld Fail is Unable to Verify, flagged
+  `correct_occurrence_unseen`, with the window in the reason and the timestamps:
+  - R1 `after_placement`: gel absent with clear evidence (both zones in view) from the recording start
+    to the first placement; R1 `outside_time_period`: from the first application up to the period;
+  - R2 `taken_before_first_placed`: the first paddle's zone in view from its take to the other take;
+  - R3 `placed_after_shock`: both placement zones in view from the first paddle taken to the shock;
+  - R4 `before_placement`: both paddles in view from the placement to the shock (the recording end
+    without a shock time);
+  - R6 `removed_before_shock`, derived placement only: that paddle's zone in view from its exit to the
+    shock (the removal-tag case is unchanged: nothing absent is claimed); R6 `too_late`: both zones in
+    view from the shock up to the limit;
+  - R8 `wrong_order`: the apical zone in view from the start of the placement phase to the sternal
+    placement;
+  - A8 `pre_shock_pause`: clear audio over the pause (stop to the end event), since an unheard earlier
+    restart or later stop would shorten it; R7/A6 `too_late`: clear audio from the shock to the restart.
+- **Reason:** "Never blame the learner for missing data" applies to the absence inside a
+  wrong-place claim as much as to a missing step.
+- **Affects:** A1–A5, A7, R7/A6; the video rules once their gaps are fixed; P-040 to P-045.
+
+### D-129 R3 and R4 against the shock inference: contradictory, not Fail
+- **Date / by / status:** 2026-11-24 · Arnikan · approved
+- **Decision:** the proposal fails R3 and R4 only when "the approved inference conditions are not
+  satisfied". With the shock confirmed on the screen, an inference source for both (D-102):
+  - R3 `placed_after_shock` → Unable to Verify, flagged `contradictory`;
+  - R4 `before_placement` → Unable to Verify, flagged `contradictory` (as R4 already does for a press
+    only after the shock).
+  The tag and the shock contradict each other, so neither is taken as the truth. Without a confirmed
+  shock as an inference source, the Fails stay, subject to D-128.
+- **Replaces:** the earlier "direct evidence of the mistake comes before the inference" for these two
+  codes (Increments 15 and 16).
+- **Affects:** R3 (P-035), R4 (P-036).
+
+### D-130 An A8 Pass needs clear audio before the stop
+- **Date / by / status:** 2026-11-24 · Arnikan · approved
+- **Decision:** an A8 Pass claims compressions did not stop earlier than the observed stop. That is
+  an absence, so a Pass requires clear audio (and no low-confidence stop) from the latest observed
+  continue before the stop (the recording start if none) to the observed stop. Otherwise Unable to
+  Verify, flagged `correct_occurrence_unseen`, with the window in the reason and timestamps.
+- **Reason:** an uncertain result never becomes a Pass. An unheard earlier stop would make the real
+  pause longer than the one measured. D-128 covers the Fail side (an unheard earlier restart or later
+  stop would make it shorter).
+- **Affects:** A8 (P-044). Other Passes that rest on an absence were audited (progress.md, 2026-11-24);
+  their gaps are not fixed yet.
+
+### D-131 S1 derives its relations per recording from the observed steps
+- **Date / by / status:** 2026-11-24 · Arnikan · approved. **Answers OQ-078.** Refines D-126 (option B).
+- **Decision:** per recording, S1's relations are the transitive reduction of the procedure order
+  restricted to the observed steps, minus every relation another rule owns. A relation that bridges
+  a missing or unseen step is then S1's unless another rule owns it, so it is judged once.
+- **One rule per mistake (agent proposal, confirmed by Arnikan 2026-11-24):** a step S1 finds misplaced that also breaks,
+  in every occurrence, a relation another rule owns is left to that rule and named in S1's reason.
+  Without it, the gel applied after the placement would fail R1 (R1 → placement) and S1 (gel after
+  stop) for one action (D-119).
+- **Correction to OQ-078's example (accepted by Arnikan 2026-11-24):** "charging" said after "stop" is
+  A7's relation (both are audio commands), so A7 catches it; the bridge S1 catches is cross-modal.
+- **Affects:** S1 (P-046, Increment 27).
+
+### D-132 Passes that rest on an absence need clear evidence too (extends D-130)
+- **Date / by / status:** 2026-11-24 · Arnikan · approved, after the agent's audit of Passes.
+- **Decision:** a Pass that also claims something did NOT happen needs that window in view (or the
+  audio clear); otherwise Unable to Verify, flagged `correct_occurrence_unseen`, naming the window:
+  - R1: the first-placed paddle's zone, from the last counted gel to its placement (it was not placed
+    earlier, before the gel);
+  - R2: the other paddle, from the first take to the first placement (it was not taken earlier);
+  - R6: both zones, from the firm placement to the shock (the paddles were not removed before it);
+  - R8: the sternal zone, from the start of the placement phase to the apical placement (it was not
+    placed earlier).
+- **Exception, R5:** a second shock is a data anomaly, not a learner action. R5's Pass stays and is
+  flagged `second_shock_not_ruled_out` when the screen was not in view from the placement to the
+  removal (D-101). The flag does not prevent an overall Pass on its own: the overall policy turns
+  only pending, assumed and engine-error results and the timing and order flags into Incomplete;
+  every other rule flag, like `contradictory` or `derived_placement`, is shown in the report but
+  doesn't block a Pass.
+- **Affects:** R1 (P-038), R2 (P-032), R5 (P-033), R6 (P-034), R8 (P-015); A8 is D-130.
 
 ## Rule definitions
 
@@ -528,6 +774,8 @@ decision points (P) in [decision_flow.yaml](decision_flow.yaml) and [pathways.md
 
 ### D-100 R5's preceding steps are a setting; unset means order not checked
 - **Date / by / status:** 2026-10-17 · Arnikan · approved
+- **Superseded in part (2026-11-24, Increment 26):** R5's `preceding_steps` is retired (D-123); R5
+  judges only the shock indication. `order_not_checked` stays for other rules (R4).
 - **Decision:**
   - **The setting:** the list of steps that must come before the shock is a config setting,
     `configs/rules.yaml` R5 `parameters.preceding_steps` (canonical events). It is **unset**

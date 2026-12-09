@@ -11,6 +11,7 @@ status: pending_supervisor_review
 # Rule engine catalogue (owner: Arnikan). Loaded and validated by rules/config.py.
 vocabulary: configs/rule_engine/vocabulary.yaml   # canonical event names
 engine: configs/rule_engine/engine.yaml           # engineering placeholders and policies
+procedure_order: configs/rule_engine/procedure_order.yaml   # the order of all steps (D-120, D-123); NOT clinically approved
 
 # Clinical values. Never invented: anything not provided stays null, and a rule with a null
 # limit checks presence and order only and says that timing was not checked. Unused keys are
@@ -30,6 +31,8 @@ timing_limits:
   stop_to_shock_seconds:            {value: null, note: "stop-compressions command -> shock (planned for A4); not used by any rule yet"}
   shock_command_tolerance_seconds:  {value: null, note: "verbal shock command may precede the shock by this (planned for A5); not used by any rule yet"}
   shock_to_removal_seconds:         {value: null, note: "shock -> paddles removed (R6, Increment 14); unset, so timing not checked; the supervisor's answer may be no limit (no_limit: true, D-103)"}
+  oxygen_away_before_shock_seconds:   {value: null, note: "A1: how long before the shock the command may come (proposal 8.1); unset, so timing not checked; the answer may be no limit (D-103)"}
+  stand_clear_before_shock_seconds:   {value: null, note: "A3: how long before the shock the command may come (proposal 8.1); unset, so timing not checked; the answer may be no limit (D-103)"}
   pre_shock_pause_seconds:               # A8: stop CPR -> start CPR
     value: 5
     approved_by: Dr. Senani Samarasinghe
@@ -57,21 +60,26 @@ rules:
   # missing and R4 not_pressed are unreachable (OQ-061).
   - {id: R3, title: Paddles placed firmly on the chest, status: approved, implementation: null, parameters: {inference_sources: [shock_delivered_on_screen]}}
   - {id: R4, title: Both discharge buttons pressed, status: approved, implementation: null, parameters: {inference_sources: [shock_delivered_on_screen]}}
-  # R5 preceding_steps: canonical events that must come before the shock on screen (D-100). Unset
-  # (null) until the supervisor answers OQ-013; while unset R5 checks presence only and flags
-  # order_not_checked, which keeps the overall result from being Pass.
-  - {id: R5, title: Shock confirmed on screen, status: approved, implementation: null, parameters: {preceding_steps: null}}
+  # R5: the shock indication only. Its preceding_steps is retired (D-123, Increment 26): each "X before
+  # the shock" relation is owned by X's rule in procedure_order.yaml.
+  - {id: R5, title: Shock confirmed on screen, status: approved, implementation: null, parameters: {}}
   # R6: paddles_removed_after_shock means the paddles were removed; it does not prove a shock (D-104).
   # Its removal time limit is timing_limits.shock_to_removal_seconds (unset; possibly no limit, D-103).
   - {id: R6, title: Paddles removed after shock, status: approved, implementation: null, parameters: {}}
-  # A1 and A3: any time limit (for example how long before the shock) is for the supervisor; the answer
-  # may be "no limit" (D-103). No limit record exists for them yet.
-  - {id: A1, title: Oxygen away, status: pending, enabled: false, implementation: null, parameters: {}}
-  - {id: A2, title: Continue compressions, status: pending, enabled: false, implementation: null, parameters: {}}
-  - {id: A3, title: All stand clear, status: pending, enabled: false, implementation: null, parameters: {}}
-  - {id: A4, title: Stop compressions, status: pending, enabled: false, implementation: null, parameters: {}}
+  # A1 and A3: any time limit (how long before the shock) is for the supervisor; the answer may be
+  # "no limit" (D-103). Their records are oxygen_away_before_shock_seconds and stand_clear_before_shock_seconds.
+  - {id: A1, title: Oxygen away, status: approved, implementation: null, parameters: {}}
+  - {id: A2, title: Continue compressions, status: approved, implementation: null, parameters: {}}
+  - {id: A3, title: All stand clear, status: approved, implementation: null, parameters: {}}
+  - {id: A4, title: Stop compressions, status: approved, implementation: null, parameters: {}}
   - {id: A5, title: Shock command, status: pending, enabled: false, implementation: null, parameters: {}}
-  - {id: R7, title: Compressions restarted promptly after shock, status: pending, enabled: false, implementation: null, parameters: {}}
-  - {id: A6, title: Start or resume compressions promptly, same_as: R7, status: pending, enabled: false}
-  - {id: A7, title: Correct sequence of audio commands, status: pending, enabled: false, implementation: null, depends_on: [A1, A2, A3, A4, A5], parameters: {}}
-  - {id: A8, title: Pre-shock pause, status: pending, enabled: false, implementation: null, parameters: {}}
+  - {id: R7, title: Compressions restarted promptly after shock, status: approved, implementation: null, parameters: {}}
+  - {id: A6, title: Start or resume compressions promptly, same_as: R7, status: approved}
+  # A7: the audio-audio relations it owns in procedure_order.yaml (D-123); no depends_on.
+  - {id: A7, title: Correct sequence of audio commands, status: approved, implementation: null, parameters: {}}
+  # A8: stop -> end of the pause within pre_shock_pause_seconds. end_event is start (the restart, as approved)
+  # or shock (the shock on the screen); start until the supervisor decides (OQ-076).
+  - {id: A8, title: Pre-shock pause, status: pending, enabled: false, implementation: null, parameters: {end_event: start}}
+  # S1: the procedure order on the relations no other rule owns, derived per recording from the observed
+  # steps (D-126, OQ-078). Built in Increment 27; pending: whether it is its own checklist item is open (OQ-064).
+  - {id: S1, title: Procedure order, status: pending, enabled: false, implementation: null, parameters: {}}

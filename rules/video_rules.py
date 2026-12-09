@@ -8,10 +8,11 @@ from dataclasses import replace
 from rules import checks
 from rules.context import MULTIPLE_SHOCKS
 from rules.coverage import COVERED, LOW_CONFIDENCE_FLAG
-from rules.outcome import assumed, failed, passed, unable
+from rules.outcome import assumed, failed, not_evaluable, passed, unable
 from rules.registry import rule
 
 FIRST_TAKEN, FIRST_PLACED, SECOND_TAKEN = "first_paddle_taken", "first_paddle_placed", "second_paddle_taken"
+PADDLE_TAKEN_EVENT = {"apical": FIRST_TAKEN, "sternal": SECOND_TAKEN}   # identity under A-027; order by time (D-118)
 BOTH_PLACED = "paddles_firmly_on_chest"
 BUTTONS = "both_paddle_buttons_pressed"
 GEL = "gel_applied"
@@ -27,13 +28,14 @@ GEL_ZONES = (("apical", "apical_gel_applied", "apical_gel", "apical_zone"),
 DERIVED = "derived_placement"              # the result rests on a placement derived from the boxes (D-081, D-088)
 PARALLEL = "possible_parallel_placement"   # cause flag: one parallel placement fails R2 and R8 (D-091, D-098)
 PLACEMENT_MISSING = "placement_missing"    # R8: a placement is missing while its zone was in view (D-058)
-CONTRADICTORY = "contradictory"            # R4: a press only after the shock on the screen
+CONTRADICTORY = "contradictory"            # R3/R4: the tags contradict the shock on the screen (D-129)
 ONE_ZONE = "one_zone_in_view"              # R8: one placement seen, the other paddle's zone not in view (D-116)
 DERIVED_GEL = "derived_gel_application"   # R1: the result rests on a gel application derived from the boxes (D-111)
 PLACEMENT_TIME_UNKNOWN = "placement_time_unknown"   # R2, R1: a paddle placement needed to judge the order is unknown (D-118)
 TAKE_DEDUCED = "take_order_from_placement"  # R2: the paddle taken first was deduced from its placement (no take tag, D-118)
+SECOND_SHOCK = "second_shock_not_ruled_out"  # R5: the screen not in view throughout placement -> removal (D-132)
 FLAGS = (DERIVED, PARALLEL, PLACEMENT_MISSING, CONTRADICTORY, ONE_ZONE, DERIVED_GEL, PLACEMENT_TIME_UNKNOWN,
-         TAKE_DEDUCED)
+         TAKE_DEDUCED, SECOND_SHOCK)
 
 
 def _evidence_flags(events):
@@ -47,6 +49,75 @@ def _evidence_flags(events):
         if PARALLEL in event.metadata.get("flags", ()):
             flags.append(PARALLEL)
     return tuple(dict.fromkeys(flags))
+
+
+def _wrong_place(rule_id, code, found, window, reason, *, evidence, uses=(), flags=(), timestamps=None):
+    """D-128: a wrong-place (or wrong-time) Fail also claims the step was not done in the right place. That
+    absence needs clear evidence over `window`, where a correctly placed occurrence would have had to be: every
+    outcome in `found` (a missing-event check over the window) covered and failing, so the region was visible
+    throughout and nothing was seen with low confidence. Otherwise Unable to Verify, flagged
+    correct_occurrence_unseen, naming the window."""
+    where = f"from {window[0]:g} s to {window[1]:g} s"
+    unseen = [m for m in found if not (m.coverage.status == COVERED and m.outcome == "fail")]
+    if not unseen:
+        return failed(rule_id, code, f"{reason}; none in the right place, although it was in view {where} (D-128)",
+                      evidence=evidence, uses=(*uses, *found), flags=flags, timestamps=timestamps)
+    why = ", ".join(f"{m.coverage.scope or m.event_name}: "
+                    f"{'seen with low confidence' if LOW_CONFIDENCE_FLAG in m.flags else m.coverage.status}"
+                    for m in unseen)
+    low = tuple(dict.fromkeys(i for m in found for i in m.low_confidence_event_ids))
+    return unable(rule_id, f"{reason}, but a correctly placed one may have been missed: not clearly in view {where} "
+                  f"({why}) (D-128)", evidence=tuple(evidence) + low, uses=(*uses, *found),
+                  flags=(*flags, checks.CORRECT_UNSEEN),
+                  timestamps={**(timestamps or {}), "unseen_window_start": window[0], "unseen_window_end": window[1]})
+
+
+def _pass_needs(rule_id, result, found, window, what):
+    """D-132 (extends D-130): a Pass that also claims something did NOT happen needs that window in view: every
+    outcome in `found` (a missing-event check over the window) covered and failing. Otherwise Unable to Verify,
+    flagged correct_occurrence_unseen, naming the window. An uncertain result never becomes a Pass."""
+    if result.kind != "pass_direct" or window is None:
+        return result
+    unseen = [m for m in found if not (m.coverage.status == COVERED and m.outcome == "fail")]
+    if not unseen:
+        return result
+    where = f"from {window[0]:g} s to {window[1]:g} s"
+    why = ", ".join(f"{m.coverage.scope or m.event_name}: "
+                    f"{'seen with low confidence' if LOW_CONFIDENCE_FLAG in m.flags else m.coverage.status}"
+                    for m in unseen)
+    low = tuple(dict.fromkeys(i for m in found for i in m.low_confidence_event_ids))
+    return unable(rule_id, f"{result.reason}; but {what} can't be ruled out: not clearly in view {where} ({why}) "
+                  "(D-132)", evidence=tuple(result.evidence) + low, uses=tuple(found),
+                  flags=(*result.flags, checks.CORRECT_UNSEEN),
+                  timestamps={**result.timestamps, "unseen_window_start": window[0], "unseen_window_end": window[1]})
+
+
+def _ordered(start, end):
+    return (min(start, end), max(start, end))
+
+
+def _region_less(ctx, event_name, window):
+    """An event governed by no region (paddles_firmly_on_chest, paddles_removed_after_shock, first_paddle_placed)
+    could be in either placement zone: its absence over the window needs both zones in view and no low-confidence
+    detection of it (D-128)."""
+    return [ctx.coverage.region_missing(region, event_name, window) for region in ("apical_zone", "sternal_zone")]
+
+
+def _gel_seen_absent(ctx, window):
+    """R1: gel could have been seen on both zones over the window (the zones' visibility, A-026)."""
+    return [ctx.coverage.region_missing(region, name, window)
+            for _, event, _, region in GEL_ZONES for name in (GEL, event)]
+
+
+def _shock_contradicts(ctx, definition, rule_id, what, tag, shock):
+    """D-129: the proposal fails R3 and R4 only when "the approved inference conditions are not satisfied". With
+    the shock confirmed on the screen (an inference source, D-102), a tag placing the step after it, or before
+    the placement, contradicts the shock: Unable to Verify, flagged contradictory."""
+    if not shock.present or SHOCK not in _inference_sources(ctx, definition, rule_id):
+        return None
+    return unable(rule_id, f"{what}; but the shock on the screen at {shock.time:g} s shows the step was done "
+                  "correctly (D-102): the evidence contradicts itself (D-129)", evidence=(tag.event_id, shock.event_id),
+                  flags=(CONTRADICTORY,), uses=(shock,), timestamps={tag.event_name: tag.start, SHOCK: shock.time})
 
 
 def _parallel(ctx, rule_id):
@@ -100,10 +171,12 @@ def gel_applied_twice(ctx, definition, results):
             if placement is not None and e.start > placement.start + window]
     if placement is not None and late and not early:
         first = min(late, key=lambda e: (e.start, e.event_id))
-        return failed("R1", "after_placement", f"gel applied only at {first.start:g} s, after the first paddle was "
-                      f"placed ({placement.start:g} s); gel must come before the paddles (D-109)",
-                      evidence=(first.event_id, placement.event_id), flags=_evidence_flags([first, placement]),
-                      timestamps={first.event_name: first.start, "placement": placement.start})
+        window = (0.0, max(0.0, placement.start))   # D-128: a correct application would have come before it
+        return _wrong_place("R1", "after_placement", _gel_seen_absent(ctx, window), window,
+                            f"gel applied only at {first.start:g} s, after the first paddle was placed "
+                            f"({placement.start:g} s); gel must come before the paddles (D-109)",
+                            evidence=(first.event_id, placement.event_id), flags=_evidence_flags([first, placement]),
+                            timestamps={first.event_name: first.start, "placement": placement.start})
     where = (f"before the first placement ({end:g} s)" if placement is not None else
              f"before the first paddle was taken ({end:g} s)" if end is not None else "in the recording")
     if all(ctx.coverage.region_status(region).scope is not None for _, _, region, _ in GEL_ZONES):
@@ -111,7 +184,16 @@ def gel_applied_twice(ctx, definition, results):
                               where)
     else:
         result = _gel_by_tags(ctx, [t for t in tags if in_phase(t)], end, where)
-    return _gel_order_check(result, order, early)
+    result = _gel_order_check(result, order, early)
+    if placement is not None and early:   # D-132: that paddle was not placed earlier, before the last counted gel
+        last = max(e.start for e in early)
+        window = _ordered(min(last, placement.start), placement.start)
+        sternal = placement.event_name == STERNAL
+        zone = [ctx.missing(STERNAL, window)] if sternal else [ctx.missing(APICAL, window),
+                                                                *_region_less(ctx, FIRST_PLACED, window)[:1]]
+        result = _pass_needs("R1", result, zone, window, f"an earlier placement of the "
+                             f"{'sternal' if sternal else 'apical'} paddle (before the gel)")
+    return result
 
 
 def _gel_order_check(result, order, counted):
@@ -204,8 +286,12 @@ def _gel_passed(ctx, applications, reason, flags, uses):
     timestamps = {**{e.event_name if e.event_name != GEL else f"{GEL}_{i}": e.start
                      for i, e in enumerate(applications, start=1)}, "seconds": seconds}
     if check.checked and not check.within:
-        return failed("R1", "outside_time_period", f"{reason}, but {seconds:g} s apart: {check.note}", evidence=evidence,
-                      uses=(*uses, check), flags=flags, timestamps=timestamps, timing_checked=True)
+        first = times[0]   # D-128: an application within the period, from the first one, may have been missed
+        window = (first, first + ctx.config.limit("gel_application_period_seconds").value)
+        result = _wrong_place("R1", "outside_time_period", _gel_seen_absent(ctx, window), window,
+                              f"{reason}, but {seconds:g} s apart: {check.note}", evidence=evidence,
+                              uses=(*uses, check), flags=flags, timestamps=timestamps)
+        return replace(result, timing_checked=True) if result.kind == "fail" else result
     return passed("R1", f"{reason}: {check.note}", evidence, uses=(*uses, check), flags=flags, timestamps=timestamps,
                   timing_checked=check.checked)
 
@@ -253,7 +339,7 @@ def second_paddle_after_first_placed(ctx, definition, results):
     other = "sternal" if first == "apical" else "apical"
     placed = order.placed[first]
     if placed is not None:
-        result = _order(ctx, first, placed, order.taken[other])
+        result = _order(ctx, first, placed, order.taken[other], order.taken[first])
     else:
         result = _first_placement_missing(ctx, first, order.taken[first], order.taken[other])
     if order.take_deduced:   # the report shows that the paddle taken first was deduced, not tagged
@@ -275,22 +361,32 @@ def _taken_together(ctx, order):
                   timestamps={apical.event_name: apical.start, sternal.event_name: sternal.start})
 
 
-def _order(ctx, first, placed, other_taken):
+def _order(ctx, first, placed, other_taken, first_taken=None):
     relation = checks.relation(placed.start, other_taken.start, checks.simultaneous_window(ctx))
     evidence = (placed.event_id, other_taken.event_id)
     timestamps = {placed.event_name: placed.start, other_taken.event_name: other_taken.start}
     flags = _evidence_flags([placed])
     other = "sternal" if first == "apical" else "apical"
     if relation == checks.BEFORE:
-        return passed("R2", f"the {first} paddle (taken first) placed at {placed.start:g} s, before the {other} paddle "
-                      f"was taken at {other_taken.start:g} s", evidence, flags=flags, timestamps=timestamps)
+        result = passed("R2", f"the {first} paddle (taken first) placed at {placed.start:g} s, before the {other} paddle "
+                        f"was taken at {other_taken.start:g} s", evidence, flags=flags, timestamps=timestamps)
+        # D-132: the other paddle was not taken earlier, from the first take to the first placement
+        start = first_taken.start if first_taken is not None and first_taken.start <= placed.start else 0.0
+        window = (start, placed.start)
+        taken = [ctx.coverage.region_missing(f"{other}_paddle", PADDLE_TAKEN_EVENT[other], window)]
+        return _pass_needs("R2", result, taken, window, f"an earlier take of the {other} paddle")
     if relation == checks.SIMULTANEOUS:
         return failed("R2", "simultaneous", f"the {other} paddle taken at {other_taken.start:g} s, at the same time as "
                       f"the {first} paddle (taken first) was placed ({placed.start:g} s)", evidence=evidence,
                       flags=flags, timestamps=timestamps)
-    return failed("R2", "taken_before_first_placed", f"the {other} paddle taken at {other_taken.start:g} s, before the "
-                  f"{first} paddle (taken first) was placed at {placed.start:g} s", evidence=evidence, flags=flags,
-                  timestamps=timestamps)
+    # D-128: an earlier firm placement of the first paddle, from its take to the other's take, may have been missed
+    start = first_taken.start if first_taken is not None and first_taken.start <= other_taken.start else 0.0
+    window = (start, other_taken.start)
+    zone = ([ctx.missing(APICAL, window), *_region_less(ctx, FIRST_PLACED, window)]
+            if first == "apical" else [ctx.missing(STERNAL, window)])
+    return _wrong_place("R2", "taken_before_first_placed", zone, window, f"the {other} paddle taken at "
+                        f"{other_taken.start:g} s, before the {first} paddle (taken first) was placed at "
+                        f"{placed.start:g} s", evidence=evidence, flags=flags, timestamps=timestamps)
 
 
 def _first_placement_missing(ctx, first, first_taken, other_taken):
@@ -346,14 +442,18 @@ def paddles_firmly_on_chest(ctx, definition, results):
          after it: annotation timing) -> Pass - Direct;
        - past the gate, both derived placements at or before the shock -> Pass - Direct, flagged
          `derived_placement`;
-       - only tags clearly after the shock -> Fail `placed_after_shock`.
+       - only tags clearly after the shock -> with the shock an inference source, Unable to Verify,
+         `contradictory` (D-129); otherwise Fail `placed_after_shock`, only with both zones in view from
+         the first paddle taken to the shock (D-128).
     2. Otherwise (no direct evidence, or no shock time to judge it against): the inference first, the
        first confirmed event in inference_sources (D-057, D-115): the shock on screen -> Pass -
        Inferred. A paddle removal is never an inference source (D-115).
-    3. No shock time -> Not evaluable because of R5.
+    3. No shock time -> the part that needs none is still judged (D-121): a firm placement seen -> Not
+       evaluable because of R5, naming it; none seen while both zones were visible throughout, from the
+       earliest take to the end of the recording -> Fail `missing`; otherwise Not evaluable because of R5.
     4. Coverage: the tag isn't made when only one paddle is visible (A-019), so a missing tag is
        Fail `missing` only if both placement zones were visible throughout the placement phase,
-       first paddle taken -> shock (the recording's start when first paddle taken is missing);
+       the earliest take of either paddle -> shock (the recording's start when no take is known);
        otherwise Unable to Verify. Low confidence is never a Fail (D-010).
     """
     sources = _inference_sources(ctx, definition, "R3")
@@ -374,16 +474,71 @@ def paddles_firmly_on_chest(ctx, definition, results):
                           flags=_evidence_flags(derived), timestamps={**{e.event_name: e.start for e in derived},
                                                                       SHOCK: shock.time})
         if tags:
-            return failed("R3", "placed_after_shock", f"paddles firmly on the chest only at {tags[0].start:g} s, after "
-                          f"the shock at {shock.time:g} s", evidence=(tags[0].event_id, shock.event_id), uses=(shock,),
-                          timestamps={BOTH_PLACED: tags[0].start, SHOCK: shock.time})
+            what = f"paddles firmly on the chest only at {tags[0].start:g} s, after the shock at {shock.time:g} s"
+            contradiction = _shock_contradicts(ctx, definition, "R3", what, tags[0], shock)
+            if contradiction is not None:
+                return contradiction
+            taken = ctx.paddle_order.earliest_taken   # D-128: from the first paddle taken (else the start) to the shock
+            window = (taken.start if taken is not None and taken.start <= shock.time else 0.0, shock.time)
+            zones = [*_region_less(ctx, BOTH_PLACED, window), *(ctx.missing(name, window) for name in PLACEMENTS)]
+            return _wrong_place("R3", "placed_after_shock", zones, window, what,
+                                evidence=(tags[0].event_id, shock.event_id), uses=(shock,),
+                                timestamps={BOTH_PLACED: tags[0].start, SHOCK: shock.time})
     support = _inferred(ctx, "R3", sources, "paddles firmly on the chest")
     if support is not None:
         return support
-    blocked = checks.requires("R3", shock, "R5")
-    if blocked is not None:
-        return blocked
+    if not shock.present:
+        return _firm_placement_without_shock(ctx, shock, tags)
     return _firm_placement_missing(ctx, shock)
+
+
+def _blocked_by_placement(rule_id, what):
+    """D-119: with no firm placement observed (R3's step), "never pressed" or "never removed" would follow from the
+    missing placement, not from the rule's own evidence, so the rule is not evaluable because of R3."""
+    return not_evaluable(rule_id, "R3", f"not evaluable because of R3: no firm placement of the paddles was observed, "
+                         f"so whether {what} can't be judged (a missing placement is R3's mistake only, D-119)")
+
+
+def _recording_end(ctx):
+    """The end of the recording: the header's duration, else the last event's end; None if neither."""
+    header = ctx.coverage.header
+    ends = [e.end for e in ctx.prepared.events]
+    return header.duration_seconds if header is not None and header.duration_seconds else (max(ends) if ends else None)
+
+
+def _window_to_end(ctx, start):
+    end = _recording_end(ctx)
+    return (start, end) if end is not None and end >= start else None
+
+
+def _firm_placement_without_shock(ctx, shock, tags):
+    """D-121: no shock time, so "before the shock" can't be judged; whether the paddles were placed still is."""
+    derived = _derived_placements_before(ctx, float("inf"))
+    if tags or derived:
+        events = [tags[0]] if tags else derived
+        seen = ", ".join(f"{_paddle(e.event_name) if e in derived else 'both'} at {e.start:g} s" for e in events)
+        return checks.partly_evaluable("R3", shock, "R5", f"paddles placed firmly on the chest ({seen}); whether "
+                                       "before the shock can't be judged", evidence=tuple(e.event_id for e in events),
+                                       timestamps={e.event_name: e.start for e in events},
+                                       flags=_evidence_flags(derived))
+    taken = ctx.paddle_order.earliest_taken
+    start = taken.start if taken is not None else 0.0
+    window = _window_to_end(ctx, start)
+    where = (f"from taking the first paddle ({start:g} s)" if taken is not None else "in the recording") + \
+        (f" to the end ({window[1]:g} s)" if window else "")
+    weak = ctx.missing(BOTH_PLACED, window)
+    if LOW_CONFIDENCE_FLAG in weak.flags:
+        return checks.partly_evaluable("R3", shock, "R5", "a firm placement may have been seen with low confidence",
+                                       uses=(weak,))
+    zones = [ctx.missing(name, window) for name in PLACEMENTS]
+    if all(z.coverage.status == COVERED and z.outcome == "fail" for z in zones):
+        return failed("R3", "missing", f"paddles not seen firmly on the chest {where}, although both placement "
+                      "zones were visible throughout (D-106); no shock time is needed to judge this (D-121)",
+                      evidence=(taken.event_id,) if taken is not None else (), uses=tuple(zones))
+    statuses = ", ".join(f"{_paddle(z.event_name)} zone {z.coverage.status}" for z in zones)
+    return checks.partly_evaluable("R3", shock, "R5", f"no firm placement seen {where}, and the placement zones "
+                                   f"were not visible throughout ({statuses}), so whether the paddles were placed is "
+                                   "unknown too", uses=tuple(zones))
 
 
 def _derived_placements_before(ctx, time):
@@ -436,13 +591,21 @@ def both_buttons_pressed(ctx, definition, results):
     The placement is paddles_firmly_on_chest, or (past the gate) the later of the two derived
     placements. A press within simultaneous_window_seconds of the placement or after the shock
     counts as at it (annotation timing, as R3). Repeated presses stay undecided (OQ-023).
-    1. A press clearly before the placement, and none valid -> Fail `before_placement`. Without a
+    1. A press clearly before the placement, and none valid -> with the shock on the screen as an inference
+       source, Unable to Verify, `contradictory` (D-129); otherwise Fail `before_placement`, only with both
+       paddles in view from the placement to the shock or the recording end (D-128). Without a
        shock time, only when no press came after the placement (that one may have been valid).
     2. With a shock time: a valid press -> Pass - Direct (no placement observed: its order is not
        checked, `order_not_checked`); only presses clearly after the shock -> Unable to Verify,
        `contradictory` (the screen showed the shock before the press).
     3. Otherwise the inference from inference_sources (the shock on screen; D-057, D-115) -> Pass - Inferred.
-    4. No shock time -> Not evaluable because of R5.
+    4. No shock time -> the part that needs none is still judged (D-121): a press after the placement
+       -> Not evaluable because of R5, naming it; the paddles placed and no press while both paddles were
+       visible throughout, from the placement to the end of the recording -> Fail `not_pressed`; otherwise
+       Not evaluable because of R5.
+    6. No press and no firm placement observed (R3's step), with or without a shock time, and R3 not passing
+       by inference either -> Not evaluable because of R3: "never pressed" would follow from the missing
+       placement (D-119). When R3 passes by inference (D-102), R4 is judged normally.
     5. Coverage: Fail `not_pressed` only if both paddles were visible throughout from the placement
        to the shock (D-108); otherwise Unable to Verify. Low confidence is never a Fail (D-010).
     """
@@ -459,9 +622,17 @@ def both_buttons_pressed(ctx, definition, results):
             return _pressed(valid, placement, shock)
     if early and (shock.present or not later):   # without a shock time a later press may be the valid one
         press = early[0]
-        return failed("R4", "before_placement", f"buttons pressed at {press.start:g} s, before the paddles were placed "
-                      f"({placement.start:g} s)", evidence=(press.event_id, placement.event_id),
-                      flags=_evidence_flags([placement]), timestamps={BUTTONS: press.start, "placement": placement.start})
+        what = f"buttons pressed at {press.start:g} s, before the paddles were placed ({placement.start:g} s)"
+        contradiction = _shock_contradicts(ctx, definition, "R4", what, press, shock)
+        if contradiction is not None:
+            return contradiction
+        # D-128: a valid press from the placement to the shock (the recording end without one) may have been missed
+        end = shock.time if shock.present else _recording_end(ctx)
+        window = (placement.start, max(placement.start, end if end is not None else placement.start))
+        paddles = [ctx.coverage.region_missing(region, BUTTONS, window) for region in PADDLE_REGIONS]
+        return _wrong_place("R4", "before_placement", paddles, window, what,
+                            evidence=(press.event_id, placement.event_id), flags=_evidence_flags([placement]),
+                            timestamps={BUTTONS: press.start, "placement": placement.start})
     if shock.present and later:
         press = later[0]
         return unable("R4", f"buttons pressed only at {press.start:g} s, after the shock on the screen at "
@@ -470,10 +641,41 @@ def both_buttons_pressed(ctx, definition, results):
     support = _inferred(ctx, "R4", sources, "both buttons pressed")
     if support is not None:
         return support
-    blocked = checks.requires("R4", shock, "R5")
-    if blocked is not None:
-        return blocked
+    if not shock.present:
+        return _press_without_shock(ctx, shock, placement, later)
     return _press_missing(ctx, placement, shock)
+
+
+def _press_without_shock(ctx, shock, placement, later):
+    """D-121: no shock time, so "at or before the shock" can't be judged; the press and its order against the
+    placement still are (a press clearly before the placement already failed `before_placement`)."""
+    if later:
+        press = later[0]
+        order = (f"after the placement ({placement.start:g} s)" if placement is not None
+                 else "its order against the placement not checked: no placement observed")
+        return checks.partly_evaluable(
+            "R4", shock, "R5", f"both buttons pressed at {press.start:g} s, {order}; whether at or before the shock "
+            "can't be judged", evidence=(press.event_id, *((placement.event_id,) if placement else ())),
+            timestamps={BUTTONS: press.start, **({"placement": placement.start} if placement else {})},
+            flags=_evidence_flags([placement] if placement else []))
+    if placement is None and _r3_inferred(ctx) is None:   # R3 doesn't pass: placement unseen, not inferred
+        return _blocked_by_placement("R4", "the buttons were pressed after it")
+    start = placement.start if placement is not None else 0.0
+    window = _window_to_end(ctx, start)
+    where = (f"after the placement ({start:g} s)" if placement is not None else "in the recording") +         (f" to the end ({window[1]:g} s)" if window else "")
+    weak = ctx.missing(BUTTONS, window)
+    if LOW_CONFIDENCE_FLAG in weak.flags:
+        return checks.partly_evaluable("R4", shock, "R5", "both buttons may have been pressed: seen with low "
+                                       "confidence", uses=(weak,))
+    paddles = [ctx.coverage.region_missing(region, BUTTONS, window) for region in PADDLE_REGIONS]
+    if all(p.coverage.status == COVERED and p.outcome == "fail" for p in paddles):
+        return failed("R4", "not_pressed", f"buttons not seen pressed {where}, although both paddles were visible "
+                      "throughout (D-108); no shock time is needed to judge this (D-121)",
+                      evidence=(placement.event_id,) if placement is not None else (), uses=tuple(paddles))
+    statuses = ", ".join(f"{region.split('_')[0]} paddle {p.coverage.status}" for region, p in zip(PADDLE_REGIONS, paddles))
+    return checks.partly_evaluable("R4", shock, "R5", f"buttons not seen pressed {where}, and the paddles were not "
+                                   f"visible throughout ({statuses}), so whether they were pressed is unknown too",
+                                   uses=tuple(paddles))
 
 
 def _placement(ctx):
@@ -501,6 +703,8 @@ def _pressed(press, placement, shock):
 
 
 def _press_missing(ctx, placement, shock):
+    if placement is None and _r3_inferred(ctx) is None:   # R3 doesn't pass: placement unseen, not inferred
+        return _blocked_by_placement("R4", "the buttons were pressed after it")
     start = placement.start if placement is not None and placement.start <= shock.time else 0.0
     window = (start, shock.time)
     where = (f"between the placement ({start:g} s) and the shock ({shock.time:g} s)" if placement is not None
@@ -520,20 +724,25 @@ def _press_missing(ctx, placement, shock):
 
 # ---- R5 ---------------------------------------------------------------------------------------------
 
-@rule("R5", requires=(SHOCK, BOTH_PLACED, REMOVAL), description="Shock confirmed on screen after the preceding steps")
+@rule("R5", requires=(SHOCK, BOTH_PLACED, REMOVAL), description="Shock confirmed on screen")
 def shock_confirmed_on_screen(ctx, definition, results):
-    """R5 (P-033): one new shock indication on the screen, after the preceding steps.
+    """R5 (P-033): one new shock indication on the screen.
 
+    R5 judges only the shock indication. Since Increment 26 its `preceding_steps` is retired (D-123): each
+    "X before the shock" relation is owned by X's rule (R3, R4, A1-A5), so R5 no longer checks the order and
+    no longer flags `order_not_checked`. A leftover `preceding_steps` parameter is a configuration error.
     1. Two or more shocks (the preparation anomaly multiple_shocks) -> Unable to Verify.
-    2. A shock on screen:
-       - preceding_steps unset (OQ-013) -> Pass - Direct, presence only, flagged order_not_checked,
-         which keeps the overall result from being Pass (D-100);
-       - set -> any observed step starting after the shock -> Fail `wrong_order`; a step not
-         observed -> its order is not checked (order_not_checked); otherwise Pass - Direct.
+    2. A shock on screen -> Pass - Direct; flagged second_shock_not_ruled_out when the screen was not in view
+       throughout the D-101 window (D-132). The flag doesn't block an overall Pass: a second shock is a data
+       anomaly, not a learner action.
     3. No shock on screen -> coverage of the screen over the window from paddles firmly on chest to
        paddles removed (the whole recording when either tag is missing, D-101): visible throughout
        -> Fail `missing`; otherwise Unable to Verify (D-094). Low confidence is never a Fail.
     """
+    if "preceding_steps" in definition.parameters:
+        # a configuration error: recorded as engine_error (D-063), never a result about the learner
+        raise ValueError("R5 preceding_steps is retired (D-123): each relation before the shock is owned by its "
+                         "own rule in procedure_order.yaml")
     if MULTIPLE_SHOCKS in ctx.shock.flags:
         return unable("R5", "more than one shock indication on the screen; a single shock cannot be confirmed "
                       "(timeline anomaly multiple_shocks)", evidence=ctx.shock.candidates, uses=(ctx.shock,))
@@ -541,32 +750,14 @@ def shock_confirmed_on_screen(ctx, definition, results):
     if not shocks:
         return _shock_missing(ctx)
     shock = shocks[0]
-    steps = definition.parameters.get("preceding_steps")
-    if steps is None:
-        return passed("R5", f"shock confirmed on the screen at {shock.start:g} s; order not checked: the steps "
-                      "that must come before it are not set (OQ-013, D-100)", (shock.event_id,),
-                      flags=(checks.ORDER_NOT_CHECKED,), timestamps={SHOCK: shock.start})
-    if not isinstance(steps, list) or [s for s in steps if s not in ctx.config.vocabulary.events]:
-        # a configuration error: recorded as engine_error (D-063), never a result about the learner
-        raise ValueError(f"R5 preceding_steps must be a list of canonical events, got {steps!r}")
-    late, unseen = [], []
-    for step in steps:
-        found = ctx.named(step)
-        if not found:
-            unseen.append(step)
-        elif found[0].start > shock.start:
-            late.append(found[0])
-    timestamps = {SHOCK: shock.start, **{e.event_name: e.start for e in late}}
-    if late:
-        names = ", ".join(f"{e.event_name} at {e.start:g} s" for e in late)
-        return failed("R5", "wrong_order", f"shock on the screen at {shock.start:g} s before the preceding "
-                      f"step(s): {names}", evidence=(shock.event_id, *(e.event_id for e in late)), timestamps=timestamps)
-    if unseen:
-        return passed("R5", f"shock confirmed on the screen at {shock.start:g} s after the observed preceding steps; "
-                      f"order not checked for steps not observed: {', '.join(unseen)}", (shock.event_id,),
-                      flags=(checks.ORDER_NOT_CHECKED,), timestamps=timestamps)
-    return passed("R5", f"shock confirmed on the screen at {shock.start:g} s, after {', '.join(steps)}",
-                  (shock.event_id, *(ctx.named(s)[0].event_id for s in steps)), timestamps=timestamps)
+    # D-132: a second shock is a data anomaly, not a learner action: the Pass stays, flagged when the screen was
+    # not in view throughout placement -> removal (D-101), so a second shock can't be ruled out
+    window = _shock_window(ctx)
+    seen = ctx.coverage.status(SHOCK, window).status == COVERED
+    note = "" if seen else ("; a second shock can't be ruled out: the screen was not in view throughout "
+                            + (f"{window[0]:g}-{window[1]:g} s" if window else "the recording") + " (D-132)")
+    return passed("R5", f"shock confirmed on the screen at {shock.start:g} s{note}", (shock.event_id,),
+                  flags=() if seen else (SECOND_SHOCK,), timestamps={SHOCK: shock.start})
 
 
 def _shock_window(ctx):
@@ -599,7 +790,9 @@ def paddles_removed_after_shock(ctx, definition, results):
     """R6 (P-034). paddles_removed_after_shock means the paddles were removed; it doesn't prove a shock.
 
     1. No shock time (it comes only from the screen, D-093) -> Not evaluable because of R5, even if a
-       removal is tagged: a removal doesn't show a shock (D-115).
+       removal is tagged: a removal doesn't show a shock (D-115). It never Fails without a shock time:
+       "removed after the shock" means nothing without one, and a shock off screen can't be ruled out. The
+       reason names any removal or placement that was seen (D-121).
     2. A removal clearly before the shock (more than removal_before_screen_tolerance_seconds: the
        screen may show the shock after the discharge, D-105) -> Fail `removed_before_shock` (the
        proposal: "a paddle is visibly removed before shock").
@@ -608,13 +801,15 @@ def paddles_removed_after_shock(ctx, definition, results):
     4. A removal at the shock (within the tolerance before it) or after it -> Pass, with the
        shock_to_removal_seconds limit: unset -> timing_not_checked; approved "no limit" -> checked
        (D-103); exceeded -> Fail `too_late`.
-    5. No removal -> Fail `missing` only if both placement zones were visible throughout from the
-       shock time to the end of the recording; otherwise Unable to Verify (D-104).
+    5. No removal -> Fail `missing` only if the paddles were placed (R3's step) and both placement zones
+       were visible throughout from the shock time to the end of the recording; otherwise Unable to Verify
+       (D-104). No firm placement observed and R3 not passing (no inference either) -> Not evaluable because
+       of R3: "never removed" would follow from the missing placement (D-119). When R3 passes by inference
+       (the shock on screen, D-102), R6 is judged normally against the shock time.
     """
     shock = ctx.shock
-    blocked = checks.requires("R6", shock, "R5")
-    if blocked is not None:
-        return blocked
+    if not shock.present:
+        return _removal_without_shock(ctx, shock)
     window = ctx.config.engine.value("removal_before_screen_tolerance_seconds")   # D-105
     removals = ctx.named(REMOVAL)
     if removals and removals[0].start < shock.time - window:
@@ -624,11 +819,15 @@ def paddles_removed_after_shock(ctx, definition, results):
                       timestamps={REMOVAL: removal.start, SHOCK: shock.time})
     early = _placements_ended_before(ctx, shock.time, window)
     if early:
+        # D-128: "no placement on at the shock" is an absence: the zone must be in view from the exit to the shock
         names = ", ".join(f"{e.event_name.split('_')[0]} paddle off its zone at {e.metadata['end_seconds']:g} s"
                           for e in early)
-        return failed("R6", "removed_before_shock", f"a paddle was removed before the shock at {shock.time:g} s "
-                      f"(derived placements: {names})", evidence=(*(e.event_id for e in early), shock.event_id),
-                      uses=(shock,), flags=_evidence_flags(early), timestamps={SHOCK: shock.time})
+        start = min(e.metadata["end_seconds"] for e in early)
+        found = [ctx.missing(e.event_name, (min(e.metadata["end_seconds"], shock.time), shock.time)) for e in early]
+        return _wrong_place("R6", "removed_before_shock", found, (min(start, shock.time), shock.time),
+                            f"a paddle was removed before the shock at {shock.time:g} s (derived placements: {names})",
+                            evidence=(*(e.event_id for e in early), shock.event_id), uses=(shock,),
+                            flags=_evidence_flags(early), timestamps={SHOCK: shock.time})
     if removals:
         return _removed_at_or_after(ctx, removals[0], shock)
     return _removal_missing(ctx, shock)
@@ -656,16 +855,56 @@ def _removed_at_or_after(ctx, removal, shock):
     evidence = (removal.event_id, shock.event_id)
     timestamps = {REMOVAL: removal.start, SHOCK: shock.time, "seconds": seconds}
     if check.checked and not check.within:
-        return failed("R6", "too_late", f"paddles removed {seconds:g} s after the shock: {check.note}", evidence=evidence,
-                      uses=(shock, check), timestamps=timestamps, timing_checked=True)
-    return passed("R6", f"paddles removed at {removal.start:g} s, after the shock at {shock.time:g} s: {check.note}",
-                  evidence, uses=(shock, check), timestamps=timestamps, timing_checked=check.checked)
+        # D-128: a removal within the limit after the shock may have been missed
+        window = (shock.time, shock.time + ctx.config.limit("shock_to_removal_seconds").value)
+        zones = [*_region_less(ctx, REMOVAL, window), *(ctx.missing(name, window) for name in PLACEMENTS)]
+        result = _wrong_place("R6", "too_late", zones, window, f"paddles removed {seconds:g} s after the shock: "
+                              f"{check.note}", evidence=evidence, uses=(shock, check), timestamps=timestamps)
+        return replace(result, timing_checked=True) if result.kind == "fail" else result
+    result = passed("R6", f"paddles removed at {removal.start:g} s, after the shock at {shock.time:g} s: {check.note}",
+                    evidence, uses=(shock, check), timestamps=timestamps, timing_checked=check.checked)
+    # D-132: the paddles were not removed before the shock, from the firm placement to the shock
+    placement = _placement(ctx)
+    if placement is None or placement.start > shock.time:
+        return result
+    window = (placement.start, shock.time)
+    return _pass_needs("R6", result, _region_less(ctx, REMOVAL, window), window, "a removal before the shock")
+
+
+def _removal_without_shock(ctx, shock):
+    """D-121: no shock time, so "after the shock" can't be judged; whether the paddles were removed at all still
+    is. A removal is never evidence of a shock (D-115)."""
+    removals = ctx.named(REMOVAL)
+    exits = [e for name in PLACEMENTS for e in ctx.named(name)
+             if e.metadata.get("derived_placement") and e.metadata.get("ended_by_exit")]
+    if removals or exits:
+        seen = removals[:1] or exits
+        names = ", ".join(f"{e.event_name} at {e.start:g} s" if e in removals else
+                          f"{_paddle(e.event_name)} paddle off its zone at {e.metadata['end_seconds']:g} s" for e in seen)
+        return checks.partly_evaluable("R6", shock, "R5", f"paddles removed ({names}); whether after the shock can't "
+                                       "be judged, and a removal never shows a shock (D-115)",
+                                       evidence=tuple(e.event_id for e in seen), flags=_evidence_flags(exits))
+    placement = _placement(ctx)
+    if placement is None:
+        return checks.partly_evaluable("R6", shock, "R5", "no paddle removal and no firm placement seen")
+    return checks.partly_evaluable("R6", shock, "R5", f"paddles placed at {placement.start:g} s, no removal seen; "
+                                   "whether they were removed after the shock can't be judged",
+                                   evidence=(placement.event_id,), flags=_evidence_flags([placement]))
+
+
+def _r3_inferred(ctx):
+    """R3's Pass - Inferred (D-102): its first confirmed inference source, else None. R3 not configured -> None."""
+    definition = next((r for r in ctx.config.rules if r.id == "R3"), None)
+    sources = definition.parameters.get("inference_sources") if definition is not None else None
+    if not isinstance(sources, list):
+        return None
+    return _inferred(ctx, "R3", sources, "paddles firmly on the chest")
 
 
 def _removal_missing(ctx, shock):
-    header = ctx.coverage.header
-    ends = [e.end for e in ctx.prepared.events]
-    end = header.duration_seconds if header is not None and header.duration_seconds else (max(ends) if ends else None)
+    if _placement(ctx) is None and _r3_inferred(ctx) is None:   # R3 doesn't pass: placement unseen, not inferred
+        return _blocked_by_placement("R6", "the paddles were removed after the shock")
+    end = _recording_end(ctx)
     window = (shock.time, end) if end is not None and end >= shock.time else None
     weak = ctx.missing(REMOVAL, window)
     if LOW_CONFIDENCE_FLAG in weak.flags:
@@ -757,14 +996,24 @@ def _direct(ctx, apical, sternal):
     timestamps = {APICAL: apical.time, STERNAL: sternal.time}
     relation = checks.relation(apical.time, sternal.time, checks.simultaneous_window(ctx))
     if relation == checks.BEFORE:
-        return passed("R8", f"apical paddle placed at {apical.time:g} s, before the sternal at {sternal.time:g} s",
-                      evidence, uses=(apical, sternal), flags=flags, timestamps=timestamps)
+        result = passed("R8", f"apical paddle placed at {apical.time:g} s, before the sternal at {sternal.time:g} s",
+                        evidence, uses=(apical, sternal), flags=flags, timestamps=timestamps)
+        # D-132: the sternal paddle was not placed earlier, from the start of the placement phase to the apical one
+        phase = _placement_phase(ctx)
+        window = (phase[0] if phase is not None and phase[0] <= apical.time else 0.0, apical.time)
+        return _pass_needs("R8", result, [ctx.missing(STERNAL, window)], window, "an earlier sternal placement")
     if relation == checks.SIMULTANEOUS:
         return failed("R8", "simultaneous", f"apical ({apical.time:g} s) and sternal ({sternal.time:g} s) paddles "
                       "placed at the same time", evidence=evidence, uses=(apical, sternal), flags=flags,
                       timestamps=timestamps)
-    return failed("R8", "wrong_order", f"sternal paddle placed at {sternal.time:g} s, before the apical at "
-                  f"{apical.time:g} s", evidence=evidence, uses=(apical, sternal), flags=flags, timestamps=timestamps)
+    # D-128: an earlier apical placement, from the start of the placement phase to the sternal one, may have been missed
+    phase = _placement_phase(ctx)
+    start = phase[0] if phase is not None and phase[0] <= sternal.time else 0.0
+    window = (start, sternal.time)
+    zone = [ctx.missing(APICAL, window), *_region_less(ctx, FIRST_PLACED, window)]
+    return _wrong_place("R8", "wrong_order", zone, window,
+                        f"sternal paddle placed at {sternal.time:g} s, before the apical at {apical.time:g} s",
+                        evidence=evidence, uses=(apical, sternal), flags=flags, timestamps=timestamps)
 
 
 def _one_zone(ctx, name, seen):

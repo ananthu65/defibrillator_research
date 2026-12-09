@@ -4586,3 +4586,1087 @@ Full suite: **702 tests run, all pass, 1 skipped** (no test changes). The demo m
 `methods.md`, `supervisor_briefing.md`, `demo_walkthrough.md`, `output_contract.md`, `diagrams.md`,
 `decision_flow.yaml`, `pathways.md`, `anomalies.md`, `progress.md`, `ai_usage_log.md`; code comments
 in `rules/checks.py` and `rules/engine.py`.
+
+## Audio integration plan and the combined flow (2026-10-20)
+
+Docs only; no code, not committed.
+
+### Decisions recorded (Arnikan)
+- **D-120:** the procedure is one combined flow; audio rules run in the same engine and context.
+- **D-121:** the partial-result convention. It settles the R3/R4/R6 open item of the D-119
+  entry; R3, R4 and R6 are changed in Increment 18.
+- **D-122:** without clear-audio intervals, a missing command is unknown (Unable to Verify,
+  never Fail).
+- **D-123:** one owner per order relation. A new rule S1 owns the remaining relations; one step
+  may break two relations; R5's `preceding_steps` is retired; A7's `depends_on` is removed;
+  `cross_modal_tolerance_seconds` = 1.0 s (placeholder).
+- **D-124:** a command-recognition adapter for raw transcripts, as a fallback. Single-word
+  phrases match exactly only. Unrecognised speech is data, written only under `data/`.
+
+### What was done
+- [audio_integration_plan.md](audio_integration_plan.md):
+  - the shared context additions;
+  - the procedure order as a precedence graph, from the ARTS proposal, NOT clinically approved,
+    with the unknown positions listed;
+  - the relation owners and the order-check method;
+  - each audio rule;
+  - the audio input in two formats, with the adapter;
+  - Increments 18–28;
+  - the combined scenario matrix.
+- **Open questions** OQ-062 to OQ-069: five for the supervisor, three for Sanjeevan.
+- **`upstream_requirements.md`:** clear-audio intervals, the input format, and learner speech as
+  data.
+
+### Tests
+Full suite: **702 tests run, all pass, 1 skipped** (no code changed); the docs test passes; the pipeline command exits with 0.
+
+### Next
+Increment 18 on Arnikan's instruction.
+
+## Audio rules Step 0: re-sync of the approved plan (2026-11-09)
+
+No code. Not committed.
+
+### Git
+- `feature/rule-engine` is merged into `main` (PR #7, `62882f0`).
+- `feature/audio-rules` was created from `origin/main`.
+- The audio plan docs from 2026-10-20 were never committed. They are carried onto the new branch
+  as working-tree changes.
+
+### Findings
+- **The plan is complete:** D-120 to D-124, OQ-062 to OQ-069 and both review additions are
+  present.
+- **No dependency file changed:** no commit on any branch since 2026-10-20; `schemas/`, `audio/`,
+  `pipeline/`, `video/` and `configs/pipeline.yaml` are unchanged.
+- **Audio input:** the pipeline already produces command events through Sanjeevan's
+  `detect_commands`:
+  - 3 commands;
+  - segment-level times, no word timestamps;
+  - confidence `exp(avg_logprob)`;
+  - no clear-audio intervals.
+
+### Plan changes (marked [2026-11-09], awaiting approval)
+- Segment-timed audio comparisons in Increment 18 (`timing_uncertain`).
+- The transcript adapter's input is `TranscriptSegment`, and Increment 19 is deferred until
+  OQ-067.
+- Two scenarios added to the matrix.
+- A proposed new question: charging as a step.
+- Requests for Sanjeevan listed in section 10.
+
+### Tests
+Full suite: **702 tests run, all pass, 1 skipped** (no code changed); the docs test passes; the pipeline command exits with 0.
+
+## Step 0 approved: Sanjeevan's command events are the audio input (D-125, 2026-11-09)
+
+### Decisions (Arnikan)
+- **D-125:**
+  - the input is Sanjeevan's command events (OQ-067 answered, pending his confirmation);
+  - the transcript adapter is deferred (D-124 note); the engine keeps no phrase list;
+  - the single phrase list is `configs/pipeline.yaml` (OQ-069 answered);
+  - OQ-066 moved to Sanjeevan (with the supervisor);
+  - the interval comparison for segment-timed audio, approved for Increment 18;
+  - OQ-070 (charging as a step), new;
+  - six requests to Sanjeevan, the missing commands first.
+
+### Documents updated
+- `audio_integration_plan.md` (sections 6, 6.1, 7, 9 and 10);
+- `decisions.md` (D-124, D-125);
+- `open_questions.md` (OQ-066, OQ-067, OQ-069, OQ-070);
+- `upstream_requirements.md` (the six requests);
+- `progress.md`, `ai_usage_log.md`.
+
+### Tests
+Full suite: **702 tests run, all pass, 1 skipped** (docs only); the docs test passes; the pipeline command exits with 0.
+
+## Increment 18: shared context for the audio rules (2026-11-09)
+
+Not committed. Plan: [audio_integration_plan.md](audio_integration_plan.md) Increment 18.
+
+### What was built
+- **Cross-modal tolerance:** `engine.yaml` `cross_modal_tolerance_seconds` = 1.0 s
+  (placeholder, D-123). `checks.window_between` picks it for audio–video pairs; same-modality
+  pairs keep `simultaneous_window_seconds`.
+- **Segment-timed audio (D-125):** `checks.segment_timed` / `time_bounds`. A command event lies
+  anywhere in its Whisper segment; `metadata.time_basis: word` makes it a point.
+  - `relation_between`: before only when certainly before; overlapping intervals are a tie.
+  - `same_segment`: two commands in one segment are not ordered.
+  - `duration_bounds`, `bounded_time_limit`, `timed_between`: a limit is judged on the shortest
+    and longest possible durations, with Unable to Verify and the flag **`timing_uncertain`** in
+    between.
+- **Audio coverage (D-122):**
+  - a new region `audio` (the six command events) and `coverage_policy.stated_only_regions:
+    [audio]`;
+  - `analyses_run.audio: true` alone gives **unknown**, so a missing command is Unable to Verify;
+  - a stated coverage, or clear-audio intervals (`visibility["region:audio"]`), decides;
+  - audio not run → not covered;
+  - regions may now hold audio events, but each region has one modality;
+  - the context reports the `audio` region.
+- **Partial results (D-121):**
+  - `checks.partly_evaluable` gives Not evaluable because of X, naming the parts checked and
+    citing their evidence; `outcome.not_evaluable` can carry evidence and timestamps.
+  - **R3, R4, R6 without a shock time:** a firm placement, press or removal seen → Not evaluable
+    because of R5, naming it. R3 Fails `missing` when nothing was placed while both zones were
+    visible to the end; R4 Fails `not_pressed` when the paddles were placed and stayed visible to
+    the end with no press. R6 never fails without a shock time. With no firm placement observed,
+    R4 and R6 are Not evaluable because of R3 (corrected after review, see below).
+- **Flags:** **`order_partially_checked`** (used by S1 and A7 later); like `order_not_checked`, it
+  gives an overall Incomplete.
+- **Command anchors:** `oxygen_away`, `stand_clear` and `shock_command`.
+- **Output contract version 14.**
+
+### Behaviour changes in existing results
+1. **R3, R4, R6 without a shock time:** they used to be Not evaluable as a whole. Now they Fail
+   when their own shock-free part shows a mistake (D-121), and otherwise name what was checked.
+2. **A missing audio command:** it used to be "covered" (Fail) whenever `analyses_run.audio` was
+   true. Now it is unknown (Unable to Verify) unless clear-audio intervals or coverage are stated
+   (D-122). No built rule uses audio events yet, so only tests saw this.
+
+The existing tests that used audio commands as examples now state clear audio explicitly. The R3
+and R4 tests for "no shock time" follow D-121.
+
+### Tests (702 → 730)
+- New `tests/test_rule_engine_shared_audio.py` (21 tests):
+  - windows; timing noise near the tolerance (scenario 8);
+  - segment intervals; commands in one segment (scenario 12);
+  - limits on bounds (scenario 13); timing not checked;
+  - the audio region (unknown, not covered, clear intervals);
+  - `partly_evaluable`; the new flags and the overall result;
+  - command anchors; config.
+- R3 (2), R6 (3) and the coverage tests (3 new) cover D-121 and D-122.
+
+Full suite: **730 tests run, all pass, 1 skipped**. The demo matches all seven expected results;
+the pipeline command exits with 0. `rules/` imports nothing from `audio/`, `video/` or `legacy/`.
+Synthetic timelines only.
+
+### Documents updated
+- **Contract and flags:** `output_contract.md` (v14), `anomalies.md`, `rules/render.py`
+  (REPORT_VERSION 14).
+- **Logic:**
+  - `decision_flow.yaml` (P-007, P-017, P-020, P-024, P-025, P-034, P-035, P-036);
+  - `pathways.md` (R3, R4, R6 rows; W-86 to W-88);
+  - `diagrams.md` ((k), (l), (m)).
+- **Status and registers:** `rules_status.md`, `assumptions.md` (A-002), `methods.md`.
+- **Plans:** `audio_integration_plan.md` (Increment 18 built), `implementation_plan.md` (its old
+  audio rows point to the new plan).
+- **Logs:** `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 19 is deferred (D-125). Next is Increment 20, the procedure-order config and loader, on
+Arnikan's "continue".
+
+### Review fix (Arnikan, 2026-11-09)
+Two "no shock time" Fails used one step's mistake as evidence for another (D-119):
+- **R6:** it now never fails `missing` without a shock time. "Removed after the shock" means nothing
+  without a shock, and a shock off screen can't be ruled out. It is Not evaluable because of R5,
+  naming any removal or placement seen.
+- **No firm placement observed (R3's step):** R4 and R6 are Not evaluable because of R3, never
+  `not_pressed` or `missing`, with or without a shock time.
+- **Kept:** R3 `missing` (nothing placed while the zones were visible to the end); R4 `not_pressed`
+  (placed, and the paddles visible to the end with no press).
+- **Code:** a shared helper `_blocked_by_placement`.
+- **Tests:**
+  - R4: no placement with and without a shock time; placed and never pressed;
+  - R6: no placement with a shock time; never failing without one.
+
+  The R6 "removal missing" tests now include a placement in their fixtures.
+- **Docs:** `decision_flow.yaml` (P-034, P-036), `pathways.md` (P-034, P-036, W-86), `rules_status.md`,
+  `diagrams.md` ((k), (m)), the D-121 note, `output_contract.md` (the v14 row).
+- **Results:** full suite **732 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Check before Increment 20: R3's inferred pass (Arnikan, 2026-11-09)
+With the shock on screen and no placement seen:
+- **Before the fix:** R3 Pass – Inferred, R4 Pass – Inferred, R6 Pass when a removal was seen.
+  But with no removal, R6 gave **Not evaluable because of R3**, although R3 passed. The previous
+  R6 test used an R6-only config with no R3, so it never exercised R3's inference.
+- **Fix:** "Not evaluable because of R3" now applies only when R3 doesn't pass: no firm
+  placement seen, and none of R3's configured inference sources confirmed (`_r3_inferred`).
+  Otherwise R6 is judged normally against the shock time. R4 got the same guard, for a config
+  where R4 can't infer but R3 can.
+- **Tests:** R3, R4 and R6 together with the shock on screen and no placement:
+  - R3 and R4 inferred;
+  - R6 with a removal → Pass; absent while visible → `missing`; not visible → Unable to Verify;
+  - R3 without inference → R4 and R6 Not evaluable because of R3.
+- **Docs:** `decision_flow.yaml` (P-034, P-036), `pathways.md` (P-034, P-036, W-86),
+  `rules_status.md`, the D-121 note, `output_contract.md`.
+- **Results:** full suite **737 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+## Increment 20: procedure-order config and loader (2026-11-09)
+
+Not committed.
+
+### Before it: the Increment 18 fix (committed `69147d4`)
+"Not evaluable because of R3" for R4 and R6 now applies only when R3 doesn't pass. With the shock on
+screen, R3's inferred pass lets R4 keep its inferred pass and R6 be judged normally (see the entry
+above).
+
+### What was built
+- **`configs/rule_engine/procedure_order.yaml`**, NOT clinically approved (OQ-062):
+  - 14 steps, each with its events (`R2A`, `PLACE` and `R2B` derived from the paddle order,
+    D-118);
+  - the proposal's chains, with A5 before R4 marked `confirm`;
+  - the unknown pairs (A1–A5 against gel, the paddles and firm placement);
+  - interchangeable groups (none yet);
+  - owners: R1, R2, R3, R4, R6, A1–A5 and R7 for the relations they already check; A7 for the
+    other audio pairs; S1 by default.
+- **`rules/procedure.py`** (`load_procedure_order`, `ProcedureOrder`, `Step`, `Relation`):
+  - checks the events and the one-modality rule;
+  - takes the transitive closure and refuses a cycle, naming it;
+  - drops pairs inside interchangeable groups;
+  - refuses unknown pairs that the chains order;
+  - gives every relation exactly one owner (a pair claimed twice, or not a relation, is an error).
+- **The catalogue** loads it (`RuleEngineConfig.procedure_order`; `rules.yaml` and the demo copy
+  link it).
+- **Result:** 60 relations: S1 31, A7 14, R2 3, R4 2, A4 2, and one each for R1, R3, R6, R7 and
+  A1, A2, A3, A5. No rule reads them yet, so no result changes.
+
+### Tests (737 → 758)
+New `tests/test_rule_engine_procedure_order.py` (21):
+- the repository order: a draft; the proposal chains; A5 before R4 awaiting confirmation; one
+  owner each; the existing rules' relations; A7's audio scope; unknown pairs unordered; derived
+  steps; every owner in `rules.yaml` or the planned S1;
+- validation: a cycle named; an unknown step; non-canonical or mixed-modality events; an unknown
+  derived kind; two owners; an owned non-relation; an invalid owner ID; an unknown pair that the
+  chains order; an interchangeable group; exact keys;
+- a bad order stops the catalogue from loading.
+
+Full suite: **758 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-039, stage `configuration`), `pathways.md` (P-039, W-89);
+- `methods.md`, `rules_status.md`, `audio_integration_plan.md` (Increment 20 built);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 21 (A1, A3) on Arnikan's "continue".
+
+## Procedure order: config-only path for the complete order; testing practice (2026-11-10)
+
+Increment 20 was committed (`6e8328b`) and pushed.
+
+### Status of the order
+Arnikan has asked the medical supervisor for the complete order. Until it arrives, the config holds
+only what the proposal states, and the rest stays "unknown" and unchecked. This is noted in OQ-062
+and in the plan.
+
+### Adaptability check (applying the complete order = editing `procedure_order.yaml` only)
+- **Unowned relations:** a relation without an explicit owner already goes to A7 between audio
+  steps, otherwise to S1. New relations need no owner entries, and the explicit owners stay.
+  Interchangeable groups were already config only.
+- **Fixed:** "unknown" was only a group (steps × relative_to), so resolving one pair meant
+  splitting a group. Pairs can now be listed one by one (`{pairs, question}`).
+- **Error message:** for a pair still marked unknown, it now says the pair may be ordered "through
+  other relations". "A1 before PLACE" also orders A1 before R2B and R3, so those pairs must leave
+  `unknown` too.
+- **How-to:** in the plan, section 11.
+- **Tests (3):**
+  - a copy with every unknown pair resolved, by an example interleaving for the test only, loads;
+    every former unknown pair is ordered and owned by S1, the order is total, and the explicit
+    owners are kept;
+  - a single pair resolved together with the pairs it implies;
+  - a new relation still marked unknown is refused.
+
+### S1 and implied relations (report only, OQ-071)
+- **Option A (proposed):** S1 owns only relations not implied by the other rules' relations. This
+  leaves 21 of its 31. Most still mix another rule's relation with S1's own direct ones (gel after
+  firm placement would fail R1 and S1).
+- **Option B:** also drop the relations implied through S1's own direct ones. This leaves 3:
+  PLACE→R3, R6→R7, A5→R4.
+
+The loader is unchanged.
+
+### Testing practice
+Recorded in `methods.md`: tests of how rules interact use the full `rules.yaml`. Applied from
+Increment 21 on.
+
+### Documents updated
+`open_questions.md` (OQ-062 status, OQ-071), `audio_integration_plan.md` (status, section 11),
+`procedure_order.yaml` (comment), `decision_flow.yaml` (P-039), `methods.md`, `progress.md`,
+`ai_usage_log.md`.
+
+### Tests
+Full suite: **761 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+## Increment 21: A1 oxygen away and A3 all stand clear (2026-11-10)
+
+Not committed.
+
+### What was built
+`rules/audio_rules.py` (P-040). A1 and A3 share `_before_shock`; each owns "command before the
+shock" (D-123). Commands are Sanjeevan's events (D-125), compared as Whisper segments.
+- **With a shock time:**
+  - a command not certainly after the shock → Pass; a tie (within the cross-modal tolerance, or a
+    segment overlapping the shock) counts;
+  - commands only after the shock → `after_shock`;
+  - no command → `missing` only within clear-audio intervals from the start to the shock (D-122);
+    otherwise Unable to Verify;
+  - low confidence → never Fail.
+- **Without a shock time (D-121):** a command seen → Not evaluable because of R5, naming it; no
+  command with the audio clear throughout → `missing`; otherwise Not evaluable because of R5.
+- **Timing:** new null limit records `oxygen_away_before_shock_seconds` and
+  `stand_clear_before_shock_seconds` (`rules.yaml` and the demo copy). Unset → timing not checked;
+  an approved "no limit" passes fully. An approved number is refused as engine_error, because the
+  brief defines no failure code for it (no clinical value or code invented).
+- **Demo config:** A1 and A3 are approved, as built rules. The scenarios have no audio, so they
+  give Unable to Verify (or Not evaluable without a shock); no overall result changed.
+
+### Tests (761 → 780)
+New `tests/test_rule_engine_a1_a3.py` (19 tests, each case for both rules), using the **full
+`rules.yaml`** (the new testing practice):
+- before the shock; the overall result Incomplete; a segment overlapping the shock; within the
+  tolerance after it; only after (`after_shock`); any occurrence counts;
+- missing with clear audio (`missing`), without intervals, with unclear audio, not analysed (Unable
+  to Verify);
+- low confidence; without a shock time (a command seen, missing with clear audio, missing without
+  clear audio, two shocks);
+- the time limit (approved "no limit"; a numeric limit refused);
+- pending by default; the owned relations.
+
+Full suite: **780 tests run, all pass, 1 skipped**; the docs test passes (its failure-code search now also finds a code raised by a helper shared by several rules, `failed(rule_id, ...)`); the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-040), `pathways.md` (P-040, W-90), `diagrams.md` ((p));
+- `anomalies.md`, `output_contract.md` (`missing` and `after_shock` built for A1 and A3; version
+  unchanged), `rules_status.md`;
+- `demo_walkthrough.md`, `audio_integration_plan.md` (Increment 21 built);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 22 (A2, A4) on Arnikan's "continue".
+
+## The lecturer's ground-truth order; S1 option B (2026-11-24)
+
+Increment 21 was committed (`31c4fd5`) and pushed. This change is not committed.
+
+### Decisions (Arnikan)
+- **D-126** (answers OQ-071, option B): S1 owns only relations no other relation implies.
+- **D-127** (answers OQ-070): the interim order from the lecturer's ground-truth video. It adds two
+  optional steps and makes the gel phase interchangeable. It is NOT clinically approved (OQ-062).
+
+### What changed
+- **Loader (`rules/procedure.py`), the only code change:**
+  - a default-owned relation with an intermediate step gets no owner (`Relation.implied`);
+  - steps accept `optional: true`.
+- **The order (`procedure_order.yaml`), config only, following plan section 11:**
+  - **Chains:** A1 → A3 → A2 → CHARGE → R1 → A4 → R2A → PLACE → R2B → R3 → R4 → R5 → R6 → R7;
+    CHARGE → GELCMD → A4; A4 → A5; A5 → R4 (`confirm`).
+  - **Interchangeable:** [R1, GELCMD].
+  - **Unknown:** A5 against R2A, PLACE, R2B and R3 (OQ-075).
+  - **Approval:** stays null; the source is recorded.
+- **Vocabulary (additive, existing entries unchanged):** `charging_command` and
+  `gel_announcement_command` (audio, provisional, placeholder labels). `engine.yaml` adds them to the
+  audio region and to the expected counts (unlimited, placeholder).
+
+### Relation changes (old proposal order → interim order)
+- **The reversal:** A2→A3 (A7) is gone, and A3→A2 (A7) replaces it.
+- **Changed owner: 29 relations, all from S1 to no owner (implied, D-126):**
+  - A1→R4, A1→R6, A3→R4, A3→R6, A2→R4, A2→R6;
+  - R1→R2B, R1→R3, R1→R4, R1→R5, R1→R6, R1→R7;
+  - A4→R4, A4→R6, A5→R6;
+  - R2A→R3, R2A→R4, R2A→R5, R2A→R6, R2A→R7;
+  - PLACE→R3, PLACE→R4, PLACE→R5, PLACE→R6, PLACE→R7;
+  - R3→R6, R3→R7, R4→R6, R4→R7.
+- **New relations (56):** the old unknown pairs, now ordered, and the two optional steps.
+  - A7: 14 (the pairs with CHARGE or GELCMD, plus A3→A2);
+  - S1: 4 (CHARGE→R1, R1→A4, A4→R2A, R2B→R3);
+  - no owner: 38.
+- **Unchanged:** the explicit owners (R1, R2, R3, R4, R6, A1–A5, R7) keep exactly their relations.
+- **Totals:** 115 relations. A7 owns 27 and S1 owns 6; the rules that already check them own 15;
+  67 are implied and have no owner.
+- **S1's 6:** charging → gel phase (CHARGE→R1), gel phase → stop (R1→A4), stop → first paddle taken (A4→R2A), second paddle taken → both firmly on the chest (R2B→R3), shock command → buttons (A5→R4, pending confirmation), removal → restart (R6→R7).
+- **No code change was needed for the order itself.**
+
+### Open questions
+- **Added:** OQ-072 (is charging compulsory: A9?), OQ-073 (is "applying gel" compulsory?), OQ-074
+  (`charging_sound` as evidence), OQ-075 (A5 required, and where?), OQ-076 (A8's end event: start or
+  shock), OQ-077 (strictness of the opening order).
+- **Answered:** OQ-070, OQ-071.
+- **Updated:** OQ-062 (the order's status).
+
+### Upstream
+The lecturer's phrases and candidate variants are in `upstream_requirements.md`, marked proposed for
+supervisor approval. Single words need exact matching.
+
+### Tests (780 → 785)
+- `tests/test_rule_engine_procedure_order.py` was rewritten for the interim order and D-126:
+  - the lecturer's sequence; the interchangeable gel phase; the optional steps; A5's kept and
+    unknown pairs;
+  - S1's 6, with no S1 relation having an intermediate step, and implied relations with no owner;
+  - the config-only path, adapted to the new unknown pairs.
+- The vocabulary and coverage tests list the two new commands.
+
+Results: full suite **785 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decisions.md` (D-126, D-127), `open_questions.md`, `upstream_requirements.md`;
+- `audio_integration_plan.md` (sections 2 and 3, A8 row, Increment 25);
+- `decision_flow.yaml` (P-039), `pathways.md` (P-039, W-89), `rules_status.md`, `methods.md`;
+- `progress.md`, `ai_usage_log.md`.
+
+## The shocking actions corrected; procedure.md (2026-11-24)
+
+The order update was committed (`9414ac2`) and pushed. This change is not committed.
+
+### Correction (Arnikan): the shocking actions are one video sequence
+First paddle taken → first paddle firmly on the chest → second paddle taken → both firmly on the
+chest → both buttons pressed (may be Pass – Inferred, D-102) → shock on the screen (LS) → paddles
+removed. This matches the existing R2A → PLACE → R2B → R3 → R4 → R5 → R6 chain.
+- **Removed:** the suggested relation A5 → R4 (it was S1's, pending confirmation; the lecturer gave
+  no shock command).
+- **Added:** chain A5 → R5 (A5's own rule, from the proposal). It was implied only through A5 → R4
+  before, so it had to be stated once A5 → R4 went. A4 → A5 (A7) is kept.
+- **Unknown (OQ-075):** A5 against R2A, PLACE, R2B, R3 and now R4.
+- **Relation and owner changes:**
+  - gone: A5→R4 (S1);
+  - no other relation changed owner, and none is new (A5→R5 was already A5's);
+  - totals: 114 relations; A7 27, **S1 5**, the existing rules 15, and 67 implied with no owner.
+- **S1's 5:** charging → gel phase (CHARGE→R1), gel phase → stop (R1→A4), stop → first paddle taken (A4→R2A), second paddle taken → both firmly on the chest (R2B→R3), removal → restart (R6→R7).
+
+### procedure.md
+[procedure.md](procedure.md) is the single reference for the procedure:
+- source and status;
+- a numbered step table: evidence, canonical events, rule, compulsory or optional, best camera
+  angle, whether it can be inferred, open questions;
+- the shock command in a separate "position unknown" table;
+- a Mermaid flowchart (also diagrams.md (q)): audio and video styles, optional steps dashed, the
+  gel phase grouped, inferable steps marked, A5 off the main line;
+- the open questions OQ-062 and OQ-072 to OQ-077.
+
+A new docs test, ProcedureDocMatchesOrder (4 tests), fails if procedure.md and
+`procedure_order.yaml` differ:
+- the same steps, each once;
+- consecutive rows ordered by the config, one number for an interchangeable group;
+- no later row ordered before an earlier one;
+- the same unknown-position steps and optional steps.
+
+Checked: swapping two steps in the doc, or dropping the A5 row, makes it fail. Plan section 11 gains
+the step "update procedure.md".
+
+### Not done: section 4 of the request
+The message was cut off at "Under option B, an implied ..."; waiting for the full text.
+
+### Tests (785 → 789)
+- the order tests for A5's relations and S1's 5;
+- ProcedureDocMatchesOrder (4 new).
+
+Results: full suite **789 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `procedure.md` (new), `diagrams.md` ((q));
+- `audio_integration_plan.md` (current order, D-126 note, section 11);
+- `decisions.md` (D-126, D-127), `open_questions.md` (OQ-062, OQ-071, OQ-075);
+- `pathways.md` (P-039, W-89), `decision_flow.yaml` (P-039);
+- `progress.md`, `ai_usage_log.md`.
+
+## S1: open question on implied relations across unseen steps (2026-11-24)
+
+`procedure.md` and the A5 correction were committed (`378a7c4`) and pushed.
+
+Docs only:
+- **OQ-078 (Arnikan):** under option B, an implied relation is judged only through the relations
+  that imply it, so it is never judged when an intermediate step is missing or unseen. Example: the
+  gel phase unseen, "charging" said after "stop", caught by no rule.
+- **Proposed for Increment 27:** S1 derives its relations per recording from the observed steps (the
+  transitive reduction restricted to them, minus other rules' relations).
+- **Plan:** added to the Increment 27 row, and scenario 14 added to the Increment 28 matrix.
+
+## Increment 22: A2 continue compressions and A4 stop CPR (2026-11-24)
+
+OQ-078 was committed (`17471d1`) and pushed. This increment is not committed.
+
+### What was built
+`rules/audio_rules.py` (P-041), under the current order (procedure.md):
+- **A2** owns "continue before the shock":
+  - a continue not certainly after the shock → Pass;
+  - only an unresolved continue/resume (its segment overlaps the shock) → Unable to Verify;
+  - continue only certainly after the shock → `wrong_stage`;
+  - none → `missing` only within clear-audio intervals (D-122);
+  - without a shock time → Not evaluable because of R5, naming the command, or `missing` with
+    clear audio (D-121).
+- **A4** owns "continue before stop" (D-027) and "stop before the shock":
+  - stops only certainly after the shock → `after_shock`;
+  - continue only certainly after every stop → `wrong_order`, with or without a shock time (its own
+    evidence);
+  - no continue observed, or only unresolved ones → Not evaluable because of A2, naming the stop;
+  - stop and continue in one segment → Pass, flagged `order_partially_checked`;
+  - in order → Pass, with the stop-to-shock limit unset (timing not checked); an approved number is
+    refused as engine_error.
+- **Command resolution follows D-125 (`rules/context.py`):** a continue/resume phrase is resolved only
+  when its whole segment is certainly before or after the shock, beyond the cross-modal tolerance
+  (1.0 s). Otherwise it stays unresolved.
+  - **Behaviour change:** before, the segment start and the 0.5 s window decided. A segment
+    overlapping the shock could be called "continue", and a command 0.6 s after the shock was
+    resolved to "start"; now it stays unresolved.
+  - Context tests updated (the window cases, plus a new overlapping-segment test). An excluded
+    (low-confidence) command has no metadata; `segment_timed` now allows for that.
+- **Demo config:** A2 and A4 approved. No audio in the scenarios: Unable to Verify, or Not
+  evaluable without a shock; no overall result changed.
+
+### Tests (790 → 815)
+- New `tests/test_rule_engine_a2_a4.py` (25 tests, full `rules.yaml`):
+  - A2 with and without a shock time (resolved resume, overlapping resume, `wrong_stage`, resume
+    after the shock as the restart, missing, low confidence);
+  - A4 (in order, `wrong_order` with and without a shock time, `after_shock`, a tie with the shock,
+    one segment, no continue, only an unresolved resume, missing);
+  - limits; ownership; pending by default.
+- Context: 1 new resolution test.
+
+Results: full suite **815 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-011, P-041), `pathways.md` (P-011, P-041, W-91), `diagrams.md` ((r));
+- `anomalies.md`, `output_contract.md` (`wrong_stage` built; `missing`, `after_shock`, `wrong_order`
+  built for A4; version unchanged), `rules_status.md`;
+- `decisions.md` (D-125 note), `demo_walkthrough.md`, `audio_integration_plan.md` (Increment 22
+  built);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 23 (A5) on Arnikan's "continue".
+
+### Review of Increment 22 (Arnikan, 2026-11-24)
+- **Confirmed:** with no continue observed and the stop certainly after the shock, A4 fails
+  `after_shock` (D-121), not "Not evaluable because of A2". The code already did this; a test now
+  pins it.
+- **Resolution change approved.** Its consequence is recorded in `upstream_requirements.md` and
+  `rules_status.md`: while continue, resume and start are merged into one detected command, a
+  restart said within about 1.0 s of the shock is unresolved, so R7/A6 gives Unable to Verify even
+  when correct. "A separate start command" and "word timestamps" are now the top-priority requests
+  to Sanjeevan.
+- **Results:** full suite **816 tests run, all pass, 1 skipped**; the docs test passes; the demo
+  matches all seven expected results; the pipeline command exits with 0.
+
+## Increment 23: A5 the verbal shock command (2026-11-24)
+
+Increment 22 was committed (`777da42`) and pushed. This increment is not committed.
+
+### What was built
+`rules/audio_rules.py` (P-042). A5 owns only "shock command before or at the shock" (A5 → R5).
+Its place among the shocking actions stays unknown (OQ-075), and A4 → A5 stays with A7.
+- **Presence:** with the tolerance unset (`shock_command_tolerance_seconds` null), only presence is
+  judged. A command within the cross-modal tie of the shock is "at" it. Before or after, beyond the
+  tie, it passes with timing not checked. `after_shock` comes only with an approved tolerance; an
+  approved number is refused as engine_error.
+- **Missing:** `missing` only with clear audio throughout (D-122). Without a shock time, Not
+  evaluable because of R5, or `missing` with clear audio (D-121).
+- **Never affects R5:** a test shows R5 is the same with or without a shock command, and when A5
+  fails.
+- **Pending in `rules.yaml` and held back in the demo config** (not approved), so a lecturer-like
+  scenario without a shock command doesn't fail. The demo test lists A5 as held back, with OQ-075.
+
+### Tests (816 → 831)
+New `tests/test_rule_engine_a5.py` (15 tests, full `rules.yaml`):
+- before, at (overlap and tolerance) and after the shock; a command at the shock preferred;
+- missing (clear audio, no intervals, not analysed, partly clear); low confidence; without a shock
+  time;
+- the limits;
+- R5 independence;
+- pending; held back in the demo; ownership.
+
+Results: full suite **831 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-042), `pathways.md` (P-042, W-92), `diagrams.md` ((s));
+- `anomalies.md`, `output_contract.md` (`missing` built for A5; version unchanged), `rules_status.md`;
+- `demo_walkthrough.md`, `audio_integration_plan.md` (Increment 23 built);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 24 (R7/A6) on Arnikan's "continue".
+
+### Review fix (Arnikan, 2026-11-24): A5 after the shock is an order mistake
+- **The fix:** a shock command only certainly after the shock (beyond the cross-modal tie) now fails
+  `after_shock`. That is an order mistake on A5's own relation (A5 → R5), like A1 and A3. The plan
+  had treated it as a timing question.
+- **Unchanged:** only "how long before the shock" depends on `shock_command_tolerance_seconds`
+  (still null, so timing not checked). Any one occurrence before or at the shock still satisfies
+  A5.
+- **Tests:** after the shock → `after_shock`; any occurrence before or at the shock satisfies A5;
+  how long before → timing not checked (the closest command before the shock is used).
+- **Docs:** the plan row, P-042, W-92, diagram (s), the output contract (`after_shock` built for A5),
+  anomalies, rules_status.
+- **Upstream:** "shock delivered" and "no shock advised" must not be detected as the shock command.
+
+- **Results:** full suite **832 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+## Increment 24: R7/A6 restart compressions after the shock (2026-11-24)
+
+The Increment 23 review fix was committed (`55b0a90`) and pushed. This increment is not committed.
+
+### What was built
+`rules/audio_rules.py` (P-043): one check, reported under R7 and again under A6 (A6 is `same_as`
+R7, D-044).
+- **Ownership:** R7 owns only "shock before the restart" (R5 → R7, D-123). "Removal before the
+  restart" (R6 → R7) stays with S1.
+- **Shock time:** from the screen only (D-093), with no removal fallback (D-115).
+- **Restart after the shock** (a start, or a resume resolved after the shock, not certainly before
+  it) → Pass. It is timed from the shock on the shortest and longest possible durations (D-125).
+  With `shock_to_compressions_seconds` null, the timing is not checked; `too_late` comes only once a
+  limit is approved; a straddled limit gives `timing_uncertain`.
+- **Start only before the shock** → `before_shock` (D-053, ineligible starts).
+- **A continue/resume unresolved near the shock** → Unable to Verify. The reason names the likely
+  cause: the detector merges continue, resume and start into one command, and a command carries
+  its whole Whisper segment, not its word time. With such a command, an early start never gives
+  `before_shock`: the unresolved command may have been the restart.
+- **Missing:** `missing` only with clear audio from the shock to the end of the recording
+  (D-122). Without a shock time, Not evaluable because of R5 naming what was seen, or `missing`
+  with clear audio throughout (D-121).
+- **Fix in `checks.bounded_time_limit`:** an approved `no_limit` (value null) is returned as
+  checked instead of being compared with None.
+- **Demo:** R7 and A6 are approved in the demo config. The demo test now treats a `same_as` entry
+  as following its target. The scenarios have no audio, so R7/A6 give Unable to Verify (Not
+  evaluable because of R5 without a shock); all seven still match.
+- **Docs test:** it also finds failure codes passed to a shared check (`code="too_late"`).
+
+### Tests (832 → 848)
+New `tests/test_rule_engine_r7.py` (16 tests, full `rules.yaml`):
+- after the shock under both IDs with the same reason; a resolved resume; a tie at the shock;
+- an unresolved resume naming the likely cause; `before_shock`; an early plus a late start; an
+  early start plus an unresolved resume (Unable, never `before_shock`);
+- missing (clear audio, partly clear, no intervals, not analysed); low confidence;
+- a 5 s limit: within, `too_late`, `timing_uncertain`; an approved no limit;
+- no shock time (start or resume seen; a removal is never the shock time; missing with clear audio);
+- ownership (R5 → R7 only; R6 → R7 is S1's); pending in `rules.yaml`.
+
+Results: full suite **848 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-043), `pathways.md` (P-043, W-93), `diagrams.md` ((t));
+- `anomalies.md`, `output_contract.md` (`before_shock` built; `missing` and `too_late` built for
+  R7/A6; version unchanged), `rules_status.md`;
+- `demo_walkthrough.md`, `audio_integration_plan.md` (Increment 24 built; R5 → R7 owned; a note on
+  row 25 to move the context's restart anchor to segment bounds);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 25 (A8) on Arnikan's "continue".
+
+### Review fix (Arnikan, 2026-11-24): `before_shock` needs clear post-shock audio
+- **The fix:** `before_shock` now needs the same condition as `missing`: the audio clear from the
+  shock to the end of the recording (D-122). A start heard only before the shock, with the audio
+  after it unclear (or a low-confidence command), is Unable to Verify: the restart may have been
+  said but not heard. Before, R7 failed `before_shock` without looking at the post-shock audio.
+  The proposal also fails only when the restart is absent "from a sufficiently clear post-shock
+  audio segment".
+- **Tests (848 → 850):** start before the shock × post-shock audio clear / clear only to the shock /
+  partly clear / no intervals; an early start with a low-confidence restart.
+- **Docs:** P-043, W-93, diagram (t), anomalies, the output contract, rules_status.
+
+## Increment 25: A8 the pre-shock pause (2026-11-24)
+
+Increment 24, with the `before_shock` fix, was committed (`ea8f7c1`) and pushed. This increment is
+not committed.
+
+### What was built
+- **One restart picker** (`rules/context.py` `_start_anchor`, P-012): moved to segment timing
+  (D-125). A start counts unless its whole segment is certainly before the shock, beyond the
+  cross-modal tolerance; a segment overlapping the shock is a tie and counts. R7 now reads this
+  anchor (`_restart`), so R7/A6 and A8 always judge the same restart. R7's 18 tests are unchanged
+  and pass, so its results don't change. One context test changed: a start exactly at the shock
+  was ineligible under the old point rule; it is now a tie and counts, as R7 already judged it.
+- **A8** (`rules/audio_rules.py`, P-044):
+  - the pause from the stop (not after the shock, and not followed by continue before the shock)
+    to its end, within `pre_shock_pause_seconds` (5 s, approved), on the shortest and longest
+    possible pause (D-125): Pass, Fail `pre_shock_pause`, or Unable to Verify (`timing_uncertain`);
+  - the end event is `parameters.end_event` in `rules.yaml`: `start` (the restart, as approved;
+    the default) or `shock` (the shock on the screen, never the removal). Anything else is an
+    engine_error (OQ-076);
+  - missing references (D-121): no shock time → Not evaluable because of R5; no stop → because of
+    A4; no restart → because of R7 (with the likely cause for an unresolved command).
+- **Docs-test fix:** the Increment 24 search for codes passed to a shared check (`code="..."`)
+  held a stray control character instead of the regex word boundary, so it matched nothing (`too_late` was found
+  through R6). Fixed; it now finds `pre_shock_pause` and R7's `too_late`.
+- **Config:** `rules.yaml` A8 `parameters: {end_event: start}` (pending). **[Review, 2026-11-24]**
+  A8 is held back in the demo config until OQ-076 is answered (as A5 for OQ-075), and the demo test
+  lists it as held back. The lecturer-like table is in OQ-076 as evidence for the supervisor.
+
+### The effect of OQ-076 (synthetic lecturer-like timeline)
+Stop 10–11 s → paddles taken 11.5 and 12 s → firmly on the chest 13 s → shock 14 s → removal 15 s →
+start 17–18 s:
+- `end_event: start`: 6 to 8 s → **Fail `pre_shock_pause`**;
+- `end_event: shock`: 3 to 4 s → **Pass**.
+
+### Tests (850 → 863)
+New `tests/test_rule_engine_a8.py` (13 tests, full `rules.yaml`): 4.9, 5.0 and 5.1 s; segment
+bounds within, over and uncertain; the lecturer-like timeline under each end event; the default;
+an unknown end event; no restart needed with `end_event: shock`; no shock time under both end
+events (the removal never the shock time); no stop (four cases); no restart (three cases); the same
+restart as R7 (three cases); the stop after the last continue; stop and continue in one segment;
+pending. The context test above was updated.
+
+Results: full suite **863 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-044; P-012 on segment timing), `pathways.md` (P-044, W-94),
+  `diagrams.md` ((u); (e2) on segment timing);
+- `anomalies.md`, `output_contract.md` (`pre_shock_pause` built; version unchanged),
+  `rules_status.md`;
+- `demo_walkthrough.md`, `audio_integration_plan.md` (Increment 25 built);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 26 (A7 on its own pairs) on Arnikan's "continue".
+
+## Increment 26: A7 the order of the audio commands; R5's preceding steps retired (2026-11-24)
+
+Increment 25 was committed (`c784bc6`) with A8 held back in the demo until OQ-076, and pushed. This
+increment is not committed.
+
+### What was built
+- **A7** (`rules/audio_rules.py`, P-045): judges only the audio–audio relations it owns in
+  `procedure_order.yaml` (D-123); A2 → A4 stays A4's. The method of plan section 4:
+  - the minimum set of misplaced commands, searched over kept sets from the largest down, with a
+    topological sweep taking each step's earliest occurrence not certainly before its kept
+    predecessors (any occurrence in the right place counts; a tie or one segment is not ordered,
+    D-125);
+  - a step in every minimum solution is named misplaced; steps in some but not all are one
+    ordering mistake between them; one `wrong_order` Fail either way;
+  - missing commands are left out; optional steps (charging, "applying gel") are checked only if
+    said, never missing;
+  - unseen commands (a required step not heard with unclear audio, low confidence, an unresolved
+    continue/resume) are left out and flag `order_partially_checked`. A low-confidence or
+    unresolved command is tried as a free extra occurrence: if it could remove the misplacement,
+    the result is Unable to Verify, never Fail;
+  - a Fail also needs the audio clear throughout the recording (D-122): otherwise a correctly
+    placed occurrence may have been said but not heard → Unable to Verify;
+  - fewer than two commands heard → Unable to Verify (no flag: nothing was checked).
+- **A7's `depends_on` removed** in `rules.yaml` and the demo config (D-123). A7 is approved in the
+  demo config; the scenarios have no audio, so it is Unable to Verify there.
+- **R5's `preceding_steps` retired** (`rules/video_rules.py`, D-123): R5 judges only the shock
+  indication. A leftover `preceding_steps` parameter is an engine_error. OQ-013 is closed
+  (superseded by D-123); D-100 is marked superseded in part.
+
+### R5 on the demo scenarios, before and after
+| Scenario | Before | After |
+|---|---|---|
+| 1 correct procedure | Pass, `order_not_checked` | Pass |
+| 2 parallel placement | Pass, `order_not_checked` | Pass |
+| 3 gel after placement | Pass, `order_not_checked` | Pass |
+| 4 screen not in view | Unable to Verify | Unable to Verify (unchanged) |
+| 5 low-confidence removal | Pass, `order_not_checked` | Pass |
+| 6 removed before the shock | Pass, `order_not_checked` | Pass |
+| 7 real catalogue | pending | pending (unchanged) |
+
+The only change is the flag: R5 no longer checks an order, so it no longer says the order was not
+checked. The overall results stay the same (scenarios 1 and 5 are still Incomplete, because of R1's
+and R6's unset time limits); "order not checked for R5" is no longer in their Incomplete list.
+
+### Tests (863 → 879)
+- New `tests/test_rule_engine_a7.py` (18 tests, full `rules.yaml`): the lecturer-like sequence; one
+  swapped pair (one mistake naming both); a repeated command; an optional step out of place;
+  optional steps not said; a missing required step; one misplaced step among many; a tie;
+  ownership (only A7's relations; stop before continue judged once, by A4); no `depends_on`; fewer
+  than two commands; one segment; unclear audio (Pass flagged, misplacement Unable); a
+  low-confidence and an unresolved command that could be in the right place; pending.
+- `tests/test_rule_engine_r5.py`: the `preceding_steps` tests replaced (a clean Pass; R5 never judges
+  the order before the shock; a leftover `preceding_steps` is an engine_error).
+- `tests/test_rule_engine_config.py`: A7 has no `depends_on`; R5 has no parameters.
+
+Results: full suite **879 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-045; P-033 without preceding steps; P-039), `pathways.md` (P-045, W-95,
+  P-039), `diagrams.md` ((v));
+- `anomalies.md`, `output_contract.md` (`wrong_order` built for A7, no longer R5's; version
+  unchanged), `rules_status.md`;
+- `open_questions.md` (OQ-013 closed), `decisions.md` (D-100 superseded in part);
+- `demo_walkthrough.md`, `demo/scenarios/scenarios.yaml` (text only), `audio_integration_plan.md`
+  (Increment 26 built; the ownership table);
+- `procedure_order.yaml` and `rules/procedure.py` comments (A7 reads the order);
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 27 (S1 Procedure order) on Arnikan's "continue".
+
+### Review (Arnikan, 2026-11-24): D-128, wrong-place Fails need clear evidence
+- **The decision (D-128):** a wrong-order or wrong-time Fail claims the step was observed in a wrong
+  place and was not done in the right place. The second claim is an absence, so it needs clear
+  evidence over the window where a correctly placed occurrence would have had to be; otherwise
+  Unable to Verify. Recorded in `decisions.md` and the agent brief's decision policy; the R7
+  `before_shock` fix (Increment 24 review) is the first case.
+- **Applied to the audio rules** through one helper, `_wrong_place`, which asks the same question as
+  `missing` over the window (clear audio, no low-confidence command):
+  - A1, A3, A5 `after_shock` and A2 `wrong_stage`: from the start of the recording to the shock;
+  - A4 `after_shock`: from the first continue (or the recording start) to the shock;
+  - A4 `wrong_order`: from the continue to the shock (the recording end without a shock time);
+  - A7: replaces "the audio clear throughout the recording": for each command reported, from its
+    latest observed required predecessor to its earliest observed required successor.
+- **Tests (879 → 890):** new `tests/test_rule_engine_d128.py` (10 tests: each rule's wrong-place
+  command × window clear / unclear, including R7 `before_shock` as the first case); the A7 test of
+  unclear audio split into a Pass test and a window test. The docs test also finds codes passed to
+  `_wrong_place`.
+- **Also fixed:** a stale R5 table in `pathways.md` (P-033 still listed the retired preceding steps)
+  and W-60, withdrawn.
+
+### Audit: video wrong-place Fails against D-128 (report only, no code change)
+| Fail | Could a correct occurrence be missed? | Visibility required now? |
+|---|---|---|
+| R1 `after_placement` | Yes: gel applied before the placement while the gel zones (or the chest) were out of view | **No** |
+| R2 `taken_before_first_placed` | Yes: an earlier firm placement of the first paddle while its zone was out of view, before the other was taken | **No** |
+| R3 `placed_after_shock` | Yes: a firm placement before the shock while the placement zones were out of view | **No** (R3 `missing` does check it, D-106) |
+| R4 `before_placement` | Yes: a valid press between the placement and the shock while the paddles were out of view | **No** (R4 `not_pressed` does check it, D-108) |
+| R6 `removed_before_shock` (removal tag) | No: the removal before the shock is seen directly; R6's requirement is not a missing removal | not needed |
+| R6 `removed_before_shock` (derived episode) | Yes: a re-placement after the exit while the zone was out of view ("no placement on at the shock" is an absence) | **No** |
+| R8 `wrong_order` | Yes: an earlier apical placement while the apical zone was out of view, before the sternal placement | **No** |
+| R6 `too_late`, R1 `outside_time_period` (timing) | Yes, once a limit is approved: a removal (or application) within the limit while out of view | **No** (limits unset, so not produced now) |
+
+A related observation: R3 `placed_after_shock` and R4 `before_placement` are reached even when the
+shock is on the screen, which is itself an approved inference source for both (D-102: a confirmed
+shock shows the paddles were on the chest and the buttons were pressed). The direct tag and the
+inference then contradict each other; a `contradictory` Unable to Verify (as R4 already gives for a
+press after the shock) may fit better than a Fail.
+
+Not yet applied in the audio rules either (timing Fails): R7/A6 `too_late` (an earlier restart not
+heard between the shock and the restart; limit unset now) and A8 `pre_shock_pause` (an earlier
+restart, or an unheard continue and later stop, inside the pause; the 5 s limit is approved).
+
+## D-128 for the video rules and the timing Fails; D-129 (2026-11-24)
+
+Increment 26 with D-128 for A1–A5 and A7 was committed (`e7de2d7`) and pushed. This step is not
+committed yet.
+
+### What was built
+- **Video rules (D-128)**, one helper `_wrong_place` in `rules/video_rules.py`: the Fail stands only
+  if every missing-event check over the window is covered and failing (the region in view throughout,
+  nothing seen with low confidence there). The windows:
+  - R1 `after_placement`: both zones, recording start → first placement; R1 `outside_time_period`:
+    both zones, first application → + the period;
+  - R2 `taken_before_first_placed`: the first paddle's zone, its take → the other take;
+  - R3 `placed_after_shock`: both placement zones, first paddle taken → shock;
+  - R4 `before_placement`: both paddles, placement → shock (the recording end without a shock);
+  - R6 `removed_before_shock` (derived exit only): that zone, exit → shock; R6 `too_late`: both zones,
+    shock → + limit. The removal-tag case is unchanged;
+  - R8 `wrong_order`: the apical zone, start of the placement phase → sternal placement.
+  Events governed by no region (`paddles_firmly_on_chest`, `paddles_removed_after_shock`,
+  `first_paddle_placed`) are checked against the apical zone for their low confidence only.
+- **D-129:** R3 `placed_after_shock` and R4 `before_placement`, with the shock on the screen and in the
+  rule's `inference_sources`, are Unable to Verify, `contradictory`. With the current `rules.yaml`
+  (the shock is an inference source for both), these two Fails are now reached only without a shock
+  time (R4) or with the shock removed from the sources.
+- **A8 and R7 `too_late` (D-128):** a Fail needs clear audio (and no low-confidence command) over the
+  pause (stop → end event; STOP and START checked, START only with `end_event: start`) or from the
+  shock to the restart.
+- **One flag, `correct_occurrence_unseen`** (shared, `checks.py`), on every D-128 Unable to Verify,
+  audio and video, with `unseen_window_start` and `unseen_window_end` in the timestamps. Report
+  version 15.
+
+### Demo scenarios, before and after
+Identical output (diff empty). Scenario 3's R1 `after_placement` still fails: both zones are in view
+from the start to the placement. Scenario 6's R6 `removed_before_shock` is the removal-tag case
+(unchanged). Scenario 2's R2/R8 `simultaneous` is direct evidence (not a wrong-place claim). No
+scenario has R3 or R4 against the shock.
+
+### Tests (890 → 904)
+- New `tests/test_rule_engine_d128_video.py` (14 tests, full `rules.yaml`): each video Fail × window
+  in view or not; R3 and R4 with the shock as an inference source (contradictory) and without it; R4
+  without a shock; R6's removal-tag case unchanged; R6 and R1 timing; A8 under both end events; R7
+  and A6 `too_late`.
+- Updated: R2 (needs the header), R3 and R4 (contradictory with the shock), the A7 and D-128 audio
+  tests (the new flag).
+
+Results: full suite **904 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decisions.md` (D-128 extended, D-129), `agent_brief.md`;
+- `decision_flow.yaml` (P-015, P-032, P-034, P-035, P-036, P-038, P-043, P-044 and the D-128 audio
+  branches), `pathways.md` (the D-128/D-129 table, W-96), `diagrams.md` ((w));
+- `output_contract.md` (version 15: `correct_occurrence_unseen`, `contradictory` for R3),
+  `anomalies.md`, `rules_status.md`;
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 27 (S1 Procedure order) on Arnikan's "continue".
+
+## Before S1: D-130, region-less events, Ananth's visibility (2026-11-24)
+
+D-128 for the video rules and the timing Fails, with D-129, was committed (`59f3380`) and pushed.
+
+### What was built
+- **D-130 (A8 Pass):** a Pass needs clear audio (and no low-confidence stop) from the latest observed
+  continue before the stop (the recording start if none) to the stop; otherwise Unable to Verify,
+  `correct_occurrence_unseen`, naming the window. Tests: the window clear, clear from the continue
+  only, unclear; without a continue, from the recording start.
+- **Region-less events** (`paddles_firmly_on_chest`, `paddles_removed_after_shock`,
+  `first_paddle_placed`): their absence in a D-128 window now needs **both** placement zones in view,
+  not only the apical zone. Events carry no zone, and the low-confidence check was already
+  independent of the zone; the change is the visibility requirement. It is new for R2 and R8 (an
+  apical-first window now also needs the sternal zone in view for the first-placement tag); R3 and R6
+  already needed both zones. Tests: a low-confidence firm placement blocks R3's Fail; R2 with the
+  sternal zone out of view is Unable to Verify.
+- **Upstream (top priority):** Ananth's video pipeline must give visibility intervals for every region
+  (both placement zones, the screen, the paddles, the learner's hand) in the annotation adapter's
+  header format; without them every video wrong-place Fail is Unable to Verify (D-128). Sanjeevan's
+  clear-audio intervals are marked top priority alongside.
+
+### Audit: Passes that depend on an absence (report only, no code change)
+| Pass | The absence it also claims | Could it be missed? | Checked now? |
+|---|---|---|---|
+| R1 (gel before the first placement) | no earlier placement of the paddle seen first | yes, its zone out of view before the observed placement | **No** (D-118 covers only the other paddle's unknown placement) |
+| R2 (first paddle placed before the other was taken) | the other paddle was not taken earlier | yes, the other paddle out of view before its observed take | **No** |
+| R3 Direct (firm placement at or before the shock) | none: a placement before the shock is positive evidence | — | not needed |
+| R3/R4 Inferred (from the shock) | none beyond the approved inference | — | not needed |
+| R4 Direct (a press after the placement, before the shock) | none: any valid press counts | — | not needed |
+| R5 (one shock on the screen) | no second shock | yes, the screen out of view | **No** (`multiple_shocks` only for shocks seen) |
+| R6 (removed after the shock) | the paddles were not removed before the shock | yes, the zones out of view between placement and shock | **No** (only derived exits, past the gate) |
+| R7/A6 (restart after the shock) | none: any restart after the shock counts; a within-limit Pass is positive | — | not needed |
+| R8 (apical placed before sternal) | the sternal paddle was not placed earlier | yes, the sternal zone out of view before the apical placement | **No** |
+| A1–A5 (command before the shock, in order) | none: any occurrence in the right place counts | — | not needed |
+| A7 (commands in order) | none: any occurrence in the right place counts; unseen steps are flagged | — | flagged `order_partially_checked` |
+| A8 (pause within 5 s) | compressions did not stop earlier | yes, unclear audio before the stop | **Yes** (D-130) |
+
+Proposed fixes (not made):
+- **R1:** the first-placed paddle's zone in view from the last counted gel application to its
+  observed placement.
+- **R2:** the other paddle (its paddle region) in view from the first take to the first placement.
+- **R6:** both placement zones in view from the firm placement (or the first placement) to the shock.
+- **R8:** the sternal zone in view from the start of the placement phase to the apical placement.
+- **R5:** the screen in view over the D-101 window (placement to removal), or a flag that a second
+  shock could not be ruled out.
+Each would give Unable to Verify (`correct_occurrence_unseen`) when its window is not in view.
+
+Results: full suite **908 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+## Increment 27: S1 the procedure order (2026-11-24)
+
+D-130, the region-less events and Ananth's visibility requirement were committed (`6765001`) and
+pushed. This increment is not committed.
+
+### What was built
+- **`rules/order_check.py`:** the minimum-misplaced search, moved out of A7 so A7 and S1 share it,
+  with an early stop (once smaller kept sets can only drop more observed steps than the best found).
+  A7's results are unchanged (its tests pass as before).
+- **S1** (`rules/procedure_rules.py`, P-046):
+  - **relations per recording (D-126 option B, OQ-078):** the transitive reduction of the order over
+    the observed steps, minus every relation another rule owns. A relation bridging a missing or
+    unseen step is S1's unless another rule owns it;
+  - **method (plan section 4):** the minimum set of misplaced steps; ties within the window are not
+    ordered; the gel phase interchangeable; optional steps only if present; A5 against the shocking
+    actions unordered; equal solutions are one mistake; fewer than two observed steps in S1's
+    relations → Unable to Verify;
+  - **one rule per mistake:** a misplaced step that also breaks, in every occurrence, a relation
+    another rule owns is left to that rule and named. Without this, the gel applied after the
+    placement would fail R1 (R1 → placement) and S1 (gel after stop) for one action;
+  - **D-128** for each reported step (the window from the full reduction over the observed steps);
+    unseen steps (not observed and not clearly absent) flag `order_partially_checked`;
+  - derived steps (first and second paddle taken, the first placement) come from the paddle order.
+- **Catalogue:** S1 added to `rules.yaml` (pending, OQ-064) and held back in the demo config. The
+  tests that pin the rule list were updated: the display order, the rule count (16 → 17, in
+  `test_pipeline_contracts.py`, as its comment asks), the pipeline reference (S1 added as pending,
+  the only change), the Incomplete list (15 → 16), and the procedure-order tests that expected S1
+  not to exist yet.
+- **OQ-078 answered**, with a correction: its example ("charging" after "stop", gel phase unseen) is
+  A7's relation (both audio), so A7 catches it. The cross-modal bridge is S1's (for example
+  "charging" after the first paddle is taken, the gel phase and stop unseen); a test covers each.
+
+### Tests (908 → 921)
+New `tests/test_rule_engine_s1.py` (13 tests, full `rules.yaml`): the lecturer-like procedure (clean
+Pass, S1's five relations); stop after the first take (S1 Fail; no other rule fails, with every built
+rule approved except A5 and A8); a cross-modal tie; the gel phase interchangeable and optional steps;
+A5 unordered; charging after the first take with the gel phase and stop unseen (S1); charging after
+stop with the gel phase unseen (A7, not S1); the gel after the placement (R1 only); a window not
+clearly heard (Unable to Verify); unseen steps (never a clean Pass); fewer than two steps; pending and
+held back; ownership.
+
+Results: full suite **921 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all seven expected results; the pipeline command exits with 0.
+
+### Documents updated
+- `decision_flow.yaml` (P-046), `pathways.md` (P-046, W-97), `diagrams.md` ((x));
+- `anomalies.md`, `output_contract.md` (`wrong_order` built for S1; version unchanged),
+  `rules_status.md`, `procedure.md`, `methods.md`;
+- `open_questions.md` (OQ-078 answered, with the correction), `audio_integration_plan.md` (row 27),
+  `demo_walkthrough.md`;
+- `progress.md`, `ai_usage_log.md`.
+
+### Next
+Increment 28 (the combined scenario matrix) on Arnikan's "continue".
+
+### Review (Arnikan, 2026-11-24): D-131 confirmed; D-132 Passes that rest on an absence
+Increment 27 was committed (`b0d1e89`).
+- **D-131 confirmed** (a step also misplaced on another rule's relation is left to that rule), and the
+  OQ-078 correction accepted (audio–audio cases are A7's; S1 covers the cross-modal bridge).
+- **D-132** (`rules/video_rules.py`, helper `_pass_needs`): a Pass that also claims something did not
+  happen needs that window in view; otherwise Unable to Verify, `correct_occurrence_unseen`:
+  - R1: the first-placed paddle's zone, last counted gel → its placement;
+  - R2: the other paddle (its paddle region), first take → first placement;
+  - R6: both zones, firm placement → shock (`paddles_removed_after_shock` checked in both zones);
+  - R8: the sternal zone, start of the placement phase → apical placement.
+- **R5, the exception:** the Pass stays, flagged `second_shock_not_ruled_out` when the screen was not in
+  view from the placement to the removal (D-101). The overall policy turns only pending, assumed and
+  engine-error results and the timing and order flags into Incomplete, so this flag doesn't block an
+  overall Pass on its own (a test checks R5 is not in the Incomplete list). Report version 16.
+- **Demo, before and after:** identical. Every scenario states the zones, the paddles and the screen
+  in view for the whole recording, so every window is in view.
+- **Tests (921 → 927):** new `tests/test_rule_engine_d132.py` (6 tests: R1, R2, R6, R8 window in view
+  or not; R5 plain and flagged, not blocking). Updated: the R2 and paddle-order test headers now state
+  the paddles in view (their Passes need it), and one R2 test also shows the Unable to Verify without
+  a header.
+
+## Increment 28: the combined scenario matrix, audio demo scenarios, docs (2026-11-24)
+
+Increment 27 (`b0d1e89`) and D-131/D-132 (`3b21402`) were committed and pushed. This increment is not
+committed.
+
+### What was built
+- **`tests/test_rule_engine_combined.py`** (19 scenarios, merged audio and video timelines, the full
+  `rules.yaml` with every built rule approved except A5 and A8, as in the demo; A8 approved where a
+  scenario is about it). Each scenario checks the exact set of failing rules, so every mistake is
+  reported by exactly one rule:
+  1. the lecturer-like correct procedure: no Fail, every rule Pass, Incomplete (unset limits);
+  2. one misplaced step (stand clear after the press): A7 only; A3 still passes;
+  3. two steps swapped: oxygen away and stand clear (A7, one mistake); stop and the first take (S1);
+  4. a missing step (no stop, clear audio): A4 `missing` only; A8 not evaluable because of A4;
+  5. an unseen step (stop outside the clear audio): no Fail; A4 Unable; S1 and A7 partial;
+  6. no audio, and audio without clear intervals: no Fail; the audio rules Unable; S1 partial;
+  7. no shock seen: A1, A3, R7 not evaluable because of R5; a resume stays unresolved;
+  8. timing noise: stop 0.9 s after the first take is a tie (Pass), 1.1 s is S1's mistake;
+  9. repeated commands: a second stand clear out of place, the first in place: no Fail;
+  10. low-confidence commands: no Fail; A4 Unable; S1 partial;
+  11. two commands in one segment ("stop, shocking"): no Fail; A7 partial;
+  12. segment timing near A8's 5 s: Unable, `timing_uncertain`;
+  13. the cross-modal OQ-078 case, charging after the first take with the gel phase out of view:
+      - stop missing (clear audio): S1 and A4 `missing`, each its own mistake;
+      - stop unseen (heard only with low confidence, audio clear): A4 Unable; S1 only;
+      - stop unseen in unclear audio (12–14.5 s): A4 Unable (D-122); that gap is where a correct
+        "charging" would have been (continue → first take), so S1 is Unable too (D-128): no Fail;
+      - charging after stop: A7, not S1;
+  14. a late gel: R1 only; S1 names R1 and leaves it.
+- **Where the plan's matrix (section 8) was adjusted:** scenario 2 is A7's, not S1's, under the
+  lecturer's order; scenario 3's A5/R4 swap is unknown now (OQ-075), so two other swaps are used.
+- **Demo:** three audio scenarios, built on scenario 1's video timeline with the lecturer's commands:
+  7 the lecturer-like procedure (every built rule passes, audio and video); 8 stand clear after the
+  buttons (A7 only); 9 a resume said at the shock (R7/A6 Unable, naming the likely cause). A5, A8 and
+  S1 stay held back. Ten scenarios, all matching.
+- **Docs:** `supervisor_briefing.md` rewritten for the whole engine: what it does, the ten design
+  policies (D-128 to D-132 included), every built rule, the departures from the proposal, and every
+  open question for the supervisor, Sanjeevan, Ananth and the team in one list (section 4).
+  `demo_walkthrough.md` (ten scenarios, the status, the policies, the one list), `procedure.md` (how
+  the whole engine judges the procedure: the owner of each relation, S1 per recording, the evidence
+  policies), `rules_status.md` (the whole engine), the plan (row 28, section 8 notes).
+
+### Tests (927 → 946)
+`tests/test_rule_engine_combined.py` (19 tests). The demo test covers the three new scenarios.
+
+Results: full suite **946 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all ten expected results; the pipeline command exits with 0.
+
+### Next
+The audio integration plan is complete (Increments 18–28). Waiting on the supervisor's answers and the
+upstream inputs (supervisor_briefing.md, section 4).
+
+## Docs: the work report, the procedure, the open questions summary, the index (2026-11-24)
+
+Increment 28 was committed (`6464ad4`) and pushed. Docs only: no code, config or test changed.
+- **New:** `README.md` (the index of every document, readable overviews and reference registers),
+  `rule_engine_report.md` (the complete work report for the team, 14 sections),
+  `open_questions_summary.md` (the 38 open questions by who must answer, and the answered ones with
+  their decisions).
+- **`procedure.md`:** "Open questions about the procedure" as a table (A5, "applying gel",
+  "charging" and the charging sound, A8 with the lecturer-like table, the opening order, the complete
+  order), each with what the engine does meanwhile.
+- **Inconsistencies found and fixed in the register (`open_questions.md`):** OQ-070's and OQ-071's
+  entries still said "Status: open" although answered (D-127, D-126); OQ-064's interim behaviour still
+  said S1 was planned (built in Increment 27); OQ-036 pointed to "Increment 25" from the old plan
+  numbering (now the A8 increment).
+- **Checked against the code and the latest run:** the 17 rules and their failure codes (read from the
+  rule modules), the statuses (all pending in `rules.yaml`; A5, A8 and S1 held back in the demo), the
+  placeholder values in `engine.yaml`, 946 tests (1 skipped: the charging-sound test, D-048), 10 demo
+  scenarios, report version 16, and every cited D-, OQ- and P- ID.
+

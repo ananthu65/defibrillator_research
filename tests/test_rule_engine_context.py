@@ -112,7 +112,9 @@ class CommandResolution(unittest.TestCase):
         self.assertEqual(resolved.metadata["shock_time"], 30)
 
     def test_command_within_the_window_of_the_shock_is_left_unresolved(self):
-        for t in (29.5, 30.0, 30.4):
+        """D-125: the 1 s segment [t, t + 1] must be certainly before or after the shock (30 s), beyond the
+        cross-modal tolerance (1.0 s)."""
+        for t in (28.5, 29.5, 30.0, 30.4, 30.9):
             with self.subTest(t=t):
                 ctx = context([SHOCK, cmd("resume_compressions_command", t, "r")])
                 resolution = self.resolution(ctx, "r")
@@ -122,8 +124,15 @@ class CommandResolution(unittest.TestCase):
                 self.assertEqual(ctx.named("start_compressions_command"), [])
 
     def test_command_just_outside_the_window_is_resolved(self):
-        ctx = context([SHOCK, cmd("resume_compressions_command", 30.6, "r")])
+        ctx = context([SHOCK, cmd("resume_compressions_command", 31.1, "r")])
         self.assertEqual(self.resolution(ctx, "r").resolved_to, "start_compressions_command")
+        ctx = context([SHOCK, cmd("resume_compressions_command", 27.9, "c")])   # its segment ends at 28.9 s
+        self.assertEqual(self.resolution(ctx, "c").resolved_to, "continue_compressions_command")
+
+    def test_a_segment_overlapping_the_shock_is_left_unresolved(self):
+        """D-125: a segment 26-31 s starts well before the shock but may be after it."""
+        long = ev("resume_compressions_command", 26, "audio", 0.9, "r", end=31)
+        self.assertIsNone(self.resolution(context([SHOCK, long]), "r").resolved_to)
 
     def test_no_shock_leaves_commands_unresolved_and_flagged(self):
         ctx = context([cmd("resume_compressions_command", 10, "r")])
@@ -205,9 +214,13 @@ class StartAnchor(unittest.TestCase):
         self.assertEqual((anchor.ineligible, anchor.flags), (("pre",), ("start_command_before_shock",)))
         self.assertEqual([e.event_id for e in ctx.named("start_compressions_command")], ["pre"])  # still visible
 
-    def test_start_exactly_at_the_shock_does_not_count(self):
-        anchor = context([SHOCK, cmd("start_compressions_command", 30, "at")]).anchor("start_compressions")
-        self.assertEqual((anchor.present, anchor.ineligible), (False, ("at",)))
+    def test_a_start_is_before_the_shock_only_when_its_whole_segment_is_certainly_before(self):
+        """D-125 (Increment 25): the segment is compared with the shock, beyond cross_modal_tolerance_seconds
+        (1.0 s); a segment overlapping the shock, or within the tolerance, is a tie and counts, as in R7."""
+        for start, counts in ((30, True), (29.5, True), (28.5, True), (27.9, False)):   # segments start..start+1
+            with self.subTest(segment=(start, start + 1)):
+                anchor = context([SHOCK, cmd("start_compressions_command", start, "s")]).anchor("start_compressions")
+                self.assertEqual((anchor.present, anchor.ineligible), (True, ()) if counts else (False, ("s",)))
 
     def test_no_shock_time_means_no_start_anchor(self):
         for timeline, shock_flag in (([cmd("start_compressions_command", 35, "s")], "no_shock"),
@@ -246,7 +259,7 @@ class ZoneVisibility(unittest.TestCase):
     def test_no_header_means_unknown(self):
         self.assertEqual({r: s.status for r, s in context([SHOCK]).zone_visibility.items()},
                          {"apical_zone": "unknown", "sternal_zone": "unknown", "screen": "unknown", "apical_paddle": "unknown", "sternal_paddle": "unknown",
-                          "apical_gel": "unknown", "sternal_gel": "unknown"})
+                          "apical_gel": "unknown", "sternal_gel": "unknown", "audio": "unknown"})
 
     def test_header_region_coverage(self):
         ctx = context([SHOCK], {"analyses_run": {"video": True}, "coverage": {"region:sternal_zone": "not_covered"}})
@@ -255,7 +268,7 @@ class ZoneVisibility(unittest.TestCase):
 
 
 class LowConfidenceResumeCommands(unittest.TestCase):
-    HEADER = {"analyses_run": {"video": True, "audio": True}}
+    HEADER = {"analyses_run": {"video": True, "audio": True}, "coverage": {"region:audio": "covered"}}   # clear (D-122)
 
     def test_weak_resume_after_shock_makes_missing_start_unverifiable(self):
         ctx = context([SHOCK, cmd("resume_compressions_command", 35, "weak", confidence=0.2)], self.HEADER)

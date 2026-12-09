@@ -9,7 +9,7 @@ schema_version: 1
 #   decisions (D-), assumptions (A-), open_questions (OQ-).
 # Every flag, anomaly, rejection and failure code listed here must exist in docs/rule_engine/anomalies.md,
 # and (for built points) in the code; tests/test_rule_engine_docs.py checks this.
-stages: [annotation_export, adapter, preparation, coverage, context, rule, overall_policy, renderer]
+stages: [configuration, annotation_export, adapter, preparation, coverage, context, rule, overall_policy, renderer]
 
 decision_points:
 
@@ -175,24 +175,18 @@ decision_points:
     name: R5 shock confirmed on screen
     stage: rule
     status: built
-    decides: R5's result (Increment 13); runs only when R5 is approved in rules.yaml, pending until the supervisor confirms its definition
-    inputs: [shock_delivered_on_screen events, multiple_shocks, R5 preceding_steps (rules.yaml), screen coverage over paddles firmly on chest .. paddles removed]
+    decides: R5's result (Increment 13); runs only when R5 is approved in rules.yaml, pending until the supervisor confirms its definition. Since Increment 26 R5 judges only the shock indication; its preceding_steps is retired (D-123) - each "X before the shock" relation is owned by X's rule
+    inputs: [shock_delivered_on_screen events, multiple_shocks, screen coverage over paddles firmly on chest .. paddles removed]
     branches:
       - condition: Two or more shock indications (preparation anomaly multiple_shocks)
         outcome: Unable to Verify; a single shock cannot be confirmed
         flags: [multiple_shocks]
-      - condition: A shock on screen, preceding_steps unset (OQ-013)
-        outcome: Pass – Direct, presence only; flagged so the overall result cannot be Pass (D-100, like D-062)
-        flags: [order_not_checked]
-      - condition: A shock on screen, preceding_steps set, an observed step starts after the shock
-        outcome: Fail wrong_order
-        failure_codes: [wrong_order]
-      - condition: A shock on screen, preceding_steps set, a step not observed
-        outcome: Pass – Direct for the observed steps; that step's order not checked
-        flags: [order_not_checked]
-      - condition: A shock on screen after every preceding step
-        outcome: Pass – Direct
-      - condition: preceding_steps is not a list of canonical events
+      - condition: A shock on screen
+        outcome: Pass – Direct (no order check; no order_not_checked since Increment 26, D-123)
+      - condition: A shock on screen, the screen not in view throughout paddles firmly on chest .. paddles removed (D-101)
+        outcome: Pass – Direct, flagged - a second shock can't be ruled out; a data anomaly, not a learner action, so the flag doesn't block an overall Pass (D-132)
+        flags: [second_shock_not_ruled_out]
+      - condition: A leftover preceding_steps parameter (retired)
         outcome: engine_error (a configuration error, never a result about the learner, D-063)
       - condition: No shock on screen, a low-confidence one exists
         outcome: Unable to Verify (D-010)
@@ -202,11 +196,11 @@ decision_points:
         failure_codes: [missing]
       - condition: No shock on screen; the screen not visible throughout that window (partly, never, or unknown)
         outcome: Unable to Verify, never Fail (D-094)
-    config: [configs/rules.yaml R5 parameters.preceding_steps, engine.yaml coverage_policy]
+    config: [engine.yaml coverage_policy]
     code: rules/video_rules.py (shock_confirmed_on_screen)
-    decisions: [D-039, D-093, D-094, D-100, D-101]
+    decisions: [D-039, D-093, D-094, D-101, D-123, D-132]
     assumptions: []
-    open_questions: [OQ-013]
+    open_questions: []
 
   - id: P-034
     name: R6 paddles removed after the shock
@@ -215,34 +209,45 @@ decision_points:
     decides: R6's result (Increment 14); runs only when R6 is approved in rules.yaml, pending until the supervisor confirms its definition. paddles_removed_after_shock means the paddles were removed; it doesn't prove a shock (D-104)
     inputs: [shock anchor (screen only, D-093), paddles_removed_after_shock events, derived placements with end_seconds and ended_by_exit (past the gate), placement zone coverage from the shock to the end of the recording, rules.yaml shock_to_removal_seconds]
     branches:
-      - condition: No shock time (no shock on the screen, or several)
-        outcome: Not evaluable because of R5, even if a removal is tagged - a removal doesn't show a shock (D-115)
+      - condition: No shock time (no shock on the screen, or several), whatever was seen
+        outcome: Not evaluable because of R5, naming any removal (tagged, or past the gate a derived placement ended by a real exit) or placement that was seen; never a Fail - "removed after the shock" means nothing without a shock, and a shock off screen can't be ruled out; a removal never shows a shock (D-115, D-121)
         next: P-020
+      - condition: A shock time, no removal, no firm placement observed (R3's step), and R3 not passing by inference either
+        outcome: Not evaluable because of R3 - "never removed" would follow from the missing placement, not from R6's own evidence (D-119). When R3 passes by inference (the shock on screen, D-102), R6 is judged normally against the shock time
       - condition: A removal clearly before the shock (more than removal_before_screen_tolerance_seconds, D-105)
         outcome: Fail removed_before_shock
         failure_codes: [removed_before_shock]
-      - condition: Past the gate, a derived placement episode ended by a real exit clearly before the shock, with no placement of that paddle on at the shock
+      - condition: Past the gate, a derived placement episode ended by a real exit clearly before the shock, with no placement of that paddle on at the shock, and that paddle's zone in view from the exit to the shock (D-128)
         outcome: Fail removed_before_shock
         flags: [derived_placement]
         failure_codes: [removed_before_shock]
+      - condition: That derived exit, but the zone from the exit to the shock not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: A removal after the shock, or before it but within removal_before_screen_tolerance_seconds (the screen may show the shock after the discharge; treated as at the shock)
         outcome: Pass – Direct; the time limit is checked (P-024); unset, so flagged timing_not_checked and the overall result cannot be Pass (D-062); an approved no limit passes fully (D-103)
         flags: [timing_not_checked]
         next: P-024
-      - condition: A removal later than an approved shock_to_removal_seconds
+      - condition: That Pass, but both zones from the firm placement to the shock not clearly in view (D-132)
+        outcome: Unable to Verify - a removal before the shock can't be ruled out; an uncertain result never becomes a Pass
+        flags: [correct_occurrence_unseen]
+      - condition: A removal later than an approved shock_to_removal_seconds, both zones in view from the shock up to the limit (D-128)
         outcome: Fail too_late
         failure_codes: [too_late]
+      - condition: A removal later than the limit, but the zones from the shock up to the limit not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: No removal, a low-confidence one exists
         outcome: Unable to Verify (D-010)
         flags: [low_confidence_evidence]
-      - condition: No removal; both placement zones visible throughout from the shock to the end of the recording (A-022)
+      - condition: No removal; the paddles placed, and both placement zones visible throughout from the shock to the end of the recording (A-022)
         outcome: Fail missing
         failure_codes: [missing]
       - condition: No removal; a placement zone not visible throughout that window (partly, never, or unknown)
         outcome: Unable to Verify, never Fail
     config: [configs/rules.yaml timing_limits.shock_to_removal_seconds, engine.yaml removal_before_screen_tolerance_seconds, engine.yaml coverage_policy]
     code: rules/video_rules.py (paddles_removed_after_shock)
-    decisions: [D-039, D-088, D-092, D-093, D-103, D-104, D-105]
+    decisions: [D-039, D-088, D-092, D-093, D-103, D-104, D-105, D-121, D-128, D-132]
     assumptions: [A-022]
     open_questions: [OQ-016, OQ-057]
 
@@ -265,14 +270,20 @@ decision_points:
       - condition: A take missing, but that paddle was placed before the other was taken
         outcome: It was taken first; R2 is judged as below, and the result carries the flag (D-118)
         flags: [take_order_from_placement]
-      - condition: The paddle taken first (by time; an exact tie counts as apical) placed before the other paddle is taken (outside the simultaneous window)
+      - condition: The paddle taken first (by time; an exact tie counts as apical) placed before the other paddle is taken (outside the simultaneous window), the other paddle in view from the first take to the placement (D-132)
         outcome: Pass – Direct, whichever paddle it is; a sternal-first learner handling one paddle at a time passes, and R8 reports the order
+      - condition: The same, but the other paddle from the first take to the placement not clearly in view (D-132)
+        outcome: Unable to Verify - an earlier take of the other paddle can't be ruled out; an uncertain result never becomes a Pass
+        flags: [correct_occurrence_unseen]
       - condition: Its placement and the other paddle taken within simultaneous_window_seconds
         outcome: Fail simultaneous
         failure_codes: [simultaneous]
-      - condition: The other paddle taken before the first-taken paddle was placed
+      - condition: The other paddle taken before the first-taken paddle was placed, the first paddle's zone in view from its take to the other take (D-128)
         outcome: Fail taken_before_first_placed
         failure_codes: [taken_before_first_placed]
+      - condition: The other paddle taken first, but the first paddle's zone from its take to the other take not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: The sternal paddle taken first and its placement unknown (no tag marks the sternal placement; derived ones only past the gate)
         outcome: Unable to Verify, never Fail (D-118)
         flags: [placement_time_unknown]
@@ -286,7 +297,7 @@ decision_points:
         outcome: Unable to Verify
     config: [configs/rules.yaml R2 status, engine.yaml simultaneous_window_seconds, coverage_policy]
     code: rules/video_rules.py (second_paddle_after_first_placed), rules/context.py (paddle_order), rules/paddle_timing.py (paddle_timing)
-    decisions: [D-051, D-091, D-092, D-095, D-097, D-098, D-118]
+    decisions: [D-051, D-091, D-092, D-095, D-097, D-098, D-118, D-128, D-132]
     assumptions: [A-019, A-027]
     open_questions: [OQ-059]
 
@@ -483,6 +494,9 @@ decision_points:
       - condition: Header states coverage for the single source of the event's modality
         outcome: That status
         next: P-008
+      - condition: The event's region must be stated (coverage_policy.stated_only_regions - the audio, D-122) and the header states neither its coverage nor its intervals
+        outcome: unknown even if analyses_run says the modality ran (it ran, but that doesn't say a command would have been recognised); not covered if it didn't run; stated intervals without a window are judged over the recording
+        next: P-008
       - condition: Header states coverage for the modality, or analyses_run says whether it ran
         outcome: covered if it ran, not covered if not, or the stated status
         next: P-008
@@ -492,9 +506,9 @@ decision_points:
       - condition: A visibility-only region asked by name (a paddle, for R4)
         outcome: Only that region's visibility in the window, or its whole-recording coverage; nothing stated -> unknown (no source or modality fallback, D-108)
         next: P-008
-    config: [engine.yaml coverage_policy.regions]
+    config: [engine.yaml coverage_policy.regions, engine.yaml coverage_policy.stated_only_regions]
     code: rules/coverage.py (Coverage.status, Coverage.region_status, _windowed)
-    decisions: [D-009, D-036, D-092, D-108]
+    decisions: [D-009, D-036, D-092, D-108, D-122]
     assumptions: [A-007, A-008, A-009]
     open_questions: [OQ-020]
 
@@ -574,18 +588,18 @@ decision_points:
       - condition: No shock time (no shock, or multiple shocks)
         outcome: Unresolved
         flags: [no_shock_time]
-      - condition: Within simultaneous_window_seconds of the shock time
+      - condition: The command's segment not certainly before or after the shock (within cross_modal_tolerance_seconds of it for an audio event, simultaneous_window_seconds otherwise; a segment overlapping the shock included, D-125)
         outcome: Unresolved
         flags: [command_near_shock]
-      - condition: Before the shock
+      - condition: The whole segment certainly before the shock
         outcome: continue_compressions_command
         next: P-012
-      - condition: After the shock
+      - condition: The whole segment certainly after the shock
         outcome: start_compressions_command
         next: P-012
-    config: [vocabulary.yaml resolve_by_shock, engine.yaml simultaneous_window_seconds]
-    code: rules/context.py (_resolve)
-    decisions: [D-041, D-017, D-115]
+    config: [vocabulary.yaml resolve_by_shock, engine.yaml cross_modal_tolerance_seconds, engine.yaml simultaneous_window_seconds]
+    code: rules/context.py (_resolve), rules/checks.py (time_bounds)
+    decisions: [D-041, D-017, D-115, D-125]
     assumptions: [A-010]
     open_questions: [OQ-009]
 
@@ -606,7 +620,7 @@ decision_points:
         flags: [low_confidence_evidence]
       - condition: No candidate at all
         outcome: Absent, with a reason
-      - condition: A start command at or before a confirmed on-screen shock (start anchor only; each start command is checked on its own, so a later one can still be the restart)
+      - condition: A start command whose whole segment is certainly before a confirmed on-screen shock, beyond cross_modal_tolerance_seconds (start anchor only, D-125 since Increment 25; a segment overlapping the shock is a tie and counts; each start command is checked on its own, so a later one can still be the restart). The one restart picker, shared by R7/A6 and A8
         outcome: Does not count as the restart; listed as ineligible, for A7 to report as a sequence problem
         flags: [start_command_before_shock]
       - condition: No shock time (start anchor only)
@@ -686,9 +700,15 @@ decision_points:
         failure_codes: [simultaneous]
         flags: [possible_parallel_placement, derived_placement]
       - condition: Both placements observed
-        outcome: Compare the placement times; apical first → Pass – Direct; within the simultaneous window → Fail simultaneous; sternal first → Fail wrong_order; derived placements carry derived_placement
+        outcome: Compare the placement times; apical first → Pass – Direct; within the simultaneous window → Fail simultaneous; sternal first → Fail wrong_order, only with the apical zone in view from the start of the placement phase to the sternal placement (D-128); derived placements carry derived_placement
         failure_codes: [wrong_order, simultaneous]
         flags: [derived_placement]
+      - condition: Apical first, but the sternal zone from the start of the placement phase to the apical placement not clearly in view (D-132)
+        outcome: Unable to Verify - an earlier sternal placement can't be ruled out; an uncertain result never becomes a Pass
+        flags: [correct_occurrence_unseen]
+      - condition: Sternal first, but the apical zone from the start of the placement phase to the sternal placement not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: A paddle's zone was visible throughout the placement phase but its placement is missing (both zones visible with one or both missing, or the one visible zone without its placement) (D-058)
         outcome: Unable to Verify, not wrong_order; R3 reports the missing placement
         flags: [placement_missing]
@@ -703,7 +723,7 @@ decision_points:
         outcome: Unable to Verify; the fallback doesn't apply (D-118)
     config: [engine.yaml simultaneous_window_seconds, engine.yaml assume_first_taken_is_apical]
     code: rules/video_rules.py (apical_before_sternal)
-    decisions: [D-013, D-014, D-003, D-058, D-060, D-088, D-091, D-092, D-098, D-099, D-116, D-118]
+    decisions: [D-013, D-014, D-003, D-058, D-060, D-088, D-091, D-092, D-098, D-099, D-116, D-118, D-128, D-132]
     assumptions: [A-009, A-027]
     open_questions: [OQ-004, OQ-006, OQ-059]
 
@@ -740,14 +760,27 @@ decision_points:
       - condition: Shock time; past the gate, both derived placements at or before the shock
         outcome: Pass – Direct
         flags: [derived_placement]
-      - condition: Shock time; only tags clearly after the shock
-        outcome: Fail placed_after_shock (direct evidence of the mistake comes before the inference)
+      - condition: Shock time; only tags clearly after the shock, and the shock is an inference source (rules.yaml)
+        outcome: Unable to Verify - the tag contradicts the confirmed shock (D-129)
+        flags: [contradictory]
+      - condition: Shock time; only tags clearly after the shock, the shock not an inference source, both placement zones in view from the first paddle taken to the shock (D-128)
+        outcome: Fail placed_after_shock
         failure_codes: [placed_after_shock]
+      - condition: Only tags after the shock, but the placement zones from the first paddle taken to the shock not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: No direct evidence (or no shock time to judge it against); an event in inference_sources confirmed
         outcome: Pass – Inferred, naming the shock on screen (D-057, D-115)
         next: P-016
-      - condition: No inference and no shock time
-        outcome: Not evaluable because of R5
+      - condition: No inference and no shock time; a firm placement seen (tag, or both derived placements past the gate)
+        outcome: Not evaluable because of R5, naming the placement as the part still checked (D-121)
+        next: P-020
+      - condition: No inference and no shock time; no firm placement, both placement zones visible throughout from the earliest take of either paddle to the end of the recording
+        outcome: Fail missing, judged on R3's own evidence without the shock time (D-121)
+        failure_codes: [missing]
+      - condition: No inference and no shock time; otherwise (a zone not visible throughout, or low confidence)
+        outcome: Not evaluable because of R5; whether the paddles were placed is unknown too
+        next: P-020
         next: P-020
       - condition: No inference; a low-confidence paddles_firmly_on_chest
         outcome: Unable to Verify (D-010)
@@ -763,7 +796,7 @@ decision_points:
         outcome: engine_error (a configuration error, D-063)
     config: [configs/rules.yaml R3 parameters.inference_sources, engine.yaml simultaneous_window_seconds, engine.yaml coverage_policy]
     code: rules/video_rules.py (paddles_firmly_on_chest)
-    decisions: [D-010, D-057, D-088, D-092, D-093, D-106, D-115, D-118]
+    decisions: [D-010, D-057, D-088, D-092, D-093, D-106, D-115, D-118, D-121, D-128, D-129]
     assumptions: [A-019]
     open_questions: [OQ-012, OQ-022, OQ-061]
 
@@ -780,22 +813,37 @@ decision_points:
       - condition: Shock time; a valid press but no placement observed
         outcome: Pass – Direct, order against the placement not checked; the overall result cannot be Pass (D-100)
         flags: [order_not_checked]
-      - condition: A press clearly before the placement and none valid (without a shock time, only when no press came after the placement)
-        outcome: Fail before_placement (comes before the inference)
+      - condition: A press clearly before the placement and none valid, the shock confirmed on the screen as an inference source
+        outcome: Unable to Verify - the press contradicts the confirmed shock (D-129)
+        flags: [contradictory]
+      - condition: A press clearly before the placement and none valid (without a shock time, only when no press came after the placement), both paddles in view from the placement to the shock (the recording end without one, D-128)
+        outcome: Fail before_placement
         failure_codes: [before_placement]
+      - condition: A press before the placement, but the paddles from the placement to the shock not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: Shock time; presses only clearly after the shock
         outcome: Unable to Verify; the screen showed the shock before any press
         flags: [contradictory]
       - condition: No direct evidence (or no shock time to judge it against); a source in inference_sources confirmed
         outcome: Pass – Inferred from the shock on screen (D-057, D-115)
         next: P-016
-      - condition: No inference and no shock time
-        outcome: Not evaluable because of R5
+      - condition: No inference and no shock time; a press after the placement (or with no placement observed)
+        outcome: Not evaluable because of R5, naming the press and its order against the placement as the parts still checked (D-121)
+        next: P-020
+      - condition: No inference and no shock time; the paddles placed, no press, both paddles visible throughout from the placement to the end of the recording
+        outcome: Fail not_pressed, judged on R4's own evidence without the shock time (D-121)
+        failure_codes: [not_pressed]
+      - condition: No inference, no press, no firm placement observed (R3's step), and R3 not passing by inference either, with or without a shock time
+        outcome: Not evaluable because of R3 - "never pressed" would follow from the missing placement, not from R4's own evidence (D-119). When R3 passes by inference (D-102), R4 is judged normally
+      - condition: No inference and no shock time; otherwise (a paddle not visible throughout, or low confidence)
+        outcome: Not evaluable because of R5; whether the buttons were pressed is unknown too
+        next: P-020
         next: P-020
       - condition: No inference; a low-confidence press
         outcome: Unable to Verify (D-010)
         flags: [low_confidence_evidence]
-      - condition: No inference; both paddles visible throughout placement .. shock (the recording's start when no placement is known)
+      - condition: No inference; the paddles placed, and both paddles visible throughout placement .. shock
         outcome: Fail not_pressed (unreachable while the shock on screen is an inference source, OQ-061)
         failure_codes: [not_pressed]
       - condition: No inference; a paddle not visible throughout that window (partly, never, or no track)
@@ -806,7 +854,7 @@ decision_points:
         outcome: engine_error (a configuration error, D-063)
     config: [configs/rules.yaml R4 parameters.inference_sources, engine.yaml simultaneous_window_seconds, engine.yaml coverage_policy.regions (apical_paddle, sternal_paddle)]
     code: rules/video_rules.py (both_buttons_pressed); rules/coverage.py (region_missing)
-    decisions: [D-010, D-012, D-057, D-088, D-092, D-093, D-100, D-108, D-115]
+    decisions: [D-010, D-012, D-057, D-088, D-092, D-093, D-100, D-108, D-115, D-121, D-128, D-129]
     assumptions: []
     open_questions: [OQ-023, OQ-061]
 
@@ -817,16 +865,22 @@ decision_points:
     decides: R1's result (Increment 17); runs only when R1 is approved in rules.yaml, pending until the supervisor confirms its definition
     inputs: [gel_applied tags, apical_gel_applied / sternal_gel_applied (past the 9d gate), regions apical_gel and sternal_gel (their gel status), paddle_order (the earliest firm placement of either paddle and whether it is certain; else the earliest take, D-118), placement zone visibility in the gel phase, rules.yaml gel_application_period_seconds]
     branches:
-      - condition: Gel only after the first placement (no gel before it, a gel tag or per-zone application after it beyond simultaneous_window_seconds)
+      - condition: Gel only after the first placement (no gel before it, a gel tag or per-zone application after it beyond simultaneous_window_seconds), both zones in view from the recording start to the placement (D-128)
         outcome: Fail after_placement (D-109)
+        failure_codes: [after_placement]
+      - condition: Gel only after the placement, but both zones from the recording start to the placement not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: A pass, but the other paddle's placement is unknown and could have been earlier than the known one, and a counted gel event falls after the earliest time that placement could be
         outcome: Unable to Verify, never Pass (D-118)
         flags: [placement_time_unknown]
-        failure_codes: [after_placement]
       - condition: Past the 9d gate; both zones gelled before the placement
         outcome: Pass – Direct, then the period check
         flags: [derived_gel_application]
         next: P-024
+      - condition: A Pass (either path), but the first-placed paddle's zone from the last counted gel to its placement not clearly in view (D-132)
+        outcome: Unable to Verify - an earlier placement of that paddle can't be ruled out; an uncertain result never becomes a Pass
+        flags: [correct_occurrence_unseen]
       - condition: Past the 9d gate; one zone gelled, the other not gelled
         outcome: Fail applied_once
         failure_codes: [applied_once]
@@ -852,14 +906,17 @@ decision_points:
       - condition: A pass, gel_application_period_seconds unset
         outcome: Pass, timing not checked; the overall result cannot be Pass (D-062)
         flags: [timing_not_checked]
-      - condition: A pass, an approved period exceeded by the two applications
+      - condition: A pass, an approved period exceeded by the two applications, both zones in view from the first application up to the period (D-128)
         outcome: Fail outside_time_period
         failure_codes: [outside_time_period]
+      - condition: The period exceeded, but the zones from the first application up to the period not clearly in view (or seen with low confidence)
+        outcome: Unable to Verify - a correctly placed occurrence may have been missed (D-128); the window is named in the reason and timestamps
+        flags: [correct_occurrence_unseen]
       - condition: The order between the zones; more than two applications
         outcome: Not checked (D-110, OQ-021)
     config: [configs/rules.yaml timing_limits.gel_application_period_seconds, engine.yaml gel_minimum_gap_seconds, engine.yaml simultaneous_window_seconds, engine.yaml coverage_policy.regions (apical_gel, sternal_gel, apical_zone, sternal_zone)]
     code: rules/video_rules.py (gel_applied_twice)
-    decisions: [D-010, D-062, D-103, D-109, D-110, D-111, D-112, D-113, D-118]
+    decisions: [D-010, D-062, D-103, D-109, D-110, D-111, D-112, D-113, D-118, D-128, D-132]
     assumptions: [A-023, A-026]
     open_questions: [OQ-016, OQ-021]
 
@@ -883,7 +940,7 @@ decision_points:
         flags: [demo_only]
       - condition: No Fail, and a rule is pending, assumed (R8 fallback), errored, or has timing not checked / limit not approved / order not checked
         outcome: Incomplete, listing each such rule and why (rules not yet approved; assumed result; engine error; timing not checked; limit not approved; order not checked, D-100); never Pass
-        flags: [timing_not_checked, limit_not_approved, order_not_checked]
+        flags: [timing_not_checked, limit_not_approved, order_not_checked, order_partially_checked]
       - condition: No Fail, and the timeline has a review anomaly (review_anomalies, D-069, D-072; checked before the Unable-to-Verify setting)
         outcome: Incomplete, the timeline needs review, anomalies listed; never Pass
         flags: [timeline_needs_review]
@@ -951,6 +1008,8 @@ decision_points:
       - condition: Anchor present
         outcome: Go on
         next: P-021
+      - condition: Anchor absent, but part of the rule needs no anchor (D-121)
+        outcome: That part is still judged on the rule's own evidence (a mistake in it is a Fail); otherwise Not evaluable because of the step, naming the parts checked and citing their evidence (checks.partly_evaluable)
       - condition: Anchor absent
         outcome: Not evaluable because of the providing step (e.g. R5), carrying the anchor's flags
     config: []
@@ -1045,9 +1104,16 @@ decision_points:
       - condition: Over the limit
         outcome: Fail with the rule's failure code (e.g. too_late, pre_shock_pause), carrying the elapsed time's flags
         failure_codes: []
+      - condition: Segment-timed audio (D-125) - the shortest and longest possible durations; the longest within the limit
+        outcome: Pass, timing checked
+      - condition: Segment-timed audio - the shortest possible duration over the limit
+        outcome: Fail with the rule's failure code
+      - condition: Segment-timed audio - the limit between the shortest and longest possible durations
+        outcome: Unable to Verify, never Fail or Pass
+        flags: [timing_uncertain]
     config: [configs/rules.yaml timing_limits]
-    code: rules/checks.py (time_limit, timed)
-    decisions: [D-005, D-016, D-061, D-062, D-103]
+    code: rules/checks.py (time_limit, timed, duration_bounds, bounded_time_limit, timed_between)
+    decisions: [D-005, D-016, D-061, D-062, D-103, D-125]
     assumptions: [A-017]
     open_questions: [OQ-016]
 
@@ -1056,7 +1122,7 @@ decision_points:
     stage: rule
     status: built
     decides: Whether one time is before, simultaneous with, or after another
-    inputs: [two start times, simultaneous_window_seconds]
+    inputs: [two start times, or two events (relation_between), simultaneous_window_seconds, cross_modal_tolerance_seconds]
     branches:
       - condition: Either time absent
         outcome: No relation
@@ -1066,9 +1132,16 @@ decision_points:
         outcome: before
       - condition: Later
         outcome: after
-    config: [engine.yaml simultaneous_window_seconds]
-    code: rules/checks.py (relation)
-    decisions: [D-011]
+      - condition: Two events of different modalities (audio and video)
+        outcome: The window is cross_modal_tolerance_seconds (1.0 s, placeholder), not simultaneous_window_seconds (D-123)
+      - condition: A segment-timed audio event (Whisper segment, D-125) - it may lie anywhere in its interval
+        outcome: before only when certainly before (beyond the window), after only when certainly after; overlapping intervals are simultaneous (a tie, never a broken order)
+      - condition: Two commands in one Whisper segment
+        outcome: Not ordered; an order check that needs their order reports it as partly checked (S1, A7)
+        flags: [order_partially_checked]
+    config: [engine.yaml simultaneous_window_seconds, engine.yaml cross_modal_tolerance_seconds]
+    code: rules/checks.py (relation, relation_between, time_bounds, same_segment)
+    decisions: [D-011, D-123, D-125]
     assumptions: [A-002]
     open_questions: [OQ-018]
 
@@ -1142,3 +1215,321 @@ decision_points:
     decisions: [D-066, D-070, D-114]
     assumptions: []
     open_questions: [OQ-017, OQ-045]
+
+  - id: P-040
+    name: A1 oxygen away and A3 all stand clear, each before the shock
+    stage: rule
+    status: built
+    decides: A1's and A3's results (Increment 21); each runs only when approved in rules.yaml, pending until then. Each owns the relation "command before the shock" (D-123). The input is Sanjeevan's command events (D-125), compared as segment intervals
+    inputs: [oxygen_away_command or stand_clear_command (audio, Whisper segment start and end), shock anchor (the screen only, D-093), the audio region's clear-audio intervals (D-122), rules.yaml oxygen_away_before_shock_seconds / stand_clear_before_shock_seconds]
+    branches:
+      - condition: A shock time; a command not certainly after the shock (before it, or a tie within cross_modal_tolerance_seconds or its segment's overlap, D-125)
+        outcome: Pass – Direct; any one occurrence in the right place counts; the time limit before the shock is unset, so timing not checked and the overall result cannot be Pass (D-062); an approved no limit passes fully (D-103)
+        flags: [timing_not_checked]
+        next: P-024
+      - condition: A shock time; an approved numeric limit before the shock
+        outcome: engine_error - no failure code is defined for it, so it is refused loudly, never guessed (D-063)
+      - condition: A shock time; commands only certainly after the shock, the audio clear from the start of the recording to the shock (D-128)
+        outcome: Fail after_shock
+        failure_codes: [after_shock]
+      - condition: A shock time; commands only certainly after the shock, the audio not clear from the start to the shock (or a low-confidence command)
+        outcome: Unable to Verify - a correctly placed one may have been said but not heard (D-128)
+        flags: [correct_occurrence_unseen, low_confidence_evidence]
+      - condition: A shock time; no command, the audio clear throughout from the start to the shock (stated clear-audio intervals)
+        outcome: Fail missing
+        failure_codes: [missing]
+      - condition: A shock time; no command, a low-confidence one exists, or the audio not clear throughout (no intervals stated, unclear, or not analysed)
+        outcome: Unable to Verify, never Fail (D-010, D-122)
+        flags: [low_confidence_evidence]
+      - condition: No shock time; a command seen
+        outcome: Not evaluable because of R5, naming the command as the part still checked (D-121)
+        next: P-020
+      - condition: No shock time; no command while the audio was clear throughout the recording
+        outcome: Fail missing, on the rule's own evidence (D-121)
+        failure_codes: [missing]
+      - condition: No shock time; otherwise
+        outcome: Not evaluable because of R5; whether the command was said is unknown too
+        next: P-020
+    config: [configs/rules.yaml timing_limits.oxygen_away_before_shock_seconds, timing_limits.stand_clear_before_shock_seconds, engine.yaml cross_modal_tolerance_seconds, engine.yaml coverage_policy (audio region)]
+    code: rules/audio_rules.py (oxygen_away, stand_clear, _before_shock)
+    decisions: [D-062, D-093, D-103, D-119, D-121, D-122, D-123, D-125]
+    assumptions: []
+    open_questions: [OQ-009, OQ-010, OQ-016, OQ-068]
+
+  - id: P-041
+    name: A2 continue compressions and A4 stop CPR
+    stage: rule
+    status: built
+    decides: A2's and A4's results (Increment 22); each runs only when approved in rules.yaml. A2 owns continue before the shock; A4 owns continue before stop (D-027) and stop before the shock (D-123). Continue/resume phrases are resolved by position relative to the shock (P-011)
+    inputs: [continue_compressions_command (unambiguous, or a resume phrase resolved before the shock), unresolved continue/resume commands, stop_compressions_command, shock anchor (the screen only), the audio region's clear-audio intervals (D-122), rules.yaml stop_to_shock_seconds]
+    branches:
+      - condition: A2, shock time; a continue command not certainly after the shock
+        outcome: Pass – Direct
+      - condition: A2, shock time; no such command but an unresolved continue/resume command (its segment overlaps the shock)
+        outcome: Unable to Verify - continue or start can't be told (D-125)
+      - condition: A2, shock time; continue commands only certainly after the shock, the audio clear from the start to the shock (D-128)
+        outcome: Fail wrong_stage
+        failure_codes: [wrong_stage]
+      - condition: A2 or A4, shock time; no command, the audio clear from the start to the shock
+        outcome: Fail missing
+        failure_codes: [missing]
+      - condition: A2 or A4, shock time; no command, low confidence or the audio not clear throughout
+        outcome: Unable to Verify, never Fail (D-010, D-122)
+        flags: [low_confidence_evidence]
+      - condition: A4, shock time; stop commands only certainly after the shock, the audio clear from the first continue (or the recording start) to the shock (D-128)
+        outcome: Fail after_shock
+        failure_codes: [after_shock]
+      - condition: A4; continue commands only certainly after every stop (with or without a shock time), the audio clear from the continue to the shock (the recording end without a shock time, D-128)
+        outcome: Fail wrong_order - A4's own evidence, no shock time needed (D-027, D-121)
+        failure_codes: [wrong_order]
+      - condition: A2 wrong_stage, A4 after_shock or wrong_order, but the audio not clear over that window (or a low-confidence command)
+        outcome: Unable to Verify - a correctly placed one may have been said but not heard (D-128)
+        flags: [correct_occurrence_unseen, low_confidence_evidence]
+      - condition: A4, shock time; a stop before the shock but no continue observed, or only unresolved continue/resume commands
+        outcome: Not evaluable because of A2, naming the stop as the part still checked (D-121)
+        next: P-020
+      - condition: A4, shock time; a stop before the shock and a continue not certainly after it
+        outcome: Pass – Direct; the stop-to-shock limit is unset, so timing not checked (D-062); an approved no limit passes fully (D-103); an approved number is refused as engine_error
+        flags: [timing_not_checked]
+        next: P-024
+      - condition: A4; the stop and the continue in one Whisper segment
+        outcome: Pass, but not ordered - flagged, never a clean Pass (D-125)
+        flags: [order_partially_checked]
+      - condition: No shock time; a command seen (A2 - continue or an unresolved continue/resume; A4 - a stop in order)
+        outcome: Not evaluable because of R5, naming the command (D-121)
+        next: P-020
+      - condition: No shock time; no command while the audio was clear throughout the recording
+        outcome: Fail missing (D-121)
+        failure_codes: [missing]
+      - condition: No shock time; otherwise
+        outcome: Not evaluable because of R5
+        next: P-020
+    config: [configs/rules.yaml timing_limits.stop_to_shock_seconds, engine.yaml cross_modal_tolerance_seconds, engine.yaml coverage_policy (audio region)]
+    code: rules/audio_rules.py (continue_compressions, stop_compressions, _stop_order, _possibly)
+    decisions: [D-027, D-062, D-103, D-119, D-121, D-122, D-123, D-125]
+    assumptions: []
+    open_questions: [OQ-009, OQ-010, OQ-016, OQ-068, OQ-076]
+
+  - id: P-042
+    name: A5 the verbal shock command
+    stage: rule
+    status: built
+    decides: A5's result (Increment 23); pending in rules.yaml and held back in the demo, because whether it is required is open (OQ-075). A5 owns only "shock command before or at the shock" (D-123); its result never affects R5 (the shock is judged visually, proposal)
+    inputs: [shock_command (audio, Whisper segment), shock anchor (the screen only), the audio region's clear-audio intervals (D-122), rules.yaml shock_command_tolerance_seconds]
+    branches:
+      - condition: Shock time; a command within the cross-modal tie of the shock (its segment overlapping it, or within cross_modal_tolerance_seconds)
+        outcome: Pass – Direct, at the shock
+      - condition: Shock time; a command certainly before the shock (any one occurrence)
+        outcome: Pass – Direct; how long before the shock is unset (shock_command_tolerance_seconds), so timing not checked; an approved no limit passes fully (D-103); an approved number is refused as engine_error
+        flags: [timing_not_checked]
+        next: P-024
+      - condition: Shock time; commands only certainly after the shock, the audio clear from the start to the shock (D-128)
+        outcome: Fail after_shock - an order mistake on A5's own relation (A5 -> R5), like A1 and A3, not a time-limit question
+        failure_codes: [after_shock]
+      - condition: Shock time; commands only certainly after the shock, the audio not clear from the start to the shock (or a low-confidence command)
+        outcome: Unable to Verify - a correctly placed one may have been said but not heard (D-128)
+        flags: [correct_occurrence_unseen, low_confidence_evidence]
+      - condition: Shock time; no command, the audio clear throughout the recording
+        outcome: Fail missing
+        failure_codes: [missing]
+      - condition: Shock time; no command, low confidence or the audio not clear throughout
+        outcome: Unable to Verify, never Fail (D-010, D-122)
+        flags: [low_confidence_evidence]
+      - condition: No shock time; a command seen
+        outcome: Not evaluable because of R5, naming it (D-121)
+        next: P-020
+      - condition: No shock time; no command while the audio was clear throughout
+        outcome: Fail missing (D-121)
+        failure_codes: [missing]
+      - condition: No shock time; otherwise
+        outcome: Not evaluable because of R5
+        next: P-020
+    config: [configs/rules.yaml timing_limits.shock_command_tolerance_seconds, engine.yaml cross_modal_tolerance_seconds, engine.yaml coverage_policy (audio region)]
+    code: rules/audio_rules.py (shock_command)
+    decisions: [D-062, D-103, D-121, D-122, D-123, D-125, D-128]
+    assumptions: []
+    open_questions: [OQ-009, OQ-010, OQ-016, OQ-068, OQ-075]
+
+  - id: P-043
+    name: R7/A6 restart compressions after the shock
+    stage: rule
+    status: built
+    decides: R7's result, reported again under A6 (one check, two IDs, D-044; Increment 24). R7 owns only "shock before the restart" (R5 -> R7, D-123); "removal before the restart" (R6 -> R7) is S1's. The shock time comes only from the screen (D-093); there is no removal fallback (D-115)
+    inputs: [start_compressions_command (audio, Whisper segment), resume_compressions_command resolved after the shock (P-011), unresolved continue/resume commands, shock anchor (the screen only), the audio region's clear-audio intervals (D-122), rules.yaml shock_to_compressions_seconds]
+    branches:
+      - condition: Shock time; a start command not certainly before the shock (after it, or within the cross-modal tie); the earliest is used
+        outcome: Pass - Direct, timed from the shock on the shortest and longest possible durations (D-125); the limit is unset, so timing not checked; an approved no limit passes fully (D-103)
+        flags: [timing_not_checked]
+        next: P-024
+      - condition: Shock time; that start, with an approved limit exceeded even by the shortest possible duration, the audio clear from the shock to the restart (D-128)
+        outcome: Fail too_late
+        failure_codes: [too_late]
+      - condition: Shock time; the limit exceeded, but the audio not clear from the shock to the restart (an earlier restart may have been said and not heard)
+        outcome: Unable to Verify (D-128)
+        flags: [correct_occurrence_unseen]
+      - condition: Shock time; that start, with an approved limit straddled by the possible durations
+        outcome: Unable to Verify (D-125)
+        flags: [timing_uncertain]
+      - condition: Shock time; no valid start, but a continue/resume command left unresolved near the shock
+        outcome: Unable to Verify, naming the likely cause (the detector merges continue, resume and start; a command carries its whole Whisper segment, not its word time); never before_shock, since it may have been the restart
+      - condition: Shock time; start commands only certainly before the shock, the audio clear from the shock to the end of the recording
+        outcome: Fail before_shock (D-053, ineligible starts; D-025; D-122)
+        failure_codes: [before_shock]
+      - condition: Shock time; start commands only certainly before the shock, low confidence or the audio after the shock not clear throughout
+        outcome: Unable to Verify, never before_shock - the restart may have been said but not heard (D-122; corrected 2026-11-24)
+        flags: [low_confidence_evidence]
+      - condition: Shock time; no command, the audio clear from the shock to the end of the recording
+        outcome: Fail missing
+        failure_codes: [missing]
+      - condition: Shock time; no command, low confidence or the audio not clear throughout
+        outcome: Unable to Verify, never Fail (D-010, D-122)
+        flags: [low_confidence_evidence]
+      - condition: No shock time; a start (or unresolved continue/resume) command seen
+        outcome: Not evaluable because of R5, naming it (D-121)
+        next: P-020
+      - condition: No shock time; no command while the audio was clear throughout
+        outcome: Fail missing (D-121)
+        failure_codes: [missing]
+      - condition: No shock time; otherwise
+        outcome: Not evaluable because of R5
+        next: P-020
+    config: [configs/rules.yaml timing_limits.shock_to_compressions_seconds, engine.yaml cross_modal_tolerance_seconds, engine.yaml coverage_policy (audio region)]
+    code: rules/audio_rules.py (restart_compressions)
+    decisions: [D-025, D-044, D-053, D-093, D-103, D-115, D-121, D-122, D-123, D-125, D-128]
+    assumptions: []
+    open_questions: [OQ-009, OQ-016]
+
+  - id: P-044
+    name: A8 the pre-shock pause
+    stage: rule
+    status: built
+    decides: A8's result (Increment 25). The pause from stopping compressions to its end, within pre_shock_pause_seconds (5 s, approved). The end event is a config value (parameters.end_event, OQ-076) - start (the restart, as approved; the default until the supervisor decides) or shock (the shock on the screen). The restart is the context's start anchor, the same command R7/A6 judge (P-012)
+    inputs: [stop_compressions_command and continue_compressions_command (audio, Whisper segment), the start anchor (P-012), shock anchor (the screen only), rules.yaml pre_shock_pause_seconds, A8 parameters.end_event]
+    branches:
+      - condition: end_event is neither start nor shock
+        outcome: Configuration error, recorded as engine_error (D-063)
+      - condition: No shock time (needed to find the restart, or as the end event)
+        outcome: Not evaluable because of R5, naming the stop if heard (D-121); never the removal (D-093)
+        next: P-020
+      - condition: No stop to start the pause (none heard, only after the shock, or every stop before the shock followed by continue)
+        outcome: Not evaluable because of A4 (A4 judges the stop itself); a missing restart is named too
+      - condition: end_event start; no restart (none heard, start only before the shock, or a continue/resume unresolved near the shock)
+        outcome: Not evaluable because of R7, naming the stop that was checked and the likely cause for an unresolved command
+      - condition: Both events; the longest possible pause within the limit, the audio clear from the latest observed continue (or the recording start) to the stop (D-130)
+        outcome: Pass - Direct, timing checked
+        next: P-024
+      - condition: Both events; the pause within the limit, but the audio not clear before the stop (an unheard earlier stop would lengthen the pause)
+        outcome: Unable to Verify (D-130) - an uncertain result never becomes a Pass
+        flags: [correct_occurrence_unseen]
+      - condition: Both events; the shortest possible pause over the limit, the audio clear over the pause (D-128)
+        outcome: Fail pre_shock_pause (mistake label "Pre-Shock Pause")
+        failure_codes: [pre_shock_pause]
+      - condition: Both events; the pause over the limit, but the audio not clear over it (an unheard earlier restart or later stop would shorten it)
+        outcome: Unable to Verify (D-128)
+        flags: [correct_occurrence_unseen]
+      - condition: Both events; the limit between the shortest and longest possible pause
+        outcome: Unable to Verify (D-125)
+        flags: [timing_uncertain]
+    config: [configs/rules.yaml timing_limits.pre_shock_pause_seconds, configs/rules.yaml A8 parameters.end_event, engine.yaml cross_modal_tolerance_seconds]
+    code: rules/audio_rules.py (pre_shock_pause, _pause_start, _restart)
+    decisions: [D-016, D-025, D-063, D-093, D-121, D-125, D-128, D-130]
+    assumptions: []
+    open_questions: [OQ-009, OQ-076]
+
+  - id: P-045
+    name: A7 the order of the audio commands
+    stage: rule
+    status: built
+    decides: A7's result (Increment 26). A7 judges only the audio-audio relations it owns in procedure_order.yaml (D-120, D-123; current order oxygen away -> stand clear -> continue -> charging -> applying gel -> stop -> shock command -> start); relations owned by other rules (A2 -> A4 is A4's) are not judged again. No depends_on. Method of plan section 4 - the minimum set of misplaced commands
+    inputs: [the audio commands (Sanjeevan's events, Whisper segments), procedure_order.yaml (A7's relations; optional steps), low-confidence and unresolved commands, the audio region's clear-audio intervals (D-122)]
+    branches:
+      - condition: Fewer than two steps of the order heard
+        outcome: Unable to Verify
+      - condition: No step misplaced (any occurrence in the right place counts; a tie satisfies either order, D-125; missing and optional unsaid steps left out)
+        outcome: Pass - Direct
+        next: P-025
+      - condition: No step misplaced, but a step unseen (a required one not heard while the audio was not clear, a low-confidence or unresolved command), or two related commands in one Whisper segment
+        outcome: Pass - Direct, never clean
+        flags: [order_partially_checked]
+      - condition: Steps misplaced, but a low-confidence or unresolved command could be an occurrence in the right place
+        outcome: Unable to Verify
+        flags: [order_partially_checked]
+      - condition: Steps misplaced, the audio not clear over the window of a reported command - from its latest observed required predecessor to its earliest observed required successor, the recording start or end where none (D-128)
+        outcome: Unable to Verify - a correctly placed occurrence may have been said but not heard
+        flags: [order_partially_checked, correct_occurrence_unseen]
+      - condition: Steps misplaced, the audio clear over every reported command's window
+        outcome: Fail wrong_order - one mistake; a step in every minimum solution is named misplaced, steps in some but not all are one ordering mistake between them (D-119)
+        failure_codes: [wrong_order]
+    config: [configs/rule_engine/procedure_order.yaml (A7's audio scope; optional steps), engine.yaml simultaneous_window_seconds and cross_modal_tolerance_seconds, engine.yaml coverage_policy (audio region)]
+    code: rules/audio_rules.py (command_order, _minimum_misplaced, _place)
+    decisions: [D-027, D-119, D-120, D-121, D-122, D-123, D-125, D-126, D-127, D-128]
+    assumptions: []
+    open_questions: [OQ-009, OQ-062, OQ-072, OQ-073, OQ-075, OQ-077]
+
+  - id: P-046
+    name: S1 the procedure order
+    stage: rule
+    status: built
+    decides: S1's result (Increment 27); pending in rules.yaml and held back in the demo (whether S1 is its own checklist item is open, OQ-064). S1 reads events, not rule results (D-123)
+    inputs: [every step's events (procedure_order.yaml; derived steps from the paddle order, D-118), the relation owners, low-confidence and unresolved events, region visibility and clear-audio intervals (D-122)]
+    branches:
+      - condition: Fewer than two observed steps in S1's own relations
+        outcome: Unable to Verify
+      - condition: Per recording - the transitive reduction of the order restricted to the observed steps, minus every relation another rule owns (D-126 option B, OQ-078); a relation bridging a missing or unseen step is S1's unless another rule owns it
+        outcome: S1's relations for this recording
+      - condition: No step misplaced on S1's relations (any occurrence in the right place counts; a tie within simultaneous_window_seconds in one modality or cross_modal_tolerance_seconds across is not ordered; the gel phase interchangeable; optional steps only if present; A5 against the shocking actions unordered, OQ-075)
+        outcome: Pass - Direct
+        next: P-025
+      - condition: No step misplaced, but a step unseen (not observed and not clearly absent) or two related commands in one segment
+        outcome: Pass - Direct, never clean
+        flags: [order_partially_checked]
+      - condition: A misplaced step that also breaks, in every occurrence, a relation another rule owns (for example the gel after the placement, R1's)
+        outcome: Left to that rule and named in the reason; S1 doesn't report it (one rule per mistake, D-119, D-123)
+      - condition: Misplaced, but a low-confidence or unresolved event could be an occurrence in the right place
+        outcome: Unable to Verify
+        flags: [order_partially_checked]
+      - condition: Misplaced, the window of the correct occurrence (latest observed required predecessor to earliest observed required successor) not clear or not in view (D-128)
+        outcome: Unable to Verify
+        flags: [order_partially_checked, correct_occurrence_unseen]
+      - condition: Misplaced, every reported step's window clear or in view
+        outcome: Fail wrong_order - the misplaced steps, or one ordering mistake between them (equal solutions)
+        failure_codes: [wrong_order]
+    config: [configs/rule_engine/procedure_order.yaml, engine.yaml simultaneous_window_seconds and cross_modal_tolerance_seconds, engine.yaml regions and coverage_policy]
+    code: rules/procedure_rules.py (procedure_order), rules/order_check.py (shared with A7)
+    decisions: [D-119, D-120, D-121, D-122, D-123, D-125, D-126, D-127, D-128, D-131]
+    assumptions: []
+    open_questions: [OQ-062, OQ-064, OQ-075, OQ-077]
+
+  # ---- Configuration: the procedure order (Increment 20; S1 and A7 read it from Increments 26-27) ----
+  - id: P-039
+    name: Procedure order (precedence graph)
+    stage: configuration
+    status: built
+    decides: The expected relative order of every audio and video step, and which rule judges each "X before Y" relation (D-120, D-123); loaded and validated with the catalogue. NOT clinically approved (OQ-062); A7 reads it since Increment 26, S1 since Increment 27
+    inputs: [configs/rule_engine/procedure_order.yaml (steps, chains, unknown, interchangeable, owners, default_owner), the vocabulary]
+    branches:
+      - condition: A step's events are not canonical, or mix modalities, or its derived kind is not earliest_take, later_take or earliest_placement
+        outcome: Configuration error; the catalogue doesn't load
+      - condition: The chains form a cycle
+        outcome: Configuration error naming the cycle
+      - condition: Every pair implied by the chains (transitive closure)
+        outcome: A relation, marked direct when a chain gives it and confirm when it awaits the supervisor
+      - condition: Two steps in one interchangeable group
+        outcome: Their mutual order is dropped; their order against the other steps is kept (OQ-063)
+      - condition: A pair listed as unknown (the proposal is silent, OQ-062), as steps x relative_to or pair by pair
+        outcome: Not ordered and not checked; if the chains order it anyway (directly or through other relations), a configuration error naming the pair
+      - condition: A relation claimed by a rule
+        outcome: That rule owns it (R1, R2, R3, R4, R6, A1-A5, R7 - the relations they already check); claimed twice, or not a relation, is a configuration error (one owner per relation, D-123)
+      - condition: An unclaimed relation between two audio steps
+        outcome: Owned by A7 (scope audio)
+      - condition: Any other unclaimed relation with no intermediate step
+        outcome: Owned by the default owner, S1 "Procedure order" (planned, Increment 27)
+      - condition: Any other unclaimed relation implied by other relations (an intermediate step)
+        outcome: No owner - judged through the relations that imply it, so each mistake is judged by exactly one rule (D-126)
+      - condition: An optional step (charging, the spoken "applying gel")
+        outcome: If present, its relations are checked by their owners; if absent, nothing is reported missing (D-127)
+    config: [configs/rule_engine/procedure_order.yaml, configs/rules.yaml procedure_order]
+    code: rules/procedure.py (load_procedure_order, ProcedureOrder), rules/config.py (RuleEngineConfig.procedure_order)
+    decisions: [D-118, D-120, D-123, D-126, D-127]
+    assumptions: [A-027]
+    open_questions: [OQ-062, OQ-063, OQ-064, OQ-075, OQ-077]

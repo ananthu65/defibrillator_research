@@ -206,9 +206,9 @@ or anything else, and there is no fallback setting (D-115).
 | Condition | Outcome | Flags |
 |---|---|---|
 | No shock time | Unresolved | `no_shock_time` |
-| Within 0.5 s of the shock | Unresolved | `command_near_shock` |
-| Before the shock | "Continue compressions" | — |
-| After the shock | "Start compressions" | — |
+| The command's segment not certainly before or after the shock (within 1.0 s, the cross-modal tolerance, for an audio command; a segment overlapping the shock included, D-125) | Unresolved | `command_near_shock` |
+| The whole segment certainly before the shock | "Continue compressions" | — |
+| The whole segment certainly after the shock | "Start compressions" | — |
 
 #### P-012 Anchor selection (built): which event gives each key time
 | Condition | Outcome | Flags |
@@ -251,6 +251,163 @@ run with a clear error, and no assessment is produced (D-064).
 | The rule returns a valid outcome | That outcome (its ladder starts at P-020) |
 | The rule **raises an error** or returns something invalid | **`engine_error`** with the message; every other rule still runs; dependents not evaluable; overall incomplete (D-063) |
 | A shared-contract rule (`module:function`) breaks the contract | The run stops (shared contract) |
+
+#### P-040 A1 oxygen away and A3 all stand clear (built, Increment 21; pending until approved)
+Each owns "command before the shock" (D-123). Commands are Sanjeevan's events (D-125), compared as
+their Whisper segments.
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| Shock time; a command not certainly after the shock (a tie within the cross-modal tolerance or a segment overlap counts) | Pass – Direct; timing not checked (limit unset); an approved "no limit" passes fully (D-103) | `timing_not_checked` |
+| Shock time; an approved numeric limit before the shock | engine_error: no failure code is defined, never guessed | — |
+| Shock time; commands only certainly after the shock, the audio clear from the start to the shock | Fail | `after_shock` |
+| The same, the audio not clear there (or a low-confidence command) | Unable to Verify: a correct one may not have been heard (D-128) | — |
+| Shock time; no command, the audio clear from the start to the shock | Fail | `missing` |
+| Shock time; no command, a low-confidence one, or the audio not clear throughout (no intervals, unclear, not analysed) | Unable to Verify, never Fail (D-010, D-122) | `low_confidence_evidence` |
+| No shock time; a command seen | **Not evaluable because of R5**, naming it (D-121) | — |
+| No shock time; no command while the audio was clear throughout the recording | Fail, on the rule's own evidence (D-121) | `missing` |
+| No shock time; otherwise | **Not evaluable because of R5** | — |
+
+#### P-041 A2 continue compressions and A4 stop CPR (built, Increment 22; pending until approved)
+A2 owns "continue before the shock"; A4 owns "continue before stop" (D-027) and "stop before the
+shock" (D-123). Continue/resume phrases are resolved by their segment's position relative to the
+shock (P-011).
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| A2: a continue not certainly after the shock | Pass – Direct | — |
+| A2: only an unresolved continue/resume (its segment overlaps the shock) | Unable to Verify: continue or start can't be told | — |
+| A2: continue only certainly after the shock, the audio clear from the start to the shock | Fail | `wrong_stage` |
+| A4: stop only certainly after the shock, the audio clear from the first continue (or the start) to the shock | Fail | `after_shock` |
+| A4: continue only certainly after every stop (with or without a shock time), the audio clear from the continue to the shock (or the end) | Fail, A4's own evidence (D-027, D-121) | `wrong_order` |
+| A2/A4: those cases with the audio not clear over that window | Unable to Verify: a correct one may not have been heard (D-128) | — |
+| A4: stop before the shock, no continue observed or only unresolved ones | **Not evaluable because of A2**, naming the stop | — |
+| A4: stop before the shock, after a continue | Pass – Direct; timing not checked (limit unset) | `timing_not_checked` |
+| A4: stop and continue in one Whisper segment | Pass, not ordered, never a clean Pass | `order_partially_checked` |
+| A2/A4: no command, the audio clear (to the shock; the whole recording without a shock time) | Fail | `missing` |
+| A2/A4: no command, low confidence or the audio not clear | Unable to Verify (or Not evaluable because of R5 without a shock time) | `low_confidence_evidence` |
+| No shock time; a command seen | **Not evaluable because of R5**, naming it | — |
+
+#### P-042 A5 the verbal shock command (built, Increment 23; pending, held back in the demo, OQ-075)
+A5 owns only "shock command before or at the shock" (D-123). Its result never affects R5.
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| Shock time; a command within the cross-modal tie of the shock | Pass – Direct, at the shock | — |
+| Shock time; a command certainly before the shock | Pass – Direct; how long before is not checked (tolerance unset) | `timing_not_checked` |
+| Shock time; commands only certainly after the shock, the audio clear from the start to the shock | Fail: an order mistake on A5's own relation | `after_shock` |
+| The same, the audio not clear there | Unable to Verify (D-128) | — |
+| Shock time; an approved numeric tolerance | engine_error: no failure code is defined for "too early" | — |
+| No command, the audio clear throughout | Fail | `missing` |
+| No command, low confidence or the audio not clear | Unable to Verify (or Not evaluable because of R5 without a shock time) | `low_confidence_evidence` |
+| No shock time; a command seen | **Not evaluable because of R5**, naming it | — |
+
+#### P-043 R7/A6 restart compressions after the shock (built, Increment 24; pending until approved)
+One check, reported under R7 and again under A6 (D-044). R7 owns only "shock before the restart"
+(R5 → R7); "removal before the restart" (R6 → R7) is S1's. The shock time comes only from the
+screen (D-093), never from the removal.
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| Shock time; a start (or a resume resolved after the shock) not certainly before it | Pass – Direct, timed from the shock; the limit is unset, so timing not checked | `timing_not_checked` |
+| That start, beyond an approved limit even at its shortest possible time | Fail | `too_late` |
+| That start, an approved limit between its shortest and longest possible times | Unable to Verify (D-125) | `timing_uncertain` |
+| No valid start; a continue/resume unresolved near the shock | Unable to Verify, naming the likely cause (merged command, segment timing) | — |
+| Start said only certainly before the shock, the audio clear from the shock to the end | Fail: a start before the shock is not the restart (D-053) | `before_shock` |
+| Start said only certainly before the shock, the audio after it not clear (or low confidence) | Unable to Verify: the restart may have been said but not heard (D-122) | — |
+| No command, the audio clear from the shock to the end | Fail | `missing` |
+| No command, low confidence or the audio not clear | Unable to Verify (or Not evaluable because of R5 without a shock time) | `low_confidence_evidence` |
+| No shock time; a start or continue/resume seen | **Not evaluable because of R5**, naming it | — |
+
+#### P-044 A8 the pre-shock pause (built, Increment 25; pending until approved)
+The pause from stopping compressions to its end, within 5 s (approved). The end event is a config
+value, `end_event` (OQ-076): `start`, the restart, as approved (the default), or `shock`, the shock
+on the screen. The restart is the same one R7/A6 judge (P-012).
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| `end_event` not start or shock | engine_error (a configuration error) | — |
+| No shock time | **Not evaluable because of R5** (never the removal) | — |
+| No stop to start the pause (not heard, only after the shock, or followed by continue) | **Not evaluable because of A4** | — |
+| `end_event: start`; no restart | **Not evaluable because of R7**, naming the stop checked | — |
+| The longest possible pause within 5 s, the audio clear from the latest continue (or the start) to the stop | Pass – Direct, timing checked | — |
+| The same, the audio not clear before the stop | Unable to Verify: an unheard earlier stop would lengthen the pause (D-130) | `correct_occurrence_unseen` |
+| The shortest possible pause over 5 s | Fail | `pre_shock_pause` |
+| 5 s between the shortest and longest possible pause | Unable to Verify (D-125) | `timing_uncertain` |
+
+#### P-045 A7 the order of the audio commands (built, Increment 26; pending until approved)
+A7 judges only the audio–audio relations it owns in `procedure_order.yaml` (D-123). Relations owned
+by other rules (A2 → A4 is A4's) are not judged again. The minimum set of misplaced commands (plan
+section 4): any occurrence in the right place counts; a tie or one segment is not ordered; missing
+commands are left out; optional steps (charging, "applying gel") are checked only if said.
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| Fewer than two commands of the order heard | Unable to Verify | — |
+| None misplaced | Pass – Direct | — |
+| None misplaced; a command unseen (unclear audio, low confidence, unresolved) or two in one segment | Pass – Direct, never clean | `order_partially_checked` |
+| Misplaced, but a low-confidence or unresolved command could be in the right place | Unable to Verify | `order_partially_checked` |
+| Misplaced, the audio not clear where a correct occurrence would have been (from its latest observed required predecessor to its earliest observed required successor) | Unable to Verify (D-128) | `order_partially_checked` |
+| Misplaced, the audio clear over each reported command's window | Fail: the misplaced commands, or one ordering mistake between them | `wrong_order` |
+
+#### P-046 S1 the procedure order (built, Increment 27; pending, held back in the demo, OQ-064)
+S1's relations are derived per recording: the transitive reduction of the order restricted to the
+observed steps, minus every relation another rule owns. A relation that bridges a missing or unseen
+step is S1's unless another rule owns it (OQ-078).
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| Fewer than two observed steps in S1's relations | Unable to Verify | — |
+| None misplaced | Pass – Direct | — |
+| None misplaced; a step unseen, or two commands in one segment | Pass – Direct, never clean | `order_partially_checked` |
+| A misplaced step that also breaks a relation another rule owns | left to that rule, named in the reason | — |
+| Misplaced, a low-confidence or unresolved event could be in the right place | Unable to Verify | `order_partially_checked` |
+| Misplaced, its correct place not clearly observed (D-128) | Unable to Verify | `order_partially_checked`, `correct_occurrence_unseen` |
+| Misplaced, its correct place clearly observed | Fail: the misplaced steps, or one mistake between them | `wrong_order` |
+
+#### D-128 and D-129 across the rules (2026-11-24)
+A wrong-place or wrong-time Fail needs clear evidence over the window of the correct occurrence;
+otherwise Unable to Verify, `correct_occurrence_unseen`, naming the window.
+
+| Rule and code | Window that must be clear (audio) or in view (video) |
+|---|---|
+| A1, A3, A5 `after_shock`; A2 `wrong_stage` | recording start → shock |
+| A4 `after_shock` / `wrong_order` | first continue (or start) → shock / continue → shock (or end) |
+| A7 / S1 `wrong_order` | latest observed required predecessor → earliest observed required successor |
+| A8 `pre_shock_pause` / A8 Pass (D-130) | stop → end event / latest continue (or start) → stop |
+| R7/A6 `before_shock` / `too_late` | shock → recording end / shock → restart |
+| R1 `after_placement` / `outside_time_period` | recording start → first placement / first application → + period (both zones) |
+| R2 `taken_before_first_placed` | first paddle taken → other paddle taken (the first paddle's zone) |
+| R3 `placed_after_shock` | first paddle taken → shock (both zones; `paddles_firmly_on_chest`, `paddles_removed_after_shock` and `first_paddle_placed` are governed by no region, so both zones must be in view for them); with the shock as an inference source: `contradictory` (D-129) |
+| R4 `before_placement` | placement → shock, or the recording end (both paddles); with the shock as an inference source: `contradictory` (D-129) |
+| R6 `removed_before_shock` (derived) / `too_late` | exit → shock (that zone) / shock → + limit (both zones); the removal-tag case is unchanged |
+| R8 `wrong_order` | start of the placement phase → sternal placement (the apical zone) |
+| **Passes (D-130, D-132):** A8 | latest continue (or start) → stop (audio) |
+| R1 Pass | last counted gel → the first placement (that paddle's zone) |
+| R2 Pass | first take → first placement (the other paddle) |
+| R6 Pass | firm placement → shock (both zones) |
+| R8 Pass | start of the placement phase → apical placement (the sternal zone) |
+| R5 Pass (exception) | placement → removal (the screen): not in view → Pass flagged `second_shock_not_ruled_out`, never blocking an overall Pass |
+
+### Stage: configuration
+
+#### P-039 Procedure order (built, Increment 20; NOT clinically approved, OQ-062)
+The expected order of every audio and video step, as "X before Y" chains
+(`configs/rule_engine/procedure_order.yaml`, D-120). A7 reads it since Increment 26, S1 since
+Increment 27.
+
+| Condition | Outcome |
+|---|---|
+| A step's events not canonical, mixed modalities, or an unknown derived kind | Configuration error |
+| The chains form a cycle | Configuration error naming the cycle |
+| Every pair implied by the chains (transitive closure) | A relation; `confirm` when it awaits the supervisor |
+| Two steps in one interchangeable group | Their mutual order is dropped (OQ-063) |
+| A pair marked unknown (the proposal is silent) | Not ordered, not checked; ordered by the chains anyway → configuration error |
+| A relation claimed by a rule | That rule owns it; claimed twice or not a relation → configuration error (D-123) |
+| An unclaimed audio–audio relation | A7 |
+| Any other unclaimed relation, with no intermediate step | S1 "Procedure order" (planned) |
+| An unclaimed relation implied by other relations | No owner: judged through the relations that imply it (D-126) |
+| An optional step (charging, "applying gel") | Present → its position is checked; absent → nothing is missing (D-127) |
 
 ### Stage: rule — shared checks (built, Increment 6)
 
@@ -342,10 +499,8 @@ of either paddle (by time, D-118) to paddles firmly on chest, else the later of 
 | Condition | Outcome | Code and flags |
 |---|---|---|
 | Two or more shock indications | Unable to Verify (one shock can't be confirmed) | `multiple_shocks` |
-| Shock on screen, preceding steps unset (OQ-013) | Pass – Direct, presence only; the overall result can't be Pass (D-100) | `order_not_checked` |
-| Shock on screen before an observed preceding step | Fail | `wrong_order` |
-| Shock on screen, a preceding step not observed | Pass – Direct; that step's order not checked | `order_not_checked` |
-| Shock on screen after every preceding step | Pass – Direct | — |
+| Shock on screen | Pass – Direct (since Increment 26 R5 judges only the shock indication; its preceding steps are retired, D-123) | — |
+| A leftover `preceding_steps` setting | engine_error (a configuration error) | — |
 | No shock, a low-confidence one exists | Unable to Verify | `low_confidence_evidence` |
 | No shock, screen visible throughout paddles firmly on chest → paddles removed (or the whole recording if a tag is missing, D-101) | Fail | `missing` |
 | No shock, screen not visible throughout that window | Unable to Verify, never Fail (D-094) | — |
@@ -358,9 +513,13 @@ the chest regions (OQ-012, D-106).
 |---|---|---|
 | Shock time; a `paddles_firmly_on_chest` tag at or before the shock (within `simultaneous_window_seconds` after it counts as at it) | Pass – Direct | — |
 | Shock time; past the gate, both derived placements at or before the shock | Pass – Direct | `derived_placement` |
-| Shock time; only tags clearly after the shock | Fail; comes before the inference | `placed_after_shock` |
+| Shock time; only tags clearly after the shock, the shock an inference source | Unable to Verify: the tag contradicts the shock (D-129) | `contradictory` |
+| The same, the shock not an inference source, both zones in view from the first take to the shock | Fail | `placed_after_shock` |
+| The same, the zones not clearly in view there | Unable to Verify (D-128) | `correct_occurrence_unseen` |
 | No direct evidence (or no shock time to judge it against); the shock on screen confirmed | Pass – Inferred (D-057, D-115) | — |
-| No inference and no shock time | **Not evaluable because of R5** | — |
+| No inference and no shock time; a firm placement seen | **Not evaluable because of R5**, naming the placement as checked (D-121) | — |
+| No inference and no shock time; no placement, both zones visible from the earliest take to the end of the recording | Fail, on R3's own evidence (D-121) | `missing` |
+| No inference and no shock time; otherwise | **Not evaluable because of R5** (placement unknown too) | — |
 | No inference; a low-confidence firm placement | Unable to Verify | `low_confidence_evidence` |
 | No inference; both placement zones visible throughout the earliest take of either paddle → shock (D-118) | Fail | `missing` |
 | No inference; a zone not visible throughout that window (for example one paddle visible: the tag is not made then, A-019) | Unable to Verify, never Fail | — |
@@ -398,12 +557,17 @@ one counts; the count stays undecided (OQ-023).
 |---|---|---|
 | Shock time; a press after the placement (within `w` before it counts) and at or before the shock (within `w` after it counts) | Pass – Direct | `derived_placement` if the placement is derived |
 | Shock time; a valid press, no placement observed | Pass – Direct, order not checked; the overall result can't be Pass | `order_not_checked` |
-| A press clearly before the placement, none valid (without a shock time: only if no press came after the placement) | Fail; comes before the inference | `before_placement` |
+| A press clearly before the placement, none valid, the shock on the screen an inference source | Unable to Verify: the press contradicts the shock (D-129) | `contradictory` |
+| The same without that (without a shock time: only if no press came after the placement), both paddles in view from the placement to the shock or the end | Fail | `before_placement` |
+| The same, the paddles not clearly in view there | Unable to Verify (D-128) | `correct_occurrence_unseen` |
 | Shock time; presses only clearly after the shock | Unable to Verify | `contradictory` |
 | No direct evidence (or no shock time to judge it against); the shock on screen confirmed | Pass – Inferred (P-016) | — |
-| No inference and no shock time | **Not evaluable because of R5** | — |
+| No inference and no shock time; a press after the placement | **Not evaluable because of R5**, naming the press and its order as checked (D-121) | — |
+| No inference and no shock time; the paddles placed, no press, both paddles visible from the placement to the end of the recording | Fail, on R4's own evidence (D-121) | `not_pressed` |
+| No inference, no press, no firm placement observed (R3's step), and R3 not passing by inference, with or without a shock time | **Not evaluable because of R3**: "never pressed" would follow from the missing placement (D-119). If R3 passes by inference (D-102), R4 is judged normally | — |
+| No inference and no shock time; otherwise | **Not evaluable because of R5** (press unknown too) | — |
 | No inference; a low-confidence press | Unable to Verify | `low_confidence_evidence` |
-| No inference; both paddles visible throughout the placement → the shock (the recording's start when no placement is known) | Fail (unreachable while the shock on screen is an inference source) | `not_pressed` |
+| No inference; the paddles placed, both paddles visible throughout the placement → the shock | Fail (unreachable while the shock on screen is an inference source) | `not_pressed` |
 | No inference; a paddle not visible throughout that window | Unable to Verify, never Fail | — |
 
 #### P-034 R6: paddles removed after the shock (built, Increment 14; pending until approved)
@@ -411,7 +575,9 @@ one counts; the count stays undecided (OQ-023).
 
 | Condition | Outcome | Code and flags |
 |---|---|---|
-| No shock time (no shock on the screen, or several) | **Not evaluable because of R5**, even if a removal is tagged: a removal doesn't show a shock (D-093, D-115) | — |
+| No shock time (no shock on the screen, or several), whatever was seen | **Not evaluable because of R5**, never a Fail: "removed after the shock" means nothing without a shock, and a shock off screen can't be ruled out. Any removal or placement seen is named; a removal never shows a shock (D-093, D-115, D-121) | — |
+| A shock time, no removal, no firm placement observed (R3's step), and R3 not passing by inference | **Not evaluable because of R3**: "never removed" would follow from the missing placement (D-119) | — |
+| A shock time, no placement seen, R3 Pass – Inferred from the shock on screen (D-102) | Judged normally: removal seen → Pass; absent while both zones visible to the end → Fail `missing`; zones not visible → Unable to Verify | `missing` |
 | Removal clearly before the shock (more than `removal_before_screen_tolerance_seconds`: the screen may show the shock after the discharge, D-105) | Fail | `removed_before_shock` |
 | Past the gate: a derived placement ended by a real exit clearly before the shock, that paddle not placed again by the shock | Fail | `removed_before_shock`; `derived_placement` |
 | Removal after the shock, or before it within `removal_before_screen_tolerance_seconds` (treated as at the shock) | Pass – Direct; limit unset, so the overall result can't be Pass (D-062); an approved "no limit" passes fully (D-103) | `timing_not_checked` |
@@ -933,7 +1099,9 @@ today.
    Verify**, `one_zone_in_view`, as in W-58 (D-116).
 
 ### W-60 R5 with a shock seen and the preceding steps not yet set → Incomplete
-*(Built in Increment 13; D-100.)*
+*(Built in Increment 13; D-100.)* **Withdrawn in Increment 26:** R5's preceding steps are retired
+(D-123); a shock on the screen is now a plain Pass – Direct, and each step's place before the
+shock is judged by its own rule.
 1. Shock on the screen at 15 s. `preceding_steps` is unset (OQ-013).
 2. P-033: **Pass – Direct**, presence only, flagged `order_not_checked`.
 3. P-017: no Fail → **Incomplete**, "order not checked for R5", never Pass (like D-062).
@@ -1145,3 +1313,171 @@ today.
 2. R8's placement phase and R3's missing-placement window start at 3 s, the earliest take of
    either paddle, not at `first_paddle_taken` (6 s). A zone in view only from 4 s therefore doesn't
    count as visible over them.
+
+### W-86 No shock on the screen: R3, R4 and R6 still judge what they can
+*(Built in Increment 18; D-121.)*
+1. A view without the screen: no shock time. Both placement zones and both paddles are visible
+   throughout.
+2. Paddles placed firmly at 9 s, buttons pressed at 12 s, removal at 20 s → R3, R4 and R6 are each
+   **Not evaluable because of R5**, and each reason says what was still checked ("checked: …"),
+   citing that evidence.
+3. No placement at all → **R3 Fail `missing`**: the zones were visible from the first take to the
+   end, and no shock time is needed to see that the paddles were never placed. R4 and R6 are then
+   **Not evaluable because of R3**, never `not_pressed` or `missing`: those would follow from R3's
+   mistake, not from their own evidence (D-119). This applies only when R3 doesn't pass: with the
+   shock on screen, R3 is Pass – Inferred (D-102), R4 keeps its inferred pass, and R6 is judged
+   normally against the shock time.
+4. Placed at 9 s, never pressed, both paddles visible to the end → **R4 Fail `not_pressed`**, on its
+   own evidence.
+5. Placed and never removed → **R6 Not evaluable because of R5**, naming the placement. Without a
+   shock, "removed after the shock" means nothing, and a shock off screen can't be ruled out, so R6
+   never fails without a shock time.
+
+### W-87 A missing command without clear-audio intervals
+*(Built in Increment 18; D-122.)*
+1. The audio was analysed (`analyses_run.audio: true`), but no clear-audio intervals are stated.
+2. P-007: the `audio` region must be stated → **unknown**, so a missing command gives **Unable to
+   Verify**, never Fail.
+3. With `region:audio` intervals [0–40 s]: a command missing in 10–30 s is covered → its rule may
+   Fail; in 30–50 s, only partly clear → Unable to Verify.
+
+### W-88 Segment-timed commands near a limit
+*(Built in Increment 18; D-125.)*
+1. "Stop compressions" in a segment 10–11 s and "start compressions" in a segment 15–17 s; A8's
+   approved limit is 5 s.
+2. P-024: the pause is between 4 s (shortest) and 7 s (longest) → **Unable to Verify,
+   `timing_uncertain`**.
+3. With the start in 14–15 s (3–5 s) → Pass; in 17–18 s (6–8 s) → Fail `pre_shock_pause`.
+4. "Stop compressions, all stand clear" in one segment: the two commands are not ordered.
+
+### W-89 The interim procedure order (the lecturer's ground-truth video)
+*(Built in Increment 20; the order replaced on 2026-11-24, D-126, D-127.)*
+1. The chains give 16 steps and 114 relations: A1 oxygen away → A3 stand clear → A2 continue →
+   charging → the gel phase → A4 stop → the paddle taken first → the first firm placement → the
+   paddle taken second → R3 → R4 → R5 → R6 → R7. Also A4 → A5 → R5, as in the proposal.
+2. The gel phase: gel (R1) and the spoken "applying gel" are interchangeable, so neither is checked
+   against the other. Charging and "applying gel" are optional.
+3. Owners:
+   - R4 owns firm placement → buttons and buttons → shock; A4 owns continue → stop and stop → shock;
+   - A7 owns the audio pairs (27), now including stand clear → continue;
+   - S1 keeps only the 5 relations nothing else implies, such as removal → restart;
+   - 67 implied relations have no owner (D-126).
+4. A5 against every shocking action, the buttons included, is unknown (OQ-075): no rule checks it.
+   The readable form of this order is [procedure.md](procedure.md).
+5. A chain making the restart come before O₂ away creates a cycle, so the catalogue doesn't load.
+
+### W-90 Oxygen away and stand clear around the shock
+*(Built in Increment 21; P-040.)*
+1. "Oxygen away" in a segment 5–6 s, the shock on the screen at 15 s, clear audio throughout →
+   **A1 Pass – Direct**, timing not checked (no limit set), so the overall result can't be Pass.
+2. "Stand clear" in a segment 14–16.5 s, overlapping the shock at 15 s → a tie, never "after" →
+   **A3 Pass**. Said only at 18–19 s → **A3 Fail `after_shock`**.
+3. No "oxygen away" at all:
+   - with clear-audio intervals covering 0–15 s → **A1 Fail `missing`**;
+   - with no intervals stated (the audio only analysed) → **Unable to Verify** (D-122).
+4. No shock on the screen, "oxygen away" at 5 s → **A1 Not evaluable because of R5**, naming the
+   command.
+
+### W-91 Continue and stop around the shock
+*(Built in Increment 22; P-041.)*
+1. "Continue compressions" at 4 s, "stop" at 8 s, the shock on the screen at 15 s, clear audio →
+   **A2 Pass**, **A4 Pass** (stop-to-shock timing not checked).
+2. "Stop" at 4 s and "continue" at 8 s → **A4 Fail `wrong_order`**; A2 still passes (D-027).
+3. A "resume compressions" segment 14–16 s, overlapping the shock at 15 s → unresolved (D-125):
+   **A2 Unable to Verify**. A stop at 8 s with only that resume → **A4 Not evaluable because of A2**.
+4. "Stop compressions, continue" in one segment → **A4 Pass, flagged `order_partially_checked`**.
+5. No shock on the screen: stop at 4 s and continue at 8 s → still **A4 Fail `wrong_order`**: the
+   order needs no shock time (D-121).
+
+### W-92 The shock command, or none
+*(Built in Increment 23; P-042.)*
+1. "Shocking now" in a segment 14–16 s, the shock on the screen at 15 s → **A5 Pass**, at the shock.
+2. "Shock" at 10 s, 5 s before the shock → **A5 Pass**; how long before is not checked (the tolerance
+   is unset). Said only at 20 s, after the shock → **A5 Fail `after_shock`**.
+3. The lecturer's demonstration: no shock command at all, clear audio → A5 would fail `missing`. So
+   A5 stays pending and is held back in the demo until the supervisor answers OQ-075. R5 is the same
+   either way.
+
+### W-93 The restart after the shock
+*(Built in Increment 24; P-043.)*
+1. The shock on the screen at 15 s, "start compressions" at 18 s → **R7 Pass** and **A6 Pass**, with
+   the same reason; the time from the shock is not checked (the limit is unset).
+2. "Start compressions" only at 5 s, before the shock, clear audio to the end → **R7 Fail
+   `before_shock`** (reported under A6 too). The audio clear only up to 20 s → **Unable to Verify**:
+   the restart may have been said later but not heard. Another start at 18 s → Pass: an early start
+   doesn't spoil a later restart.
+3. "Resume compressions" in a segment 14.5–15.5 s, around the shock at 15 s → unresolved: **R7 Unable
+   to Verify**. The reason names the likely cause: the detector merges continue, resume and start,
+   and a command carries its whole segment, not its word time. An early start at 5 s with that
+   resume is still Unable to Verify, never `before_shock`.
+4. No shock on the screen, a removal at 16 s and a start at 18 s → **Not evaluable because of R5**:
+   the removal never gives the shock time.
+5. With a 5 s limit (once approved): a start in a segment 18–22 s is 3 to 7 s after the shock →
+   **Unable to Verify, `timing_uncertain`**; a start at 21–22 s → **Fail `too_late`**.
+
+### W-94 The pre-shock pause under each end event
+*(Built in Increment 25; P-044.)*
+1. Word-timed commands, the shock at 12 s: stop at 10 s, start at 14.9, 15.0 or 15.1 s → **A8 Pass,
+   Pass, Fail `pre_shock_pause`**.
+2. Segment-timed: stop 10–11 s, start 15–16 s → 4 to 6 s → **Unable to Verify, `timing_uncertain`**.
+3. A lecturer-like timeline: stop 10–11 s, then the shocking actions (paddles taken at 11.5 and 12 s,
+   firmly on the chest at 13 s, the shock on the screen at 14 s, removal at 15 s), start 17–18 s:
+   - `end_event: start` (stop to restart, 6 to 8 s) → **Fail `pre_shock_pause`**;
+   - `end_event: shock` (stop to the shock, 3 to 4 s) → **Pass**.
+   This is the effect of OQ-076: with the whole shocking process between stop and start, "stop to
+   start within 5 s" may fail a correct learner.
+4. No shock on the screen → **Not evaluable because of R5**. No stop heard → **because of A4**. Start
+   said only before the shock → **because of R7** (under `end_event: start`).
+5. Stop at 2 s, continue at 5 s, stop again at 9 s: compressions resumed, so the pause starts at 9 s.
+
+### W-95 The order of the audio commands
+*(Built in Increment 26; P-045.)*
+1. The lecturer-like sequence: oxygen away 2 s, stand clear 4 s, continue 6 s, charging 8 s, "applying
+   gel" 10 s, stop 12 s, the shock on the screen 30 s, start 34 s (no shock command) → **A7 Pass**,
+   with no flag: the missing shock command is A5's to report.
+2. Stand clear at 2 s and oxygen away at 4 s → **A7 Fail `wrong_order`**: "A1 and A3 are in the wrong
+   order (one mistake)". Neither is blamed alone.
+3. Stand clear at 0 s, oxygen away at 2 s, stand clear again at 4 s → **Pass**: the repeat is in the
+   right place.
+4. Charging said at 14 s, after stop at 12 s → **Fail `wrong_order`**, charging alone is out of order.
+   Not said at all → nothing is missing.
+5. Stop at 6 s, continue at 8 s → **A7 Pass**; **A4 Fail `wrong_order`**: that relation is A4's, so it
+   is judged once.
+6. D-128: the same swap with the audio clear only up to 20 s → still **Fail**: the windows where a
+   correct oxygen away (0–3 s) and stand clear (4–7 s) would have been were clear. With the audio
+   clear only from 10 s → **Unable to Verify**, `order_partially_checked`: a correctly placed one may
+   have been said but not heard.
+
+### W-96 A wrong place needs clear evidence where the right place was (D-128, D-129)
+*(Built 2026-11-24.)*
+1. R2: the second paddle taken at 7 s, the first paddle (taken at 5 s) placed at 9 s, its zone in view
+   throughout → **Fail `taken_before_first_placed`**. Its zone in view only from 6 s → **Unable to
+   Verify, `correct_occurrence_unseen`**: an earlier placement between 5 and 6 s may have been missed.
+2. R3: paddles tagged firmly on the chest at 17 s, the shock on the screen at 15 s → **Unable to Verify,
+   `contradictory`**: the shock shows the paddles were on the chest (D-129).
+3. R4: a press at 8 s, the placement at 10 s, no shock → **Fail `before_placement`** if both paddles
+   were in view from 10 s to the end; otherwise **Unable to Verify**. With the shock on the screen →
+   **`contradictory`** (D-129).
+4. R8: sternal placed at 7 s, apical at 12 s, the apical zone in view only from 6 s (the takes start at
+   5 s) → **Unable to Verify**: an earlier apical placement may have been missed.
+5. A8: stop 10–11 s, start 17–18 s, the audio clear only to 15 s → **Unable to Verify**: an unheard
+   earlier restart would have shortened the pause. With the audio clear throughout → **Fail
+   `pre_shock_pause`** (6 to 8 s).
+
+### W-97 The procedure order (S1)
+*(Built in Increment 27; P-046.)*
+1. The lecturer-like procedure (oxygen away 2 s … start 23 s, no shock command), everything in view
+   and the audio clear → **S1 Pass**, with no flag. S1's relations: charging → gel phase, gel phase →
+   stop, stop → first paddle taken, second paddle taken → both firmly on the chest, removal → start.
+2. Stop said at 16.5 s, after the first paddle was taken at 15 s → **S1 Fail `wrong_order`**: "A4
+   and R2A are in the wrong order (one mistake)". No other rule fails: A4 (stop before the shock) and
+   R2 pass.
+3. The same with the audio unclear from 12 to 16 s → **Unable to Verify**, `correct_occurrence_unseen`:
+   stop's correct place (10–15 s) wasn't clearly heard (D-128).
+4. Charging said at 16.5 s, after the first take, with the gel phase out of view and stop not said →
+   the relation "charging → first paddle taken" bridges the unseen steps → **S1 Fail** (OQ-078).
+5. Charging said after stop, with the gel phase out of view → "charging → stop" is A7's relation (both
+   audio) → **A7 Fail**, S1 doesn't report it.
+6. The gel applied only after the placement → **R1 Fail `after_placement`**; S1 also sees the gel after
+   stop, but leaves it to R1 and names it ("reported by their own rule: R1").
+
