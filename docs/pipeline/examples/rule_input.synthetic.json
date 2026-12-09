@@ -1,0 +1,57 @@
+{
+  "header": {
+    "recording_id": "SYNTHETIC_SESSION_LL",
+    "camera_angle": "LL",
+    "duration_seconds": 60.0,
+    "analyses_run": {"video": true, "audio": true},
+    "coverage": {
+      "modality:video": "unknown",
+      "modality:audio": "unknown",
+      "region:apical_zone": "unknown",
+      "region:sternal_zone": "unknown",
+      "region:screen": "unknown"
+    },
+    "visibility": {}
+  },
+  "events": [
+    {
+      "schema_version": 1,
+      "event_id": "synthetic_audio_0001",
+      "event_name": "stand_clear_command",
+      "start": 17.0,
+      "end": 18.0,
+      "source": "audio",
+      "confidence": 0.9,
+      "evidence_type": "direct",
+      "camera_angle": null,
+      "metadata": {
+        "synthetic": true,
+        "task_id": "SYNTHETIC_SESSION_LL",
+        "stream_id": "synthetic_audio",
+        "text": "All stand clear",
+        "confidence_kind": "synthetic_example_only",
+        "producer": "synthetic_fixture"
+      }
+    },
+    {
+      "schema_version": 1,
+      "event_id": "synthetic_video_0001",
+      "event_name": "shock_delivered_on_screen",
+      "start": 20.0,
+      "end": 20.0,
+      "source": "video",
+      "confidence": 0.9,
+      "evidence_type": "direct",
+      "camera_angle": "LL",
+      "metadata": {
+        "synthetic": true,
+        "task_id": "SYNTHETIC_SESSION_LL",
+        "stream_id": "synthetic_video_LL",
+        "source_frame": 600,
+        "fps": 30.0,
+        "confidence_kind": "synthetic_example_only",
+        "producer": "synthetic_fixture"
+      }
+    }
+  ]
+}

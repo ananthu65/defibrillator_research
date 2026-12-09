@@ -1,0 +1,41 @@
+# ARTS v1 experiment matrix (all share split_manifest.csv; seed 42; model selection on val only)
+common:
+  split_manifest: split_manifest.csv
+  seed: 42
+  test_policy: fixed; evaluate each frozen model once with --final-test / --predict test
+object_detection:
+  data: object_detection/data.yaml          # strict variant: object_detection/data_strict.yaml
+  imgsz: 640
+  epochs: 100
+  patience: 20
+  experiments:
+    - {name: yolov8n_arts_v1, model: yolov8n.pt, batch: 16}
+    - {name: yolov8s_arts_v1, model: yolov8s.pt, batch: 16}
+    - {name: yolov8m_arts_v1, model: yolov8m.pt, batch: 16}
+    - {name: yolov8x_arts_v1, model: yolov8x.pt, batch: 8}
+    - {name: rtdetr_l_arts_v1, model: rtdetr-l.pt, batch: 8}
+    - {name: faster_rcnn_r50fpn_v2_arts_v1, trainer: object/train_faster_rcnn.py, coco: coco_detection/annotations, epochs: 24, batch: 8}
+  metrics: [mAP50, mAP50-95, per-class AP, precision, recall, inference ms/frame]
+action_recognition:
+  data_root: action_recognition
+  primary:
+    name: spotting_resnet50
+    features: [resnet50]
+    rate_hz: 15
+    sigma_s: 0.25
+    mask_policy: standard          # rerun with strict as a sensitivity analysis
+    metrics: [AP@0.25s, AP@0.5s, AP@1s, AP@2s, avg-mAP, per-class AP]
+  shared_backbone_variant:
+    name: spotting_yolo_frozen
+    features: [yolo_<checkpoint>, yolo_<checkpoint>_detections]
+    note: frozen YOLO backbone trained on this package; two-stage, not end-to-end
+  secondary:
+    name: r2plus1d18_clips
+    frames: 16
+    span_s: 2.0
+    pos_weight: true
+    balanced_sampler: true
+    metrics: [masked per-class AP, masked mAP]
+  class_imbalance_options: [pos_weight (neg/pos clipped to 10), rarity-weighted sampler, focal-style soft positive weighting (spotting --pos-weight)]
+unified_multitask:
+  status: NOT IMPLEMENTED (data package + two-stage frozen-backbone variant only)

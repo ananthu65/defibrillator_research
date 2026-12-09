@@ -4,6 +4,13 @@ This is the current allocation, updated to the latest team plan. It can change
 without changing code interfaces. All three contribute to annotation correction
 and each leads benchmarks for two Whisper models; named leads coordinate reviews.
 
+User clarification, 20 October 2026: the main pipeline is Ananth's workstream;
+Arnikan develops the clinical rules; Sanjeevan handles audio transcription.
+Clinical rule labels, counts and examples in earlier documents or the current
+placeholder catalog are provisional, not a confirmed rubric. Arnikan supplies
+the agreed clinical definitions and policies before they are implemented.
+Generic pipeline integration can proceed with synthetic fixtures independently.
+
 | Lead | Area | Input | Output | Owns |
 | --- | --- | --- | --- | --- |
 | Ananth | Video models | Frames/recordings | Timestamped video evidence | Detector comparisons, thresholds, persistence, smoothing, semantic postprocessing |

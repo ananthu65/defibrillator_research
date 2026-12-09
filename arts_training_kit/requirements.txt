@@ -1,0 +1,12 @@
+# ARTS training kit v1 - tested locally with these versions (CPU build for smoke tests);
+# the Ada server environment recorded on 19 Oct 2026 used torch 2.7.1+cu126, torchvision 0.22.1+cu126, ultralytics 8.4.60.
+# Install CUDA PyTorch from https://download.pytorch.org/whl/cu126 first, then: pip install -r requirements.txt
+torch==2.7.1
+torchvision==0.22.1
+ultralytics==8.4.60
+opencv-python-headless>=4.9
+pycocotools>=2.0.7
+numpy>=1.26
+pyyaml>=6.0
+scikit-learn>=1.4
+pillow>=10

@@ -21,6 +21,9 @@ htmlcov/
 # Local video-training history and agent handover notes
 /VideoTrainingdocument/
 
+# Local conversation records, decisions, plans and future-agent handover
+/ConversationHistory/
+
 # Private source recordings and CVAT exports
 videos/
 cvat_backups/
