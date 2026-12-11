@@ -12,10 +12,12 @@ import yaml
 
 from annotation.export_rule_engine_records import load_config as load_export_config
 from pipeline.config import ROOT
+from pipeline.run import assess_timeline_file
 from rules import demo
 from rules.adapters.annotation import RECORD_KIND
 from rules.config import load_rules_config
 from rules.registry import discover
+from webApp.backend.presentation import review_demo
 
 CATALOGUE_PATH = ROOT / "configs/rules.yaml"
 SCENARIOS = demo.load_scenarios()
@@ -80,6 +82,31 @@ class DemoConfig(unittest.TestCase):
     def test_the_real_catalogue_is_not_a_demo(self):
         self.assertNotIn("demo", self.real)
         self.assertFalse(load_rules_config(CATALOGUE_PATH).demo)
+
+    def test_presentation_only_changes_the_approval_statuses(self):
+        path = demo.DEMO_CONFIG.with_name("rules_presentation.yaml")
+        presentation = yaml.safe_load(path.read_text(encoding="utf-8"))
+        expected_rules = [{**rule, "status": "approved"} for rule in self.real["rules"]]
+        self.assertEqual(presentation, {**self.real, "demo": True, "rules": expected_rules})
+
+        document = assess_timeline_file(demo.SCENARIOS / "01_correct_procedure.json", path)
+        self.assertEqual(document["demo_notice"], "DEMO ONLY: rules not approved by the supervisor")
+        self.assertIn("demo_only", document["overall"]["flags"])
+        self.assertEqual(len(document["rules"]), len(expected_rules))
+        self.assertTrue(all(rule["evaluated"] for rule in document["rules"]))
+
+    def test_presentation_cutoffs_are_applied_by_the_engine_for_one_run(self):
+        event = {"event_id": "both", "event_name": "paddles_firmly_on_chest", "source": "video",
+                 "start": 5, "end": 5, "confidence": 0.8}
+        with tempfile.TemporaryDirectory() as folder:
+            timeline = Path(folder) / "timeline.json"
+            timeline.write_text(json.dumps([event]), encoding="utf-8")
+            strict = review_demo(timeline, video=0.9, audio=0.75)
+            default = review_demo(timeline)
+        self.assertEqual(strict["report"]["timeline"]["excluded"][0]["threshold"], 0.9)
+        self.assertEqual(strict["engine_settings"]["confidence_thresholds"]["audio"]["value"], 0.75)
+        self.assertEqual(default["report"]["timeline"]["events"][0]["event_id"], "both")
+        self.assertEqual(default["engine_settings"]["confidence_thresholds"]["video"]["value"], 0.5)
 
 
 class Marking(unittest.TestCase):
