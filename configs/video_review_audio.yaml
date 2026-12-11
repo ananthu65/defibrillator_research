@@ -1,0 +1,9 @@
+# Narrow development baseline from the rules owner's documented command vocabulary.
+oxygen_away_command: [oxygen away, remove the oxygen]
+stand_clear_command: [stand clear]
+resume_compressions_command: [continue compressions, continue CPR, continue chest compressions, resume compressions, resume CPR]
+stop_compressions_command: [stop compressions, stop chest compressions, stop CPR, hands off]
+shock_command: [shock now, delivering shock, DC shock, discharge now]
+start_compressions_command: [start compressions, start CPR, start chest compressions]
+charging_command: [charging]
+gel_announcement_command: [applying gel]
