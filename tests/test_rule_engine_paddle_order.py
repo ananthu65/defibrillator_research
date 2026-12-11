@@ -15,7 +15,15 @@ from pipeline.config import ROOT
 from rules.config import RuleEngineConfig
 from rules.context import paddle_order
 from rules.coverage import TimelineHeader
-from rules.engine import assess
+from rules.config import RuleEngineConfig as _Config
+from rules.engine import assess as _assess
+
+
+def assess(events, config, **kwargs):
+    """D-138: these tests exercise features frozen on feature/rules-without-regions (zone visibility, paddle-in-zone
+    overlap, R1, R8), so they run on the same configuration with the freeze lifted: the code is kept and tested."""
+    config = config if hasattr(config, "unfrozen") else _Config.from_dict(config)
+    return _assess(events, config.unfrozen(), **kwargs)
 from rules.registry import discover
 from schemas.event import Event
 

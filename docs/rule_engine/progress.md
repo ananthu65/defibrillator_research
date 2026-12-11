@@ -5755,3 +5755,47 @@ D-137, OQ-079 (Ananth: region visibility, clear audio, sync offsets), OQ-080 (Sa
 P-048, anomalies (`invalid_observations`), upstream_requirements.md (the master JSON section), README,
 methods, the work report, the open questions summary.
 
+## Branch `feature/rules-without-regions`: the region freeze (2026-12-11, D-138)
+
+Made from `feature/audio-rules` (`0ad7270`). The model output gives no region visibility and no
+paddle-in-zone overlap yet (OQ-079, OQ-004), so this branch freezes everything that rests on them. The
+code is kept and stays tested; one block in `configs/rule_engine/engine.yaml` (`region_freeze`) does it,
+and deleting the block lifts it.
+
+### What was built
+- **`region_freeze`** in `engine.yaml`, validated in `rules/config.py` (`EngineSettings.frozen_rules`,
+  `frozen_regions`, `frozen_events`, `annotation_path_frozen`). `RuleEngineConfig.from_dict` switches the
+  frozen rules off; `RuleEngineConfig.unfrozen()` gives the configuration back as written (a rule that
+  `rules.yaml` itself disables stays disabled).
+- **R1 and R8 off:** not evaluated, not reported (16 rules in the report).
+- **Frozen regions** (`rules/coverage.py`): the placement zones, the paddles and the gel zones are
+  `unknown` whatever the header says, with the new flag `region_not_checked`. `screen` and `audio` are not
+  frozen.
+- **R2/R3/R4/R6** (`rules/video_rules.py` `_pass_needs`): a direct-evidence Pass that only needed a frozen
+  region to rule something out stays a Pass, flagged; `rules/policy.py` lists it as Incomplete,
+  "region not checked" (only for Passes: an Unable or Not evaluable step is already unverified). A missing or
+  wrong-place step there stays Unable to Verify.
+- **Frozen events** (`rules/prepare.py`): the overlap-derived placements and gel applications are set
+  aside (`PreparedTimeline.frozen`), never evidence.
+- **The annotation path** (`annotation/rule_engine_freeze.py`): the exporter, the audit and the annotation
+  adapter exit 2, and `rules.demo --records` refuses, before reading any file.
+- **Demo scenarios:** no R1/R8 expectations; `parallel_placement` and `gel_after_placement` now expect
+  Incomplete, with a note on the freeze.
+- Report version 17.
+
+### Tests (955 -> 971)
+- The tests of the frozen features run with the freeze lifted (`unfrozen()`, or the annotation guard
+  patched); the tests of the real configuration check the frozen one (16 rules; 15 incomplete; the golden
+  fixture without R1 and R8). Engine and policy tests that used "R1" as an ordinary rule ID use "R2".
+- New `tests/test_rule_engine_region_freeze.py` (16): the setting and its validation; R1/R8 off even when
+  approved; `unfrozen()`; frozen events set aside; frozen regions unknown and flagged whatever the header
+  says; the R2 Pass kept and flagged, overall Incomplete; the wrong-place step Unable to Verify, a Fail when
+  lifted; a missing step not listed again as incomplete; the report; the annotation scripts refuse without
+  touching a file.
+
+Results: full suite **971 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all ten
+expected results; the pipeline command exits with 0.
+
+### Documents updated
+D-138; decision_flow (P-007, P-008, P-017); anomalies and the output contract (`region_not_checked`,
+"region not checked", version 17); README; rules_status.

@@ -53,6 +53,20 @@ def task(name, stop=99, tags=(), tracks=(), shapes=(), jobs=None):
             "jobs": jobs if jobs is not None else [{"tags": list(tags), "tracks": list(tracks), "shapes": list(shapes)}]}
 
 
+
+from unittest import mock as _mock
+
+# D-138: the annotation path is frozen on this branch; these tests exercise it with the freeze lifted.
+_LIFT = _mock.patch("annotation.rule_engine_freeze.annotation_path_frozen", return_value=False)
+
+
+def setUpModule():
+    _LIFT.start()
+
+
+def tearDownModule():
+    _LIFT.stop()
+
 class Backups:
     """A temporary folder of synthetic CVAT backup ZIPs, a conversion report and a config."""
 

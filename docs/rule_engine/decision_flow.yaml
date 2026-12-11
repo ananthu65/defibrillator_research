@@ -510,6 +510,9 @@ decision_points:
     decides: Whether the evidence for an event could have been observed (covered, not covered, unknown)
     inputs: [event name, header, camera region of the event, source of its modality, optional time window]
     branches:
+      - condition: The event's region (or the region asked by name) is frozen (engine.yaml region_freeze.regions, branch feature/rules-without-regions, D-138)
+        outcome: unknown, basis "region frozen (D-138)", whatever the header says; the region is never checked
+        next: P-008
       - condition: No header
         outcome: unknown
         next: P-008
@@ -534,9 +537,9 @@ decision_points:
       - condition: A visibility-only region asked by name (a paddle, for R4)
         outcome: Only that region's visibility in the window, or its whole-recording coverage; nothing stated -> unknown (no source or modality fallback, D-108)
         next: P-008
-    config: [engine.yaml coverage_policy.regions, engine.yaml coverage_policy.stated_only_regions]
+    config: [engine.yaml coverage_policy.regions, engine.yaml coverage_policy.stated_only_regions, engine.yaml region_freeze]
     code: rules/coverage.py (Coverage.status, Coverage.region_status, _windowed)
-    decisions: [D-009, D-036, D-092, D-108, D-122]
+    decisions: [D-009, D-036, D-092, D-108, D-122, D-138]
     assumptions: [A-007, A-008, A-009]
     open_questions: [OQ-020]
 
@@ -557,9 +560,12 @@ decision_points:
       - condition: Coverage unknown
         outcome: Unable to Verify (interim, undecided)
         flags: [coverage_policy_undecided]
-    config: [engine.yaml coverage_policy.outcomes, engine.yaml coverage_policy.by_region, engine.yaml coverage_policy.by_source, engine.yaml coverage_policy.by_modality]
-    code: rules/coverage.py (Coverage.missing)
-    decisions: [D-004, D-007, D-008, D-010]
+      - condition: Coverage unknown because the region is frozen (D-138)
+        outcome: Unable to Verify, never Fail, flagged. A rule's direct-evidence Pass that only needed this region to rule something out stays a Pass with the flag (rules/video_rules.py _pass_needs); the overall result is then Incomplete (P-017)
+        flags: [region_not_checked]
+    config: [engine.yaml coverage_policy.outcomes, engine.yaml coverage_policy.by_region, engine.yaml coverage_policy.by_source, engine.yaml coverage_policy.by_modality, engine.yaml region_freeze]
+    code: rules/coverage.py (Coverage.missing, Coverage.region_missing); rules/video_rules.py (_pass_needs)
+    decisions: [D-004, D-007, D-008, D-010, D-138]
     assumptions: []
     open_questions: [OQ-001]
 
@@ -966,9 +972,9 @@ decision_points:
       - condition: The config is a demo (demo true, configs/rule_engine/demo/rules_demo.yaml)
         outcome: Whatever the result, it is flagged as a demo; its rules are not approved by the supervisor (D-114)
         flags: [demo_only]
-      - condition: No Fail, and a rule is pending, assumed (R8 fallback), errored, or has timing not checked / limit not approved / order not checked
-        outcome: Incomplete, listing each such rule and why (rules not yet approved; assumed result; engine error; timing not checked; limit not approved; order not checked, D-100); never Pass
-        flags: [timing_not_checked, limit_not_approved, order_not_checked, order_partially_checked]
+      - condition: No Fail, and a rule is pending, assumed (R8 fallback), errored, or has timing not checked / limit not approved / order not checked, or is a Pass with a frozen region not checked (D-138)
+        outcome: Incomplete, listing each such rule and why (rules not yet approved; assumed result; engine error; timing not checked; limit not approved; order not checked, D-100; region not checked, D-138); never Pass
+        flags: [timing_not_checked, limit_not_approved, order_not_checked, order_partially_checked, region_not_checked]
       - condition: No Fail, and the timeline has a review anomaly (review_anomalies, D-069, D-072; checked before the Unable-to-Verify setting)
         outcome: Incomplete, the timeline needs review, anomalies listed; never Pass
         flags: [timeline_needs_review]
@@ -984,7 +990,7 @@ decision_points:
         flags: [development_data]
     config: [engine.yaml unable_to_verify_outcome, engine.yaml review_anomalies]
     code: rules/policy.py (decide)
-    decisions: [D-001, D-019, D-042, D-043, D-055, D-056, D-060, D-062, D-063, D-065, D-066, D-067, D-068, D-069, D-072]
+    decisions: [D-001, D-019, D-042, D-043, D-055, D-056, D-060, D-062, D-063, D-065, D-066, D-067, D-068, D-069, D-072, D-138]
     assumptions: [A-001]
     open_questions: [OQ-002]
 

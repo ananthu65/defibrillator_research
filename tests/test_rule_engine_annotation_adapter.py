@@ -13,12 +13,20 @@ from rules.adapters.annotation import RECORD_KIND, adapt_record, main
 from rules.config import load_rules_config
 from rules.context import build_context
 from rules.coverage import ANNOTATION_COVERAGE_ASSUMED, Coverage, TimelineHeader
-from rules.engine import assess
+from rules.config import RuleEngineConfig as _Config
+from rules.engine import assess as _assess
+
+
+def assess(events, config, **kwargs):
+    """D-138: these tests exercise features frozen on feature/rules-without-regions (zone visibility, paddle-in-zone
+    overlap, R1, R8), so they run on the same configuration with the freeze lifted: the code is kept and tested."""
+    config = config if hasattr(config, "unfrozen") else _Config.from_dict(config)
+    return _assess(events, config.unfrozen(), **kwargs)
 from rules.errors import TimelineError
 from rules.prepare import prepare_timeline
 from rules.run import main as run_main
 
-RULES = load_rules_config()
+RULES = load_rules_config().unfrozen()   # D-138: the annotation path and zone visibility are frozen on this branch
 EXPORT = load_export_config()
 APICAL, STERNAL = "apical_placement_zone", "sternal_placement_zone"
 FPS = 25.0
@@ -65,6 +73,20 @@ def reviewed(export_id=EXPORT_ID, settings=DIGEST):
 def zone_status(adapted):
     return {z.region: z.status for z in adapted.zones}
 
+
+
+from unittest import mock as _mock
+
+# D-138: the annotation path is frozen on this branch; these tests exercise it with the freeze lifted.
+_LIFT = _mock.patch("annotation.rule_engine_freeze.annotation_path_frozen", return_value=False)
+
+
+def setUpModule():
+    _LIFT.start()
+
+
+def tearDownModule():
+    _LIFT.stop()
 
 class EventsAndHeader(unittest.TestCase):
     def test_tags_become_annotation_events_under_their_cvat_names(self):

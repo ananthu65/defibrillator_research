@@ -41,23 +41,7 @@
   ],
   "rules": [
     {
-      "rule_id": "R1",
-      "status": "unable_to_assess",
-      "reason": "Pending supervisor-approved definition and new rule implementation",
-      "supporting_events": [],
-      "timestamps": {},
-      "schema_version": 1
-    },
-    {
       "rule_id": "R2",
-      "status": "unable_to_assess",
-      "reason": "Pending supervisor-approved definition and new rule implementation",
-      "supporting_events": [],
-      "timestamps": {},
-      "schema_version": 1
-    },
-    {
-      "rule_id": "R8",
       "status": "unable_to_assess",
       "reason": "Pending supervisor-approved definition and new rule implementation",
       "supporting_events": [],
@@ -186,9 +170,7 @@
     }
   ],
   "feedback": [
-    "R1: Pending supervisor-approved definition and new rule implementation.",
     "R2: Pending supervisor-approved definition and new rule implementation.",
-    "R8: Pending supervisor-approved definition and new rule implementation.",
     "R3: Pending supervisor-approved definition and new rule implementation.",
     "R4: Pending supervisor-approved definition and new rule implementation.",
     "R5: Pending supervisor-approved definition and new rule implementation.",

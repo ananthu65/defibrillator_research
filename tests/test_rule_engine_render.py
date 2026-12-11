@@ -10,7 +10,15 @@ import yaml
 
 from pipeline.config import ROOT
 from rules.coverage import TimelineHeader
-from rules.engine import assess
+from rules.config import RuleEngineConfig as _Config
+from rules.engine import assess as _assess
+
+
+def assess(events, config, **kwargs):
+    """D-138: these tests exercise features frozen on feature/rules-without-regions (zone visibility, paddle-in-zone
+    overlap, R1, R8), so they run on the same configuration with the freeze lifted: the code is kept and tested."""
+    config = config if hasattr(config, "unfrozen") else _Config.from_dict(config)
+    return _assess(events, config.unfrozen(), **kwargs)
 from rules.outcome import failed, passed
 from rules.policy import ANNOTATION_COVERAGE_ASSUMED
 from rules.registry import RuleSpec
@@ -113,9 +121,10 @@ class CommandLine(unittest.TestCase):
         self.assertEqual(code, 0)
         document = json.loads(self.output.read_text(encoding="utf-8"))
         events, _ = load_timeline(SAMPLE)
-        self.assertEqual(document, report(assess(events, RULES)))
+        self.assertEqual(document, report(_assess(events, _Config.from_dict(RULES))))   # the CLI runs the frozen config
         self.assertIn("Overall: incomplete", stdout)
-        self.assertIn("R1  pending", stdout)
+        self.assertIn("R2  pending", stdout)
+        self.assertNotIn("R1  ", stdout)   # D-138: R1 and R8 are frozen on this branch and not reported
 
     def test_missing_ids_are_assigned_in_file_order(self):
         events, header = load_timeline(SAMPLE)

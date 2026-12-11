@@ -83,6 +83,10 @@ class EngineSettings:
     regions: dict[str, tuple[str, ...]] = field(default_factory=dict)  # region -> canonical events it governs
     expected_counts: dict[str, Setting] = field(default_factory=dict)  # canonical event -> {bound: n} | unlimited | None
     stated_only_regions: tuple[str, ...] = ()   # coverage must be stated in the header, else unknown (D-122)
+    frozen_regions: tuple[str, ...] = ()        # D-138: never used; coverage unknown, flagged region_not_checked
+    frozen_events: tuple[str, ...] = ()         # D-138: set aside in preparation, never evidence
+    annotation_path_frozen: bool = False        # D-138: the annotation exporter, audit and adapter refuse to run
+    frozen_rules: tuple[str, ...] = ()          # D-138: switched off while frozen (not evaluated, not reported)
 
     @classmethod
     def from_dict(cls, data, where="engine"):
@@ -93,7 +97,7 @@ class EngineSettings:
                     "duration_tolerance_seconds", "coverage_policy",
                     "unable_to_verify_outcome", "review_anomalies", "expected_counts",
                     "removal_before_screen_tolerance_seconds", "cross_modal_tolerance_seconds"}
-        _exact_keys(data, expected, where)
+        _exact_keys({k: v for k, v in data.items() if k != "region_freeze"}, expected, where)   # region_freeze optional
         thresholds = _exact_keys(data["confidence_thresholds"], set(SOURCES), f"{where} confidence_thresholds")
         confidence = {s: _setting(f"confidence_thresholds.{s}", thresholds[s], where, _probability) for s in SOURCES}
         settings = {name: _setting(name, data[name], where, _nonnegative) for name in
@@ -132,7 +136,24 @@ class EngineSettings:
             raise ConfigError(f"{where} expected_counts: expected a mapping of canonical event -> expected count")
         expected_counts = {name: _setting(f"expected_counts.{name}", value, where, _count)
                            for name, value in counts.items()}
-        return cls(confidence, settings, coverage, overrides, regions, expected_counts, tuple(stated_only))
+        freeze = data.get("region_freeze") or {}
+        if not isinstance(freeze, dict) or set(freeze) - {"regions", "events", "annotation_path", "rules"}:
+            raise ConfigError(f"{where} region_freeze: expected regions, events, annotation_path and rules (D-138)")
+        frozen_rules = freeze.get("rules") or []
+        if not isinstance(frozen_rules, list) or not all(isinstance(r, str) and r for r in frozen_rules):
+            raise ConfigError(f"{where} region_freeze.rules: expected a list of rule IDs")
+        frozen_regions = freeze.get("regions") or []
+        if not isinstance(frozen_regions, list) or [r for r in frozen_regions if r not in regions]:
+            raise ConfigError(f"{where} region_freeze.regions: expected regions from coverage_policy.regions, "
+                              f"got {frozen_regions!r}")
+        frozen_events = freeze.get("events") or []
+        if not isinstance(frozen_events, list) or not all(isinstance(n, str) and n for n in frozen_events):
+            raise ConfigError(f"{where} region_freeze.events: expected a list of canonical event names")
+        if not isinstance(freeze.get("annotation_path", False), bool):
+            raise ConfigError(f"{where} region_freeze.annotation_path: expected true or false")
+        return cls(confidence, settings, coverage, overrides, regions, expected_counts, tuple(stated_only),
+                   tuple(frozen_regions), tuple(frozen_events), freeze.get("annotation_path", False),
+                   tuple(frozen_rules))
 
     def value(self, name):
         return self.settings[name].value
@@ -162,6 +183,15 @@ class RuleEngineConfig:
     vocabulary: Vocabulary
     demo: bool = False   # a demo config (configs/rule_engine/demo/): every report says "DEMO ONLY" (D-114)
     procedure_order: object = None   # ProcedureOrder (D-120, D-123), validated at load; used by S1 and A7
+    rules_as_configured: tuple = field(default=(), repr=False, compare=False)   # before the freeze (D-138)
+
+    def unfrozen(self):
+        """The same configuration with the region freeze lifted (D-138): for tests of the frozen features. The rules
+        come back exactly as configured, so a rule rules.yaml itself disables stays disabled."""
+        from dataclasses import replace
+        return replace(self, rules=self.rules_as_configured or self.rules, rules_as_configured=(),
+                       engine=replace(self.engine, frozen_regions=(), frozen_events=(), annotation_path_frozen=False,
+                                      frozen_rules=()))
 
     @classmethod
     def from_dict(cls, data, where="rules", root=ROOT):
@@ -194,7 +224,11 @@ class RuleEngineConfig:
                               f"missing {missing}, not in the vocabulary {unknown}")
         order_path = _path(data.get("procedure_order", DEFAULT_PROCEDURE_ORDER_PATH), root, f"{where} procedure_order")
         order = load_procedure_order(_load(order_path), vocabulary, where=str(order_path))
-        return cls(rules, timing, engine, vocabulary, demo, order)
+        configured = rules
+        if engine.frozen_rules:   # D-138: switched off while the regions are frozen; unfrozen() lifts it
+            from dataclasses import replace
+            rules = tuple(replace(r, enabled=False) if r.id in engine.frozen_rules else r for r in rules)
+        return cls(rules, timing, engine, vocabulary, demo, order, configured if engine.frozen_rules else ())
 
     def rule(self, rule_id):
         return next(r for r in self.rules if r.id == rule_id)

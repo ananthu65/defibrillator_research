@@ -26,7 +26,9 @@ MODALITIES = ("video", "audio")
 SOURCES = ("annotation", "video", "audio")
 LOW_CONFIDENCE_FLAG = "low_confidence_evidence"
 UNDECIDED_FLAG = "coverage_policy_undecided"
-FLAGS = (LOW_CONFIDENCE_FLAG, UNDECIDED_FLAG)
+REGION_NOT_CHECKED = "region_not_checked"   # D-138: the region is frozen, so its coverage is never used
+FROZEN_BASIS = "region frozen (D-138): not checked"
+FLAGS = (LOW_CONFIDENCE_FLAG, UNDECIDED_FLAG, REGION_NOT_CHECKED)
 # Header flags: carried onto every rule result of the timeline by the engine (P-001).
 ANNOTATION_COVERAGE_ASSUMED = "annotation_coverage_assumed"
 HEADER_FLAGS = (ANNOTATION_COVERAGE_ASSUMED,)
@@ -145,6 +147,8 @@ class Coverage:
             return CoverageStatus(UNKNOWN, None, "no timeline header")
         stated_only = None   # D-122: a region whose coverage must be stated (the audio)
         for scope in self.scopes(event_name):
+            if scope.startswith("region:") and scope.split(":", 1)[1] in self.config.engine.frozen_regions:
+                return CoverageStatus(UNKNOWN, scope, FROZEN_BASIS)
             if window is not None and scope in self.header.visibility:
                 return _windowed(self.header.visibility[scope], window, scope)
             if scope in self.header.coverage:
@@ -169,6 +173,8 @@ class Coverage:
         """
         _check_window(window)
         scope = f"region:{region}"
+        if region in self.config.engine.frozen_regions:
+            return CoverageStatus(UNKNOWN, scope, FROZEN_BASIS)
         if self.header is None:
             return CoverageStatus(UNKNOWN, None, "no timeline header")
         if window is not None and scope in self.header.visibility:
@@ -186,7 +192,7 @@ class Coverage:
                                   (LOW_CONFIDENCE_FLAG,), low)
         setting = self.config.engine.coverage_overrides.get(f"region:{region}", {}).get(coverage.status) \
             or self.config.engine.coverage_outcomes[coverage.status]
-        flags = (UNDECIDED_FLAG,) if setting.undecided else ()
+        flags = ((UNDECIDED_FLAG,) if setting.undecided else ()) + _frozen_flag(coverage)
         return MissingOutcome(event_name, setting.value, coverage, setting.name, flags)
 
     def missing(self, event_name, window=None):
@@ -197,7 +203,7 @@ class Coverage:
             return MissingOutcome(event_name, "unable_to_verify", coverage, "low confidence is not absence",
                                   (LOW_CONFIDENCE_FLAG,), low)
         setting = self._policy(event_name, coverage.status)
-        flags = (UNDECIDED_FLAG,) if setting.undecided else ()
+        flags = ((UNDECIDED_FLAG,) if setting.undecided else ()) + _frozen_flag(coverage)
         return MissingOutcome(event_name, setting.value, coverage, setting.name, flags)
 
     def _policy(self, event_name, status):
@@ -206,6 +212,10 @@ class Coverage:
             if status in overrides.get(scope, {}):
                 return overrides[scope][status]
         return self.config.engine.coverage_outcomes[status]
+
+
+def _frozen_flag(coverage):
+    return (REGION_NOT_CHECKED,) if coverage.basis == FROZEN_BASIS else ()
 
 
 def _windowed(intervals, window, scope):

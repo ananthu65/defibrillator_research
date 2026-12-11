@@ -13,7 +13,7 @@ from rules.errors import ConfigError
 from rules.prepare import prepare_timeline
 from schemas.event import Event
 
-CONFIG = load_rules_config()  # simultaneous_window_seconds = 0.5 (placeholder)
+CONFIG = load_rules_config().unfrozen()   # D-138: tests of frozen features run with the freeze lifted
 
 
 def ev(name, t, source="annotation", confidence=1.0, event_id=None, end=None):

@@ -9,7 +9,7 @@ from rules.errors import TimelineError
 from rules.prepare import prepare_timeline
 from schemas.event import Event
 
-CONFIG = load_rules_config()  # thresholds: annotation 1.0, video 0.5, audio 0.5 (placeholders)
+CONFIG = load_rules_config().unfrozen()   # D-138: tests of frozen features run with the freeze lifted
 
 
 def event(name, t, source="annotation", confidence=1.0, event_id=None, **fields):

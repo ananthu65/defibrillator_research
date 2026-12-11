@@ -7,7 +7,7 @@ from dataclasses import replace
 
 from rules import checks
 from rules.context import MULTIPLE_SHOCKS
-from rules.coverage import COVERED, LOW_CONFIDENCE_FLAG
+from rules.coverage import COVERED, FROZEN_BASIS, LOW_CONFIDENCE_FLAG, REGION_NOT_CHECKED
 from rules.outcome import assumed, failed, not_evaluable, passed, unable
 from rules.registry import rule
 
@@ -81,6 +81,9 @@ def _pass_needs(rule_id, result, found, window, what):
     unseen = [m for m in found if not (m.coverage.status == COVERED and m.outcome == "fail")]
     if not unseen:
         return result
+    if all(m.coverage.basis == FROZEN_BASIS for m in unseen):   # D-138: the region is frozen, so not checked
+        return replace(result, reason=f"{result.reason}; whether {what} happened is not checked: the region is "
+                       "frozen (D-138)", flags=tuple(dict.fromkeys((*result.flags, REGION_NOT_CHECKED))))
     where = f"from {window[0]:g} s to {window[1]:g} s"
     why = ", ".join(f"{m.coverage.scope or m.event_name}: "
                     f"{'seen with low confidence' if LOW_CONFIDENCE_FLAG in m.flags else m.coverage.status}"

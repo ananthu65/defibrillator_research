@@ -22,6 +22,11 @@ The code is in `rules/`, the settings in `configs/rules.yaml` and `configs/rule_
 of the object, action and audio models), read by `rules/adapters/observations.py` (D-137):
 `python -m rules.run --events arts_master.json`. Start with the **work report**.
 
+**Branch `feature/rules-without-regions` (D-138):** the model output gives no region visibility and no
+paddle-in-zone overlap yet, so on this branch the `region_freeze` block in `configs/rule_engine/engine.yaml`
+switches off R1 and R8, the placement-zone, paddle and gel regions (`region_not_checked`), the overlap-derived
+events and the annotation path. The code is kept and tested; deleting the block lifts the freeze.
+
 ## Readable overviews (start here)
 
 | Document | What it is for | Who should read it |

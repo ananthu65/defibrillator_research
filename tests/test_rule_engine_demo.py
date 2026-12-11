@@ -30,8 +30,9 @@ class Scenarios(unittest.TestCase):
 
     def test_the_key_pathways_are_covered(self):
         expected = {(rule, code) for s in SCENARIOS for rule, (_, code) in s["expected"]["rules"].items() if code}
-        self.assertLessEqual({("R2", "simultaneous"), ("R8", "simultaneous"), ("R1", "after_placement"),
-                              ("R6", "removed_before_shock")}, expected)
+        # D-138: R1 and R8 are frozen on this branch, and the parallel placement needs the overlap-derived placements
+        self.assertLessEqual({("R6", "removed_before_shock"), ("A7", "wrong_order")}, expected)
+        self.assertFalse({rule for rule, _ in expected} & {"R1", "R8"})
         kinds = {(s["id"], rule): kind for s in SCENARIOS for rule, (kind, _) in s["expected"]["rules"].items()}
         self.assertEqual(kinds[("screen_not_visible", "R6")], "not_evaluable")
         self.assertEqual(kinds[("low_confidence_removal", "R6")], "unable_to_verify")
@@ -96,12 +97,12 @@ class Marking(unittest.TestCase):
     def test_the_command_prints_the_tables_and_returns_0(self):
         output = io.StringIO()
         with contextlib.redirect_stdout(output):
-            code = demo.main(["--scenario", "gel_after_placement"])
+            code = demo.main(["--scenario", "removed_before_shock"])
         text = output.getvalue()
         self.assertEqual(code, 0)
         self.assertIn("DEMO ONLY: rules not approved by the supervisor", text)
-        self.assertIn("after_placement", text)
-        self.assertIn("Overall: FAIL - R1 failed", text)
+        self.assertIn("removed_before_shock", text)
+        self.assertIn("Overall: FAIL - R6 failed", text)
         self.assertIn("Matches the expected result.", text)
 
     def test_an_unknown_scenario_is_refused(self):
@@ -124,7 +125,13 @@ def record():
 
 
 class InterimRecords(unittest.TestCase):
-    def test_reports_go_only_under_data_rule_engine_and_are_development_data(self):
+    def test_the_annotation_path_is_frozen_on_this_branch(self):
+        """D-138: the demo's --records option refuses while the annotation path is frozen."""
+        with self.assertRaisesRegex(ValueError, "frozen on this branch"):
+            demo.run_records(Path("records.jsonl"), demo.DEV_OUTPUT_ROOT / "demo" / "x", out=lambda line: None)
+
+    @mock.patch("annotation.rule_engine_freeze.annotation_path_frozen", return_value=False)   # D-138: lifted here
+    def test_reports_go_only_under_data_rule_engine_and_are_development_data(self, _lifted):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "data_rule_engine"
             records = Path(tmp) / "records.jsonl"

@@ -164,7 +164,7 @@ class ThroughTheEngine(unittest.TestCase):
     def test_real_catalogue_is_incomplete_with_r7_a6_once(self):
         result = assess([Event("Gel applied", 1, 1, "annotation", 1.0, event_id="g")], RULES)
         self.assertEqual(result.overall.result, INCOMPLETE)
-        self.assertEqual(len(result.overall.incomplete), 17)   # 18 rules, R7/A6 once
+        self.assertEqual(len(result.overall.incomplete), 15)   # 18 rules less R1/R8 frozen (D-138), R7/A6 once
         self.assertIn(("R7", "A6"), [c.rule_ids for c in result.overall.incomplete])
 
     def test_timeline_anomalies_reach_the_policy(self):
@@ -190,8 +190,8 @@ class ReviewAnomalySetting(unittest.TestCase):
 
     def test_count_violation_alone_makes_the_result_incomplete_never_fail(self):
         takes = [Event("first_paddle_taken", t, t, "annotation", 1.0, event_id=f"t{t}") for t in (5, 9)]
-        config = {**RULES, "rules": [{"id": "R1", "status": "approved"}]}
-        result = assess(takes, config, registry={"R1": RuleSpec("R1", lambda c, d, r: passed("R1", "ok", ("t5",)))})
+        config = {**RULES, "rules": [{"id": "R2", "status": "approved"}]}   # R1 is frozen on this branch (D-138)
+        result = assess(takes, config, registry={"R2": RuleSpec("R2", lambda c, d, r: passed("R2", "ok", ("t5",)))})
         self.assertEqual(result.overall.timeline_anomalies, ("count_violation",))
         self.assertEqual(result.overall.result, INCOMPLETE)
         self.assertIn(TIMELINE_NEEDS_REVIEW, result.overall.flags)

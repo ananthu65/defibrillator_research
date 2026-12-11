@@ -16,6 +16,11 @@ reported by exactly one rule. The design policies, including D-128 to D-132, are
 supervisor, Sanjeevan and Ananth is in
 [one list](supervisor_briefing.md#4-every-open-question-in-one-list).
 
+**Branch `feature/rules-without-regions` (D-138):** R1 and R8 are switched off (not evaluated, not
+reported). R2, R3, R4 and R6 don't check their region-dependent parts: a direct-evidence Pass stays a Pass
+flagged `region_not_checked` (overall Incomplete), a missing or wrong-place step there stays Unable to
+Verify. The rows below describe the rules with the freeze lifted.
+
 Shared steps used by every rule: P-014 (rule decision ladder) and P-008 (what a missing event
 means). Failure codes are listed in [anomalies.md](anomalies.md).
 

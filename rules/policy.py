@@ -16,7 +16,8 @@ from a demo config (demo: true) is flagged demo_only: its rules are not approved
 from dataclasses import dataclass
 from rules.checks import LIMIT_NOT_APPROVED, ORDER_NOT_CHECKED, ORDER_PARTIALLY_CHECKED, TIMING_NOT_CHECKED
 from rules.coverage import ANNOTATION_COVERAGE_ASSUMED  # a header flag the engine carries onto every result (P-001)
-from rules.outcome import ASSUMED, ENGINE_ERROR, FAIL, NOT_EVALUABLE, PENDING, UNABLE
+from rules.coverage import REGION_NOT_CHECKED   # D-138: a frozen region, not checked
+from rules.outcome import ASSUMED, ENGINE_ERROR, FAIL, NOT_EVALUABLE, PASSES, PENDING, UNABLE
 
 PASS, INCOMPLETE, FACULTY_REVIEW, UNVERIFIED = "pass", "incomplete", "faculty_review", "unable_to_verify"
 RESULTS = (PASS, FAIL, INCOMPLETE, FACULTY_REVIEW, UNVERIFIED)
@@ -137,6 +138,9 @@ def _incomplete(pairs):
             yield _as(group, "order not checked")
         elif ORDER_PARTIALLY_CHECKED in flags:   # some steps' order couldn't be checked: never a clean Pass
             yield _as(group, "order partially checked")
+        elif REGION_NOT_CHECKED in flags and group.kind in PASSES:   # D-138: a Pass with a part unchecked, like
+            # unchecked timing: never an overall Pass (Unable / Not evaluable already count as unverified)
+            yield _as(group, "region not checked")
 
 
 def _as(group, category):

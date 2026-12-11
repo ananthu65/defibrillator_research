@@ -55,6 +55,7 @@ class PreparedTimeline:
     unresolved_labels: tuple[LabelIssue, ...] = ()
     anomalies: tuple[Anomaly, ...] = ()
     sources: frozenset[str] = field(default_factory=frozenset)
+    frozen: tuple[Event, ...] = ()   # D-138: events derived from zone overlap, set aside while regions are frozen
 
     def named(self, event_name):
         """Usable events with this canonical name, in time order (repeats are all kept)."""
@@ -76,8 +77,11 @@ def prepare_timeline(events, config):
     events = _validated(events)
     mapping = config.vocabulary.map_events(events)
     thresholds = {source: setting.value for source, setting in config.engine.confidence_thresholds.items()}
-    kept, excluded = [], []
+    kept, excluded, frozen = [], [], []
     for event in mapping.events:
+        if event.event_name in config.engine.frozen_events:   # D-138: never evidence while frozen
+            frozen.append(event)
+            continue
         if event.source not in thresholds:
             raise TimelineError("no_confidence_threshold", f"event {event.event_id!r} has source "
                                 f"{event.source!r}, which has no confidence threshold in engine.yaml")
@@ -91,7 +95,8 @@ def prepare_timeline(events, config):
     excluded.sort(key=lambda e: (e.start, e.end, e.event_id))
     anomalies = _anomalies(kept, mapping.unknown, config)
     return PreparedTimeline(tuple(kept), tuple(excluded), tuple(mapping.unknown), tuple(mapping.unused),
-                            tuple(mapping.unresolved), tuple(anomalies), frozenset(e.source for e in events))
+                            tuple(mapping.unresolved), tuple(anomalies), frozenset(e.source for e in events),
+                            tuple(frozen))
 
 
 def _time_order(event):

@@ -96,3 +96,20 @@ expected_counts:
   start_compressions_command:    {value: unlimited, placeholder: true}
   charging_command:              {value: unlimited, placeholder: true}
   gel_announcement_command:      {value: unlimited, placeholder: true}
+
+# REGION FREEZE (branch feature/rules-without-regions, D-138). The model output gives no region visibility
+# and no paddle-in-zone overlap yet (OQ-079, OQ-004), so on this branch:
+#   regions:          these camera regions are never used: their coverage is "unknown", flagged
+#                     region_not_checked. A Pass that also relies on something not happening there keeps its
+#                     Pass with the flag (like an unset time limit: the overall result is Incomplete, not Pass);
+#                     a missing or wrong-place result there stays Unable to Verify.
+#   events:           events derived from zone overlap (Steps 9c, 9d) are set aside, never used as evidence.
+#   annotation_path:  the annotation exporter, audit and adapter refuse to run (D-117: a development tool).
+#   rules:            switched off (not evaluated, not reported): R1 needs the zones (or hand-near-zone gel),
+#                     R8 the per-paddle placements from paddle-in-zone overlap.
+# Delete this block (or empty its lists) to lift the freeze; nothing else changes.
+region_freeze:
+  rules: [R1, R8]
+  regions: [apical_zone, sternal_zone, apical_paddle, sternal_paddle, apical_gel, sternal_gel]
+  events: [apical_paddle_placed, sternal_paddle_placed, apical_gel_applied, sternal_gel_applied]
+  annotation_path: true

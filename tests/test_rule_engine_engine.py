@@ -10,7 +10,15 @@ from pipeline.config import ROOT, load_yaml
 from pipeline.merge_timeline import merge_timeline
 from pipeline.run import assess as pipeline_assess
 from rules import checks, registry
-from rules.engine import assess, evaluate
+from rules.config import RuleEngineConfig as _Config
+from rules.engine import assess as _assess, evaluate
+
+
+def assess(events, config, **kwargs):
+    """D-138: these tests use R1 as an ordinary rule ID; R1 is frozen on feature/rules-without-regions, so they run with
+    the freeze lifted. The real-configuration test below calls the engine directly."""
+    config = config if hasattr(config, "unfrozen") else _Config.from_dict(config)
+    return _assess(events, config.unfrozen(), **kwargs)
 from rules.errors import ConfigError, RegistryError, TimelineError
 from rules.outcome import (ENGINE_ERROR, FAIL, NOT_EVALUABLE, PASS_DIRECT, PENDING, PENDING_REASON, failed,
                            passed, unable)
@@ -279,13 +287,13 @@ class RegistryMatchesConfig(unittest.TestCase):
         assess([SHOCK], RULES)  # the real registry against the real catalogue
 
 
-class SharedContract(unittest.TestCase):
+class SharedContract(unittest.TestCase):   # R2, not R1: evaluate() runs the frozen config (D-138)
     def test_path_rule_result_is_reported_exactly_as_returned(self):
         module = types.ModuleType("research_path_rules")
-        returned = RuleResult("R1", RuleStatus.MANUAL_REVIEW, "custom reason", ["shock"], {"t": 30.0})
+        returned = RuleResult("R2", RuleStatus.MANUAL_REVIEW, "custom reason", ["shock"], {"t": 30.0})
         module.custom = lambda timeline, settings: returned
         with patch.dict("sys.modules", research_path_rules=module):
-            results = evaluate([SHOCK], config(rule("R1", implementation="research_path_rules:custom")))
+            results = evaluate([SHOCK], config(rule("R2", implementation="research_path_rules:custom")))
         self.assertEqual(results, [returned])
 
     def test_path_rule_receives_the_rule_settings(self):
@@ -293,11 +301,11 @@ class SharedContract(unittest.TestCase):
 
         def custom(timeline, settings):
             seen.update(settings)
-            return RuleResult("R1", RuleStatus.UNABLE_TO_ASSESS, "r")
+            return RuleResult("R2", RuleStatus.UNABLE_TO_ASSESS, "r")
         module.custom = custom
         with patch.dict("sys.modules", research_path_rules=module):
-            evaluate([SHOCK], config(rule("R1", implementation="research_path_rules:custom", parameters={"k": 1})))
-        self.assertEqual((seen["id"], seen["parameters"]), ("R1", {"k": 1}))
+            evaluate([SHOCK], config(rule("R2", implementation="research_path_rules:custom", parameters={"k": 1})))
+        self.assertEqual((seen["id"], seen["parameters"]), ("R2", {"k": 1}))
         self.assertEqual(seen["timing_limits"]["pre_shock_pause_seconds"]["value"], 5)
 
 
@@ -312,11 +320,12 @@ class PipelineOutputUnchanged(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertEqual(report[key], golden[key])
 
-    def test_real_config_gives_eighteen_pending_rules(self):   # A5 removed, A9 and A10 added (D-134, D-135)
+    def test_real_config_gives_sixteen_pending_rules(self):   # 18 rules (D-134, D-135); R1 and R8 frozen (D-138)
         events = merge_timeline([Event.from_dict(e) for e in
                                  json.loads((ROOT / "tests/fixtures/sample_timeline.json").read_text())])
-        result = assess(events, RULES)
-        self.assertEqual(len(result.outcomes), 18)
+        result = _assess(events, _Config.from_dict(RULES))
+        self.assertEqual(len(result.outcomes), 16)
+        self.assertFalse({o.rule_id for o in result.outcomes} & {"R1", "R8"})
         self.assertTrue(all(o.kind == PENDING and o.reason == PENDING_REASON for o in result.outcomes))
 
 

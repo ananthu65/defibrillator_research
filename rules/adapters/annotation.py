@@ -51,6 +51,7 @@ from typing import Any
 
 from types import SimpleNamespace
 
+from annotation.rule_engine_freeze import refuse_if_frozen
 from annotation.derive_gel_applications import GELLED, NOT_GELLED, derived_gel_approved, gel_phase, zones_within_phase
 from annotation.derive_paddle_placements import derived_placements_approved
 from annotation.export_rule_engine_records import DEFAULT_CONFIG as DEFAULT_EXPORT_CONFIG, load_config as load_export_config
@@ -243,6 +244,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--config", type=Path, default=DEFAULT_PATH)
     parser.add_argument("--export-config", type=Path, default=DEFAULT_EXPORT_CONFIG)
     args = parser.parse_args(argv)
+    frozen = refuse_if_frozen("annotation adapter")
+    if frozen:   # D-138: the annotation path is frozen on this branch
+        print(frozen, file=sys.stderr)
+        return 2
     try:
         rules_config = load_rules_config(args.config)
         export_config = load_export_config(args.export_config)

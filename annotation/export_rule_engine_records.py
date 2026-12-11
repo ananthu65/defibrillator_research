@@ -36,6 +36,8 @@ from typing import Any, Iterable, Iterator
 
 import yaml
 
+from annotation.rule_engine_freeze import refuse_if_frozen
+
 from annotation.audit_cvat_backups import (
     VIDEO_SUFFIXES,
     Issue,
@@ -556,6 +558,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--engine-config", type=Path, default=DEFAULT_ENGINE_CONFIG,
                         help="rule-engine engine.yaml (for simultaneous_window_seconds)")
     args = parser.parse_args(argv)
+    frozen = refuse_if_frozen("rule-engine annotation exporter")
+    if frozen:   # D-138: the annotation path is frozen on this branch
+        print(frozen, file=sys.stderr)
+        return 2
     if not args.backup_root.is_dir():
         print(f"No export: backup root not found: {args.backup_root}", file=sys.stderr)
         return EXIT_REFUSED

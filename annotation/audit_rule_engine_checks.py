@@ -29,6 +29,7 @@ import itertools
 import json
 import math
 import sys
+from annotation.rule_engine_freeze import refuse_if_frozen
 from collections import Counter
 from dataclasses import asdict, dataclass
 from datetime import date
@@ -301,6 +302,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--conversion-report", type=Path, default=DEFAULT_CONVERSION_REPORT)
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     args = parser.parse_args(argv)
+    frozen = refuse_if_frozen("rule-engine annotation audit")
+    if frozen:   # D-138: the annotation path is frozen on this branch
+        print(frozen, file=sys.stderr)
+        return 2
     if not args.backup_root.is_dir():
         print(f"No audit: backup root not found: {args.backup_root}", file=sys.stderr)
         return EXIT_REFUSED

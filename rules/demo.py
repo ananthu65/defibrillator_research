@@ -114,6 +114,10 @@ def print_scenario(number, scenario, document, out=print, width=REASON_WIDTH):
 
 def run_records(records_path, output, out=print):
     """Real interim annotation records with the demo config. Development data, written only under data/rule_engine/."""
+    from annotation.rule_engine_freeze import refuse_if_frozen
+    frozen = refuse_if_frozen("demo --records")
+    if frozen:   # D-138
+        raise ValueError(frozen)
     output = Path(output).resolve()
     if output != DEV_OUTPUT_ROOT and DEV_OUTPUT_ROOT not in output.parents:
         raise ValueError(f"refusing to write outside {DEV_OUTPUT_ROOT} (gitignored): {output}")

@@ -13,8 +13,9 @@ from rules.errors import ConfigError, TimelineError
 from rules.prepare import prepare_timeline
 from schemas.event import Event
 
-CONFIG = load_rules_config()
+CONFIG = load_rules_config().unfrozen()   # D-138: tests of frozen features run with the freeze lifted
 ENGINE = yaml.safe_load((ROOT / "configs/rule_engine/engine.yaml").read_text(encoding="utf-8"))
+ENGINE.pop("region_freeze", None)   # D-138: these tests check the coverage policy itself, with the freeze lifted
 RULES = yaml.safe_load((ROOT / "configs/rules.yaml").read_text(encoding="utf-8"))
 REGIONS = tuple(CONFIG.engine.regions)
 

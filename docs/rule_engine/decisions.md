@@ -577,6 +577,35 @@ decision points (P) in [decision_flow.yaml](decision_flow.yaml) and [pathways.md
     `coverage.<audio stream>.clear_ranges_s`.
 - **Affects:** P-048; `rules/run.py`; upstream_requirements.md.
 
+### D-138 Branch `feature/rules-without-regions`: the region freeze
+- **Date / by / status:** 2026-12-11 · Arnikan · approved, **on the branch `feature/rules-without-regions`
+  only** (made from `feature/audio-rules`); the main line keeps every region rule.
+- **Reason:** the model output (the ARTS Master JSON, D-137) gives no region visibility and no
+  paddle-in-zone overlap (OQ-079, OQ-004). Without them the zone rules can't be evaluated, and early steps
+  went to review or Unable to Verify. The branch shows the engine on what the models do give.
+- **Decision:** a `region_freeze` block in `configs/rule_engine/engine.yaml` switches the region features
+  off. **The code stays and stays tested** (the tests run with `RuleEngineConfig.unfrozen()`); deleting the
+  block lifts the freeze, nothing else changes.
+  - **Rules R1 and R8 are switched off** (not evaluated, not reported): R1 needs the zones or hand-near-zone
+    gel (Step 9d), R8 the per-paddle placements from paddle-in-zone overlap (Step 9c).
+  - **Frozen regions** (`apical_zone`, `sternal_zone`, `apical_paddle`, `sternal_paddle`, `apical_gel`,
+    `sternal_gel`): their coverage is `unknown` whatever the header says, with the new rule flag
+    **`region_not_checked`**. `screen` (R5) and `audio` are not frozen.
+  - **R2, R3, R4, R6: the region-dependent parts are not checked.** A Pass on direct evidence that also
+    rests on something not happening in a frozen region (D-130, D-132) **stays a Pass**, flagged
+    `region_not_checked`, its reason saying so. Like an unset time limit (D-062), it keeps the overall result
+    from being Pass: it is **Incomplete**, category "region not checked", never review. A step with no
+    evidence, or a wrong-place step whose correct place is a frozen region, stays **Unable to Verify**
+    (D-128), never a Fail; it is not listed again as incomplete.
+  - **Frozen events** (`apical_paddle_placed`, `sternal_paddle_placed`, `apical_gel_applied`,
+    `sternal_gel_applied`, the overlap-derived events of Steps 9c and 9d) are set aside in preparation
+    (`PreparedTimeline.frozen`), never evidence.
+  - **The annotation path is frozen:** the rule-engine annotation exporter, its audit, the annotation adapter
+    and `rules.demo --records` refuse to run (exit 2), before reading any file
+    (`annotation/rule_engine_freeze.py`).
+- **Affects:** R1, R8 (off); R2, R3, R4, R6; P-007, P-008, P-017; the demo scenarios (no R1/R8
+  expectations); report version 17.
+
 ## Rule definitions
 
 ### D-018 Gel: applied twice within the approved period; order versus placement not checked

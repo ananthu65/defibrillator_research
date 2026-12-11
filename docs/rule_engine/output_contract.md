@@ -1,6 +1,6 @@
 # Rule engine output contract
 
-**Report version:** 16
+**Report version:** 17
 **Contract date:** 2026-10-14 · **Owner:** Arnikan · **For:** Sanjeevan (feedback module and app)
 
 This is what the rule engine hands over: the structure of its JSON report, every possible overall
@@ -38,6 +38,7 @@ examples), [open_questions.md](open_questions.md) (undecided items).
 | 10 | 2026-10-17 | **Field added:** `demo_notice` (string or null). A report made with a demo config says "DEMO ONLY: rules not approved by the supervisor"; otherwise it is null. **Overall flag added:** `demo_only`, on every overall result from a demo config (D-114). Feedback must never treat a demo report as an assessment |
 | 11 | 2026-10-19 | **Three flags removed** (D-115): `shock_time_from_removal` and `command_before_removal` (the shock time is never taken from the paddle removal; the `shock_time_fallback` setting is gone) and `inferred_from_removal` (R3 and R4 no longer infer from the removal: it doesn't show that a shock was delivered). R3 and R4 infer only from the shock on the screen; without a shock time they are Not evaluable because of R5 |
 | 12 | 2026-10-19 | **Rule flag removed:** `inferred_fail_policy_undecided`. **Rule flag added:** `one_zone_in_view` (R8). R8 has no one-zone inference any more: with only one zone in view it is Unable to Verify, never Pass – Inferred, because the first-placement tag is the apical placement under the team's working definition (A-027, D-116). **Meaning changed:** `contradictory` now comes from R4 only; R8's `wrong_order` only from two observed placements. The settings `inferred_fail_outcome` and `placement_match_window_seconds` no longer appear in `configuration` |
+| 17 | 2026-12-11 | **Branch `feature/rules-without-regions` (D-138). Rule flag added:** `region_not_checked`: the result needed a frozen region (a placement zone, a paddle or a gel zone), whose coverage is `unknown`. A direct-evidence Pass that also rests on something not happening there stays a Pass, flagged; **new `overall.incomplete` category** "region not checked", so the overall result is Incomplete, never Pass. A missing or wrong-place step there stays Unable to Verify. **R1 and R8 are switched off**: they don't appear in `rules` or `feedback` |
 | 16 | 2026-11-24 | **Rule flag added:** `second_shock_not_ruled_out` (R5, D-132): the shock was confirmed on the screen, but the screen was not in view throughout the placement-to-removal window (D-101), so a second shock can't be ruled out. A data anomaly, not a learner action: the Pass stays and the flag doesn't block an overall Pass. **`correct_occurrence_unseen` now also on Passes** that rest on an absence (R1, R2, R6, R8, D-132; A8, D-130) |
 | 15 | 2026-11-24 | **Rule flag added:** `correct_occurrence_unseen` (shared, D-128): a wrong-place or wrong-time Fail is withheld because the window where a correctly placed occurrence would have had to be was not clearly observed (audio not clear, a region not in view, or a low-confidence event there); the result is Unable to Verify, the window is named in the reason and in the timestamps `unseen_window_start` and `unseen_window_end`. **`contradictory` extended to R3** and to R4 `before_placement` with the shock confirmed on the screen (D-129) |
 | 14 | 2026-11-09 | **Rule flags added:** `timing_uncertain` (a limit straddled by segment-timed audio, D-125) and `order_partially_checked` (some steps' order not checked, D-123); both are shared and used by the audio rules. **New region:** `audio` (where a spoken command would have been recognised, the clear-audio intervals, D-122) appears in `context.zone_visibility`, `context.header.coverage` and `context.header.visibility`. Without a stated audio coverage, a missing command is `unknown`, never `covered`, even when `analyses_run.audio` is true. **Meaning changed (D-121):** without a shock time, R3, R4 and R6 still judge the part that needs none. `missing` (R3) and `not_pressed` (R4, when the paddles were placed) can now come without a shock time; R6 never fails without one. With no firm placement observed and R3 not passing by inference, R4 and R6 are `not_evaluable` with `blocked_by` R3, never `not_pressed` or `missing` (D-119); when R3 is Pass – Inferred (D-102) they are judged normally. A `not_evaluable` result may cite the evidence of the parts that were checked |
@@ -103,7 +104,7 @@ the restart command at 33 s, and there was no "oxygen away" command.
 
 ```json
 {
-  "report_version": 16,
+  "report_version": 17,
   "kind": "rule_engine_report",
   "development_data": false,
   "demo_notice": null,
@@ -170,7 +171,7 @@ Under the team's working definition (A-027), `first_paddle_*` means the apical p
 |---|---|---|
 | `pass` | decided | Every rule was evaluated and passed, with timing checked, and the timeline needs no review |
 | `fail` | decided | At least one evaluated rule failed. `mistakes` lists each one. Also produced by the Unable-to-Verify setting once it is decided as Fail; then `mistakes` is empty and `decided_by` names the setting |
-| `incomplete` | decided | Not everything could be assessed: pending rules, an assumed result, an engine error, timing not checked, a timeline needing review, or no rule evaluated. `incomplete` lists each rule and why. **Never present as Pass** |
+| `incomplete` | decided | Not everything could be assessed: pending rules, an assumed result, an engine error, timing not checked, a region not checked (D-138), a timeline needing review, or no rule evaluated. `incomplete` lists each rule and why. **Never present as Pass** |
 | `faculty_review` | undecided (OQ-002) | Only once `unable_to_verify_outcome` is decided as `faculty_review`: no Fail and nothing incomplete, but some steps could not be verified |
 | `unable_to_verify` | interim (OQ-002) | The same situation while that setting is still undecided. It will become `fail` or `faculty_review` when decided |
 
@@ -213,6 +214,7 @@ Under the team's working definition (A-027), `first_paddle_*` means the apical p
 | `start_command_before_shock` | built | "Start compressions" was said before a confirmed shock; it does not count as the restart (D-025) |
 | `placement_missing` | built (R8) | R8: a paddle's zone was in view during the placement phase but its placement was not observed, so the order cannot be judged; R3 reports the missing placement (D-058) |
 | `contradictory` | built (R3, R4) | The evidence contradicts itself, so Unable to Verify: R4's buttons pressed only after the shock on the screen; or, with the shock confirmed on the screen as an inference source, R3's paddles tagged firmly on the chest only after it, or R4's press only before the placement (D-129, v15). (R8 no longer raises it, v12) |
+| `region_not_checked` | built (v17, branch only) | The step needed a placement zone, a paddle or a gel zone in view, and those regions are frozen on this branch (no region visibility in the model output yet, D-138). A Pass stays a Pass but the overall result is Incomplete ("region not checked"); a missing or wrong-place step there is Unable to Verify, never Fail |
 | `second_shock_not_ruled_out` | built (v16) | R5: the shock was confirmed, but the screen was not in view from the placement to the removal (D-101), so a second shock can't be ruled out (D-132). The Pass stays; the flag doesn't block an overall Pass |
 | `correct_occurrence_unseen` | built (v15) | A wrong-place or wrong-time Fail was withheld: the step was seen in a wrong place (or time), but the window where a correct occurrence would have had to be was not clearly observed (D-128). Unable to Verify; the window is in the reason and in the timestamps `unseen_window_start` and `unseen_window_end`. Raised by A1–A4, A7, A8, A9, A10, R7/A6, R1, R2, R3, R4, R6, R8 and S1. Since v16 also when a Pass rests on an absence that wasn't clearly observed (D-130, D-132) |
 | `derived_gel_application` | built (v9) | R1: the result rests on a per-zone gel application derived from the annotated hand and zone boxes (only past the 9d gate, D-112), not on a tag |
