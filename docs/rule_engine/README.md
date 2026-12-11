@@ -18,7 +18,9 @@ flowchart LR
 ```
 
 The code is in `rules/`, the settings in `configs/rules.yaml` and `configs/rule_engine/`, the tests in
-`tests/test_rule_engine_*.py`. Start with the **work report**.
+`tests/test_rule_engine_*.py`. The input is the **ARTS Master JSON** (`arts_master.json`, the merged output
+of the object, action and audio models), read by `rules/adapters/observations.py` (D-137):
+`python -m rules.run --events arts_master.json`. Start with the **work report**.
 
 ## Readable overviews (start here)
 
@@ -27,6 +29,7 @@ The code is in `rules/`, the settings in `configs/rules.yaml` and `configs/rule_
 | [rule_engine_report.md](rule_engine_report.md) | The complete work report: purpose, how it works, the rules, the policies, testing, what is needed from each teammate | Ananth, Sanjeevan, the lecturers, anyone new |
 | [procedure.md](procedure.md) | The procedure the engine follows: every step, its evidence and rule, and the open questions about the procedure | Everyone; the medical supervisor to confirm the order |
 | [open_questions_summary.md](open_questions_summary.md) | Every open question in one table, by who must answer, with what the engine does meanwhile | The supervisor, Sanjeevan, Ananth |
+| [presentation_notes.md](presentation_notes.md) | Speaker notes for the progress meeting with both supervisors (2026-12-12): the work, the principles, the demo, and the questions to ask | Arnikan, presenting |
 | [supervisor_briefing.md](supervisor_briefing.md) | A briefing for the supervisor meeting: the design policies, the built rules, the departures from the proposal | The medical supervisor |
 | [demo_walkthrough.md](demo_walkthrough.md) | How to run and present the demo (`python -m rules.demo`), scenario by scenario | Presenters, the team |
 | [rules_status.md](rules_status.md) | Each rule's logic in plain words, its status and what it waits on | Everyone tracking progress |
