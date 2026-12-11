@@ -1,0 +1,4 @@
+asyncssh>=2.24.2,<3
+fastapi>=0.115,<1
+PyYAML>=6,<7
+uvicorn>=0.34,<1
