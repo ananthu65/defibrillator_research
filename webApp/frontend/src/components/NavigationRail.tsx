@@ -1,4 +1,4 @@
-import { EditIcon, MenuIcon, StarIcon } from "./icons";
+import { StarIcon } from "./icons";
 
 export type NavDestination = { id: string; label: string };
 
@@ -15,14 +15,6 @@ export function NavigationRail({
 }: NavigationRailProps) {
   return (
     <nav className="nav-rail" aria-label="Primary">
-      <div className="nav-rail__header">
-        <button type="button" className="icon-button" aria-label="Menu">
-          <MenuIcon />
-        </button>
-        <button type="button" className="fab" aria-label="New review">
-          <EditIcon />
-        </button>
-      </div>
       <ul className="nav-rail__segments">
         {destinations.map(({ id, label }) => {
           const selected = id === activeId;

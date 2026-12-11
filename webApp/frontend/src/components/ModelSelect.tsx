@@ -3,6 +3,7 @@ import { useId } from "react";
 export type ModelOption = {
   value: string;
   label: string;
+  disabled?: boolean;
 };
 
 type ModelSelectProps = {
@@ -38,7 +39,7 @@ export function ModelSelect({
           Select {label.toLowerCase()}
         </option>
         {options.map((option) => (
-          <option key={option.value} value={option.value}>
+          <option key={option.value} value={option.value} disabled={option.disabled}>
             {option.label}
           </option>
         ))}

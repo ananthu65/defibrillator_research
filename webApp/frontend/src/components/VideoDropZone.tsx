@@ -1,26 +1,25 @@
 import { useRef } from "react";
 
-import { AttachFileIcon, StarIcon } from "./icons";
+import { AttachFileIcon } from "./icons";
 
 type VideoDropZoneProps = {
-  fileName: string;
-  onFileChange: (fileName: string) => void;
+  file: File | null;
+  onFileChange: (file: File) => void;
 };
 
-export function VideoDropZone({ fileName, onFileChange }: VideoDropZoneProps) {
+export function VideoDropZone({ file, onFileChange }: VideoDropZoneProps) {
   const inputRef = useRef<HTMLInputElement>(null);
   return (
     <div className="drop-zone">
       <AttachFileIcon width={32} height={32} />
-      <p className="drop-zone__name">{fileName}</p>
-      <p className="drop-zone__hint">Selected automatically from file</p>
+      <p className="drop-zone__name" aria-live="polite">{file?.name ?? "No video selected"}</p>
+      <p className="drop-zone__hint">The video stays on this PC until you start the upload.</p>
       <button
         type="button"
         className="outline-button"
         onClick={() => inputRef.current?.click()}
       >
-        <StarIcon width={18} height={18} />
-        Choose file
+        {file ? "Choose another video" : "Choose video"}
       </button>
       <input
         ref={inputRef}
@@ -28,8 +27,8 @@ export function VideoDropZone({ fileName, onFileChange }: VideoDropZoneProps) {
         accept="video/*"
         hidden
         onChange={(event) => {
-          const file = event.target.files?.[0];
-          if (file) onFileChange(file.name);
+          const selected = event.target.files?.[0];
+          if (selected) onFileChange(selected);
         }}
       />
     </div>
