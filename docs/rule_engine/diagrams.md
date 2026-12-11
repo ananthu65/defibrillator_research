@@ -522,7 +522,7 @@ flowchart TD
     end
 ```
 
-## (s) A5 the verbal shock command (P-042, built in Increment 23; pending, OQ-075)
+## (s) A5 the verbal shock command (P-042) — *withdrawn 2026-12-11 (D-135): A5 removed, kept for the record*
 
 ```mermaid
 flowchart TD

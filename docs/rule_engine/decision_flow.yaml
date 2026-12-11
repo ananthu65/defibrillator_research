@@ -331,6 +331,34 @@ decision_points:
     assumptions: [A-001, A-015]
     open_questions: [OQ-037, OQ-053]
 
+  - id: P-048
+    name: ARTS observations adapter (arts_master.json)
+    stage: adapter
+    status: built
+    decides: How the merged model output, the ARTS Master JSON (arts-observations-v1.0), becomes events and a header (D-137); the runtime input (D-117)
+    inputs: [arts_master.json (recording, streams, models, frames, object_detections, events, coverage), configs/rule_engine/observations_adapter.yaml]
+    branches:
+      - condition: An unsupported schema or label-vocabulary version, another timebase, an unknown stream, model or detection, a duplicate ID, a bad time or confidence, or more than one camera (D-032)
+        outcome: Refused; no assessment
+        rejections: [invalid_observations]
+      - condition: Each event
+        outcome: One Event (its name mapped by the vocabulary, P-003); video events carry their stream's camera; human origins become annotation evidence; the rest in metadata
+        next: P-002
+      - condition: An event with confidence null
+        outcome: Confidence missing_confidence (placeholder 1.0), metadata confidence_kind not_reported (OQ-080)
+      - condition: Object detections and frames
+        outcome: Checked for consistency; not rule evidence
+      - condition: Coverage - the video ran, no region visibility stated
+        outcome: modality video stated unknown, so a missing video step is Unable to Verify, never Fail (D-128); analyzed ranges alone give no region coverage
+      - condition: Coverage - the proposed regions and clear_ranges_s fields present (OQ-079)
+        outcome: Region visibility clipped to the analysed, readable time; a region in view throughout covered, never not_covered, partly unknown; clear audio becomes the audio region
+        next: P-007
+    config: [configs/rule_engine/observations_adapter.yaml]
+    code: rules/adapters/observations.py (adapt), rules/run.py (load_timeline)
+    decisions: [D-032, D-092, D-117, D-122, D-128, D-137]
+    assumptions: []
+    open_questions: [OQ-079, OQ-080]
+
   - id: P-002
     name: Timeline validation
     stage: preparation
@@ -1313,8 +1341,8 @@ decision_points:
   - id: P-042
     name: A5 the verbal shock command
     stage: rule
-    status: built
-    decides: A5's result (Increment 23); pending in rules.yaml and held back in the demo, because whether it is required is open (OQ-075). A5 owns only "shock command before or at the shock" (D-123); its result never affects R5 (the shock is judged visually, proposal)
+    status: withdrawn
+    decides: WITHDRAWN 2026-12-11 (D-135) - the shock command is not part of the procedure (the GT document has none); rule A5, its catalogue entry and its step are removed. Kept for the record - A5's result (Increment 23); pending in rules.yaml and held back in the demo, because whether it is required is open (OQ-075). A5 owns only "shock command before or at the shock" (D-123); its result never affects R5 (the shock is judged visually, proposal)
     inputs: [shock_command (audio, Whisper segment), shock anchor (the screen only), the audio region's clear-audio intervals (D-122), rules.yaml shock_command_tolerance_seconds]
     branches:
       - condition: Shock time; a command within the cross-modal tie of the shock (its segment overlapping it, or within cross_modal_tolerance_seconds)
@@ -1464,7 +1492,7 @@ decision_points:
     code: rules/audio_rules.py (command_order, _minimum_misplaced, _place)
     decisions: [D-027, D-119, D-120, D-121, D-122, D-123, D-125, D-126, D-127, D-128]
     assumptions: []
-    open_questions: [OQ-009, OQ-062, OQ-072, OQ-073, OQ-075, OQ-077]
+    open_questions: [OQ-009, OQ-062, OQ-077]
 
   - id: P-046
     name: S1 the procedure order
@@ -1477,7 +1505,7 @@ decision_points:
         outcome: Unable to Verify
       - condition: Per recording - the transitive reduction of the order restricted to the observed steps, minus every relation another rule owns (D-126 option B, OQ-078); a relation bridging a missing or unseen step is S1's unless another rule owns it
         outcome: S1's relations for this recording
-      - condition: No step misplaced on S1's relations (any occurrence in the right place counts; a tie within simultaneous_window_seconds in one modality or cross_modal_tolerance_seconds across is not ordered; the gel phase interchangeable; optional steps only if present; A5 against the shocking actions unordered, OQ-075)
+      - condition: No step misplaced on S1's relations (any occurrence in the right place counts; a tie within simultaneous_window_seconds in one modality or cross_modal_tolerance_seconds across is not ordered; the gel phase interchangeable; optional steps only if present; the shock command is not a step, D-135)
         outcome: Pass - Direct
         next: P-025
       - condition: No step misplaced, but a step unseen (not observed and not clearly absent) or two related commands in one segment
@@ -1498,7 +1526,40 @@ decision_points:
     code: rules/procedure_rules.py (procedure_order), rules/order_check.py (shared with A7)
     decisions: [D-119, D-120, D-121, D-122, D-123, D-125, D-126, D-127, D-128, D-131]
     assumptions: []
-    open_questions: [OQ-062, OQ-064, OQ-075, OQ-077]
+    open_questions: [OQ-062, OQ-064, OQ-077]
+
+  - id: P-047
+    name: A9 "charging" and A10 "applying gel", each before the shock
+    stage: rule
+    status: built
+    decides: A9's and A10's results (D-134); compulsory since the GT procedure document (D-133). As A1 and A3 - each owns "said before the shock" (CHARGE -> R5, GELCMD -> R5, D-123); its place among the other steps is A7's and S1's. No time limit exists for them, so none is checked
+    inputs: [charging_command and gel_announcement_command (audio, Whisper segment), shock anchor (the screen only), the audio region's clear-audio intervals (D-122)]
+    branches:
+      - condition: Shock time; a command not certainly after the shock (any occurrence)
+        outcome: Pass - Direct (no time limit, so no timing flag)
+      - condition: Shock time; commands only certainly after the shock, the audio clear from the start of the recording to the shock (D-128)
+        outcome: Fail after_shock
+        failure_codes: [after_shock]
+      - condition: Shock time; commands only after the shock, the audio not clear before it (or a low-confidence command)
+        outcome: Unable to Verify (D-128)
+        flags: [correct_occurrence_unseen, low_confidence_evidence]
+      - condition: Shock time; no command, the audio clear from the start to the shock
+        outcome: Fail missing
+        failure_codes: [missing]
+      - condition: Shock time; no command, low confidence or the audio not clear throughout
+        outcome: Unable to Verify, never Fail (D-010, D-122)
+        flags: [low_confidence_evidence]
+      - condition: No shock time; a command seen
+        outcome: Not evaluable because of R5, naming it (D-121)
+        next: P-020
+      - condition: No shock time; no command while the audio was clear throughout
+        outcome: Fail missing (D-121)
+        failure_codes: [missing]
+    config: [configs/rule_engine/procedure_order.yaml (owners A9, A10), engine.yaml cross_modal_tolerance_seconds, engine.yaml coverage_policy (audio region)]
+    code: rules/audio_rules.py (charging, applying_gel, _before_shock)
+    decisions: [D-121, D-122, D-123, D-125, D-128, D-133, D-134]
+    assumptions: []
+    open_questions: [OQ-009, OQ-015, OQ-065]
 
   # ---- Configuration: the procedure order (Increment 20; S1 and A7 read it from Increments 26-27) ----
   - id: P-039
@@ -1519,7 +1580,7 @@ decision_points:
       - condition: A pair listed as unknown (the proposal is silent, OQ-062), as steps x relative_to or pair by pair
         outcome: Not ordered and not checked; if the chains order it anyway (directly or through other relations), a configuration error naming the pair
       - condition: A relation claimed by a rule
-        outcome: That rule owns it (R1, R2, R3, R4, R6, A1-A5, R7 - the relations they already check); claimed twice, or not a relation, is a configuration error (one owner per relation, D-123)
+        outcome: That rule owns it (R1, R2, R3, R4, R6, A1-A4, A9, A10, R7 - the relations they already check); claimed twice, or not a relation, is a configuration error (one owner per relation, D-123)
       - condition: An unclaimed relation between two audio steps
         outcome: Owned by A7 (scope audio)
       - condition: Any other unclaimed relation with no intermediate step
@@ -1532,4 +1593,4 @@ decision_points:
     code: rules/procedure.py (load_procedure_order, ProcedureOrder), rules/config.py (RuleEngineConfig.procedure_order)
     decisions: [D-118, D-120, D-123, D-126, D-127]
     assumptions: [A-027]
-    open_questions: [OQ-062, OQ-063, OQ-064, OQ-075, OQ-077]
+    open_questions: [OQ-062, OQ-063, OQ-064, OQ-077]

@@ -30,6 +30,12 @@ increment that adds a code.**
 | `multiple_recordings` | Events carry more than one `metadata.task_id` | One assessment is one recording |
 | `no_confidence_threshold` | An event's source has no threshold in `engine.yaml` | The safety check cannot decide whether to use the event, so it refuses rather than guessing |
 
+## Rejections (`TimelineError`, raised by `rules/adapters/observations.py`, D-137)
+
+| Code | When | Why |
+|---|---|---|
+| `invalid_observations` | An ARTS observations file (arts_master.json) is not valid: an unsupported schema or label-vocabulary version, another timebase, an unknown stream, model or detection, a duplicate ID, a bad time or confidence, or more than one camera | The file can't be read as one session's evidence; no report is produced (P-048) |
+
 ## Rejections (`TimelineError`, raised by `rules/coverage.py`, Increment 4)
 
 | Code | When | Why |
@@ -108,7 +114,7 @@ flags of each anchor, elapsed time and missing-event outcome it used (`flags_of`
 | `timing_not_checked` | Rule result (P-024) | The rule's time limit is null, not approved, or the interval cannot be measured | The rule judged presence and order only; its reason says "timing not checked" (D-005). It stays a Pass at rule level, but the overall result cannot be Pass (D-062). **Not raised** for an approved "no limit" (`no_limit: true`), which is a decision that timing doesn't matter (D-103) |
 | `limit_not_approved` | Rule result (P-024) | A time limit has a value, or `no_limit: true`, but no approver | The value is not used (D-061). Timing is not checked, and the overall result cannot be Pass (D-062) |
 | `second_shock_not_ruled_out` | Rule result (R5, D-132) | The shock was confirmed on the screen, but the screen was not in view throughout paddles firmly on chest → paddles removed (D-101) | A second shock can't be ruled out; a data anomaly, not a learner action, so the Pass stays and the flag doesn't block an overall Pass |
-| `correct_occurrence_unseen` | Rule result (shared, D-128; A1–A5, A7, A8, R7/A6, R1, R2, R3, R4, R6, R8) | A step was seen in a wrong place or time, but the window where a correct occurrence would have had to be was not clearly observed (audio not clear, a region not in view, or a low-confidence event); or a Pass rests on an absence that wasn't clearly observed (D-130, D-132) | Unable to Verify instead of the wrong-place Fail; the window is named in the reason and in the timestamps `unseen_window_start`, `unseen_window_end` |
+| `correct_occurrence_unseen` | Rule result (shared, D-128; A1–A4, A7, A8, A9, A10, R7/A6, R1, R2, R3, R4, R6, R8, S1) | A step was seen in a wrong place or time, but the window where a correct occurrence would have had to be was not clearly observed (audio not clear, a region not in view, or a low-confidence event); or a Pass rests on an absence that wasn't clearly observed (D-130, D-132) | Unable to Verify instead of the wrong-place Fail; the window is named in the reason and in the timestamps `unseen_window_start`, `unseen_window_end` |
 | `order_not_checked` | Rule result (R4, P-036; R5 until Increment 26) | An order requirement is not set (R5's `preceding_steps`, retired in Increment 26, D-123), or one of the steps it needs was not observed (R4: no placement observed, so the press can't be checked against it) | The rule checked presence only, or the order against the observed steps only. Like `timing_not_checked`, the overall result cannot be Pass (D-100) |
 
 Rule outcome kinds (`rules/outcome.py`) are not codes, but for reference: `pass_direct`,
@@ -222,7 +228,9 @@ each rule is built. Per-rule status is in [rules_status.md](rules_status.md).
 | A2 Continue compressions (**built**, Increment 22, P-041; reported pending until approved) | `missing`, `wrong_stage` (continue said only certainly after the shock on the screen, with clear audio before it, D-128) |
 | A3 All stand clear (**built**, Increment 21, P-040; reported pending until approved) | `missing`, `after_shock` (as A1) |
 | A4 Stop compressions (**built**, Increment 22, P-041; reported pending until approved) | `missing`, `after_shock`, `wrong_order` (stop before every continue, D-027); each wrong-place Fail only with clear audio where a correct stop would have been (D-128) |
-| A5 Shock command (**built**, Increment 23, P-042; pending and held back in the demo, OQ-075) | `missing` (no command while the audio was clear throughout), `after_shock` (said only certainly after the shock on the screen, with clear audio before it, D-128) |
+| A5 Shock command (**removed** 2026-12-11, D-135; built in Increment 23) | none (the rule is removed) |
+| A9 Charging (**built** 2026-12-11, P-047; reported pending until approved) | `missing` (not said while the audio was clear before the shock), `after_shock` (said only certainly after the shock, with clear audio before it, D-128) |
+| A10 Applying gel (**built** 2026-12-11, P-047; reported pending until approved) | `missing`, `after_shock` (as A9) |
 | R7 / A6 Restart compressions promptly (**built**, Increment 24, P-043; one check reported under both IDs; reported pending until approved) | `missing` (no restart command while the audio was clear from the shock to the end), `before_shock` (start said only certainly before the shock on the screen, and none after it while the audio was clear from the shock to the end), `too_late` (only once an approved restart time limit is exceeded; the limit is unset now) |
 | A7 Command order (**built**, Increment 26, P-045; reported pending until approved) | `wrong_order` (the commands heard break A7's own relations in the procedure order: the misplaced commands, or one ordering mistake between them; missing commands are left out, and unseen ones make the check partial, `order_partially_checked`) |
 | A8 Pre-shock pause (**built**, Increment 25, P-044; reported pending until approved) | `pre_shock_pause` (mistake label "Pre-Shock Pause"): the pause from stop to its end (the restart, or the shock with `end_event: shock`, OQ-076) longer than 5 s even at its shortest possible length; a missing stop, restart or shock time is Not evaluable because of A4, R7 or R5, never a Fail |

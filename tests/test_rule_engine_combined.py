@@ -2,9 +2,10 @@
 cross-modal OQ-078 case and a late gel).
 
 Merged audio and video synthetic timelines, on the full configs/rules.yaml with every built rule approved except
-A5 (OQ-075: the lecturer gave no shock command) and A8 (OQ-076: its end event), as in the demo; scenarios about A8
-approve it too. For each scenario the exact set of failing rules is checked, so every mistake is reported by
-exactly one rule (D-119, D-123).
+A8 (OQ-076: its end event), as in the demo; scenarios about A8 approve it too. The order is the Ground-Truth
+Procedure Sequence v1.0 (D-133): no shock command (D-135); "charging" and "applying gel" compulsory (A9, A10,
+D-134). For each scenario the exact set of failing rules is checked, so every mistake is reported by exactly one
+rule (D-119, D-123).
 """
 import copy
 import unittest
@@ -23,7 +24,7 @@ REGIONS = tuple(load_rules_config().engine.regions)
 ALL = ((0.0, 30.0),)
 
 
-def config(held=("A5", "A8")):
+def config(held=("A8",)):
     data = copy.deepcopy(CATALOGUE)
     for entry in data["rules"]:
         if entry["id"] not in held:
@@ -32,11 +33,11 @@ def config(held=("A5", "A8")):
 
 
 CFG = config()
-WITH_A8 = config(held=("A5",))
+WITH_A8 = config(held=())
 
 AUDIO = {"A1": "oxygen_away_command", "A3": "stand_clear_command", "A2": "continue_compressions_command",
          "CHARGE": "charging_command", "GELCMD": "gel_announcement_command", "A4": "stop_compressions_command",
-         "A5": "shock_command", "START": "start_compressions_command", "RESUME": "resume_compressions_command"}
+         "START": "start_compressions_command", "RESUME": "resume_compressions_command"}
 VIDEO = {"GEL": "Gel applied", "GEL2": "Gel applied", "TAKE1": "first_paddle_taken",
          "PLACE": "first_paddle_firmly_on_the_chest", "APICAL": "apical_paddle_placed", "TAKE2": "second_paddle_taken",
          "STERNAL": "sternal_paddle_placed", "FIRM": "paddles_firmly_on_chest", "PRESS": "both_paddle_buttons_pressed",
@@ -146,7 +147,9 @@ class Matrix(unittest.TestCase):
         self.assertEqual(result.outcome("S1").flags, ("order_partially_checked",))   # the video steps only
 
     def test_06b_audio_without_clear_intervals(self):
-        result = run(timeline(), header(audio=None))
+        """Continue not heard, and no clear-audio intervals: A2 Unable to Verify, S1 partly checked, no Fail."""
+        result = run(timeline(A2=None), header(audio=None))
+        self.assertEqual(result.outcome("A2").kind, "unable_to_verify")
         self.assertFails(result, ())
         self.assertIn("order_partially_checked", result.outcome("S1").flags)
 
@@ -185,8 +188,8 @@ class Matrix(unittest.TestCase):
 
     # 11
     def test_11_two_commands_in_one_segment(self):
-        """"Stop compressions, shocking" in one Whisper segment: their mutual order isn't checked, never a Fail."""
-        result = run(timeline(A4=None, extra=[event("A4", 13, 14), event("A5", 13, 14)]))
+        """"Applying gel, stop" in one Whisper segment: their mutual order isn't checked, never a Fail."""
+        result = run(timeline(A4=None, GELCMD=None, extra=[event("GELCMD", 13, 14), event("A4", 13, 14)]))
         self.assertFails(result, ())
         self.assertIn("order_partially_checked", result.outcome("A7").flags)
 
@@ -204,16 +207,18 @@ class Matrix(unittest.TestCase):
     BRIDGE = dict(CHARGE=16.5, GEL=None, GEL2=None, GELCMD=None, A4=None)   # charging after the first take (15 s)
 
     def test_13_stop_missing_charging_after_the_first_take(self):
-        """The audio clear and no stop: A4 fails missing (its own mistake); S1 judges charging -> first take."""
+        """The audio clear, no stop and no "applying gel": A4 and A10 fail missing (each its own mistake); S1 judges
+        charging -> first take."""
         result = run(timeline(**self.BRIDGE), header(zones=((14.0, 30.0),)))   # the gel phase out of view
-        self.assertFails(result, {"S1", "A4"})
+        self.assertFails(result, {"S1", "A4", "A10"})
         self.assertEqual(result.outcome("A4").failure_code, "missing")
 
     def test_13a_stop_unseen_low_confidence_only_s1_fails(self):
         """The OQ-078 case with the stop unseen (heard only with low confidence, the audio clear): A4 is Unable
         to Verify; the relation bridging the unseen gel phase and stop is S1's, and only S1 fails."""
-        weak = event("A4", 13, confidence=0.1, event_id="weak stop")
-        result = run(timeline(extra=[weak], **self.BRIDGE), header(zones=((14.0, 30.0),)))
+        weak = [event("A4", 13, confidence=0.1, event_id="weak stop"),
+                event("GELCMD", 10, confidence=0.1, event_id="weak applying gel")]   # unseen too (A10 Unable)
+        result = run(timeline(extra=weak, **self.BRIDGE), header(zones=((14.0, 30.0),)))
         self.assertFails(result, {"S1"})
         self.assertEqual(result.outcome("A4").kind, "unable_to_verify")
         self.assertIn("CHARGE (charging_command at 16.5 s) and R2A", result.outcome("S1").reason)

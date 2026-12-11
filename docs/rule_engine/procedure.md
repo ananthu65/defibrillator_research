@@ -6,16 +6,25 @@ The single reference for the order of steps the rule engine follows. The machine
 differ from it.
 
 ## Source and status
-- **Source:** the lecturer's ground-truth video, reported by Arnikan on 2026-11-24 (D-127). The
-  original ARTS proposal is the source for the parts the video doesn't settle: the shock command (A5)
-  before the shock, and each rule's definition.
+- **Source:** the **Ground-Truth Procedure Sequence document v1.0** (11 December 2026), written from the
+  lecturer's ground-truth video (D-127, D-133). It is the single reference for the sequence; a step is
+  added or changed only after a re-review of the GT video. The original ARTS proposal is the source of each
+  rule's definition.
+- **Where the engine differs from the GT document, by decision (D-133):**
+  - GT step 5, the defibrillator's **charging sound**, is not a step yet: Sanjeevan is building the
+    classifier, and the step and any rule are added after it exists (OQ-074).
+  - GT step 11, the **second paddle placed firmly**, is not a step: the first firm placement (step 8
+    here) and both paddles firmly on the chest (step 10) are the placement steps.
+- **Decided from the GT document (2026-12-11):** "charging" and "applying gel" are compulsory (D-134,
+  rules A9 and A10); the shock command is not part of the procedure (D-135, A5 removed); "chest" is
+  compulsory in "Continue chest compressions" (D-136, an upstream requirement for the phrase list).
 - **Status:** **NOT clinically approved.** `approved_by` is null until the medical supervisor confirms
   the order (OQ-062).
 - **How the order is checked:** each "X before Y" relation has one owner (D-123). The rule that
   already checks it owns it; A7 owns the other audio pairs; S1 "Procedure order" (built in Increment
   27, pending) judges the relations no other rule owns, derived per recording from the observed steps,
-  so a relation across a missing or unseen step is still judged once (D-126, OQ-078). Steps marked optional are checked for their position
-  only when present.
+  so a relation across a missing or unseen step is still judged once (D-126, OQ-078). No step is optional
+  now; the config can still mark a step optional (checked for its position only when present).
 
 ## Steps
 "Step" is the ID used in `procedure_order.yaml`. Evidence: audio (Sanjeevan's command events, D-125),
@@ -26,13 +35,13 @@ the other.
 
 | # | Step | What | Evidence | Canonical event(s) | Rule | Compulsory | Best angle | Can be inferred | Open questions |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | `A1` | Oxygen away | audio | `oxygen_away_command` | A1 | compulsory | — | no | OQ-077 |
-| 2 | `A3` | All stand clear | audio | `stand_clear_command` | A3 | compulsory | — | no | OQ-077 |
-| 3 | `A2` | Continue compressions | audio | `continue_compressions_command` (or a resolved resume command) | A2 | compulsory | — | no | OQ-077 |
-| 4 | `CHARGE` | Charging | audio | `charging_command` | none (position by A7 and S1) | optional | — | no | OQ-072, OQ-074 |
+| 1 | `A1` | "Free flowing oxygen away" | audio | `oxygen_away_command` | A1 | compulsory | — | no | OQ-077 |
+| 2 | `A3` | "All stand clear" | audio | `stand_clear_command` | A3 | compulsory | — | no | OQ-077 |
+| 3 | `A2` | "Continue chest compressions" ("chest" compulsory, D-136) | audio | `continue_compressions_command` (or a resolved resume command) | A2 | compulsory | — | no | OQ-077 |
+| 4 | `CHARGE` | "Charging" | audio | `charging_command` | A9 (D-134) | compulsory | — | no | OQ-074 (the charging sound) |
 | 5 | `R1` | Gel phase: gel on both placement zones | video | `gel_applied`, `apical_gel_applied`, `sternal_gel_applied` | R1 | compulsory | LS (both zones in view) | no | — |
-| 5 | `GELCMD` | Gel phase: "applying gel", said during it | audio | `gel_announcement_command` | none (position by A7 and S1) | optional | — | no | OQ-073 |
-| 6 | `A4` | Stop CPR | audio | `stop_compressions_command` | A4 | compulsory | — | no | OQ-076 |
+| 5 | `GELCMD` | Gel phase: "Applying gel", said while applying it | audio | `gel_announcement_command` | A10 (D-134) | compulsory | — | no | — |
+| 6 | `A4` | "Stop" | audio | `stop_compressions_command` | A4 | compulsory | — | no | OQ-076 |
 | 7 | `R2A` | First paddle taken (by time, D-118) | video | `first_paddle_taken`, `second_paddle_taken` | R2 | compulsory | LS | no | — |
 | 8 | `PLACE` | First paddle firmly on the chest | video | `first_paddle_placed`, `apical_paddle_placed`, `sternal_paddle_placed` | R2, R8 | compulsory | LS (both zones in view) | no | — |
 | 9 | `R2B` | Second paddle taken | video | `first_paddle_taken`, `second_paddle_taken` | R2 | compulsory | LS | no | — |
@@ -40,15 +49,18 @@ the other.
 | 11 | `R4` | Both buttons pressed | video | `both_paddle_buttons_pressed` | R4 | compulsory | LS, T | yes, from the shock on screen (D-102) | OQ-061 |
 | 12 | `R5` | Shock delivered on the screen | video | `shock_delivered_on_screen` | R5 | compulsory | LS (T partly) | no | — |
 | 13 | `R6` | Paddles removed after the shock | video | `paddles_removed_after_shock` | R6 | compulsory | LS | no | — |
-| 14 | `R7` | Start CPR | audio | `start_compressions_command` (or a resolved resume command) | R7/A6 | compulsory | — | no | OQ-076 |
+| 14 | `R7` | "Start" | audio | `start_compressions_command` (or a resolved resume command) | R7/A6 | compulsory | — | no | OQ-076 |
 
 Steps 7 to 13 are the shocking actions, one video sequence (confirmed by Arnikan, 2026-11-24). The
 paddle steps come from the paddle order, by time, never from the tag names (A-027, D-118).
 
 ## Position unknown
+None. The shock command, whose place among the shocking actions was unknown, is not part of the
+procedure since D-135. A future step can be placed here, with its known relations and the pairs left
+unknown in `procedure_order.yaml` (the config's `unknown` list).
+
 | Step | What | Evidence | Canonical event(s) | Rule | Known relations | Open questions |
 |---|---|---|---|---|---|---|
-| `A5` | Shock command | audio | `shock_command` | A5 | after stop (A4 → A5, A7) and before the shock (A5 → R5, A5's own rule), as in the proposal; its place among the shocking actions (`R2A`, `PLACE`, `R2B`, `R3`, `R4`) is unknown and unchecked | OQ-075 |
 
 ## How the whole engine judges this procedure
 Every step is judged by its own rule (the "Rule" column), video and audio in one timeline. Each "X
@@ -60,7 +72,7 @@ before Y" relation has exactly one owner, so one mistake is reported once (D-123
 | R2A → PLACE → R2B (the paddle taken first placed before the other is taken) | R2 |
 | R3 → R5; R3 → R4 → R5 | R3; R4 |
 | R5 → R6 (removed after the shock) | R6 |
-| A1, A2, A3, A5 → R5 (said before the shock) | A1, A2, A3, A5 |
+| A1, A2, A3, CHARGE, GELCMD → R5 (said before the shock) | A1, A2, A3, A9, A10 |
 | A2 → A4 (continue before stop); A4 → R5 | A4 |
 | R5 → R7 (restart after the shock) | R7/A6 |
 | Every other pair of audio commands | A7 (the command order) |
@@ -81,16 +93,16 @@ reports (for example gel after the placement, R1's) is left to that rule.
   any occurrence in the right place counts.
 
 ## Flowchart
-Audio steps are rounded, video steps square. Optional steps are dashed. The gel phase is one box,
+Audio steps are rounded, video steps square. The gel phase is one box,
 and inferable steps are marked.
 
 ```mermaid
 flowchart TD
     A1(["1 Oxygen away"]) --> A3(["2 All stand clear"]) --> A2(["3 Continue compressions"])
-    A2 --> CHARGE(["4 Charging (optional)"])
+    A2 --> CHARGE(["4 'Charging' (A9)"])
     subgraph GEL["5 Gel phase (together, no order inside)"]
         R1["Gel on both zones (R1)"]
-        GELCMD(["'Applying gel' (optional)"])
+        GELCMD(["'Applying gel' (A10)"])
     end
     CHARGE --> GEL --> A4(["6 Stop CPR"])
     subgraph SHOCKING["Shocking actions (one video sequence)"]
@@ -100,17 +112,13 @@ flowchart TD
     end
     A4 --> R2A
     R6 --> R7(["14 Start CPR"])
-    A5(["Shock command: position unknown (OQ-075)"])
-    A4 -.-> A5
-    A5 -.-> R5
     classDef audio fill:#e8f0fe,stroke:#3b6fd8
     classDef video fill:#eef7ee,stroke:#3a8a3a
     classDef audioOptional fill:#e8f0fe,stroke:#3b6fd8,stroke-dasharray: 5 5
     classDef unknown fill:#fff4e5,stroke:#c77700,stroke-dasharray: 3 3
     class A1,A3,A2,A4,R7 audio
-    class CHARGE,GELCMD audioOptional
+    class CHARGE,GELCMD audio
     class R1,R2A,PLACE,R2B,R3,R4,R5,R6 video
-    class A5 unknown
 ```
 
 ## Open questions about the procedure
@@ -119,12 +127,14 @@ procedure or anything else, is in one table in [open_questions_summary.md](open_
 
 | Question | Why it is open | Until it is answered |
 |---|---|---|
-| **The shock command (A5), OQ-075:** is a spoken shock command required, and where does it go among the shocking actions? | The lecturer gave none. The proposal puts it after stop (A4 → A5) and before the shock (A5 → R5) | A5 is built and pending, and held back in the demo, so a learner who says none isn't failed. A5 against the shocking actions (steps 7–11) is unknown and unchecked |
-| **"Applying gel", OQ-073:** is it compulsory? | The lecturer said it while applying the gel, so it belongs to the gel phase (step 5) | Optional: when said, its position is checked (by A7 and S1); never reported missing |
-| **"Charging", OQ-072 and OQ-074:** is it compulsory, and does the defibrillator's charging sound count as evidence? | The lecturer said it before the gel phase; the audio branch also detects a charging sound | Optional, as "applying gel"; only the spoken command is the step. If compulsory, a presence rule (A9) would be added |
+| **The charging sound (GT step 5), OQ-074:** a step, and does it count as evidence for charging? | The defibrillator makes it after "Charging"; detecting it needs an audio classifier | Not a step. Sanjeevan is building the classifier; the step, its event and any rule are added after it exists (D-133). Only the spoken "Charging" is a step (A9) |
 | **A8, OQ-076:** is the pre-shock pause stop → start (the approved definition, 5 s) or stop → shock? | In this order the whole shocking process lies between stop and start | Stop → start (`end_event: start` in `rules.yaml`); A8 is built, pending, and held back in the demo. A change is one config value |
-| **The opening commands, OQ-077:** must oxygen away, stand clear and continue be in exactly this order? | One demonstration shows one correct order; the COACHED sequence puts "continue" first | Strict (steps 1 → 2 → 3). If they may swap, they become an interchangeable group in the config |
-| **The complete order, OQ-062:** does the medical supervisor confirm it? (OQ-063: which steps may swap; OQ-064: is S1 its own checklist item?) | The order is the lecturer's interim order, not clinically approved | The interim order is used, marked NOT clinically approved (`approved_by: null`). Only the gel and "applying gel" may swap. S1 is built and held back |
+| **The opening commands, OQ-077:** must oxygen away, stand clear and continue be in exactly this order? | The GT video shows one correct order; the COACHED sequence puts "continue" first | Strict (steps 1 → 2 → 3), as in the GT document. If they may swap, they become an interchangeable group in the config |
+| **The complete order, OQ-062:** does the medical supervisor confirm it? (OQ-063: which steps may swap; OQ-064: is S1 its own checklist item?) | The GT document is the project's reference, but not a clinical approval | The GT order is used, marked NOT clinically approved (`approved_by: null`). Only the gel and "applying gel" have no order between them. S1 is built and held back |
+| **The accepted phrases, OQ-065:** which wordings count for each command? | The GT wording is exact ("Free flowing oxygen away", "Stop", "Start"); the detector's list is Sanjeevan's | "Chest" is compulsory in "Continue chest compressions" (D-136); the rest provisional |
+
+**Answered from the GT document (2026-12-11):** the shock command is not part of the procedure (OQ-075,
+D-135); "charging" and "applying gel" are compulsory (OQ-072, OQ-073, D-134).
 
 **A8 on a lecturer-like timeline** (synthetic, Increment 25; segment-timed commands judged on the
 shortest and longest possible pause, D-125): stop 10–11 s, paddles taken 11.5 and 12 s, firmly on the

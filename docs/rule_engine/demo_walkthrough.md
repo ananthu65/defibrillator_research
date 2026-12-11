@@ -115,8 +115,7 @@ All commands run from the repository root in the project's `.venv`.
   [scenarios.yaml](demo/scenarios/scenarios.yaml).
 - **Config:** [configs/rule_engine/demo/rules_demo.yaml](../../configs/rule_engine/demo/rules_demo.yaml).
   It is a copy of the real catalogue in which the built rules (the seven video rules, A1 and
-  A3 since Increment 21, A2 and A4 since Increment 22, R7 and A6 since Increment 24, A7 since Increment 26; A8, built in Increment 25, is held back until OQ-076 (stop to start or to the shock); S1, built in Increment 27, is held back until OQ-064; A5, built in Increment 23, is held back until OQ-075 because the
-  lecturer gave no shock command) are marked approved. Scenarios 1–6 are video only, so the audio
+  A3 since Increment 21, A2 and A4 since Increment 22, R7 and A6 since Increment 24, A7 since Increment 26, A9 and A10 since 2026-12-11 (D-134); A8, built in Increment 25, is held back until OQ-076 (stop to start or to the shock); S1, built in Increment 27, is held back until OQ-064) are marked approved. Scenarios 1–6 are video only, so the audio
   rules give Unable to Verify there (no clear-audio intervals, D-122), or Not evaluable because of R5
   when no shock is seen. Scenarios 7–9 add the spoken commands, so audio and video are judged together.
   **DEMO ONLY: the rules are not approved by the supervisor.**
@@ -240,7 +239,7 @@ and the overall result is Incomplete, never Pass. (This scenario uses the real
 ```
   R1 Gel applied twice             pending  Pending supervisor-approved definition ...
   ...
-  Overall: INCOMPLETE - rules not yet approved for R1, R2, R8, R3, R4, R5, R6, A1, A2, A3, A4, A5, R7/A6, A7, A8, S1
+  Overall: INCOMPLETE - rules not yet approved for R1, R2, R8, R3, R4, R5, R6, A1, A2, A3, A4, R7/A6, A7, A8, A9, A10, S1
 ```
 
 ### Optional: real interim annotation data
@@ -270,7 +269,8 @@ On the interim export of 2026-10-16:
 |---|---|
 | R1 gel, R2 paddle order, R8 apical before sternal, R3 firm placement, R4 buttons, R5 shock on screen, R6 removal | **Built and tested, all pending** until the supervisor confirms their definitions |
 | A1 oxygen away, A2 continue, A3 stand clear, A4 stop, R7/A6 restart, A7 command order | **Built and tested, all pending** (Increments 21–26) |
-| A5 shock command, A8 pre-shock pause, S1 procedure order | **Built and tested, pending, and held back in the demo** until OQ-075, OQ-076 and OQ-064 are answered |
+| A8 pre-shock pause, S1 procedure order | **Built and tested, pending, and held back in the demo** until OQ-076 and OQ-064 are answered |
+| A9 "charging", A10 "applying gel" | **Built and tested, pending** (2026-12-11, D-134); A5, the shock command, was removed (D-135) |
 | The combined scenario matrix | 19 merged audio and video scenarios; each checks that every mistake is reported by exactly one rule (Increment 28) |
 
 **Annotation data for development** ([how-to for Ananth](../annotation/rule_engine_export_howto.md)).
@@ -364,9 +364,10 @@ clear-audio intervals (Sanjeevan): without them every "wrong place" Fail is Unab
 ## 8. Next steps
 
 1. **The supervisor's answers** ([the one list](supervisor_briefing.md#4-every-open-question-in-one-list)):
-   the rule definitions, the time limits, the procedure order, and A5, A8 and S1.
+   the rule definitions, the time limits, the procedure order, and A8 and S1.
 2. **The upstream inputs:** region visibility from the video models (Ananth), clear-audio intervals,
-   the stop and shock commands, a separate start command and word timestamps (Sanjeevan).
+   the stop, "charging" and "applying gel" commands, the GT wording ("chest" compulsory), a separate start
+   command and word timestamps (Sanjeevan).
 3. **The evaluator checklist and the feedback handover** (the checklist format is OQ-036).
 4. Alongside: **the final export** from Ananth, and the reviews that open the 9c and 9d gates.
 

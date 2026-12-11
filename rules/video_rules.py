@@ -729,7 +729,7 @@ def shock_confirmed_on_screen(ctx, definition, results):
     """R5 (P-033): one new shock indication on the screen.
 
     R5 judges only the shock indication. Since Increment 26 its `preceding_steps` is retired (D-123): each
-    "X before the shock" relation is owned by X's rule (R3, R4, A1-A5), so R5 no longer checks the order and
+    "X before the shock" relation is owned by X's rule (R3, R4, A1-A4, A9, A10), so R5 no longer checks the order and
     no longer flags `order_not_checked`. A leftover `preceding_steps` parameter is a configuration error.
     1. Two or more shocks (the preparation anomaly multiple_shocks) -> Unable to Verify.
     2. A shock on screen -> Pass - Direct; flagged second_shock_not_ruled_out when the screen was not in view

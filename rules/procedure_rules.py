@@ -18,7 +18,7 @@ REGION_LESS = {"first_paddle_taken": PADDLES, "second_paddle_taken": PADDLES, "b
 ORDER_EVENTS = ("oxygen_away_command", "stand_clear_command", "continue_compressions_command", "charging_command",
                 "gel_applied", "apical_gel_applied", "sternal_gel_applied", "gel_announcement_command",
                 "stop_compressions_command", "first_paddle_taken", "second_paddle_taken", "first_paddle_placed",
-                "apical_paddle_placed", "sternal_paddle_placed", "paddles_firmly_on_chest", "shock_command",
+                "apical_paddle_placed", "sternal_paddle_placed", "paddles_firmly_on_chest",
                 "both_paddle_buttons_pressed", "shock_delivered_on_screen", "paddles_removed_after_shock",
                 "start_compressions_command")
 
@@ -28,12 +28,12 @@ def procedure_order(ctx, definition, results):
     """S1 (P-046): the order of the observed steps, on the relations no other rule owns.
 
     - **Relations, per recording (D-126 option B, OQ-078):** the transitive reduction of the order restricted
-      to the observed steps, minus every relation another rule owns (R1, R2, R3, R4, R6, A1-A5, R7, A7's audio
+      to the observed steps, minus every relation another rule owns (R1, R2, R3, R4, R6, A1-A4, A9, A10, R7, A7's audio
       scope). A relation that bridges a missing or unseen step is then S1's unless another rule owns it.
     - **Method (plan section 4):** the minimum set of misplaced steps; any occurrence in the right place counts;
       a tie within the window (simultaneous_window_seconds in one modality, cross_modal_tolerance_seconds across)
-      is not ordered; the gel phase is interchangeable; optional steps are checked only if present; A5 against the
-      shocking actions stays unordered (OQ-075). Equal solutions are one mistake naming the steps.
+      is not ordered; the gel phase is interchangeable; optional steps are checked only if present; the shocking actions
+      are one video sequence (the shock command is not a step, D-135). Equal solutions are one mistake naming the steps.
     - **One rule per mistake (D-119, D-123):** a misplaced step that also breaks, in every occurrence, a relation
       another rule owns (for example the gel after the placement, R1's) is that rule's to report; S1 leaves it
       out and names the rule.

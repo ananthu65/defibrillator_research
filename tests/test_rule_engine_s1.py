@@ -20,7 +20,7 @@ from schemas.event import Event
 CATALOGUE = yaml.safe_load((ROOT / "configs/rules.yaml").read_text(encoding="utf-8"))
 REGIONS = tuple(load_rules_config().engine.regions)
 ALL = ((0.0, 30.0),)
-HELD = ("A5", "A8")   # pending here as in the demo: no shock command is said (OQ-075); A8's end event (OQ-076)
+HELD = ("A8",)   # pending here as in the demo: its end event is open (OQ-076)
 
 
 def config(*approve):
@@ -105,13 +105,15 @@ class Order(unittest.TestCase):
     def test_a_tie_within_the_cross_modal_tolerance_is_not_ordered(self):
         self.assertEqual(s1(procedure(A4=14.2)).kind, "pass_direct")   # stop 14.2-15.2 s, take at 15 s
 
-    def test_the_gel_phase_is_interchangeable_and_optional_steps_need_not_be_said(self):
+    def test_the_gel_phase_is_interchangeable_and_missing_steps_are_left_to_their_rules(self):
         self.assertEqual(s1(procedure(GELCMD=12)).kind, "pass_direct")                    # "applying gel" after the gel
-        self.assertEqual(s1(procedure(CHARGE=None, GELCMD=None)).kind, "pass_direct")
+        result = run(procedure(CHARGE=None, GELCMD=None), cfg=ALL_BUILT)   # compulsory since D-134: A9, A10 report it
+        self.assertEqual(result.outcome("S1").kind, "pass_direct")
+        self.assertEqual({result.outcome("A9").failure_code, result.outcome("A10").failure_code}, {"missing"})
 
-    def test_the_shock_command_against_the_shocking_actions_stays_unordered(self):
-        """OQ-075: A5 between the take and the placement is not S1's to judge."""
-        self.assertEqual(s1([*procedure(), said("shock_command", 15.2, 15.4, "A5")]).kind, "pass_direct")
+    def test_a_shock_command_is_not_a_step(self):
+        """D-135: a spoken shock command, anywhere, is no step of the order: nothing judges its place."""
+        self.assertEqual(s1([*procedure(), said("shock_command", 15.2, 15.4, "said shock")]).kind, "pass_direct")
 
 
 class BridgingRelations(unittest.TestCase):
@@ -172,7 +174,7 @@ class Catalogue(unittest.TestCase):
     def test_s1_owns_no_relation_another_rule_owns(self):
         order = S1_ONLY.procedure_order
         self.assertEqual({r.owner for r in order.relations} - {None, "S1"},
-                         {"R1", "R2", "R3", "R4", "R6", "A1", "A2", "A3", "A4", "A5", "R7", "A7"})
+                         {"R1", "R2", "R3", "R4", "R6", "A1", "A2", "A3", "A4", "A9", "A10", "R7", "A7"})
 
 
 if __name__ == "__main__":

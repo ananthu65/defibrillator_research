@@ -5670,3 +5670,88 @@ Increment 28 was committed (`6464ad4`) and pushed. Docs only: no code, config or
   placeholder values in `engine.yaml`, 946 tests (1 skipped: the charging-sound test, D-048), 10 demo
   scenarios, report version 16, and every cited D-, OQ- and P- ID.
 
+## The Ground-Truth Procedure Sequence v1.0 (2026-12-11)
+
+The docs (`958307b`) were committed and pushed. This change is not committed.
+
+### Checked against the GT document
+Steps 1–4, 6–10 and 12–16 match the engine's order. Differences, decided by Arnikan (D-133 to D-136):
+- **Step 5, the charging sound:** not a step yet; Sanjeevan is building the classifier, and its config
+  and rules are added after (D-133, OQ-074).
+- **Step 11, the second paddle placed firmly:** not a step; the first firm placement and "both paddles
+  firmly on the chest" stay (D-133).
+- **"Charging" and "Applying gel":** compulsory (D-134, answers OQ-072, OQ-073).
+- **The shock command:** not in the GT procedure, so removed (D-135, answers OQ-075).
+- **"Continue chest compressions":** "chest" compulsory (D-136). The phrase list is Sanjeevan's
+  (`configs/pipeline.yaml`); today it has only "continue compressions", which strict matching wouldn't
+  find in the GT wording. Recorded in upstream_requirements.md, not changed here.
+
+### What was built
+- **A9 "Charging" and A10 "Applying gel"** (`rules/audio_rules.py`, P-047): each said before the shock, as
+  A1 and A3 (owning CHARGE → R5 and GELCMD → R5); `missing` only with clear audio, `after_shock` only with
+  clear audio where a correct one would have been (D-128); no time limit, so none checked
+  (`_given` without a limit name). Pending in `rules.yaml`, approved in the demo config.
+- **A5 removed:** the rule, its `rules.yaml` and demo entries, its step, chains, owner and "unknown"
+  positions in `procedure_order.yaml` (now `unknown: []`); A7's and S1's `requires` no longer list
+  `shock_command`. The vocabulary keeps the event (existing entries are not changed);
+  `shock_command_tolerance_seconds` stays unused. P-042, W-92 and diagram (s) are marked withdrawn.
+- **`procedure_order.yaml`:** source = the GT document v1.0; CHARGE and GELCMD no longer optional; owners
+  A9, A10. The optional and "unknown" mechanisms stay in the loader for future steps.
+- **Rule count 17 → 18** (A5 out, A9 and A10 in): the display order, the pipeline reference, the counts in
+  `test_pipeline_contracts.py`, the engine and policy tests.
+
+### Tests (946 → 939)
+- Removed: `tests/test_rule_engine_a5.py` (16). New: `tests/test_rule_engine_a9_a10.py` (7).
+- `test_rule_engine_procedure_order.py`: the A5 tests rewritten around a test-only step with an unknown
+  place, so the "unknown" mechanism stays tested; new tests: no step optional (and optional still possible
+  by config), the shock command not a step.
+- Updated: A7 (one segment now "applying gel, stop"; unclear audio with continue unheard), S1, D-128 (A9,
+  A10 in place of A5), the combined matrix (no A5; the OQ-078 cases now also hold A10's own `missing`, or
+  a low-confidence "applying gel" where only S1 should fail), demo held-back list, the docs test (a
+  decision point may be `withdrawn`).
+
+Results: full suite **939 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all ten expected results; the pipeline command exits with 0.
+
+### Not changed, needs approval
+- `configs/rule_engine/vocabulary.yaml` still describes `charging_command` and `gel_announcement_command`
+  as "(optional step)"; existing vocabulary entries are changed only with Arnikan's approval.
+- `configs/pipeline.yaml` (Sanjeevan's phrase list): the GT wording, "chest" included.
+
+## The ARTS Master JSON as the input (2026-12-11, D-137)
+
+Not committed; the GT-procedure change above is not committed either.
+
+### What was built
+- **`rules/adapters/observations.py`** (P-048): `arts_master.json` (`arts-observations-v1.0`) -> the shared
+  events and header. Validation first (`TimelineError("invalid_observations")`); events with their stream's
+  camera and metadata (kind, model, stream, frame, origin, subject class, supporting detections, text);
+  object detections and frames checked, not used as evidence; `python -m rules.adapters.observations
+  --input ... --output ...` writes a timeline file.
+- **`rules/run.py`** recognises the format itself, so `python -m rules.run --events arts_master.json` works;
+  the earlier formats still work.
+- **`configs/rule_engine/observations_adapter.yaml`:** the supported schema and label-vocabulary versions,
+  the timebase, the null-confidence placeholder, the human origins: a new version is a config change.
+- **A safety fix found while testing:** with the example file, R3 and R5 first failed `missing` ("the
+  screen was visible throughout"), because the header's `analyses_run: video true` made every video region
+  covered. The adapter now states the video coverage unknown unless region visibility is given, so R5 is
+  Unable to Verify and R3 not evaluable (D-128). The same fallback applies to any other input whose header
+  says the video ran without region visibility (the annotation adapter states each region itself).
+
+### On the example file (DEMO_001, the demo config)
+R2 fails `simultaneous`: both paddles are tagged "taken" in the same frame (262), which R2 reads as taken
+together. Every other rule is Unable to Verify or Not evaluable (no shock on the screen, no visibility).
+
+### Tests (939 -> 954)
+New `tests/test_rule_engine_observations.py` (15 tests): the example converts (events, metadata, null
+confidence, header, known labels); no missing Fail from "the video ran"; `rules.run` and the adapter
+command; 13 kinds of invalid file refused; two cameras refused; a new version as a settings change; human
+origins; the proposed coverage fields (clipping to readable time, coverage statuses, clear audio only on an
+audio stream). The fixture is the specification's synthetic DEMO_001 example.
+
+Results: full suite **954 tests run, all pass, 1 skipped**; the docs test passes; the demo matches all ten expected results; the pipeline command exits with 0.
+
+### Documents updated
+D-137, OQ-079 (Ananth: region visibility, clear audio, sync offsets), OQ-080 (Sanjeevan: audio confidence),
+P-048, anomalies (`invalid_observations`), upstream_requirements.md (the master JSON section), README,
+methods, the work report, the open questions summary.
+

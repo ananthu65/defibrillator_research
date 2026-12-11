@@ -1,0 +1,58 @@
+{
+  "schema_version": "arts-observations-v1.0",
+  "recording": {
+    "session_id": "DEMO_001",
+    "duration_s": 18.0,
+    "timebase": "seconds_from_session_start",
+    "label_vocabulary_version": "arts-labels-v1"
+  },
+  "streams": [
+    {
+      "id": "cam_LL",
+      "type": "video",
+      "camera": "LL",
+      "fps": 30.0,
+      "width": 1920,
+      "height": 1080,
+      "timestamp_method": "frame_index/fps",
+      "sync_offset_s": 0.0,
+      "frame_stride": 1
+    },
+    {
+      "id": "audio_1",
+      "type": "audio",
+      "sync_offset_s": 0.0
+    }
+  ],
+  "models": [
+    {"id": "object_model", "name": "yolov8n_full_v1", "task": "object_detection", "checkpoint_hash": null},
+    {"id": "action_model", "name": "arts_action_model_v1", "task": "action_recognition", "checkpoint_hash": null},
+    {"id": "audio_model", "name": "whisper_small", "task": "speech_recognition"}
+  ],
+  "frames": [
+    {"stream_id": "cam_LL", "frame_index": 262, "timestamp_s": 8.733333, "analyzed": true, "detection_ids": ["D001", "D002"]}
+  ],
+  "object_detections": [
+    {"id": "D001", "model_id": "object_model", "stream_id": "cam_LL", "frame_index": 262, "timestamp_s": 8.733333,
+     "class_name": "paddle_apical", "class_id": null, "confidence": 0.91, "bbox_xyxy_px": [494, 69, 886, 327],
+     "polygon_xy_px": null, "track_id": null},
+    {"id": "D002", "model_id": "object_model", "stream_id": "cam_LL", "frame_index": 262, "timestamp_s": 8.733333,
+     "class_name": "paddle_sternal", "class_id": null, "confidence": 0.89, "bbox_xyxy_px": [849, 71, 1050, 324],
+     "polygon_xy_px": null, "track_id": null}
+  ],
+  "events": [
+    {"id": "E001", "kind": "action", "event_name": "first_paddle_taken", "subject_class": "paddle_apical",
+     "source": "video", "model_id": "action_model", "stream_id": "cam_LL", "start_s": 8.733333, "end_s": 8.733333,
+     "frame_index": 262, "confidence": 0.94, "origin": "model_prediction", "supporting_detection_ids": ["D001"]},
+    {"id": "E002", "kind": "action", "event_name": "second_paddle_taken", "subject_class": "paddle_sternal",
+     "source": "video", "model_id": "action_model", "stream_id": "cam_LL", "start_s": 8.733333, "end_s": 8.733333,
+     "frame_index": 262, "confidence": 0.91, "origin": "model_prediction", "supporting_detection_ids": ["D002"]},
+    {"id": "E003", "kind": "command", "event_name": "stand_clear_command", "source": "audio", "model_id": "audio_model",
+     "stream_id": "audio_1", "start_s": 12.1, "end_s": 12.8, "confidence": null, "origin": "model_prediction",
+     "text": "all stand clear"}
+  ],
+  "coverage": {
+    "cam_LL": {"analyzed_ranges_s": [[0.0, 18.0]], "unreadable_ranges_s": []},
+    "audio_1": {"analyzed_ranges_s": [[0.0, 18.0]]}
+  }
+}

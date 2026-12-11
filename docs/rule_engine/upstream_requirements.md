@@ -80,6 +80,19 @@ agree; it can be a small wrapper around the event list, so the `Event` schema do
 
 ## From video postprocessing (Ananth)
 
+### The ARTS Master JSON v1.0 is the rule engine's input (2026-12-11, D-137)
+The merged file (`arts_master.json`, `schema_version: arts-observations-v1.0`) is read directly by
+`python -m rules.run --events arts_master.json`. To make it complete (OQ-079, OQ-080):
+1. **Region visibility** (top priority): optional `coverage.<video stream>.regions: {region: [[start, end],
+   ...]}` for `apical_zone`, `sternal_zone`, `screen`, `apical_paddle`, `sternal_paddle` (and the learner's
+   hand). `analyzed_ranges_s` alone says where the model ran, not what was in view.
+2. **Clear audio** (top priority, with Sanjeevan): `coverage.<audio stream>.clear_ranges_s: [[start, end],
+   ...]`.
+3. **Sync offsets:** confirm that event times are already corrected by `sync_offset_s`.
+4. **Audio confidence:** a confidence per command instead of `null` (with Sanjeevan).
+5. **Event names:** the canonical names (`configs/rule_engine/vocabulary.yaml`); an unknown name is
+   flagged `unknown_labels_present`, never guessed.
+
 ### Top priority: visibility intervals for every region (2026-11-24, D-128)
 The video pipeline must provide **visibility intervals for each region**: both placement zones
 (`region:apical_zone`, `region:sternal_zone`), the defibrillator screen (`region:screen`), each paddle
@@ -182,7 +195,6 @@ provisional** until the medical-faculty supervisor confirms them.
 | `continue_compressions_command` | Continue chest compressions (before the shock) | A2 |
 | `stand_clear_command` | All stand clear | A3 |
 | `stop_compressions_command` | Stop chest compressions / hands off | A4, A8 |
-| `shock_command` | DC shock / discharge | A5 |
 | `start_compressions_command` | Start or resume chest compressions (after the shock) | R7/A6, A8 |
 
 - **Unambiguous commands:** emit the action-specific name, one event per detected command.
@@ -205,36 +217,41 @@ it is final, OQ-067). The phrase list in `configs/pipeline.yaml` is the single l
      for an unambiguous continue), and the command's own start time from word timestamps
      (faster-whisper `word_timestamps=True`). That also lets the engine order two commands said in
      one segment.
-2. **Detect the other missing commands:** stop compressions and the shock command (OQ-009). Until
-   they are detected, **A4, A5 and A8 give Unable to Verify**.
-3. **Top priority, alongside Ananth's region visibility: clear-audio intervals** (OQ-068; details
+2. **Detect the other missing commands:** "Stop", and **"Charging" and "Applying gel", now compulsory**
+   (A9, A10, D-134) (OQ-009). Until they are detected, **A4, A8, A9 and A10 give Unable to Verify**. The
+   shock command is no longer needed: it is not part of the GT procedure (D-135).
+3. **Use the GT wording** (the Ground-Truth Procedure Sequence v1.0, 2026-12-11): "Free flowing oxygen
+   away", "All stand clear", **"Continue chest compressions"** ("chest" is compulsory, D-136; today's list
+   has only "continue compressions", which strict matching wouldn't find in the GT wording), "Charging",
+   "Applying gel", "Stop", "Start".
+4. **The defibrillator's charging sound** (GT step 5): Sanjeevan is building the classifier. Its event and
+   any rule are added to the rule engine after it exists (D-133, OQ-074).
+5. **Top priority, alongside Ananth's region visibility: clear-audio intervals** (OQ-068; details
    below). Without them every missing command and every audio "wrong place" Fail (D-128) is Unable
    to Verify.
-4. **Single-word phrases** (such as "shock", "discharge"): match whole words only, with a guard
-   against phrases such as "no shock" or "shock advised". Phrases such as **"shock delivered"** and
-   **"no shock advised"** (often read from or spoken by the defibrillator) must not be detected as the
-   shock command (2026-11-24).
-5. **Unrecognised speech:** keep it for review. It is what learners said, so it is data: under the
+6. **Single-word phrases** (such as "stop", "start"): match whole words only. (The shock command and its
+   guards against "shock delivered" and "no shock advised" are no longer needed: the shock command is not
+   part of the procedure, D-135.)
+7. **Unrecognised speech:** keep it for review. It is what learners said, so it is data: under the
    gitignored `data/` folder, never committed.
-6. **Confirm the input format** is final (OQ-067). Strict or lenient phrasing is an open question
+8. **Confirm the input format** is final (OQ-067). Strict or lenient phrasing is an open question
    about your matching (OQ-066).
 
 ### Phrases from the lecturer's ground-truth video (2026-11-24; proposed, for supervisor approval)
 The rule engine keeps no phrase list (D-125): these are for `configs/pipeline.yaml`. Everything below
 is **proposed** until the supervisor approves the phrases (OQ-010, OQ-065). Single words ("stop",
 "start", "shock") need exact, whole-word matching; prefer the longer forms. Charging and "applying
-gel" are new, optional commands (`charging_command`, `gel_announcement_command`, placeholder names
-until you confirm them, D-127).
+gel" are compulsory commands (`charging_command`, `gel_announcement_command`, placeholder names
+until you confirm them; D-127, D-134).
 
 | Command | Lecturer said | Candidate variants |
 |---|---|---|
 | Oxygen away | "free flowing oxygen away" | oxygen away, O2 away, move the oxygen away, remove the oxygen, oxygen off |
 | All stand clear | "all stand clear" | stand clear, everyone clear, everybody clear, all clear, everyone stand back, everybody away |
-| Continue compressions | "continue chest compressions" | continue compressions, continue CPR, keep going with compressions, carry on compressions |
+| Continue compressions | "continue chest compressions" ("chest" compulsory, D-136) | continue compressions, continue CPR, keep going with compressions, carry on compressions |
 | Charging | "charging" | charging the defibrillator, charging now, charging to [N] joules |
 | Applying gel | "applying gel" | gel applied, putting gel, applying the gel |
 | Stop CPR | "stop" / "stop CPR" | stop compressions, hands off, stop chest compressions, pause compressions |
-| Shock command | (not said) | shocking, shock now, delivering shock, shocking now, discharge |
 | Start CPR | "start" / "start CPR" | start compressions, resume compressions, resume CPR, restart CPR, continue CPR (after the shock) |
 
 - **Clear-audio intervals (requested, OQ-068; format to agree):** the intervals where a spoken
@@ -259,8 +276,8 @@ until you confirm them, D-127).
 2. **Zone visibility:** the format, and for annotation timelines, where it comes from
    (`events.jsonl` has no zone tracks).
 3. **Per-paddle taken events:** whether they are feasible, and their final names.
-4. **Command names:** the audio stop/shock commands and the final names after supervisor
-   confirmation.
+4. **Command names:** the audio stop, "charging" and "applying gel" commands, and the final names after
+   supervisor confirmation.
 5. **Audio coverage:** the clear-audio intervals and their format (OQ-068).
 6. **Confidence thresholds:** which side applies them (upstream, the rule engine, or both with
    the same values), so they are not applied twice with different values.

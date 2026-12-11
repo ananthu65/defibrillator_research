@@ -7,7 +7,9 @@ then (D-043).
 
 **The whole engine (2026-11-24, Increment 28):** every rule is built and tested, video (R1–R8), audio
 (A1–A8, R7/A6) and the procedure order (S1), on one merged timeline. All are `pending` in
-`configs/rules.yaml`; A5, A8 and S1 are also held back in the demo (OQ-075, OQ-076, OQ-064). A combined
+`configs/rules.yaml`; A8 and S1 are also held back in the demo (OQ-076, OQ-064). Since the GT procedure
+document (2026-12-11, D-133): "charging" and "applying gel" are compulsory (A9, A10, D-134) and the shock
+command is removed (A5, D-135). A combined
 scenario matrix (`tests/test_rule_engine_combined.py`, 19 scenarios) checks that every mistake is
 reported by exactly one rule. The design policies, including D-128 to D-132, are in
 [supervisor_briefing.md](supervisor_briefing.md#the-design-policies); every open question for the
@@ -36,14 +38,14 @@ D-118). Untested on reversed-order recordings.
 
 **Procedure order (D-120, D-123):** `configs/rule_engine/procedure_order.yaml` gives every step's
 expected position and the owner of each order relation (validated at load; Increment 20). It is
-NOT clinically approved (OQ-062). Since 2026-11-24 it is the interim order from the lecturer's
-ground-truth video (D-127), with charging and the spoken "applying gel" as optional steps. S1
+NOT clinically approved (OQ-062). Since 2026-12-11 its source is the Ground-Truth Procedure Sequence v1.0
+(D-127, D-133), with "charging" and "applying gel" compulsory (A9, A10, D-134) and no shock command (D-135). S1
 "Procedure order" (built in Increment 27, pending) judges the relations no other rule owns, derived per
 recording from the observed steps (D-126, OQ-078); A7 owns the audio pairs.
 
 **Audio (D-122, D-125):** the audio rules read Sanjeevan's command events. A missing command can
 fail only inside stated clear-audio intervals; otherwise it is Unable to Verify. Until stop,
-shock command, start and an unambiguous continue are detected (OQ-009), A4, A5, A8 and R7/A6 give
+start, "charging", "applying gel" and an unambiguous continue are detected (OQ-009), A4, A8, A9, A10 and R7/A6 give
 Unable to Verify.
 - **Restart near the shock:** while Sanjeevan's detector merges continue, resume and start into
   `resume_compressions_command`, a restart said within about the cross-modal tolerance (1.0 s) of the
@@ -53,7 +55,7 @@ Unable to Verify.
 
 **Wrong-place Fails (D-128, 2026-11-24):** a wrong-order or wrong-time Fail also claims the step
 was not done in the right place, so it needs clear evidence where the right place was; otherwise
-Unable to Verify, `correct_occurrence_unseen`. Applied to every audio rule (A1–A5, A7, A8, R7/A6)
+Unable to Verify, `correct_occurrence_unseen`. Applied to every audio rule (A1–A4, A7, A8, A9, A10, R7/A6)
 and every video rule (R1, R2, R3, R4, R6, R8); the windows are in pathways.md ("D-128 and D-129
 across the rules"). **D-129:** R3 `placed_after_shock` and R4 `before_placement` with the shock
 confirmed on the screen as an inference source are Unable to Verify, `contradictory`. **D-130,
@@ -73,11 +75,13 @@ R5's Pass is only flagged (`second_shock_not_ruled_out`), since a second shock i
 | **A2** Continue compressions | Command given in the preparation stage, before the shock. A2 owns only "continue before the shock"; after stand clear is A7's, before stop is A4's (D-027). A resume phrase is resolved by its segment's position (P-011, D-125); one overlapping the shock is Unable to Verify | continue command (Sanjeevan's events, including resolved "resume"), shock time, clear-audio intervals | P-041, P-011, P-007 | `missing`, `wrong_stage` | 22 | **implemented** (Increment 22); pending until the supervisor confirms its definition | OQ-009, OQ-010 |
 | **A3** All stand clear | As A1, for "all stand clear" (`stand_clear_before_shock_seconds`, unset) | stand-clear command (Sanjeevan's events), shock time, clear-audio intervals | P-040, P-024, P-025, P-007 | `missing`, `after_shock` | 21 | **implemented** (Increment 21); pending until the supervisor confirms its definition | OQ-010, OQ-016 |
 | **A4** Stop compressions | Command after "continue" (D-027) and before the shock. No continue observed → Not evaluable because of A2 (D-121); stop and continue in one segment → not ordered. Stop-to-shock limit unset (timing not checked) | stop command, continue command, shock time, clear-audio intervals | P-041, P-024, P-025 | `missing`, `after_shock`, `wrong_order` | 22 | **implemented** (Increment 22); pending until the supervisor confirms its definition | OQ-009, OQ-010, OQ-016, OQ-076 |
-| **A5** Shock command | Verbal shock command before or at the shock (A5 owns only that; its place among the shocking actions is unknown, OQ-075). Said only certainly after the shock → `after_shock` (A5's own order relation); before or at it (any one occurrence) → Pass, and how long before is not checked while the tolerance is unset. Never affects R5. Kept pending and held back in the demo: whether it is required is open (the lecturer gave none) | shock command (Sanjeevan's events), shock time, clear-audio intervals | P-042, P-024, P-025 | `missing`, `after_shock` | 23 | **implemented** (Increment 23); pending, and held back in the demo until OQ-075 | OQ-009, OQ-010, OQ-016 |
+| ~~**A5** Shock command~~ | **Removed 2026-12-11 (D-135):** the GT procedure has no spoken shock command. Built in Increment 23 (P-042, withdrawn) | — | — | — | — | removed | — |
 | **R7** Compressions restarted promptly | The restart command: the earliest start (or a resume phrase resolved after the shock) not certainly before the shock (D-025). R7 owns only shock → restart; removal → restart is S1's. Start only before the shock → `before_shock`, only with clear audio from the shock to the end (else Unable to Verify, D-122). A continue/resume left unresolved near the shock → Unable to Verify, naming the likely cause (merged command, segment timing). Shock-to-restart limit unset (timing not checked). No shock time (the screen only, never the removal, D-115) → Not evaluable because of R5 | start command, resolved resume commands, shock time, clear-audio intervals | P-043, P-011, P-024, P-025 | `missing`, `before_shock`, `too_late` | 24 | **implemented** (Increment 24); pending until approved | OQ-016, OQ-009 |
 | **A6** Start or resume compressions promptly | The same check as R7, reported under A6 (D-044) | as R7 | as R7 | as R7 | 24 | **implemented** (as R7); pending until approved | as R7 |
-| **A7** Command order | Only the audio–audio relations A7 owns in `procedure_order.yaml` (interim: oxygen away → stand clear → continue → charging → "applying gel" → stop → shock command → start); A2 → A4 stays A4's. The minimum set of misplaced commands (plan section 4): any occurrence in the right place counts; ties and one-segment pairs are not ordered; missing commands left out; optional steps checked only if said. Unseen commands (unclear audio, low confidence, unresolved continue/resume) → `order_partially_checked`; a misplacement they could remove, or one with unclear audio, is Unable to Verify. Fewer than two commands → Unable to Verify. No `depends_on` (D-123) | the audio commands, the procedure order, clear-audio intervals | P-045, P-025, P-011 | `wrong_order` | 26 | **implemented** (Increment 26); pending until approved | OQ-062, OQ-075, OQ-077 |
+| **A7** Command order | Only the audio–audio relations A7 owns in `procedure_order.yaml` (the GT order: oxygen away → stand clear → continue → charging → "applying gel" → stop → start); A2 → A4 stays A4's. The minimum set of misplaced commands (plan section 4): any occurrence in the right place counts; ties and one-segment pairs are not ordered; missing commands left out; optional steps checked only if said. Unseen commands (unclear audio, low confidence, unresolved continue/resume) → `order_partially_checked`; a misplacement they could remove, or one with unclear audio, is Unable to Verify. Fewer than two commands → Unable to Verify. No `depends_on` (D-123) | the audio commands, the procedure order, clear-audio intervals | P-045, P-025, P-011 | `wrong_order` | 26 | **implemented** (Increment 26); pending until approved | OQ-062, OQ-075, OQ-077 |
 | **A8** Pre-shock pause | "Stop CPR" to the end of the pause within **5 s** (approved, D-016), judged on the shortest and longest possible pause (D-125): uncertain → Unable to Verify (`timing_uncertain`). A Fail needs clear audio over the pause (D-128); a Pass needs clear audio from the latest continue (or the start) to the stop (D-130). The end event is a config value (`end_event`): start (the restart, as approved; default) or shock (OQ-076). The restart is the same one R7 judges. No shock time → Not evaluable because of R5; no stop → because of A4; no restart → because of R7 | stop command, continue command, restart (start anchor), shock time | P-044, P-012, P-024, P-025 | `pre_shock_pause` | 25 | **implemented** (Increment 25); pending until approved | OQ-009, OQ-015, OQ-076 |
+| **A9** Charging | "Charging" said before the shock (D-134; compulsory since the GT procedure document). As A1: A9 owns only CHARGE → R5; its place after continue and before the gel phase is A7's and S1's. No time limit exists, so none is checked | charging command (Sanjeevan's events), shock time, clear-audio intervals | P-047, P-024, P-025 | `missing`, `after_shock` | GT update | **implemented** (2026-12-11); pending until approved | OQ-009, OQ-015 |
+| **A10** Applying gel | "Applying gel" said before the shock, while the gel is applied (D-134). As A9; it owns GELCMD → R5. Whether it overlaps the gel in time is not checked (the gel phase has no order inside) | "applying gel" command, shock time, clear-audio intervals | P-047, P-024, P-025 | `missing`, `after_shock` | GT update | **implemented** (2026-12-11); pending until approved | OQ-009, OQ-015 |
 | **S1** Procedure order | The order of the whole procedure on the relations no other rule owns, derived per recording: the transitive reduction of the order over the observed steps, minus other rules' relations, so a relation bridging a missing or unseen step is still judged once (OQ-078). The minimum set of misplaced steps (as A7); a step also misplaced on another rule's relation is left to that rule. D-128 for each reported step; unseen steps → `order_partially_checked` | every step's events, the procedure order, region visibility and clear-audio intervals | P-046, P-025 | `wrong_order` | 27 | **implemented** (Increment 27); pending, and held back in the demo until OQ-064 | OQ-062, OQ-064 |
 
 ## What is built so far (Increments 0–17, with 9a to 9d)

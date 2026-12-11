@@ -1,0 +1,15 @@
+schema_version: 1
+# The ARTS observations JSON (arts_master.json, "ARTS Master JSON") -> the rule engine's timeline (D-137).
+# Owner: Arnikan. Read by rules/adapters/observations.py. These are engineering settings, NOT clinical values.
+# A new schema or label-vocabulary version is supported by adding it here, once its changes are checked.
+
+supported_schema_versions: [arts-observations-v1.0]
+supported_label_vocabularies: [arts-labels-v1]
+timebase: seconds_from_session_start      # every time in the file is seconds from the session start
+
+# An event whose confidence is null (today Whisper's commands) gets this value, and its metadata says
+# confidence_kind: not_reported. Placeholder until the audio branch reports a confidence (OQ-080).
+missing_confidence: {value: 1.0, placeholder: true, note: "null confidence: no low-confidence check is possible (OQ-080)"}
+
+# origin -> the shared Event source. Model predictions keep the stream's type (video or audio).
+human_origins: [annotation, human_annotation, manual]

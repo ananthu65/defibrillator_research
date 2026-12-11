@@ -1,6 +1,6 @@
 # The ARTS rule engine: work report
 
-**For:** Ananth, Sanjeevan and the lecturers · **From:** Arnikan · **Date:** 2026-11-24 ·
+**For:** Ananth, Sanjeevan and the lecturers · **From:** Arnikan · **Date:** 2026-11-24, updated 2026-12-11 ·
 **Branch:** `feature/audio-rules` (the video rules were merged to `main` on 2026-10-20, PR #7)
 
 IDs in brackets point to the project registers: decisions (D-), open questions (OQ-), assumptions (A-),
@@ -33,7 +33,7 @@ was done correctly, and then gives one overall result with its reasons.
 **What it does**
 - It reads one **timeline**: the events detected in the recording (video and audio) and a **header**
   saying what could be observed, and when.
-- It checks 17 rules: 7 video rules, 9 audio rules (R7 and A6 are one check under two IDs) and one
+- It checks 18 rules: 7 video rules, 10 audio rules (R7 and A6 are one check under two IDs) and one
   rule for the order of the whole procedure.
 - It writes a **JSON report** for the feedback module and the app: one result per rule, the overall
   result and why (the output contract, [output_contract.md](output_contract.md), version 16).
@@ -90,17 +90,21 @@ flowchart TD
 
 ## 3. The procedure we follow
 
-The order comes from the **lecturer's ground-truth video**, reported on 2026-11-24 (D-127). It is the
-interim order, **not clinically approved** until the medical supervisor confirms it (OQ-062). The
-full table, with each step's evidence, rule and status, is in [procedure.md](procedure.md).
+The order comes from the **Ground-Truth Procedure Sequence document v1.0** (11 December 2026), written
+from the lecturer's ground-truth video (D-127, D-133). It is the project's reference for the sequence, but
+**not clinically approved** until the medical supervisor confirms it (OQ-062). From it: "charging" and
+"applying gel" are compulsory (A9, A10, D-134), and the shock command is not part of the procedure (A5
+removed, D-135). Two GT steps are not steps here, by decision (D-133): the defibrillator's charging sound
+(added once Sanjeevan's classifier exists) and the second paddle placed firmly (the first firm placement and
+"both firmly on the chest" are the placement steps). The full table is in [procedure.md](procedure.md).
 
 ```mermaid
 flowchart TD
     A1(["1 Oxygen away"]) --> A3(["2 All stand clear"]) --> A2(["3 Continue compressions"])
-    A2 --> CHARGE(["4 Charging (optional)"])
+    A2 --> CHARGE(["4 'Charging' (A9)"])
     subgraph GEL["5 Gel phase (no order inside)"]
         R1["Gel on both zones"]
-        GELCMD(["'Applying gel' (optional)"])
+        GELCMD(["'Applying gel' (A10)"])
     end
     CHARGE --> GEL --> A4(["6 Stop CPR"])
     subgraph SHOCKING["Shocking actions (one video sequence)"]
@@ -110,22 +114,19 @@ flowchart TD
     end
     A4 --> R2A
     R6 --> R7(["14 Start CPR"])
-    A5(["Shock command: position unknown (OQ-075)"])
-    A4 -.-> A5
-    A5 -.-> R5
 ```
 
 Rounded boxes are spoken commands (audio); square boxes are actions seen on video. Each "X before Y"
 relation is judged by exactly one rule: the step's own rule where it already checks it (for example
 R6 owns "removed after the shock"), A7 for the other pairs of commands, and S1 for the rest (D-123,
-D-126). The open questions about the procedure (A5, "charging", "applying gel", A8's definition, the
-opening order) are in procedure.md with what the engine does meanwhile.
+D-126). The open questions about the procedure (the charging sound, A8's definition, the opening order,
+the phrases) are in procedure.md with what the engine does meanwhile.
 
 ## 4. The rules
 
-All 17 rules are **built and tested**. All are **pending** in `configs/rules.yaml`: none counts in a
+All 18 rules are **built and tested**. All are **pending** in `configs/rules.yaml`: none counts in a
 real assessment until the supervisor approves its definition (D-043). The demo runs them with a
-demo-only configuration (D-114), where A5, A8 and S1 are **held back** because an open question would
+demo-only configuration (D-114), where A8 and S1 are **held back** because an open question would
 otherwise fail a correct learner.
 
 | Rule | What it checks | Fails with | Status | Open questions |
@@ -141,10 +142,11 @@ otherwise fail a correct learner.
 | A2 Continue compressions | Said in the preparation, before the shock (P-041) | `wrong_stage`, `missing` | built, pending | OQ-009, OQ-077 |
 | A3 All stand clear | Said before the shock (P-040) | `after_shock`, `missing` | built, pending | OQ-010, OQ-016, OQ-077 |
 | A4 Stop compressions | After "continue", before the shock (P-041) | `wrong_order`, `after_shock`, `missing` | built, pending | OQ-009, OQ-016 |
-| A5 Shock command | Before or at the shock (P-042) | `after_shock`, `missing` | built, pending, held back | OQ-075, OQ-009 |
 | R7/A6 Restart compressions | Start said after the shock; one check, two IDs (P-043, D-044) | `before_shock`, `missing`, `too_late` | built, pending | OQ-009, OQ-016 |
 | A7 Command order | The commands heard in the expected order, on its audio relations (P-045) | `wrong_order` | built, pending | OQ-062, OQ-077 |
 | A8 Pre-shock pause | Stop to restart within 5 s (approved, D-016); the end event is a setting (P-044) | `pre_shock_pause` | built, pending, held back | OQ-076, OQ-009 |
+| A9 "Charging" | Said before the shock; compulsory since the GT document (P-047, D-134) | `after_shock`, `missing` | built, pending | OQ-009, OQ-015 |
+| A10 "Applying gel" | Said before the shock, while the gel is applied (P-047, D-134) | `after_shock`, `missing` | built, pending | OQ-009, OQ-015 |
 | S1 Procedure order | The whole procedure in order, on the relations no other rule judges (P-046) | `wrong_order` | built, pending, held back | OQ-062, OQ-064 |
 
 Two codes are not produced yet, by design: `too_late` (R6, R7/A6) and `outside_time_period` (R1) need
@@ -207,6 +209,7 @@ doesn't block an overall Pass.
 | **D-125** | The audio input is Sanjeevan's command events, each timed by its whole Whisper segment, compared as an interval | Word times aren't available yet; an interval is honest about where the command could be |
 | **D-127** | The interim order is the lecturer's ground-truth video | The best available source until the supervisor confirms the order |
 | **D-128 to D-132** | Wrong-place Fails and absence-based Passes need clear evidence over the right window; contradictions are not Fails; S1 per recording | "Never blame the learner for missing data" applies to the hidden absence inside these claims too |
+| **D-133 to D-136** | The Ground-Truth Procedure Sequence v1.0 is the order's source; "charging" and "applying gel" compulsory (A9, A10); no shock command (A5 removed); "chest" compulsory in the continue command | The GT document is the project's single reference for the sequence |
 | **D-001, D-002** | Any mistake fails the procedure; every rule is always evaluated | Defibrillation is life-critical; feedback needs every step |
 
 ## 8. Development and evaluation path
@@ -223,9 +226,12 @@ data:
   placements (Step 9c) and per-zone gel (Step 9d) derived from the boxes reach the engine only after
   their validation reports are reviewed (D-088, D-112).
 
-The **runtime input** will be the pipeline's procedure timeline. Its format isn't defined yet; when it
-is, a transcript adapter will be added beside the annotation adapter, so the engine core doesn't change
-(D-117). A raw-transcript fallback for the audio (D-124) is designed but deferred, since the audio
+The **runtime input** is the **ARTS Master JSON** (`arts_master.json`, `arts-observations-v1.0`), the
+merged output of the object detector, the action model and the audio command detector. Its own adapter
+(`rules/adapters/observations.py`, D-137) checks it and turns it into the same events and header, so the
+engine core didn't change; `python -m rules.run --events arts_master.json` reads it directly. Because "the
+video analysis ran" doesn't say what was in view, the adapter states the video coverage as unknown unless
+region visibility is given, so a missing step is never failed on that alone (D-128). A raw-transcript fallback for the audio (D-124) is designed but deferred, since the audio
 input is command events (D-125).
 
 ## 9. Testing
@@ -263,26 +269,28 @@ three of them with audio and video together. The pipeline command
 |---|---|---|
 | Top | **Clear-audio intervals** (OQ-068) | A missing or misplaced command can fail at all; without them every such result is Unable to Verify (D-122, D-128) |
 | Top | **A separate start command, and word timestamps** | R7/A6 for a restart said at the shock (today it stays unresolved, demo scenario 9); ordering two commands said in one segment |
-| High | **The missing commands: stop compressions and the shock command** (OQ-009) | A4, A5 and A8 on real recordings |
-| Medium | **Phrase guards:** whole-word matching for single words; "shock delivered" and "no shock advised" must not count as the shock command | No false shock commands |
+| High | **The missing commands: "Stop", "Charging" and "Applying gel"** (OQ-009) | A4, A8, A9 and A10 on real recordings |
+| High | **The GT wording**, with "chest" compulsory in "Continue chest compressions" (D-136); today's list has only "continue compressions" | A2 and the restart (R7/A6) on GT-worded speech |
+| When ready | **The charging-sound classifier** (in progress) | The charging-sound step (D-133, OQ-074) |
+| Medium | **Phrase guards:** whole-word matching for single words ("stop", "start") | No false commands |
 | Medium | Strict or lenient phrasing (OQ-066); confirm the versioning rule (OQ-045) | Reliable command events; a stable report for the feedback module |
 
 **Ananth (video models and pipeline)**
 
 | Priority | Request | What it unlocks |
 |---|---|---|
-| Top | **Visibility intervals for every region:** both placement zones, the screen, both paddles, the learner's hand, in the header format the annotation adapter uses | Any video "missing" or "wrong place" Fail; without them those are Unable to Verify (D-092, D-128) |
+| Top | **Visibility intervals for every region:** both placement zones, the screen, both paddles, the learner's hand; in the ARTS Master JSON as `coverage.<video stream>.regions` (OQ-079) | Any video "missing" or "wrong place" Fail; without them those are Unable to Verify (D-092, D-128) |
 | High | **Per-paddle events:** apical and sternal placements (OQ-004), and per-paddle takes if feasible | R8 on model output; R2's and R1's paddle order |
 | High | **The output format and the timeline header** (OQ-020, OQ-037) | The runtime input adapter (D-117) |
 | Medium | The final annotation export (OQ-054), constant frame rate (OQ-053), the pipeline calling the full assessment (OQ-017) | Opening the 9c and 9d gates; correct times; the overall result in the pipeline |
 
 ## 11. Open questions
 
-There are **38 open questions**, each with what the engine does meanwhile, in one table:
+There are **35 open questions**, each with what the engine does meanwhile, in one table:
 [open_questions_summary.md](open_questions_summary.md). In short:
-- **The medical supervisor (20):** the overall result when something can't be verified (OQ-002), the
-  time limits (OQ-016), the complete order and what may swap (OQ-062, OQ-063, OQ-077), A5 and A8
-  (OQ-075, OQ-076), "charging" and "applying gel" (OQ-072 to OQ-074), the chest regions (OQ-012), the
+- **The medical supervisor (17):** the overall result when something can't be verified (OQ-002), the
+  time limits (OQ-016), the complete order and what may swap (OQ-062, OQ-063, OQ-077), A8 (OQ-076), the
+  charging sound (OQ-074), the chest regions (OQ-012), the
   commands and phrases (OQ-010, OQ-065), repeats (OQ-021 to OQ-023), and S1 in the checklist (OQ-064).
 - **Sanjeevan (4):** the missing commands, clear-audio intervals, phrasing, versioning.
 - **Ananth (6):** per-paddle events, the header, the pipeline, the export and its frame rate.
@@ -321,6 +329,7 @@ There are **38 open questions**, each with what the engine does meanwhile, in on
 | 2026-10-18 to 10-20 | Review | The demo and the first supervisor briefing; the removal never evidence of a shock (D-115); no R8 one-zone inference (D-116); paddle order from times (D-118, A-027); evidence-based dependencies (D-119); merged to `main` (PR #7, 2026-10-20) |
 | 2026-11-09 to 11-10 | Audio plan | The audio integration plan (D-120 to D-124); Sanjeevan's command events as input (D-125); the shared audio context (Increment 18); the procedure-order configuration (Increment 20) |
 | 2026-11-24 | Audio rules and the whole procedure | The lecturer's order (D-127); A1–A5, R7/A6, A8, A7 and S1 (Increments 21–27); the evidence policies D-128 to D-132; the combined scenario matrix and the audio demo (Increment 28) |
+| 2026-12-11 | The GT procedure document | The order's source becomes the Ground-Truth Procedure Sequence v1.0 (D-133); A9 "charging" and A10 "applying gel" compulsory (D-134); the shock command and A5 removed (D-135); "chest" compulsory (D-136) |
 
 The history of every increment is in [progress.md](progress.md).
 

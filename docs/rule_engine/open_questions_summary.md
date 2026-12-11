@@ -1,6 +1,6 @@
 # Rule engine: open questions in one table
 
-**For:** the medical supervisor, Sanjeevan, Ananth and the team · **Date:** 2026-11-24 · **Source:**
+**For:** the medical supervisor, Sanjeevan, Ananth and the team · **Date:** 2026-12-11 · **Source:**
 the register [open_questions.md](open_questions.md), which has each question's full history.
 
 Every **open** question, grouped by who must answer it. "Meanwhile" is what the rule engine does until
@@ -14,9 +14,9 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 |---|---|---|---|---|
 | OQ-002 | When no rule fails but some steps couldn't be verified, is the overall result Fail or "faculty review"? | It decides whether gaps in the evidence ever fail a learner | Reported as Unable to Verify, never Pass, flagged `overall_policy_undecided` (D-042) | the overall result (P-017) |
 | OQ-010 | Which command names, accepted phrases and order are confirmed? | The audio rules can't give a reliable result until the wording is approved | The proposal's names, marked provisional (D-017) | A1–A8, R7/A6 |
-| OQ-065 | Which phrases are accepted for each command? | The audio detector matches phrases; the lecturer's phrases are only proposed | The proposal's examples and the lecturer's phrases, provisional | the audio command events (Sanjeevan's phrase list) |
+| OQ-065 | Which phrases are accepted for each command? | The audio detector matches phrases; the GT document gives the exact wording | The GT wording, provisional; "chest" is compulsory in "Continue chest compressions" (D-136) | the audio command events (Sanjeevan's phrase list) |
 | OQ-012 | Which chest regions are approved, and what counts as a paddle outside its zone? | Without them R3 can judge *when*, not *where*, a paddle was placed | R3 checks timing and presence only; never `not_in_zone` (D-106) | R3 |
-| OQ-016 | What are the missing clinical time limits? (gel period, shock → removal, shock → restart, stop → shock, how early the shock command may come, oxygen away and stand clear before the shock) "No limit" is a valid answer | Without a limit, timing can't be checked | Timing not checked, so the overall result stays Incomplete, never Pass (D-005, D-062, D-103) | R1, R6, R7/A6, A4, A5, A1, A3 |
+| OQ-016 | What are the missing clinical time limits? (gel period, shock → removal, shock → restart, stop → shock, oxygen away and stand clear before the shock) "No limit" is a valid answer | Without a limit, timing can't be checked | Timing not checked, so the overall result stays Incomplete, never Pass (D-005, D-062, D-103) | R1, R6, R7/A6, A4, A1, A3 |
 | OQ-021 | Is gel applied more than twice a mistake? | Defines R1 for repeats | Passes; every application is kept (D-012) | R1 |
 | OQ-022 | Are paddles lifted and placed again before the shock acceptable, and which placement counts? | Defines the placement time for R2, R3, R8 | The earliest placement counts; repeats are flagged, never a Fail by themselves (D-040) | R2, R3, R8 |
 | OQ-023 | Are the buttons pressed more than once acceptable, and which press counts? | Defines R4 for repeats | Any valid press counts (D-012, D-108) | R4 |
@@ -26,10 +26,7 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 | OQ-062 | Is the complete order of the audio and video steps confirmed? | S1, A7 and every order relation follow it | The lecturer's interim order (D-127), marked NOT clinically approved; unknown pairs are not checked | S1, A7, every order relation |
 | OQ-063 | Which steps, if any, may swap? | A swap allowed by you must not fail a learner | None, except the gel and "applying gel" (said together) | S1, A7 |
 | OQ-064 | Is the procedure order (S1) its own checklist item? | Decides whether S1 appears in the evaluator checklist | S1 is built (Increment 27, P-046), pending, and held back in the demo | S1, the checklist |
-| OQ-072 | Is the spoken "charging" a compulsory command? | If yes, a presence rule (A9) is needed | Optional: its position is checked when said, never reported missing | the charging step |
-| OQ-073 | Is the spoken "applying gel" compulsory? | As charging | Optional, as charging | the "applying gel" step |
-| OQ-074 | Does the defibrillator's charging sound count as evidence for charging? | The audio branch detects it already | Only the spoken command is the step | the charging step |
-| OQ-075 | Is the shock command (A5) required, and where does it go among the shocking actions? | The lecturer gave none, so a required A5 would fail his demonstration | A5 built, pending, held back in the demo; only stop → shock command and shock command → shock are checked | A5, A7, S1 |
+| OQ-074 | Is the defibrillator's charging sound (GT step 5) a step, and evidence for charging? | The GT document lists it after "Charging" | Not a step yet: Sanjeevan is building the classifier; the step and any rule are added after (D-133) | the charging step |
 | OQ-076 | Is the pre-shock pause (A8) stop → start, or stop → shock? | On a lecturer-like timeline stop → start is 6–8 s (Fail), stop → shock 3–4 s (Pass) | Stop → start (the approved definition, D-016); A8 held back in the demo; a change is one config value | A8 |
 | OQ-077 | Must oxygen away, stand clear and continue be in exactly this order? | Another correct order (for example "continue" first) would otherwise fail | Strict; a swap would be a config change (an interchangeable group) | A7, S1 |
 
@@ -37,8 +34,9 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 
 | ID | Question | Why it matters | Meanwhile | Affects |
 |---|---|---|---|---|
-| OQ-009 | When will the missing command events come: stop compressions, the shock command, and a separate start command (with word timestamps)? | Without stop and shock, A4, A5 and A8 can't judge real recordings; without a separate start and word times, a restart said at the shock stays unresolved (top priority) | Placeholder names are ready; "resume" is resolved by its position relative to the shock (P-011) | A2, A4, A5, R7/A6, A7, A8 |
+| OQ-009 | When will the missing command events come: "Stop", "Charging" and "Applying gel" (now compulsory, D-134), and a separate start command (with word timestamps)? | Without them A4, A8, A9 and A10 can't judge real recordings; without a separate start and word times, a restart said at the shock stays unresolved (top priority) | Placeholder names are ready; "resume" is resolved by its position relative to the shock (P-011) | A2, A4, A8, A9, A10, R7/A6, A7 |
 | OQ-068 | What signal and format will give the clear-audio intervals? | A missing or misplaced command can fail only where the audio was clear (D-122, D-128) (top priority) | Without them a missing command is Unable to Verify, never Fail | every missing-command and audio wrong-place result |
+| OQ-080 | Can the audio commands in the ARTS Master JSON carry a confidence instead of null? | A low-confidence command is set aside and never fails a learner; with no confidence that check can't work | Null gets the placeholder 1.0, marked `confidence_kind: not_reported` | every audio rule |
 | OQ-066 | Is non-standard phrasing matched strictly or leniently? | Lenient matching finds more commands but risks false ones | Strict (approved phrases only) | the command events; A1–A8, R7/A6 |
 | OQ-045 | Do you confirm the output contract's versioning rule? | The feedback module reads the report | D-070 is applied as written, interim | the report (P-027), the feedback module |
 
@@ -47,6 +45,7 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 | ID | Question | Why it matters | Meanwhile | Affects |
 |---|---|---|---|---|
 | — | Visibility intervals for every region (both placement zones, the screen, the paddles, the learner's hand), in the annotation adapter's header format (top priority, upstream_requirements.md) | Without them every video "wrong place" Fail and every missing step is Unable to Verify (D-092, D-128) | Annotation timelines carry visibility from the CVAT tracks; model timelines have none yet | all video rules |
+| OQ-079 | Can the ARTS Master JSON state region visibility and clear-audio intervals, and are its times already corrected by the sync offsets? | `analyzed_ranges_s` says where a model ran, not what was in view; without visibility every video "missing" or "wrong place" Fail is Unable to Verify | The video is stated unknown unless a region's visibility is given; times taken as synchronised | all rules, the observations adapter (P-048) |
 | OQ-004 | Who produces the per-paddle placement events? | R8 needs both placements | The names are placeholders; without them R8 is Unable to Verify | R8, R3 |
 | OQ-020 | Can the timeline header be provided, and in what format? | Without it, "no audio events" can't be told from "audio analysis didn't run" | No header: coverage unknown, so missing events are Unable to Verify (D-008, D-009) | all rules |
 | OQ-017 | When will the pipeline call the full rule-engine assessment? | The pipeline report lists the rule results only, without the overall result | The rule engine's own command (`rules.run`) gives the full report | all rules (P-017, P-018) |
@@ -60,7 +59,7 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 |---|---|---|---|---|
 | OQ-001 | When it's unknown whether a step could have been seen, Fail or Unable to Verify? (with the supervisor) | Fail would fail learners for what a camera never showed | Unable to Verify, flagged `coverage_policy_undecided` (D-008) | all rules (P-008) |
 | OQ-006 | May "the paddle taken first was also placed first" be assumed when no placement is seen? (with the supervisor) | A last-resort inference for R8 | Off (D-014) | R8 |
-| OQ-015 | Final IDs for R8 and A8 (with the supervisor) | Naming in the checklist and the report | "R8" and "A8" | R8, A8 |
+| OQ-015 | Final IDs for R8, A8, A9 and A10 (with the supervisor) | Naming in the checklist and the report | "R8", "A8", "A9", "A10" | R8, A8, A9, A10 |
 | OQ-036 | The evaluator checklist format and which rules feed each item (with the supervisor) | The checklist is the human-facing output | One item per rule (planned, not built) | the checklist (P-018) |
 | OQ-018 | The engineering placeholder values (windows, thresholds) | They decide ties and low confidence | Placeholder values (A-002), never tuned on any dataset | R1, R2, R3, R6, R8; P-004 to P-006, P-011 |
 | OQ-019 | Which side applies the confidence thresholds? | Double thresholds could hide evidence | The rule engine applies its placeholder thresholds as a safety check (D-021) | P-004 |
@@ -71,6 +70,9 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 
 | ID | Question | Answer | Decision |
 |---|---|---|---|
+| OQ-075 | Is the shock command (A5) required? | No: the GT procedure has no spoken shock command; A5 removed | D-135 |
+| OQ-073 | Is the spoken "applying gel" compulsory? | Yes: rule A10 | D-134 |
+| OQ-072 | Is the spoken "charging" compulsory? | Yes: rule A9 | D-134 |
 | OQ-078 | S1: how to judge relations across a missing or unseen step? | Per recording, from the observed steps; a step another rule reports is left to it | D-131 |
 | OQ-071 | Should S1 own relations other relations already imply? | No (option B) | D-126 |
 | OQ-070 | Should charging be a step in the procedure order? | Yes, an optional step of the interim order | D-127 |

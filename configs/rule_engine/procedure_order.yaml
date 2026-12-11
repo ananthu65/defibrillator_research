@@ -1,15 +1,17 @@
 schema_version: 1
 # The procedure order as a precedence graph (owner: Arnikan; D-120, D-123). Loaded and validated by
-# rules/procedure.py with the catalogue. Read by A7 since Increment 26 (its audio scope); S1
-# "Procedure order" will read it from Increment 27.
+# rules/procedure.py with the catalogue. Read by A7 (its audio scope) and S1 "Procedure order".
 #
-# NOT CLINICALLY APPROVED: the interim order from the lecturer's ground-truth video (D-127), pending
-# the supervisor's confirmation (OQ-062). Grouping steps as interchangeable is a config change only
-# (OQ-063, OQ-077). To apply the approved order, see audio_integration_plan.md section 11.
+# SOURCE: the Ground-Truth Procedure Sequence document v1.0 (11 December 2026), from the lecturer's
+# ground-truth video (D-127, D-133). NOT CLINICALLY APPROVED until the supervisor confirms it (OQ-062).
+# Differences from the GT document, by decision: its step 5 (the defibrillator's charging sound) is added
+# once Sanjeevan's classifier exists (D-133); its step 11 (second paddle firmly placed) is not a step: the
+# first firm placement and "both firmly on the chest" are (D-133). Grouping steps as interchangeable is a
+# config change only (OQ-063, OQ-077). To change the order, see audio_integration_plan.md section 11.
 approval:
   approved_by: null
   approved_on: null
-  source: "the lecturer's ground-truth video, reported by Arnikan on 2026-11-24 (D-127); A4 -> A5 -> R5 from the proposal"
+  source: "Ground-Truth Procedure Sequence v1.0, 11 December 2026, from the lecturer's ground-truth video (D-127, D-133)"
   note: "NOT clinically approved: pending the supervisor's confirmation (OQ-062)"
 
 # Steps: each with the canonical event(s) it is observed as. A `derived` step comes from the paddle
@@ -21,16 +23,15 @@ steps:
   A1:     {events: [oxygen_away_command], description: oxygen away}
   A3:     {events: [stand_clear_command], description: all stand clear}
   A2:     {events: [continue_compressions_command], description: continue compressions (before the shock)}
-  CHARGE: {events: [charging_command], optional: true, description: "charging (spoken; compulsory? OQ-072)"}
+  CHARGE: {events: [charging_command], description: "\"Charging\" (spoken; compulsory, D-134; A9)"}
   R1:     {events: [gel_applied, apical_gel_applied, sternal_gel_applied], description: "gel applied to both zones (the gel phase)"}
-  GELCMD: {events: [gel_announcement_command], optional: true, description: "\"applying gel\", said during the gel phase (compulsory? OQ-073)"}
+  GELCMD: {events: [gel_announcement_command], description: "\"Applying gel\", said while the gel is applied (compulsory, D-134; A10)"}
   A4:     {events: [stop_compressions_command], description: stop compressions}
   R2A:    {events: [first_paddle_taken, second_paddle_taken], derived: earliest_take, description: the paddle taken first}
   PLACE:  {events: [first_paddle_placed, apical_paddle_placed, sternal_paddle_placed], derived: earliest_placement,
            description: "the first firm placement (R2, R8)"}
   R2B:    {events: [first_paddle_taken, second_paddle_taken], derived: later_take, description: the paddle taken second}
   R3:     {events: [paddles_firmly_on_chest], description: both paddles firmly on the chest}
-  A5:     {events: [shock_command], description: "the shock command (not said by the lecturer; required? OQ-075)"}
   R4:     {events: [both_paddle_buttons_pressed], description: both buttons pressed}
   R5:     {events: [shock_delivered_on_screen], description: the shock on the screen}
   R6:     {events: [paddles_removed_after_shock], description: paddles removed}
@@ -42,13 +43,10 @@ chains:
     source: "the lecturer's ground-truth video (2026-11-24): oxygen away, stand clear, continue, charging, the gel phase, stop, the paddles, shock, removal, start"
   - chain: [CHARGE, GELCMD, A4]
     source: "the lecturer's ground-truth video: \"applying gel\" is said during the gel phase"
-  - {chain: [A4, A5], source: "proposal A7 sequence: stop before the shock command"}
-  - {chain: [A5, R5], source: "proposal A5: the shock command before or at the shock"}
 
 # Pairs not ordered yet; they stay unordered (not checked) until the supervisor places them.
 # Either {steps, relative_to, question} or {pairs: [[a, b], ...], question}.
-unknown:
-  - {steps: [A5], relative_to: [R2A, PLACE, R2B, R3, R4], question: OQ-075}   # the lecturer gave no shock command
+unknown: []   # none since the shock command was removed (D-135)
 
 # Groups whose mutual order is free. The gel and the spoken "applying gel" happen together (D-127).
 interchangeable:
@@ -67,7 +65,8 @@ owners:
   A2: [[A2, R5]]
   A3: [[A3, R5]]
   A4: [[A2, A4], [A4, R5]]
-  A5: [[A5, R5]]
+  A9: [[CHARGE, R5]]
+  A10: [[GELCMD, R5]]
   R7: [[R5, R7]]
   A7: {scope: audio}
 default_owner: S1   # "Procedure order", planned (Increment 27); not in rules.yaml yet

@@ -120,7 +120,7 @@ class Ownership(unittest.TestCase):
         order = CONFIG.procedure_order
         owned = {(r.before, r.after) for r in order.owned_by("A7")}
         self.assertNotIn(("A2", "A4"), owned)   # A4's (D-027)
-        self.assertIn(("A4", "A5"), owned)
+        self.assertIn(("CHARGE", "GELCMD"), owned)
         for before, after in owned:
             self.assertEqual({order.step(before).modality, order.step(after).modality}, {"audio"})
 
@@ -141,17 +141,18 @@ class PartialEvidence(unittest.TestCase):
                 self.assertEqual((a7(events).kind, a7(events).flags), ("unable_to_verify", ()))
 
     def test_commands_in_one_segment_are_not_ordered(self):
-        """"stop compressions, shock" in one Whisper segment: their mutual order isn't checked, never a Fail."""
-        events = [said("A1", 2), said("A3", 4), said("A2", 6), said("A4", 8, 9), said("A5", 8, 9), screen(30),
-                  said("R7", 34)]
+        """"applying gel, stop" in one Whisper segment: their mutual order isn't checked, never a Fail."""
+        events = [said("A1", 2), said("A3", 4), said("A2", 6), said("CHARGE", 7.5), said("GELCMD", 10, 11),
+                  said("A4", 10, 11), screen(30), said("R7", 34)]
         result = a7(events)
         self.assertEqual((result.kind, result.flags), ("pass_direct", ("order_partially_checked",)))
-        self.assertIn("in one segment, so not ordered: A4 and A5", result.reason)
+        self.assertIn("in one segment, so not ordered: GELCMD and A4", result.reason)
 
     def test_unclear_audio_never_gives_a_clean_pass(self):
-        head = header(clear=((0.0, 20.0),))
-        self.assertEqual((a7(LECTURER, head).kind, a7(LECTURER, head).flags),
-                         ("pass_direct", ("order_partially_checked",)))
+        """Continue not heard while the audio was unclear (5-7 s): unseen, so the order is partly checked."""
+        head = header(clear=((0.0, 5.0), (7.0, 60.0)))
+        events = [e for e in LECTURER if not e.event_id.startswith("A2")]
+        self.assertEqual((a7(events, head).kind, a7(events, head).flags), ("pass_direct", ("order_partially_checked",)))
 
     def test_a_misplacement_needs_clear_audio_where_the_correct_occurrence_would_be(self):
         """D-128: the swap at 2-4 s is judged on the audio there (0-7 s), not on the whole recording."""

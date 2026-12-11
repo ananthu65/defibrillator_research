@@ -83,10 +83,10 @@ in plain words is in [rules_status.md](rules_status.md).
 | A1 Oxygen away, A3 All stand clear | Said before the shock | `after_shock`, `missing` |
 | A2 Continue compressions | Said in the preparation, before the shock | `wrong_stage`, `missing` |
 | A4 Stop compressions | After "continue", before the shock | `wrong_order`, `after_shock`, `missing` |
-| A5 Shock command | Before or at the shock (held back: is it required? OQ-075) | `after_shock`, `missing` |
 | R7/A6 Restart compressions | Start said after the shock (one check, two IDs) | `before_shock`, `missing`, `too_late` (once a limit is given) |
 | A7 Command order | The commands heard in the expected order (its audio relations) | `wrong_order` |
 | A8 Pre-shock pause | Stop to restart within 5 s (approved); the end event is a setting (OQ-076) | `pre_shock_pause` |
+| A9 "Charging", A10 "Applying gel" | Said before the shock; compulsory since the GT procedure document (D-134) | `after_shock`, `missing` |
 
 **Procedure order**
 | Rule | Checks | Fails with |
@@ -133,16 +133,15 @@ Each question shows what the system does until it is answered. Details:
 - **OQ-063:** which steps, if any, may swap? *Until then:* none, except the gel and "applying gel"
   (said while the gel is applied, D-127).
 - **OQ-077:** must oxygen away, stand clear and continue be in exactly this order? *Until then:* strict.
-- **OQ-075:** is the shock command (A5) required, and where does it go? The lecturer gave none.
-  *Until then:* A5 built, held back.
-- **OQ-072, OQ-073:** are the spoken "charging" and "applying gel" compulsory? *Until then:* optional:
-  checked for position only if said.
-- **OQ-074:** does the charging sound count as evidence for charging? *Until then:* only the spoken
-  "charging" is the step.
+- **OQ-074:** the defibrillator's charging sound (GT step 5): a step, and evidence for charging? *Until
+  then:* not a step; Sanjeevan is building its classifier, and it is added after (D-133).
+- *Answered from the GT procedure document (2026-12-11):* the shock command is not part of the procedure
+  (OQ-075, D-135: A5 removed); "charging" and "applying gel" are compulsory (OQ-072, OQ-073, D-134: A9,
+  A10).
 
 **Time limits and repeats**
 - **OQ-016:** the missing time limits: the two gel applications (R1), shock → removal (R6),
-  shock → restart (R7/A6), stop → shock (A4), how early the shock command may come (A5), oxygen away
+  shock → restart (R7/A6), stop → shock (A4), oxygen away
   and stand clear before the shock (A1, A3). "No limit" is a valid answer. *Until then:* not checked;
   the overall result stays Incomplete.
 - **OQ-076:** the pre-shock pause (A8): stop → start, or stop → shock? In the lecturer's order the whole
@@ -168,8 +167,9 @@ Each question shows what the system does until it is answered. Details:
   then:* the proposal's names and the lecturer's phrases, marked provisional.
 
 ### For Sanjeevan (audio)
-- **OQ-009:** the missing command events: stop compressions and the shock command, and a separate start
-  command with word timestamps (top priority: without them a restart said at the shock stays
+- **OQ-009:** the missing command events: "Stop", "Charging" and "Applying gel" (compulsory, D-134), and
+  the GT wording with "chest" in "Continue chest compressions" (D-136); a separate start command with word
+  timestamps (top priority: without them a restart said at the shock stays
   unresolved, and R7/A6 give Unable to Verify even for a correct learner).
 - **OQ-068:** clear-audio intervals, their signal and format (top priority: without them every missing
   command and every audio "wrong place" Fail is Unable to Verify).

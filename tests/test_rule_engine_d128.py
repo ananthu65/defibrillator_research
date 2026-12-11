@@ -20,7 +20,7 @@ from schemas.event import Event
 
 CATALOGUE = yaml.safe_load((ROOT / "configs/rules.yaml").read_text(encoding="utf-8"))
 REGIONS = tuple(load_rules_config().engine.regions)
-AUDIO_RULES = ("A1", "A2", "A3", "A4", "A5", "A7", "R7", "A6")
+AUDIO_RULES = ("A1", "A2", "A3", "A4", "A9", "A10", "A7", "R7", "A6")
 
 
 def config():
@@ -53,11 +53,12 @@ def outcome(rule_id, events, *clear):
 
 
 class AfterTheShock(unittest.TestCase):
-    """A1, A3, A5 (`after_shock`) and A2 (`wrong_stage`): a correct command would have been before the shock, so
+    """A1, A3, A9, A10 (`after_shock`) and A2 (`wrong_stage`): a correct command would have been before the shock, so
     the audio must be clear from the start of the recording to the shock (30 s)."""
 
     CASES = {"A1": ("oxygen_away_command", "after_shock"), "A3": ("stand_clear_command", "after_shock"),
-             "A5": ("shock_command", "after_shock"), "A2": ("continue_compressions_command", "wrong_stage")}
+             "A9": ("charging_command", "after_shock"), "A10": ("gel_announcement_command", "after_shock"),
+             "A2": ("continue_compressions_command", "wrong_stage")}
 
     def test_clear_before_the_shock_fails_and_unclear_is_unable(self):
         for rule_id, (name, code) in self.CASES.items():

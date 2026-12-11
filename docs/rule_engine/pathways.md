@@ -288,7 +288,10 @@ shock (P-011).
 | A2/A4: no command, low confidence or the audio not clear | Unable to Verify (or Not evaluable because of R5 without a shock time) | `low_confidence_evidence` |
 | No shock time; a command seen | **Not evaluable because of R5**, naming it | — |
 
-#### P-042 A5 the verbal shock command (built, Increment 23; pending, held back in the demo, OQ-075)
+#### P-042 A5 the verbal shock command — *withdrawn 2026-12-11 (D-135)*
+The shock command is not part of the procedure (the GT procedure document has none), so rule A5 is removed.
+The table below is kept for the record.
+
 A5 owns only "shock command before or at the shock" (D-123). Its result never affects R5.
 
 | Condition | Outcome | Code and flags |
@@ -301,6 +304,19 @@ A5 owns only "shock command before or at the shock" (D-123). Its result never af
 | No command, the audio clear throughout | Fail | `missing` |
 | No command, low confidence or the audio not clear | Unable to Verify (or Not evaluable because of R5 without a shock time) | `low_confidence_evidence` |
 | No shock time; a command seen | **Not evaluable because of R5**, naming it | — |
+
+#### P-047 A9 "charging" and A10 "applying gel" (built 2026-12-11; pending until approved)
+Compulsory since the GT procedure document (D-134). As A1 and A3: each owns "said before the shock"
+(CHARGE → R5, GELCMD → R5); its place among the other steps is A7's and S1's. No time limit exists.
+
+| Condition | Outcome | Code and flags |
+|---|---|---|
+| Shock time; said, not certainly after the shock | Pass – Direct (no timing flag) | — |
+| Shock time; said only certainly after the shock, the audio clear from the start to the shock | Fail | `after_shock` |
+| The same, the audio not clear there (or a low-confidence command) | Unable to Verify (D-128) | `correct_occurrence_unseen` |
+| Not said, the audio clear (to the shock; the whole recording without a shock time) | Fail | `missing` |
+| Not said, low confidence or the audio not clear | Unable to Verify (or Not evaluable because of R5 without a shock time) | `low_confidence_evidence` |
+| No shock time; said | **Not evaluable because of R5**, naming it | — |
 
 #### P-043 R7/A6 restart compressions after the shock (built, Increment 24; pending until approved)
 One check, reported under R7 and again under A6 (D-044). R7 owns only "shock before the restart"
@@ -371,7 +387,7 @@ otherwise Unable to Verify, `correct_occurrence_unseen`, naming the window.
 
 | Rule and code | Window that must be clear (audio) or in view (video) |
 |---|---|
-| A1, A3, A5 `after_shock`; A2 `wrong_stage` | recording start → shock |
+| A1, A3, A9, A10 `after_shock`; A2 `wrong_stage` | recording start → shock |
 | A4 `after_shock` / `wrong_order` | first continue (or start) → shock / continue → shock (or end) |
 | A7 / S1 `wrong_order` | latest observed required predecessor → earliest observed required successor |
 | A8 `pre_shock_pause` / A8 Pass (D-130) | stop → end event / latest continue (or start) → stop |
@@ -1389,7 +1405,7 @@ shock is judged by its own rule.
 5. No shock on the screen: stop at 4 s and continue at 8 s → still **A4 Fail `wrong_order`**: the
    order needs no shock time (D-121).
 
-### W-92 The shock command, or none
+### W-92 The shock command, or none — *withdrawn 2026-12-11 (D-135: A5 removed)*
 *(Built in Increment 23; P-042.)*
 1. "Shocking now" in a segment 14–16 s, the shock on the screen at 15 s → **A5 Pass**, at the shock.
 2. "Shock" at 10 s, 5 s before the shock → **A5 Pass**; how long before is not checked (the tolerance

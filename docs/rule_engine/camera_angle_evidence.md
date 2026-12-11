@@ -79,10 +79,10 @@ the paddle removal, D-093, D-115), and annotation-like evidence.
 | R4 Both buttons pressed | button press, placement, the shock time; or inference from the shock on screen | **unverifiable** (no shock time; pressed in 2 of 12, but not judged without the shock) | **direct** | **direct** |
 | R5 Shock confirmed on screen | the screen | **unverifiable** | **direct** | partly |
 | R6 Paddles removed after the shock | removal and the shock time | **unverifiable** (no shock time) | **direct** | partly |
-| A5 Shock command | audio | from audio in any view (a timing tolerance, if approved, needs the shock time) | as LL | as LL |
+| A9 "Charging", A10 "Applying gel" (A5 removed, D-135) | audio and the shock time | **unverifiable** | **direct** | partly |
 | A1, A3 (before the shock), A2 (stage), A4 | audio and the shock time | **unverifiable** | **direct** | partly |
 | R7/A6 Restart promptly, A8 pre-shock pause | audio and the shock time (the restart is the first start after the shock) | **unverifiable** | **direct** | partly |
-| A7 Command sequence | A1–A5 results | **unverifiable** | **direct** | partly |
+| A7 Command sequence | the commands (its audio relations) | **unverifiable** | **direct** | partly |
 
 Annotation timelines contain no audio, so every audio rule is Unable to Verify on annotation
 data in any view. The table describes the final system.

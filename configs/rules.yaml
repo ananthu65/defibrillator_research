@@ -21,7 +21,7 @@ timing_limits:
   shock_to_compressions_seconds:    {value: null, note: "shock -> start/resume compressions command (planned for R7/A6); not used by any rule yet"}
   gel_application_period_seconds:   {value: null, note: "period for the two gel applications, one per zone (R1, Increment 17); unset, so timing not checked; the answer may be no limit (D-103)"}
   stop_to_shock_seconds:            {value: null, note: "stop-compressions command -> shock (planned for A4); not used by any rule yet"}
-  shock_command_tolerance_seconds:  {value: null, note: "verbal shock command may precede the shock by this (planned for A5); not used by any rule yet"}
+  shock_command_tolerance_seconds:  {value: null, note: "not used by any rule yet: the shock command and A5 were removed (D-135)"}
   shock_to_removal_seconds:         {value: null, note: "shock -> paddles removed (R6, Increment 14); unset, so timing not checked; the supervisor's answer may be no limit (no_limit: true, D-103)"}
   oxygen_away_before_shock_seconds:   {value: null, note: "A1: how long before the shock the command may come (proposal 8.1); unset, so timing not checked; the answer may be no limit (D-103)"}
   stand_clear_before_shock_seconds:   {value: null, note: "A3: how long before the shock the command may come (proposal 8.1); unset, so timing not checked; the answer may be no limit (D-103)"}
@@ -64,7 +64,6 @@ rules:
   - {id: A2, title: Continue compressions, status: pending, implementation: null, parameters: {}}
   - {id: A3, title: All stand clear, status: pending, implementation: null, parameters: {}}
   - {id: A4, title: Stop compressions, status: pending, implementation: null, parameters: {}}
-  - {id: A5, title: Shock command, status: pending, implementation: null, parameters: {}}
   - {id: R7, title: Compressions restarted promptly after shock, status: pending, implementation: null, parameters: {}}
   - {id: A6, title: Start or resume compressions promptly, same_as: R7, status: pending}
   # A7: the audio-audio relations it owns in procedure_order.yaml (D-123); no depends_on.
@@ -72,6 +71,10 @@ rules:
   # A8: stop -> end of the pause within pre_shock_pause_seconds. end_event is start (the restart, as approved)
   # or shock (the shock on the screen); start until the supervisor decides (OQ-076).
   - {id: A8, title: Pre-shock pause, status: pending, implementation: null, parameters: {end_event: start}}
+  # A9, A10: "charging" and "applying gel", compulsory since the GT procedure document (D-133, D-134); each said
+  # before the shock, as A1 and A3. No time limit exists for them.
+  - {id: A9, title: Charging, status: pending, implementation: null, parameters: {}}
+  - {id: A10, title: Applying gel, status: pending, implementation: null, parameters: {}}
   # S1: the procedure order on the relations no other rule owns, derived per recording from the observed
   # steps (D-126, OQ-078). Built in Increment 27; pending: whether it is its own checklist item is open (OQ-064).
   - {id: S1, title: Procedure order, status: pending, implementation: null, parameters: {}}

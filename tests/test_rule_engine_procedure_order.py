@@ -33,8 +33,18 @@ def owned(rule_id, order=ORDER):
     return {(r.before, r.after) for r in order.owned_by(rule_id)}
 
 
+def with_an_unplaced_step():
+    """A test-only order with a step whose place is partly unknown, as the shock command was until D-135: a future
+    step the supervisor hasn't placed yet. NOT a clinical answer. It keeps the "unknown" mechanism tested."""
+    data = copy.deepcopy(DATA)
+    data["steps"]["X"] = {"events": ["shock_command"], "description": "a test step, place partly unknown"}
+    data["chains"] = [*data["chains"], {"chain": ["A4", "X"], "source": "test"}, {"chain": ["X", "R5"], "source": "test"}]
+    data["unknown"] = [{"steps": ["X"], "relative_to": ["R2A", "PLACE", "R2B", "R3", "R4"], "question": "test"}]
+    return data
+
+
 class RepositoryOrder(unittest.TestCase):
-    """The interim order from the lecturer's ground-truth video (D-127), pending the supervisor (OQ-062)."""
+    """The order of the Ground-Truth Procedure Sequence v1.0 (D-127, D-133), pending the supervisor (OQ-062)."""
 
     def test_it_is_not_clinically_approved_and_names_its_source(self):
         self.assertFalse(ORDER.approved)
@@ -56,20 +66,28 @@ class RepositoryOrder(unittest.TestCase):
         self.assertEqual(owner("CHARGE", "GELCMD"), ("CHARGE", "GELCMD", "A7"))
         self.assertEqual(owner("GELCMD", "A4"), ("GELCMD", "A4", "A7"))
 
-    def test_charging_and_the_gel_announcement_are_optional(self):
-        self.assertEqual({s.id for s in ORDER.steps if s.optional}, {"CHARGE", "GELCMD"})
+    def test_charging_and_applying_gel_are_compulsory(self):
+        """D-134: no step is optional; A9 and A10 own "said before the shock"."""
+        self.assertEqual({s.id for s in ORDER.steps if s.optional}, set())
+        self.assertEqual((owned("A9"), owned("A10")), ({("CHARGE", "R5")}, {("GELCMD", "R5")}))
 
-    def test_a5_keeps_only_stop_before_it_and_the_shock_after_it(self):
-        """The lecturer said no shock command (OQ-075): A4 -> A5 (A7) and A5 -> R5 (A5's own rule) stay, as in the
-        proposal; A5 against every shocking action, the buttons included, is unknown."""
-        self.assertEqual(owner("A4", "A5"), ("A4", "A5", "A7"))
-        self.assertEqual(owner("A5", "R5"), ("A5", "R5", "A5"))
-        self.assertIsNone(ORDER.relation("A5", "R4"))
-        self.assertEqual(set(ORDER.unknown), {("A5", "R2A"), ("A5", "PLACE"), ("A5", "R2B"), ("A5", "R3"),
-                                              ("A5", "R4")})
-        for a, b in ORDER.unknown:
+    def test_optional_steps_stay_possible_by_config(self):
+        steps = copy.deepcopy(DATA["steps"])
+        steps["CHARGE"]["optional"] = True
+        self.assertTrue(load(steps=steps).step("CHARGE").optional)
+
+    def test_the_shock_command_is_not_a_step(self):
+        """D-135: no spoken shock command in the GT procedure, so nothing is left unordered."""
+        self.assertNotIn("A5", {s.id for s in ORDER.steps})
+        self.assertEqual(ORDER.unknown, ())
+
+    def test_a_step_with_an_unknown_place_is_left_unordered(self):
+        order = load_procedure_order(with_an_unplaced_step(), CONFIG.vocabulary)
+        self.assertEqual(owner("A4", "X", order), ("A4", "X", "A7"))
+        self.assertEqual(set(order.unknown), {("X", s) for s in ("R2A", "PLACE", "R2B", "R3", "R4")})
+        for a, b in order.unknown:
             with self.subTest(pair=(a, b)):
-                self.assertIsNone(ORDER.relation(a, b))
+                self.assertIsNone(order.relation(a, b))
 
     def test_existing_rules_keep_their_relations(self):
         self.assertEqual(owned("R4"), {("R3", "R4"), ("R4", "R5")})
@@ -166,9 +184,10 @@ class Validation(unittest.TestCase):
         self.assertEqual(owners - set(RULE_IDS), set())   # S1 is in rules.yaml since Increment 27
 
     def test_an_unknown_pair_ordered_by_the_chains_is_refused(self):
-        chains = [*DATA["chains"], {"chain": ["A5", "R4"], "source": "test"}]
+        data = with_an_unplaced_step()
+        data["chains"].append({"chain": ["X", "R4"], "source": "test"})
         with self.assertRaisesRegex(ConfigError, "marked unknown"):
-            load(chains=chains)
+            load_procedure_order(data, CONFIG.vocabulary)
 
     def test_an_interchangeable_group_removes_the_order_inside_it(self):
         order = load(interchangeable=[["R1", "GELCMD"], ["A1", "A3"]])
@@ -188,28 +207,37 @@ class ApplyingTheCompleteOrder(unittest.TestCase):
     another relation implies them)."""
 
     def test_every_unknown_pair_resolved_loads_and_gets_owners(self):
-        # an example placement for the test only, NOT a clinical answer: the shock command before the first take
-        order = load(chains=[*DATA["chains"], {"chain": ["A5", "R2A"], "source": "test"}], unknown=[])
+        # an example placement for the test only, NOT a clinical answer: the test step before the first take
+        data = with_an_unplaced_step()
+        unplaced = load_procedure_order(data, CONFIG.vocabulary)
+        data["chains"].append({"chain": ["X", "R2A"], "source": "test"})
+        data["unknown"] = []
+        order = load_procedure_order(data, CONFIG.vocabulary)
         self.assertEqual(order.unknown, ())
-        for a, b in ORDER.unknown:   # every pair left open is now ordered
+        for a, b in unplaced.unknown:   # every pair left open is now ordered
             with self.subTest(pair=(a, b)):
                 self.assertIsNotNone(order.relation(a, b))
-        self.assertEqual(owner("A5", "R2A", order), ("A5", "R2A", "S1"))   # no owner entry needed
+        self.assertEqual(owner("X", "R2A", order), ("X", "R2A", "S1"))   # no owner entry needed
         steps = len(order.steps)
         self.assertEqual(len(order.relations), steps * (steps - 1) // 2 - 1)   # total, except the gel phase pair
         self.assertEqual(owner("R4", "R5", order), ("R4", "R5", "R4"))   # explicit owners kept
 
     def test_a_single_pair_can_be_resolved_on_its_own(self):
-        unknown = [{"pairs": [[a, b] for a, b in ORDER.unknown if (a, b) != ("A5", "R4")], "question": "OQ-075"}]
-        order = load(chains=[*DATA["chains"], {"chain": ["A5", "R4"], "source": "test"}], unknown=unknown)
-        self.assertEqual(owner("A5", "R4", order), ("A5", "R4", "S1"))
-        self.assertEqual(len(order.unknown), len(ORDER.unknown) - 1)
+        data = with_an_unplaced_step()
+        unplaced = load_procedure_order(data, CONFIG.vocabulary)
+        data["unknown"] = [{"pairs": [[a, b] for a, b in unplaced.unknown if (a, b) != ("X", "R4")], "question": "test"}]
+        data["chains"].append({"chain": ["X", "R4"], "source": "test"})
+        order = load_procedure_order(data, CONFIG.vocabulary)
+        self.assertEqual(owner("X", "R4", order), ("X", "R4", "S1"))
+        self.assertEqual(len(order.unknown), len(unplaced.unknown) - 1)
 
     def test_a_pair_implied_by_a_new_relation_must_leave_unknown_too(self):
-        """R2B before A5 also orders R2A and PLACE before A5 (R2A -> PLACE -> R2B)."""
+        """R2B before X also orders R2A and PLACE before X (R2A -> PLACE -> R2B)."""
+        data = with_an_unplaced_step()
+        data["chains"].append({"chain": ["R2B", "X"], "source": "test"})
+        data["unknown"] = [{"pairs": [["X", "R2A"], ["X", "PLACE"], ["X", "R3"], ["X", "R4"]], "question": "test"}]
         with self.assertRaisesRegex(ConfigError, "through other relations"):
-            load(chains=[*DATA["chains"], {"chain": ["R2B", "A5"], "source": "test"}],
-                 unknown=[{"pairs": [["A5", "R2A"], ["A5", "PLACE"], ["A5", "R3"], ["A5", "R4"]], "question": "OQ-075"}])
+            load_procedure_order(data, CONFIG.vocabulary)
 
 
 class LoadedWithTheCatalogue(unittest.TestCase):

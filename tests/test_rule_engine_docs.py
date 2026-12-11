@@ -30,7 +30,7 @@ CODE_STATUSES = ("built", "planned", "interim", "undecided")
 
 
 def code_sources():
-    return "\n".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "rules").glob("*.py")))
+    return "\n".join(p.read_text(encoding="utf-8") for p in sorted((ROOT / "rules").rglob("*.py")))   # the adapters too
 
 
 def raised_in_code():
@@ -203,7 +203,7 @@ class DecisionFlowShape(unittest.TestCase):
             with self.subTest(point=point.get("id")):
                 self.assertEqual(required - set(point), set())
                 self.assertIn(point["stage"], FLOW["stages"])
-                self.assertIn(point["status"], ("built", "planned"))
+                self.assertIn(point["status"], ("built", "planned", "withdrawn"))   # withdrawn: kept for the record
                 self.assertTrue(point["branches"])
                 for branch in point["branches"]:
                     self.assertIn("condition", branch)

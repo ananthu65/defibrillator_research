@@ -40,10 +40,10 @@ first, so that section can be printed for supervisor meetings.
 | OQ-064 | new (2026-10-20) | supervisor | Arnikan | open | Is the procedure-order rule (S1) its own checklist item? |
 | OQ-065 | new (2026-10-20) | supervisor | Sanjeevan, Arnikan | open | The accepted phrases per command |
 | OQ-070 | new (2026-11-09) | supervisor | Sanjeevan, Arnikan | answered | Should charging be a step in the procedure order? |
-| OQ-072 | new (2026-11-24) | supervisor | Arnikan | open | Is the spoken "charging" a compulsory command? |
-| OQ-073 | new (2026-11-24) | supervisor | Arnikan | open | Is the spoken "applying gel" compulsory? |
+| OQ-072 | new (2026-11-24) | supervisor | Arnikan | answered | Is the spoken "charging" a compulsory command? |
+| OQ-073 | new (2026-11-24) | supervisor | Arnikan | answered | Is the spoken "applying gel" compulsory? |
 | OQ-074 | new (2026-11-24) | supervisor | Sanjeevan, Arnikan | open | Does the `charging_sound` event count as evidence for charging? |
-| OQ-075 | new (2026-11-24) | supervisor | Arnikan | open | Is the shock command (A5) required, and where does it go? |
+| OQ-075 | new (2026-11-24) | supervisor | Arnikan | answered | Is the shock command (A5) required, and where does it go? |
 | OQ-076 | new (2026-11-24) | supervisor | Arnikan | open | A8 pre-shock pause: stop to start, or stop to the shock? |
 | OQ-077 | new (2026-11-24) | supervisor | Arnikan | open | Must oxygen away, stand clear and continue be in exactly this order? |
 | OQ-001 | E-1 | team | supervisor | open | Final policy when coverage is unknown |
@@ -62,12 +62,14 @@ first, so that section can be printed for supervisor meetings.
 | OQ-067 | new (2026-10-20) | Sanjeevan | Arnikan | answered | Audio input format: command events or a raw transcript? |
 | OQ-068 | new (2026-10-20) | Sanjeevan | Arnikan | open | Clear-audio intervals: signal and format |
 | OQ-069 | new (2026-10-20) | Sanjeevan | Arnikan | answered | Which phrase list is the single source? |
-| OQ-015 | E-8 | team | supervisor | open | Final IDs for R8 and A8 |
+| OQ-015 | E-8 | team | supervisor | open | Final IDs for R8, A8, A9 and A10 |
 | OQ-018 | E-11 | team | Ananth, Sanjeevan, Arnikan | open | Engineering placeholder values |
 | OQ-019 | E-12 | team | Ananth, Sanjeevan, Arnikan | open | Which side applies confidence thresholds? |
 | OQ-037 | Brief §9 | team | Ananth, Sanjeevan | open | Model output formats and the meaning of confidence |
 | OQ-038 | Brief §9 | team | Ananth | open | Final camera angle |
 | OQ-078 | new (2026-11-24) | Arnikan | — | answered | S1: how to judge implied relations across a missing or unseen step? |
+| OQ-079 | new (2026-12-11) | Ananth | Arnikan | open | The ARTS Master JSON: region visibility, clear audio, and the sync offsets |
+| OQ-080 | new (2026-12-11) | Sanjeevan | Ananth, Arnikan | open | A confidence for the audio commands in the ARTS Master JSON |
 | OQ-071 | new (2026-11-10) | Arnikan | — | answered | Should S1 own relations already implied by other rules' relations? |
 | OQ-007 | E-3c | Arnikan | — | answered | Zone visibility for annotation timelines |
 | OQ-008 | E-3d | Arnikan | — | answered | Annotation label lists that drop the first-placement tag |
@@ -400,8 +402,8 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 - **Question:** approve the phrases for each command (proposal §8 item 5). Seed list: the
   proposal's examples. Note that "continue CPR" appears under both A2 and A6.
 - **Affects:** the transcript adapter (D-124); OQ-010.
-- **Interim behaviour:** the proposal's examples, provisional.
-
+- **Interim behaviour:** the proposal's examples and the GT wording, provisional. Decided so far: "chest" is
+  compulsory in "Continue chest compressions" (D-136).
 ### OQ-070 Should charging be a step in the procedure order?
 - **Old no.:** new (2026-11-09) · **Owner:** supervisor · **Also involves:** Sanjeevan, Arnikan ·
   **Raised:** 2026-11-09 · **Status:** answered
@@ -417,7 +419,8 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 
 ### OQ-072 Is the spoken "charging" a compulsory command?
 - **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
-  2026-11-24 · **Status:** open
+  2026-11-24 · **Status:** answered
+- **Answered:** 2026-12-11 → **D-134**
 - **Question:** the lecturer said "charging". Must every learner say it? If yes, a presence rule (A9)
   will be added.
 - **Affects:** the optional step charging (D-127); a possible A9.
@@ -425,7 +428,8 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 
 ### OQ-073 Is the spoken "applying gel" compulsory?
 - **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
-  2026-11-24 · **Status:** open
+  2026-11-24 · **Status:** answered
+- **Answered:** 2026-12-11 → **D-134**
 - **Question:** the lecturer said "applying gel" while applying it. Must every learner say it? The gel
   itself stays judged visually by R1.
 - **Affects:** the optional step "applying gel" (D-127).
@@ -437,11 +441,13 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 - **Question:** Sanjeevan's audio branch detects the defibrillator's charging sound. Does that sound
   count as the charging step, or only the spoken command?
 - **Affects:** the charging step (D-127); the vocabulary (`charging_sound` is listed as unused).
-- **Interim behaviour:** only the spoken command (`charging_command`) is the step.
-
+- **Interim behaviour:** not a step yet. Sanjeevan is building the charging-sound classifier; the step, its
+  event and any rule are added after it exists (D-133). Only the spoken command (`charging_command`) is a
+  step meanwhile (A9, D-134).
 ### OQ-075 Is the shock command (A5) required, and where does it go?
 - **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
-  2026-11-24 · **Status:** open
+  2026-11-24 · **Status:** answered
+- **Answered:** 2026-12-11 → **D-135**
 - **Question:** the lecturer gave no shock command. Is A5 required, and where does it go in the
   shocking process (against taking the paddles, the placements and the firm placement)?
 - **Affects:** A5, A7, S1; `procedure_order.yaml`.
@@ -553,6 +559,22 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 
 ---
 
+### OQ-079 The ARTS Master JSON: region visibility, clear audio, and the sync offsets
+- **Old no.:** new (2026-12-11) · **Owner:** Ananth · **Also involves:** Arnikan · **Raised:** 2026-12-11
+  · **Status:** open
+- **Question:** (1) Can the master file state, per video stream, when each region was in view (both
+  placement zones, the screen, both paddles, the learner's hand), and, for the audio, when it was clear
+  enough to recognise a command? Proposed optional fields: `coverage.<video stream>.regions:
+  {region: [[start, end], ...]}` and `coverage.<audio stream>.clear_ranges_s: [[start, end], ...]`.
+  (2) Are the event times already corrected by each stream's `sync_offset_s` (the merge step "applies
+  offsets"), so that `sync_offset_s` is only a record?
+- **Why it matters:** `analyzed_ranges_s` says where a model ran, not what was in view. Without region
+  visibility every video "missing" or "wrong place" Fail is Unable to Verify (D-092, D-128), and without
+  clear-audio intervals every audio one (D-122).
+- **Affects:** every rule; the observations adapter (P-048, D-137).
+- **Interim behaviour:** the video is stated unknown unless a region's visibility is given; the audio
+  without clear intervals is unknown. Times are taken as already synchronised.
+
 ## For Sanjeevan (audio and feedback)
 
 ### OQ-009 Missing audio command events
@@ -615,6 +637,18 @@ Questions the supervisor owns, then questions owned by others that have a clinic
   engine never edits that file (D-028).
 - **Affects:** the transcript adapter (D-124).
 
+### OQ-080 A confidence for the audio commands in the ARTS Master JSON
+- **Old no.:** new (2026-12-11) · **Owner:** Sanjeevan · **Also involves:** Ananth, Arnikan · **Raised:**
+  2026-12-11 · **Status:** open
+- **Question:** the master file gives `confidence: null` for Whisper's commands. Can the audio branch
+  report a confidence per command (for example from Whisper's log-probability and no-speech probability,
+  as the earlier command events did)?
+- **Why it matters:** a low-confidence command is set aside and never fails a learner (D-010); with no
+  confidence that safety check can't work.
+- **Affects:** every audio rule; the observations adapter (P-048).
+- **Interim behaviour:** a null confidence gets the placeholder 1.0, marked `confidence_kind:
+  not_reported` (configs/rule_engine/observations_adapter.yaml).
+
 ## For the team
 
 ### OQ-015 Final IDs for R8 and A8
@@ -622,8 +656,8 @@ Questions the supervisor owns, then questions owned by others that have a clinic
   rubric; not a clinical question) · **Raised:** 2026-10-10 · **Status:** open
 - **Question:** R8 and A8 are proposed IDs. What are the final ones?
 - **Affects:** R8, A8.
-- **Interim behaviour:** The proposed IDs are used.
-
+- **Interim behaviour:** The proposed IDs are used, and A9 and A10 for "charging" and "applying gel"
+  (D-134).
 ### OQ-018 Engineering placeholder values
 - **Old no.:** E-11 · **Owner:** team · **Also involves:** Ananth (video thresholds), Sanjeevan
   (audio thresholds), Arnikan (rule-engine windows and tolerances) · **Raised:** 2026-10-10 ·

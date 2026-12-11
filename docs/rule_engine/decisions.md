@@ -507,6 +507,76 @@ decision points (P) in [decision_flow.yaml](decision_flow.yaml) and [pathways.md
   doesn't block a Pass.
 - **Affects:** R1 (P-038), R2 (P-032), R5 (P-033), R6 (P-034), R8 (P-015); A8 is D-130.
 
+### D-133 The Ground-Truth Procedure Sequence v1.0 is the source of the procedure order
+- **Date / by / status:** 2026-12-11 · Arnikan · approved. **Refines D-127** (same order, now from a
+  written source). Still **NOT clinically approved** until the supervisor confirms it (OQ-062).
+- **Decision:** the order in `procedure_order.yaml` follows the Ground-Truth Procedure Sequence document
+  v1.0 (11 December 2026), written from the lecturer's ground-truth video. Where it differs:
+  - **Its step 5, the defibrillator's charging sound:** not a step yet. Sanjeevan is building the
+    classifier; the step, its event and any rule are added once it exists (OQ-074).
+  - **Its step 11, the second paddle placed firmly:** not a step. The first firm placement (PLACE) and
+    "both paddles firmly on the chest" (R3) stay the placement steps.
+  - **"Charging" and "Applying gel":** compulsory (D-134). **The shock command:** removed (D-135).
+- **Reason:** the GT document is the single reference for the sequence; a step is added or changed only
+  after a re-review of the GT video.
+- **Affects:** `procedure_order.yaml`, procedure.md, A7, S1.
+
+### D-134 "Charging" and "Applying gel" are compulsory: rules A9 and A10
+- **Date / by / status:** 2026-12-11 · Arnikan · approved, from the GT procedure document. **Answers
+  OQ-072 and OQ-073.**
+- **Decision:** both spoken commands are compulsory steps (no longer optional). Two rules report them,
+  as A1 and A3 do (P-047): **A9 "Charging"** and **A10 "Applying gel"**, each said before the shock on
+  the screen (A9 owns CHARGE → R5, A10 owns GELCMD → R5). They fail `missing` only with clear audio
+  (D-122) and `after_shock` only with clear audio where a correct one would have been (D-128). No time
+  limit exists for them, so none is checked. Their place among the other steps stays A7's and S1's.
+  Whether "applying gel" overlaps the gel in time is not checked (the gel phase has no order inside).
+- **IDs:** A9 and A10 are provisional (OQ-015).
+- **Affects:** A9, A10 (new); A7 and S1 (the steps are no longer optional); the demo config (approved).
+
+### D-135 The shock command is not part of the procedure: A5 removed
+- **Date / by / status:** 2026-12-11 · Arnikan · approved, from the GT procedure document (it has no
+  spoken shock command). **Answers OQ-075.**
+- **Decision:** rule A5, its catalogue entry and its step in `procedure_order.yaml` are removed, with
+  the relations and "unknown" positions that came with it. The event name `shock_command` stays in the
+  vocabulary (existing entries are not changed), unused by any rule. `shock_command_tolerance_seconds`
+  stays in `rules.yaml`, unused. Decision point P-042 is withdrawn.
+- **Affects:** A5 (removed), A7, S1, `procedure_order.yaml`; the rule count (17 → 18 with A9 and A10).
+
+### D-136 "Continue chest compressions": "chest" is compulsory in the wording
+- **Date / by / status:** 2026-12-11 · Arnikan · approved. **Answers part of OQ-065** (the accepted
+  phrases).
+- **Decision:** the continue command is "Continue chest compressions", as in the GT document; "chest"
+  is a required word. The phrase list is Sanjeevan's (`configs/pipeline.yaml`, D-125), so this is an
+  upstream requirement: today it lists "continue compressions" only, with strict matching (OQ-066), so
+  the GT wording would not be detected. The rule engine keeps no phrase list.
+- **Affects:** A2, A7, R7/A6 (continue/resume resolution); upstream_requirements.md.
+
+### D-137 The runtime input is the ARTS observations JSON (arts_master.json), through its own adapter
+- **Date / by / status:** 2026-12-11 · Arnikan · approved. **Realises D-117** (the runtime input path).
+- **Decision:** the merged output of the object detector, the action model and the audio command detector,
+  the ARTS Master JSON (`schema_version: arts-observations-v1.0`, from Ananth), is read by a new input
+  adapter, `rules/adapters/observations.py` (P-048). It turns the file into the same events and header as
+  every other input, so the engine core and the rules do not change. `python -m rules.run` recognises the
+  format itself; the earlier open formats (an event list, or `{header, events}`) still work, and the
+  annotation adapter stays the development tool.
+  - **Validation first:** the schema and label-vocabulary versions and the timebase (from
+    `configs/rule_engine/observations_adapter.yaml`, so a new version is a config change), references to
+    streams, models and detections, unique IDs, times; one camera per session (D-032). A problem is a
+    `TimelineError("invalid_observations")`: no assessment.
+  - **Events:** each entry of `events`, its stream's camera for video, its metadata kept; object
+    detections and frames are checked but are not rule evidence.
+  - **Times:** taken as given on the session clock; the merge step has already applied the sync offsets
+    (recorded in metadata; to confirm, OQ-079).
+  - **A null confidence** (today Whisper's commands) gets the placeholder `missing_confidence` (1.0),
+    marked `confidence_kind: not_reported` (OQ-080).
+  - **Coverage:** `analyzed_ranges_s` says where a model ran, not where a region was in view or the audio
+    was clear, so it gives no region coverage (D-122, D-128). The video is stated **unknown** unless a
+    region's visibility is given: otherwise "the video analysis ran" would make every region covered and
+    could fail a learner for a step the camera never showed. Two optional fields, proposed to Ananth
+    (OQ-079), are read when present: `coverage.<video stream>.regions` and
+    `coverage.<audio stream>.clear_ranges_s`.
+- **Affects:** P-048; `rules/run.py`; upstream_requirements.md.
+
 ## Rule definitions
 
 ### D-018 Gel: applied twice within the approved period; order versus placement not checked

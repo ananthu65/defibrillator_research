@@ -3,7 +3,9 @@
     python -m rules.run --events tests/fixtures/sample_timeline.json
     python -m rules.run --events timeline.json --header header.json --output report.json
 
---events is a JSON list of shared Event records, or {"header": {...}, "events": [...]}. Events
+--events is a JSON list of shared Event records, {"header": {...}, "events": [...]}, or an ARTS observations
+file (arts_master.json, schema_version arts-observations-v1.0), converted by rules/adapters/observations.py
+(D-137). Events
 without an event_id get one (event_000001, ... in file order); this command applies no source
 offsets (pipeline.run does). A config or timeline that cannot be assessed, or a file that cannot
 be read as JSON, prints the error and exits with code 2; no report is written.
@@ -12,6 +14,7 @@ import argparse
 import json
 from pathlib import Path
 import sys
+from rules.adapters import observations
 from rules.config import DEFAULT_PATH, ROOT, load_rules_config
 from rules.coverage import TimelineHeader
 from rules.engine import assess
@@ -26,6 +29,11 @@ EXIT_NO_ASSESSMENT = 2
 def load_timeline(path, header_path=None):
     """(events, header) from a timeline file; IDs are assigned in file order where missing."""
     data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if observations.is_observations(data):   # an ARTS observations file (arts_master.json, D-137)
+        events, header = observations.adapt(data)
+        if header_path is not None:
+            header = json.loads(Path(header_path).read_text(encoding="utf-8"))
+        return events, header
     header = None
     if isinstance(data, dict):
         header, data = data.get("header"), data.get("events")

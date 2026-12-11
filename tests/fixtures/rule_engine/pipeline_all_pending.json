@@ -129,14 +129,6 @@
       "schema_version": 1
     },
     {
-      "rule_id": "A5",
-      "status": "unable_to_assess",
-      "reason": "Pending supervisor-approved definition and new rule implementation",
-      "supporting_events": [],
-      "timestamps": {},
-      "schema_version": 1
-    },
-    {
       "rule_id": "R7",
       "status": "unable_to_assess",
       "reason": "Pending supervisor-approved definition and new rule implementation",
@@ -169,6 +161,22 @@
       "schema_version": 1
     },
     {
+      "rule_id": "A9",
+      "status": "unable_to_assess",
+      "reason": "Pending supervisor-approved definition and new rule implementation",
+      "supporting_events": [],
+      "timestamps": {},
+      "schema_version": 1
+    },
+    {
+      "rule_id": "A10",
+      "status": "unable_to_assess",
+      "reason": "Pending supervisor-approved definition and new rule implementation",
+      "supporting_events": [],
+      "timestamps": {},
+      "schema_version": 1
+    },
+    {
       "rule_id": "S1",
       "status": "unable_to_assess",
       "reason": "Pending supervisor-approved definition and new rule implementation",
@@ -189,11 +197,12 @@
     "A2: Pending supervisor-approved definition and new rule implementation.",
     "A3: Pending supervisor-approved definition and new rule implementation.",
     "A4: Pending supervisor-approved definition and new rule implementation.",
-    "A5: Pending supervisor-approved definition and new rule implementation.",
     "R7: Pending supervisor-approved definition and new rule implementation.",
     "A6: Pending supervisor-approved definition and new rule implementation.",
     "A7: Pending supervisor-approved definition and new rule implementation.",
     "A8: Pending supervisor-approved definition and new rule implementation.",
+    "A9: Pending supervisor-approved definition and new rule implementation.",
+    "A10: Pending supervisor-approved definition and new rule implementation.",
     "S1: Pending supervisor-approved definition and new rule implementation."
   ]
 }
