@@ -54,6 +54,15 @@ class SpotNet(nn.Module):
         return self.head(h)
 
 
+def frame_grid(ts, rate):
+    """Sample the model clock and map each step to the nearest decoded frame."""
+    grid = np.arange(0.0, ts[-1] + 1e-9, 1.0 / rate)
+    idx = np.clip(np.searchsorted(ts, grid), 0, len(ts) - 1)
+    prev = np.clip(idx - 1, 0, len(ts) - 1)
+    idx = np.where(np.abs(ts[prev] - grid) < np.abs(ts[idx] - grid), prev, idx)
+    return grid, idx
+
+
 def load_video(root: Path, v: dict, features: list[str], rate: float, sigma: float, policy: str):
     ts = load_timestamps(root, v["timestamps_path"])
     feats = [np.load(root / "features" / f / f"{v['video_id']}.npy").astype(np.float32) for f in features]
@@ -61,10 +70,7 @@ def load_video(root: Path, v: dict, features: list[str], rate: float, sigma: flo
         if len(f) != len(ts):
             raise RuntimeError(f"{v['video_id']}: feature frames {len(f)} != timestamps {len(ts)}")
     X = np.concatenate(feats, axis=1)
-    grid = np.arange(0.0, ts[-1] + 1e-9, 1.0 / rate)
-    idx = np.clip(np.searchsorted(ts, grid), 0, len(ts) - 1)
-    prev = np.clip(idx - 1, 0, len(ts) - 1)
-    idx = np.where(np.abs(ts[prev] - grid) < np.abs(ts[idx] - grid), prev, idx)
+    grid, idx = frame_grid(ts, rate)
     Y = np.zeros((len(grid), NC), np.float32)
     for e in v["events"]:
         Y[:, e["action_id"]] = np.maximum(Y[:, e["action_id"]], np.exp(-((grid - e["timestamp_s"]) ** 2) / (2 * sigma ** 2)))
