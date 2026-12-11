@@ -9,7 +9,11 @@ from feedback.generate import generate
 from pipeline.config import ROOT, load_yaml, resolve_path
 from pipeline.merge_timeline import merge_timeline
 from pipeline.registry import create_model
-from rules.engine import evaluate
+from rules.config import DEFAULT_PATH, load_rules_config
+from rules.coverage import TimelineHeader
+from rules.engine import assess as assess_rules, evaluate
+from rules.render import report as rule_report
+from rules.run import load_timeline
 from schemas.event import Event
 
 
@@ -55,6 +59,23 @@ def assess_recording(config, *, events=None, video=None, audio=None):
     return assess(config, events=events, video=video, audio=audio)
 
 
+def assess_timeline(path, rules_path=DEFAULT_PATH):
+    """Assess a synchronized timeline with its configured rules and coverage."""
+    return assess_configured_timeline(path, load_rules_config(rules_path))
+
+
+def assess_configured_timeline(path, config):
+    """Assess a saved timeline using an already loaded rules configuration."""
+    events, raw_header = load_timeline(path)
+    header = None if raw_header is None else TimelineHeader.from_dict(raw_header, regions=tuple(config.engine.regions))
+    return assess_rules(events, config, header=header)
+
+
+def assess_timeline_file(path, rules_path=DEFAULT_PATH):
+    """Return the full rules report from a synchronized timeline."""
+    return rule_report(assess_timeline(path, rules_path))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=ROOT / "configs/pipeline.yaml")
@@ -63,10 +84,15 @@ def main(argv=None):
     parser.add_argument("--audio", type=Path)
     parser.add_argument("--output", type=Path, default=ROOT / "data/outputs/assessment.json")
     args = parser.parse_args(argv)
-    events = None
-    if args.events is not None:
-        events = [Event.from_dict(e) for e in json.loads(args.events.read_text(encoding="utf-8"))]
-    report = assess_recording(load_yaml(args.config), events=events, video=args.video, audio=args.audio)
+    config = load_yaml(args.config)
+    raw = json.loads(args.events.read_text(encoding="utf-8")) if args.events is not None else None
+    if isinstance(raw, dict):
+        if args.video is not None or args.audio is not None:
+            parser.error("A timeline envelope already contains the recording evidence. Omit --video and --audio.")
+        report = assess_timeline_file(args.events, resolve_path(config["rules"]))
+    else:
+        events = [Event.from_dict(event) for event in raw] if args.events is not None else None
+        report = assess_recording(config, events=events, video=args.video, audio=args.audio)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(f"Development report written to {args.output}; clinical rules are pending.")
