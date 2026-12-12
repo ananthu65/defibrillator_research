@@ -6,8 +6,9 @@ is silent on (unknown), interchangeable groups and the owner of each relation. T
   - takes the transitive closure of the chains and refuses a cycle, naming it;
   - drops the pairs inside an interchangeable group;
   - refuses an "unknown" pair the chains order anyway;
-  - gives every pair at most one owner: explicit pairs first, then A7's audio scope, then the default
-    owner (S1). A pair claimed twice, or an owned pair the chains don't give, is an error;
+  - gives every pair at most one owner: explicit pairs first, then A7's audio scope (never a step marked
+    `scoped: false`, such as the charging tone, D-139), then the default owner (S1). A pair claimed twice, or an
+    owned pair the chains don't give, is an error;
   - the default owner (S1) keeps only relations not implied by any other relation (D-126): a relation
     with an intermediate step is judged through the relations that imply it, so each mistake is judged
     by exactly one rule. Such a relation has no owner (`implied`).
@@ -32,6 +33,7 @@ class Step:
     description: str
     derived: str | None = None
     optional: bool = False   # if present it must be in the right place; if absent nothing is missing
+    scoped: bool = True      # False: no owner scope (A7's audio scope is for spoken commands) claims its relations (D-139)
 
 
 @dataclass(frozen=True)
@@ -111,10 +113,11 @@ def _steps(raw, vocabulary, where):
     for step_id, entry in raw.items():
         at = f"{where} steps.{step_id}"
         if not isinstance(entry, dict) or not {"events", "description"} <= set(entry) \
-                or set(entry) - {"events", "description", "derived", "optional"}:
-            raise ConfigError(f"{at}: expected events, description and optionally derived and optional")
-        if not isinstance(entry.get("optional", False), bool):
-            raise ConfigError(f"{at}.optional: expected true or false")
+                or set(entry) - {"events", "description", "derived", "optional", "scoped"}:
+            raise ConfigError(f"{at}: expected events, description and optionally derived, optional and scoped")
+        for key in ("optional", "scoped"):
+            if not isinstance(entry.get(key, False), bool):
+                raise ConfigError(f"{at}.{key}: expected true or false")
         events = entry["events"]
         if not isinstance(events, list) or not events or [e for e in events if e not in vocabulary.events]:
             raise ConfigError(f"{at}.events: expected canonical events from the vocabulary, got {events!r}")
@@ -125,7 +128,7 @@ def _steps(raw, vocabulary, where):
         if derived is not None and derived not in DERIVED:
             raise ConfigError(f"{at}.derived: expected one of {list(DERIVED)}")
         steps[step_id] = Step(step_id, tuple(events), modalities.pop(), str(entry["description"]), derived,
-                              entry.get("optional", False))
+                              entry.get("optional", False), entry.get("scoped", True))
     return steps
 
 
@@ -240,7 +243,7 @@ def _owners(raw, steps, pairs, default, where):
             owners[tuple(pair)] = rule_id
     for rule_id, scope in scoped:
         for pair in pairs:
-            if pair not in owners and all(steps[s].modality == scope for s in pair):
+            if pair not in owners and all(steps[s].modality == scope and steps[s].scoped for s in pair):
                 owners[pair] = rule_id
     for pair in pairs:
         owners.setdefault(pair, default)

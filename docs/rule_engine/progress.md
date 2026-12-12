@@ -5799,3 +5799,46 @@ expected results; the pipeline command exits with 0.
 ### Documents updated
 D-138; decision_flow (P-007, P-008, P-017); anomalies and the output contract (`region_not_checked`,
 "region not checked", version 17); README; rules_status.
+
+## The charging tone: rule A11 (2026-12-12, D-139)
+
+Built on `feature/audio-rules` (commit 67d61cd), then ported to `feature/rules-without-regions`, where R1 and R8
+stay frozen (D-138): 17 rules are reported there instead of 19. Answers OQ-074.
+
+### Is the classifier reliable enough?
+Sanjeevan's `tone_detect_V1` (band contrast at 1969–2188 Hz, 8 dB, at least 0.4 s; LS audio only) found
+the tone in 55 of 55 tone files and missed P26; on clips, 51 of 52 with one false YES (P38). The start
+error is 0.03 s median, 0.56 s at worst. That is enough for a **Pass** and its timing against the shock
+(the cross-modal tolerance is 1.0 s). It is **not** enough for a "missing" Fail: no score, only the first
+run of the tone (a false early run hides the true one), one miss, and no statement of where the tone could
+be heard. Hence the rule below (D-139) and OQ-081 for Sanjeevan.
+
+### What was built
+- **A11 "Charging tone"** (`rules/audio_rules.py`, P-049): a tone not certainly after the shock on the
+  screen → Pass. With the shock on the screen, never a Fail: low confidence → Unable to Verify; a tone only
+  after the shock, or none with the audio clear up to the shock → Unable to Verify, `contradictory`;
+  otherwise Unable to Verify. Without a shock time → Not evaluable because of R5, or `missing` when no tone
+  and the audio clear throughout.
+- **The TONE step** (`procedure_order.yaml`): after CHARGE, before the gel phase; A11 owns TONE → R5.
+  A new optional step key, `scoped` (default true, `rules/procedure.py`): TONE has `scoped: false`, so A7
+  (the spoken commands) does not claim its relations; S1 owns CHARGE → TONE, TONE → R1, TONE → GELCMD.
+- **Vocabulary:** `charging_sound` mapped (provisional; it was listed as unused); the audio region lists it.
+- **Catalogue:** A11 pending in `rules.yaml`; approved in the demo config. No report version change.
+
+### Tests (954 → 973)
+New `tests/test_rule_engine_a11.py` (17): every branch with and without a shock, the catalogue and the
+ownership, the scope, the vocabulary, pending versus demo, and a Master JSON event with a null confidence.
+Three combined scenarios (no tone, tone after the gel, tone after the shock): one rule per mistake. The
+rule-count, owner and golden-report tests updated for 19 rules.
+On `feature/rules-without-regions` the same tests run with R1 and R8 frozen (17 rules reported; the
+freeze test's count 16 → 17): full suite there **990 tests, all pass, 1 skipped**; the demo matches all
+eleven; the pipeline command exits with 0.
+
+### Demo
+Scenarios 07–09 gain the tone after "Charging" (A11 Pass); new scenario 10, the tone not detected (A11
+Unable to Verify, `contradictory`; no Fail).
+
+### Documents updated
+D-139, P-049 (and P-039), OQ-074 answered, OQ-081, procedure.md (step 5 and renumbering), anomalies,
+the output contract, rules_status, the work report, the supervisor briefing, the upstream requirements, the
+open questions summary.

@@ -224,8 +224,12 @@ it is final, OQ-067). The phrase list in `configs/pipeline.yaml` is the single l
    away", "All stand clear", **"Continue chest compressions"** ("chest" is compulsory, D-136; today's list
    has only "continue compressions", which strict matching wouldn't find in the GT wording), "Charging",
    "Applying gel", "Stop", "Start".
-4. **The defibrillator's charging sound** (GT step 5): Sanjeevan is building the classifier. Its event and
-   any rule are added to the rule engine after it exists (D-133, OQ-074).
+4. **The defibrillator's charging tone** (GT step 5): a compulsory step since 2026-12-12, rule A11 (D-139),
+   from `tone_detect_V1`. The rule engine reads it as the audio event **`charging_sound`**, one event per
+   run of the tone (start, end). Asked (OQ-081): **every run** of the tone, not only the first; **a score
+   per run** (for example the band contrast in dB), instead of a null confidence; **where the audio was
+   clear enough to hear the tone**; the cause of the pilot's one miss (P26) and results beyond LS audio.
+   Until then A11 passes on any tone before the shock and never fails while the shock is on the screen.
 5. **Top priority, alongside Ananth's region visibility: clear-audio intervals** (OQ-068; details
    below). Without them every missing command and every audio "wrong place" Fail (D-128) is Unable
    to Verify.

@@ -161,6 +161,14 @@
       "schema_version": 1
     },
     {
+      "rule_id": "A11",
+      "status": "unable_to_assess",
+      "reason": "Pending supervisor-approved definition and new rule implementation",
+      "supporting_events": [],
+      "timestamps": {},
+      "schema_version": 1
+    },
+    {
       "rule_id": "S1",
       "status": "unable_to_assess",
       "reason": "Pending supervisor-approved definition and new rule implementation",
@@ -185,6 +193,7 @@
     "A8: Pending supervisor-approved definition and new rule implementation.",
     "A9: Pending supervisor-approved definition and new rule implementation.",
     "A10: Pending supervisor-approved definition and new rule implementation.",
+    "A11: Pending supervisor-approved definition and new rule implementation.",
     "S1: Pending supervisor-approved definition and new rule implementation."
   ]
 }

@@ -320,11 +320,11 @@ class PipelineOutputUnchanged(unittest.TestCase):
             with self.subTest(key=key):
                 self.assertEqual(report[key], golden[key])
 
-    def test_real_config_gives_sixteen_pending_rules(self):   # 18 rules (D-134, D-135); R1 and R8 frozen (D-138)
+    def test_real_config_gives_seventeen_pending_rules(self):   # 19 rules (D-134, D-135, D-139); R1 and R8 frozen (D-138)
         events = merge_timeline([Event.from_dict(e) for e in
                                  json.loads((ROOT / "tests/fixtures/sample_timeline.json").read_text())])
         result = _assess(events, _Config.from_dict(RULES))
-        self.assertEqual(len(result.outcomes), 16)
+        self.assertEqual(len(result.outcomes), 17)
         self.assertFalse({o.rule_id for o in result.outcomes} & {"R1", "R8"})
         self.assertTrue(all(o.kind == PENDING and o.reason == PENDING_REASON for o in result.outcomes))
 

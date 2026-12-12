@@ -41,6 +41,8 @@ events:
   # Optional order steps from the lecturer's ground-truth order (D-127): placeholder names until Sanjeevan confirms them.
   charging_command:              {modality: audio, provisional: true, description: "Charging the defibrillator (optional step)"}
   gel_announcement_command:      {modality: audio, provisional: true, description: "Applying gel, said while gel is applied (optional step)"}
+  # The defibrillator's charging tone (GT step 5, D-139), from Sanjeevan's charging-tone classifier, not speech.
+  charging_sound:                {modality: audio, provisional: true, description: "The defibrillator's charging tone (A11)"}
 labels:
   annotation:
     - {label: Gel applied,                      event: gel_applied}
@@ -71,6 +73,8 @@ labels:
     - {label: start_compressions_command,    event: start_compressions_command,    placeholder: true}
     - {label: charging_command,              event: charging_command,              placeholder: true}
     - {label: gel_announcement_command,      event: gel_announcement_command,      placeholder: true}
+    # Sanjeevan's charging-tone classifier (tone_detect V1, D-139); listed as unused until A11 existed.
+    - {label: charging_sound,                event: charging_sound}
   video:
     # Video postprocessing emits the agreed canonical names directly (D-020, upstream_requirements.md),
     # so they map to themselves. Raw object presence (object_visible:*) is not evidence.
@@ -90,5 +94,4 @@ labels:
 unused:
   video:
     - {prefix: "object_visible:"}
-  audio:
-    - charging_sound
+  audio: []   # charging_sound is used by A11 since D-139

@@ -54,7 +54,8 @@ coverage_policy:
     # The audio: where a spoken command would have been recognised (clear-audio intervals, D-122,
     # OQ-068). It governs every command event.
     audio: [oxygen_away_command, continue_compressions_command, stand_clear_command, stop_compressions_command,
-            shock_command, start_compressions_command, charging_command, gel_announcement_command]
+            shock_command, start_compressions_command, charging_command, gel_announcement_command,
+            charging_sound]   # the charging tone (A11, D-139): judged on the same clear-audio intervals
   # Regions whose coverage must be stated in the header (D-122). Not stated -> unknown, never covered
   # (a missing command is then Unable to Verify, never Fail); the modality not run -> not covered.
   stated_only_regions: [audio]
@@ -96,6 +97,7 @@ expected_counts:
   start_compressions_command:    {value: unlimited, placeholder: true}
   charging_command:              {value: unlimited, placeholder: true}
   gel_announcement_command:      {value: unlimited, placeholder: true}
+  charging_sound:                {value: unlimited, placeholder: true}   # one per charge; a recharge is possible
 
 # REGION FREEZE (branch feature/rules-without-regions, D-138). The model output gives no region visibility
 # and no paddle-in-zone overlap yet (OQ-079, OQ-004), so on this branch:

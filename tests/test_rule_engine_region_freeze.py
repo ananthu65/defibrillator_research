@@ -74,7 +74,7 @@ class TheFreezeSetting(unittest.TestCase):
         self.assertEqual({r.id for r in config.rules if not r.enabled}, {"R1", "R8"})
         result = assess(R2_PASS, config, header=header(), registry=discover())
         self.assertFalse({o.rule_id for o in result.outcomes} & {"R1", "R8"})
-        self.assertEqual(len(result.outcomes), 16)
+        self.assertEqual(len(result.outcomes), 17)   # 19 rules less R1 and R8 (A11 in, D-139)
 
     def test_unfrozen_restores_the_configuration_as_written(self):
         lifted = approved().unfrozen()

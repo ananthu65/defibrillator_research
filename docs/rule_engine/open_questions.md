@@ -42,7 +42,7 @@ first, so that section can be printed for supervisor meetings.
 | OQ-070 | new (2026-11-09) | supervisor | Sanjeevan, Arnikan | answered | Should charging be a step in the procedure order? |
 | OQ-072 | new (2026-11-24) | supervisor | Arnikan | answered | Is the spoken "charging" a compulsory command? |
 | OQ-073 | new (2026-11-24) | supervisor | Arnikan | answered | Is the spoken "applying gel" compulsory? |
-| OQ-074 | new (2026-11-24) | supervisor | Sanjeevan, Arnikan | open | Does the `charging_sound` event count as evidence for charging? |
+| OQ-074 | new (2026-11-24) | supervisor | Sanjeevan, Arnikan | answered | Does the `charging_sound` event count as evidence for charging? |
 | OQ-075 | new (2026-11-24) | supervisor | Arnikan | answered | Is the shock command (A5) required, and where does it go? |
 | OQ-076 | new (2026-11-24) | supervisor | Arnikan | open | A8 pre-shock pause: stop to start, or stop to the shock? |
 | OQ-077 | new (2026-11-24) | supervisor | Arnikan | open | Must oxygen away, stand clear and continue be in exactly this order? |
@@ -70,6 +70,7 @@ first, so that section can be printed for supervisor meetings.
 | OQ-078 | new (2026-11-24) | Arnikan | — | answered | S1: how to judge implied relations across a missing or unseen step? |
 | OQ-079 | new (2026-12-11) | Ananth | Arnikan | open | The ARTS Master JSON: region visibility, clear audio, and the sync offsets |
 | OQ-080 | new (2026-12-11) | Sanjeevan | Ananth, Arnikan | open | A confidence for the audio commands in the ARTS Master JSON |
+| OQ-081 | new (2026-12-12) | Sanjeevan | Ananth, Arnikan | open | The charging-tone classifier's output for A11: every run, a score, audibility |
 | OQ-071 | new (2026-11-10) | Arnikan | — | answered | Should S1 own relations already implied by other rules' relations? |
 | OQ-007 | E-3c | Arnikan | — | answered | Zone visibility for annotation timelines |
 | OQ-008 | E-3d | Arnikan | — | answered | Annotation label lists that drop the first-placement tag |
@@ -437,13 +438,15 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 
 ### OQ-074 Does the `charging_sound` event count as evidence for charging?
 - **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Sanjeevan, Arnikan ·
-  **Raised:** 2026-11-24 · **Status:** open
+  **Raised:** 2026-11-24 · **Status:** answered
+- **Answered:** 2026-12-12 → **D-139**: the charging tone is its own compulsory step (TONE), after
+  "Charging" and before the gel phase, reported by a new rule A11 "Charging tone" (P-049); A9 stays the
+  spoken word. A11 passes on a tone before the shock and never fails while the shock is on the screen.
 - **Question:** Sanjeevan's audio branch detects the defibrillator's charging sound. Does that sound
   count as the charging step, or only the spoken command?
-- **Affects:** the charging step (D-127); the vocabulary (`charging_sound` is listed as unused).
-- **Interim behaviour:** not a step yet. Sanjeevan is building the charging-sound classifier; the step, its
-  event and any rule are added after it exists (D-133). Only the spoken command (`charging_command`) is a
-  step meanwhile (A9, D-134).
+- **Affects:** the charging step (D-127); the vocabulary (`charging_sound` was listed as unused; now mapped).
+- **Interim behaviour (until 2026-12-12):** not a step. Only the spoken command (`charging_command`) was a
+  step (A9, D-134).
 ### OQ-075 Is the shock command (A5) required, and where does it go?
 - **Old no.:** new (2026-11-24) · **Owner:** supervisor · **Also involves:** Arnikan · **Raised:**
   2026-11-24 · **Status:** answered
@@ -648,6 +651,28 @@ Questions the supervisor owns, then questions owned by others that have a clinic
 - **Affects:** every audio rule; the observations adapter (P-048).
 - **Interim behaviour:** a null confidence gets the placeholder 1.0, marked `confidence_kind:
   not_reported` (configs/rule_engine/observations_adapter.yaml).
+
+### OQ-081 The charging-tone classifier's output for A11: every run, a score, audibility
+- **Old no.:** new (2026-12-12) · **Owner:** Sanjeevan · **Also involves:** Ananth, Arnikan · **Raised:**
+  2026-12-12 · **Status:** open
+- **Question:** `tone_detect_V1` gives, per file, YES/NO and the start and end of the **first** run of
+  the tone, with no score. For A11 (D-139), can it give:
+  1. **every run** of the tone with its start and end, not only the first (a false early run, as in the
+     pilot's GT04 and P38 cases, would otherwise hide the true tone);
+  2. **a score per run** (for example the band contrast in dB above the 8 dB threshold), so a weak
+     detection can be set aside (D-010) instead of the placeholder confidence 1.0;
+  3. **where the audio was clear enough to hear the tone** (or where it was masked), so a missed tone can
+     be told apart from a tone that wasn't there (D-122);
+  4. the cause of the pilot's one miss (P26), and results beyond LS audio;
+  5. each run as an event `charging_sound` (audio) in the ARTS Master JSON, with `source: tone_detect_v1`.
+- **Why it matters:** a Pass needs only one tone before the shock, and the pilot's timing (start error
+  0.03 s median, 0.56 s at worst) is good enough for it. A Fail for a missing tone would need the tone to
+  be reliably found whenever it sounded; with one miss in 56 files and no score, A11 never fails while
+  the shock is on the screen.
+- **Affects:** A11 (P-049); the observations adapter (P-048).
+- **Interim behaviour:** A11 uses any `charging_sound` event; a null confidence is a placeholder
+  (`not_reported`, OQ-080). Without a shock time, a missing tone with the audio stated clear throughout
+  fails `missing`.
 
 ## For the team
 

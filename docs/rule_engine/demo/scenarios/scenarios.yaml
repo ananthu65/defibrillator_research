@@ -90,13 +90,15 @@ scenarios:
       clear, continue, charging, "applying gel", stop, then start after the shock) and clear audio
       throughout. Every built rule passes, video and audio; A7 checks the commands' order. The overall
       result is Incomplete only because some time limits are not set yet. A8 (OQ-076) and S1 (OQ-064) are
-      held back; A9 and A10 ("charging", "applying gel") pass.
+      held back; A9 and A10 ("charging", "applying gel") pass, and A11 passes on the defibrillator's charging
+      tone, heard after "charging" (D-139).
     expected:
       overall: incomplete
       rules: {R2: [pass_direct, null], R3: [pass_direct, null],
               R4: [pass_direct, null], R5: [pass_direct, null], R6: [pass_direct, null],
               A1: [pass_direct, null], A2: [pass_direct, null], A3: [pass_direct, null], A4: [pass_direct, null],
-              R7: [pass_direct, null], A6: [pass_direct, null], A7: [pass_direct, null]}
+              R7: [pass_direct, null], A6: [pass_direct, null], A7: [pass_direct, null], A9: [pass_direct, null],
+              A10: [pass_direct, null], A11: [pass_direct, null]}
 
   - id: stand_clear_out_of_order
     file: 08_stand_clear_out_of_order.json
@@ -110,7 +112,7 @@ scenarios:
       rules: {R2: [pass_direct, null], R3: [pass_direct, null],
               R4: [pass_direct, null], R5: [pass_direct, null], R6: [pass_direct, null],
               A1: [pass_direct, null], A2: [pass_direct, null], A3: [pass_direct, null], A4: [pass_direct, null],
-              A7: [fail, wrong_order]}
+              A7: [fail, wrong_order], A11: [pass_direct, null]}
 
   - id: restart_near_the_shock
     file: 09_restart_near_the_shock.json
@@ -126,7 +128,21 @@ scenarios:
       rules: {R2: [pass_direct, null], R3: [pass_direct, null],
               R4: [pass_direct, null], R5: [pass_direct, null], R6: [pass_direct, null],
               A1: [pass_direct, null], A2: [pass_direct, null], A3: [pass_direct, null], A4: [pass_direct, null],
-              R7: [unable_to_verify, null], A6: [unable_to_verify, null]}
+              R7: [unable_to_verify, null], A6: [unable_to_verify, null], A11: [pass_direct, null]}
+
+  - id: charging_tone_not_detected
+    file: 10_charging_tone_not_detected.json
+    config: demo
+    title: The charging tone not detected, although the shock is on the screen
+    shows: >-
+      Scenario 7 without the defibrillator's charging tone, with clear audio. The shock on the screen proves
+      the defibrillator was charged, so the missing tone is a gap in the detection, not the learner's
+      mistake: A11 is Unable to Verify, flagged contradictory, never a Fail (D-139). Everything else is
+      unchanged.
+    expected:
+      overall: incomplete
+      rules: {R5: [pass_direct, null], A9: [pass_direct, null], A7: [pass_direct, null],
+              A11: [unable_to_verify, null]}
 
   - id: pending_rules
     file: 01_correct_procedure.json
