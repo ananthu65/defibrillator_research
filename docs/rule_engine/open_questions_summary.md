@@ -1,11 +1,11 @@
 # Rule engine: open questions in one table
 
-**For:** the medical supervisor, Sanjeevan, Ananth and the team · **Date:** 2026-12-11 · **Source:**
+**For:** the medical supervisor, Sanjeevan, Ananth and the team · **Date:** 2026-12-12 · **Source:**
 the register [open_questions.md](open_questions.md), which has each question's full history.
 
 Every **open** question, grouped by who must answer it. "Meanwhile" is what the rule engine does until
-the answer comes; nothing waits on an answer to run. Rule IDs: R1–R8 are the video rules, A1–A8 the
-audio (spoken command) rules, R7/A6 one check reported under two IDs, S1 the procedure order. Decisions
+the answer comes; nothing waits on an answer to run. Rule IDs: R1–R8 are the video rules, A1–A11 the
+audio rules (A11 the charging tone), R7/A6 one check reported under two IDs, S1 the procedure order. Decisions
 are D-, pathways (decision points) P-. Answered questions are listed at the end.
 
 ## For the medical supervisor
@@ -26,7 +26,6 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 | OQ-062 | Is the complete order of the audio and video steps confirmed? | S1, A7 and every order relation follow it | The lecturer's interim order (D-127), marked NOT clinically approved; unknown pairs are not checked | S1, A7, every order relation |
 | OQ-063 | Which steps, if any, may swap? | A swap allowed by you must not fail a learner | None, except the gel and "applying gel" (said together) | S1, A7 |
 | OQ-064 | Is the procedure order (S1) its own checklist item? | Decides whether S1 appears in the evaluator checklist | S1 is built (Increment 27, P-046), pending, and held back in the demo | S1, the checklist |
-| OQ-074 | Is the defibrillator's charging sound (GT step 5) a step, and evidence for charging? | The GT document lists it after "Charging" | Not a step yet: Sanjeevan is building the classifier; the step and any rule are added after (D-133) | the charging step |
 | OQ-076 | Is the pre-shock pause (A8) stop → start, or stop → shock? | On a lecturer-like timeline stop → start is 6–8 s (Fail), stop → shock 3–4 s (Pass) | Stop → start (the approved definition, D-016); A8 held back in the demo; a change is one config value | A8 |
 | OQ-077 | Must oxygen away, stand clear and continue be in exactly this order? | Another correct order (for example "continue" first) would otherwise fail | Strict; a swap would be a config change (an interchangeable group) | A7, S1 |
 
@@ -36,6 +35,7 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 |---|---|---|---|---|
 | OQ-009 | When will the missing command events come: "Stop", "Charging" and "Applying gel" (now compulsory, D-134), and a separate start command (with word timestamps)? | Without them A4, A8, A9 and A10 can't judge real recordings; without a separate start and word times, a restart said at the shock stays unresolved (top priority) | Placeholder names are ready; "resume" is resolved by its position relative to the shock (P-011) | A2, A4, A8, A9, A10, R7/A6, A7 |
 | OQ-068 | What signal and format will give the clear-audio intervals? | A missing or misplaced command can fail only where the audio was clear (D-122, D-128) (top priority) | Without them a missing command is Unable to Verify, never Fail | every missing-command and audio wrong-place result |
+| OQ-081 | Can the charging-tone classifier report every run of the tone (not only the first), a score per run, and where the audio was clear enough to hear it? | A11 passes on any tone before the shock; a missed or false early tone, or no score, can't be told from a real absence | A11 never fails while the shock is on the screen; a null confidence is a placeholder | A11 |
 | OQ-080 | Can the audio commands in the ARTS Master JSON carry a confidence instead of null? | A low-confidence command is set aside and never fails a learner; with no confidence that check can't work | Null gets the placeholder 1.0, marked `confidence_kind: not_reported` | every audio rule |
 | OQ-066 | Is non-standard phrasing matched strictly or leniently? | Lenient matching finds more commands but risks false ones | Strict (approved phrases only) | the command events; A1–A8, R7/A6 |
 | OQ-045 | Do you confirm the output contract's versioning rule? | The feedback module reads the report | D-070 is applied as written, interim | the report (P-027), the feedback module |
@@ -70,6 +70,7 @@ are D-, pathways (decision points) P-. Answered questions are listed at the end.
 
 | ID | Question | Answer | Decision |
 |---|---|---|---|
+| OQ-074 | Is the defibrillator's charging tone a step, and evidence for charging? | Yes: its own compulsory step, rule A11 (A9 stays the spoken word) | D-139 |
 | OQ-075 | Is the shock command (A5) required? | No: the GT procedure has no spoken shock command; A5 removed | D-135 |
 | OQ-073 | Is the spoken "applying gel" compulsory? | Yes: rule A10 | D-134 |
 | OQ-072 | Is the spoken "charging" compulsory? | Yes: rule A9 | D-134 |

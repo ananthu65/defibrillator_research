@@ -58,9 +58,10 @@ class RepositoryVocabulary(unittest.TestCase):
                          ("continue_compressions_command", "start_compressions_command"))
 
     def test_command_names_follow_the_proposal_and_are_provisional(self):
-        commands = sorted(n for n, e in self.vocabulary.events.items() if e.modality == "audio")
-        self.assertEqual(commands, sorted(COMMANDS))
-        self.assertEqual(self.vocabulary.provisional_events, sorted(COMMANDS))
+        # The audio events are the commands plus the defibrillator's charging tone (A11, D-139), all provisional.
+        audio = sorted(n for n, e in self.vocabulary.events.items() if e.modality == "audio")
+        self.assertEqual(audio, sorted(COMMANDS + ["charging_sound"]))
+        self.assertEqual(self.vocabulary.provisional_events, sorted(COMMANDS + ["charging_sound"]))
 
     def test_placeholders_are_listed_until_real_names_arrive(self):
         # The annotation placement labels are no longer placeholders: the exporter derives them (D-081).
@@ -88,7 +89,7 @@ class RepositoryVocabulary(unittest.TestCase):
             (ROOT / "tests/fixtures/sample_timeline.json").read_text())]
         result = self.vocabulary.map_events(events)
         self.assertEqual(result.unknown, [])
-        self.assertEqual({i.label for i in result.unused}, {"object_visible:paddle_sternal", "charging_sound"})
+        self.assertEqual({i.label for i in result.unused}, {"object_visible:paddle_sternal"})   # charging_sound: A11
 
 
 class Mapping(unittest.TestCase):

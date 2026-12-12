@@ -87,6 +87,7 @@ in plain words is in [rules_status.md](rules_status.md).
 | A7 Command order | The commands heard in the expected order (its audio relations) | `wrong_order` |
 | A8 Pre-shock pause | Stop to restart within 5 s (approved); the end event is a setting (OQ-076) | `pre_shock_pause` |
 | A9 "Charging", A10 "Applying gel" | Said before the shock; compulsory since the GT procedure document (D-134) | `after_shock`, `missing` |
+| A11 "Charging tone" | The defibrillator's charging tone (Sanjeevan's classifier) before the shock; never a Fail while the shock is on the screen, since the shock shows the device was charged (D-139) | `missing` (only without a shock time) |
 
 **Procedure order**
 | Rule | Checks | Fails with |
@@ -133,11 +134,9 @@ Each question shows what the system does until it is answered. Details:
 - **OQ-063:** which steps, if any, may swap? *Until then:* none, except the gel and "applying gel"
   (said while the gel is applied, D-127).
 - **OQ-077:** must oxygen away, stand clear and continue be in exactly this order? *Until then:* strict.
-- **OQ-074:** the defibrillator's charging sound (GT step 5): a step, and evidence for charging? *Until
-  then:* not a step; Sanjeevan is building its classifier, and it is added after (D-133).
 - *Answered from the GT procedure document (2026-12-11):* the shock command is not part of the procedure
   (OQ-075, D-135: A5 removed); "charging" and "applying gel" are compulsory (OQ-072, OQ-073, D-134: A9,
-  A10).
+  A10). *2026-12-12:* the defibrillator's charging tone is a compulsory step, rule A11 (OQ-074, D-139).
 
 **Time limits and repeats**
 - **OQ-016:** the missing time limits: the two gel applications (R1), shock → removal (R6),

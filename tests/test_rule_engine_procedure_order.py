@@ -110,8 +110,11 @@ class S1OwnsOnlyUnimpliedRelations(unittest.TestCase):
     """D-126 (OQ-071, option B): S1 owns only relations not implied by any other relation, so each mistake is
     judged by exactly one rule. An implied relation has no owner; it is judged through the relations implying it."""
 
-    def test_s1_keeps_five_relations(self):
-        self.assertEqual(owned("S1"), {("CHARGE", "R1"), ("R1", "A4"), ("A4", "R2A"), ("R2B", "R3"), ("R6", "R7")})
+    def test_s1_keeps_seven_relations(self):
+        # D-139: the charging tone sits between "Charging" and the gel phase, outside A7's audio scope, so S1 owns
+        # CHARGE -> TONE -> R1 (and TONE -> GELCMD) instead of CHARGE -> R1
+        self.assertEqual(owned("S1"), {("CHARGE", "TONE"), ("TONE", "R1"), ("TONE", "GELCMD"), ("R1", "A4"),
+                                       ("A4", "R2A"), ("R2B", "R3"), ("R6", "R7")})
 
     def test_no_s1_relation_has_an_intermediate_step(self):
         pairs = {(r.before, r.after) for r in ORDER.relations}

@@ -577,6 +577,35 @@ decision points (P) in [decision_flow.yaml](decision_flow.yaml) and [pathways.md
     `coverage.<audio stream>.clear_ranges_s`.
 - **Affects:** P-048; `rules/run.py`; upstream_requirements.md.
 
+### D-139 The defibrillator's charging tone is a compulsory step: rule A11
+- **Date / by / status:** 2026-12-12 · Arnikan · approved, from the GT procedure document (step 5) and
+  Sanjeevan's charging-tone classifier (`tone_detect_V1`). **Answers OQ-074.**
+- **Decision:** the charging tone is its own step, **TONE** (event `charging_sound`, provisional), after
+  "Charging" and before the gel phase. A new rule, **A11 "Charging tone"**, reports it (P-049); A9 stays the
+  spoken word. A11 owns TONE → R5 (the tone before the shock on the screen); its place among the other
+  steps is S1's.
+  - **Pass:** a tone not certainly after the shock (any one occurrence; no time limit exists for it).
+  - **Never a Fail when the shock is on the screen:** a shock shows the defibrillator was charged, so a
+    tone not detected before it is a gap in the detection. Unable to Verify: `low_confidence_evidence`
+    (D-010); `contradictory` (D-129) for a tone only after the shock, or no tone although the audio was
+    stated clear up to the shock; otherwise "audio not clear throughout".
+  - **Without a shock time** (D-121): Not evaluable because of R5, except a Fail `missing` when no tone
+    was detected and the audio was stated clear throughout the recording (the defibrillator was never
+    charged: the rule's own evidence, D-004, D-122).
+  - **Not a spoken command:** the step has `scoped: false` in `procedure_order.yaml`, so A7's audio scope
+    (the spoken commands) does not claim its relations; S1 owns CHARGE → TONE, TONE → R1 and
+    TONE → GELCMD (D-123, D-131). A new optional step key, `scoped` (default true), carries this.
+- **Reason:** the GT procedure lists the tone after "Charging"; it is the audible proof the device charged.
+  The classifier (V1 pilot, LS audio only) found the tone in 55 of 55 tone files, with a start error of
+  0.03 s median and 0.56 s at worst, which supports a Pass and its timing. It gives no confidence score,
+  reports only the first run of the tone, missed one file and gave one false YES on a clip, so a missed
+  tone is not enough for a Fail while the shock is on the screen.
+- **Limits:** a null confidence is a placeholder (`not_reported`, D-137, OQ-080); only the first tone is
+  reported, so a false early run hides a later true one (OQ-081).
+- **IDs:** A11 is provisional (OQ-015). Approved in the demo config; pending in `rules.yaml`.
+- **Affects:** A11 (new), P-049; `rules/procedure.py` (`scoped`); `procedure_order.yaml`; S1; the
+  vocabulary (`charging_sound` mapped); the rule count (18 → 19).
+
 ## Rule definitions
 
 ### D-018 Gel: applied twice within the approved period; order versus placement not checked

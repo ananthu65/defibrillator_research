@@ -174,7 +174,7 @@ class Catalogue(unittest.TestCase):
     def test_s1_owns_no_relation_another_rule_owns(self):
         order = S1_ONLY.procedure_order
         self.assertEqual({r.owner for r in order.relations} - {None, "S1"},
-                         {"R1", "R2", "R3", "R4", "R6", "A1", "A2", "A3", "A4", "A9", "A10", "R7", "A7"})
+                         {"R1", "R2", "R3", "R4", "R6", "A1", "A2", "A3", "A4", "A9", "A10", "A11", "R7", "A7"})
 
 
 if __name__ == "__main__":

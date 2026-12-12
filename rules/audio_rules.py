@@ -9,6 +9,7 @@ from rules import checks, order_check
 from rules.coverage import COVERED, LOW_CONFIDENCE_FLAG
 from rules.outcome import failed, not_evaluable, passed, unable
 from rules.registry import rule
+from rules.video_rules import CONTRADICTORY   # A11 (D-139), with R3/R4's meaning (D-129)
 
 SHOCK = "shock_delivered_on_screen"
 OXYGEN_AWAY, STAND_CLEAR = "oxygen_away_command", "stand_clear_command"
@@ -157,6 +158,84 @@ def _without_shock(ctx, rule_id, event_name, what, commands, shock):
                       "(D-122); no shock time is needed to judge this (D-121)", uses=(found,))
     return checks.partly_evaluable(rule_id, shock, "R5", f"{what} not heard, and the audio was not clear throughout "
                                    f"({found.coverage.status}), so whether it was said is unknown too", uses=(found,))
+
+
+# ---- A11: the defibrillator's charging tone (GT step 5, D-139) -----------------------------------------
+
+CHARGING_TONE = "charging_sound"
+
+
+@rule("A11", requires=(CHARGING_TONE, SHOCK), description="The defibrillator's charging tone before the shock")
+def charging_tone(ctx, definition, results):
+    """A11 (P-049): the defibrillator's charging tone heard before the shock on the screen (the GT procedure,
+    step 5; D-139). The tone comes from Sanjeevan's charging-tone classifier (event charging_sound), not from
+    speech. A11 owns "tone before the shock" (TONE -> R5); the tone's place after "Charging" and before the gel
+    phase is S1's: it is not a spoken command, so it is outside A7's audio scope (`scoped: false`).
+
+    With a shock time (the screen only, D-093):
+    1. A tone not certainly after the shock -> Pass. Any one occurrence in the right place counts; no time
+       limit exists for it.
+    2. Otherwise **never a Fail**: the shock on the screen shows the defibrillator was charged before it, so a
+       tone not detected there is a gap in the detection, not the learner's mistake. Unable to Verify:
+       - a low-confidence tone before the shock: `low_confidence_evidence` (D-010);
+       - a tone only after the shock, or no tone although the audio was clear from the start to the shock:
+         the evidence contradicts the shock, `contradictory` (D-129);
+       - else no tone and the audio not clear throughout.
+    Without a shock time (D-121):
+    3. A tone heard -> Not evaluable because of R5, naming it.
+    4. No tone while the audio was clear throughout the recording -> Fail `missing` (not charged, and no shock),
+       on the rule's own evidence; otherwise Not evaluable because of R5.
+    """
+    tones = ctx.named(CHARGING_TONE)
+    shock = ctx.shock
+    if not shock.present:
+        return _tone_without_shock(ctx, tones, shock)
+    screen = _screen(ctx)
+    valid = [t for t in tones if checks.relation_between(ctx, t, screen) != checks.AFTER]
+    if valid:
+        tone = valid[0]
+        when = ("before" if checks.relation_between(ctx, tone, screen) == checks.BEFORE
+                else "at (within the tolerance of)")
+        return passed("A11", f"the charging tone heard at {tone.start:g} s, {when} the shock on the screen at "
+                      f"{shock.time:g} s", (tone.event_id, shock.event_id), uses=(shock,),
+                      timestamps={CHARGING_TONE: tone.start, SHOCK: shock.time})
+    found = ctx.missing(CHARGING_TONE, (0.0, shock.time))
+    charged = f"the shock on the screen at {shock.time:g} s shows the defibrillator was charged"
+    if LOW_CONFIDENCE_FLAG in found.flags:
+        return unable("A11", f"no confident charging tone before the shock, but one may have been detected with low "
+                      f"confidence; {charged}", evidence=found.low_confidence_event_ids, uses=(shock, found))
+    if tones:
+        late = tones[0]
+        return unable("A11", f"the charging tone detected only at {late.start:g} s, after the shock; {charged} "
+                      "before it, so the evidence contradicts itself: the tone before the shock was missed, never a "
+                      "Fail (D-139)", evidence=(late.event_id, shock.event_id), uses=(shock, found),
+                      flags=(CONTRADICTORY,), timestamps={CHARGING_TONE: late.start, SHOCK: shock.time})
+    if found.outcome == "fail":
+        return unable("A11", f"no charging tone detected before the shock, although the audio was clear throughout; "
+                      f"{charged}, so the evidence contradicts itself: never a Fail (D-139)",
+                      evidence=(shock.event_id,), uses=(shock, found), flags=(CONTRADICTORY,))
+    return unable("A11", f"no charging tone detected before the shock, and the audio was not clear throughout "
+                  f"({found.coverage.status}: {found.coverage.basis}); {charged}", evidence=(shock.event_id,),
+                  uses=(shock, found))
+
+
+def _tone_without_shock(ctx, tones, shock):
+    """D-121: "before the shock" can't be judged without a shock time; whether the tone was heard still is."""
+    if tones:
+        tone = tones[0]
+        return checks.partly_evaluable("A11", shock, "R5", f"the charging tone heard at {tone.start:g} s; whether before "
+                                       "the shock can't be judged", evidence=(tone.event_id,),
+                                       timestamps={CHARGING_TONE: tone.start})
+    found = ctx.missing(CHARGING_TONE)
+    if found.outcome == "fail":
+        return failed("A11", "missing", "no charging tone in the recording, although the audio was clear throughout "
+                      "(D-122): the defibrillator was not charged; no shock time is needed to judge this (D-121)",
+                      uses=(found,))
+    reason = ("a tone may have been detected with low confidence" if LOW_CONFIDENCE_FLAG in found.flags else
+              f"the audio was not clear throughout ({found.coverage.status})")
+    return checks.partly_evaluable("A11", shock, "R5", f"no charging tone detected, and {reason}, so whether the "
+                                   "defibrillator was charged is unknown too", evidence=found.low_confidence_event_ids,
+                                   uses=(found,))
 
 
 # ---- A2, A4: continue compressions, then stop --------------------------------------------------------

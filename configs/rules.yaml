@@ -75,6 +75,10 @@ rules:
   # before the shock, as A1 and A3. No time limit exists for them.
   - {id: A9, title: Charging, status: pending, implementation: null, parameters: {}}
   - {id: A10, title: Applying gel, status: pending, implementation: null, parameters: {}}
+  # A11: the defibrillator's charging tone (GT step 5), from Sanjeevan's charging-tone classifier (D-139). Heard
+  # before the shock; never a Fail when the shock is on the screen (the shock proves the charge). Its place after
+  # "Charging" and before the gel phase is S1's. No time limit exists for it.
+  - {id: A11, title: Charging tone, status: pending, implementation: null, parameters: {}}
   # S1: the procedure order on the relations no other rule owns, derived per recording from the observed
   # steps (D-126, OQ-078). Built in Increment 27; pending: whether it is its own checklist item is open (OQ-064).
   - {id: S1, title: Procedure order, status: pending, implementation: null, parameters: {}}

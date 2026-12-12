@@ -99,6 +99,20 @@
       "event_id": "a04_charging"
     },
     {
+      "event_name": "charging_sound",
+      "start": 2.3,
+      "end": 2.9,
+      "source": "audio",
+      "confidence": 1.0,
+      "evidence_type": "direct",
+      "metadata": {
+        "model_id": "tone_detect_v1",
+        "confidence_kind": "not_reported"
+      },
+      "camera_angle": null,
+      "event_id": "a04b_charging_tone"
+    },
+    {
       "event_name": "apical_gel_applied",
       "start": 3.0,
       "end": 3.0,

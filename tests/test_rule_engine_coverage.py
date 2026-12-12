@@ -310,7 +310,8 @@ class RepositoryPolicy(unittest.TestCase):
                                           "audio": ("oxygen_away_command", "continue_compressions_command",
                                                     "stand_clear_command", "stop_compressions_command",
                                                     "shock_command", "start_compressions_command",
-                                                    "charging_command", "gel_announcement_command")})   # D-122, D-127
+                                                    "charging_command", "gel_announcement_command",
+                                                    "charging_sound")})   # D-122, D-127; the tone: D-139
         self.assertEqual(engine.stated_only_regions, ("audio",))
         self.assertEqual(engine.value("cross_modal_tolerance_seconds"), 1.0)
         self.assertTrue(engine.settings["cross_modal_tolerance_seconds"].placeholder)

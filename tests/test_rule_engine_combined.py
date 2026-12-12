@@ -37,12 +37,14 @@ WITH_A8 = config(held=())
 
 AUDIO = {"A1": "oxygen_away_command", "A3": "stand_clear_command", "A2": "continue_compressions_command",
          "CHARGE": "charging_command", "GELCMD": "gel_announcement_command", "A4": "stop_compressions_command",
-         "START": "start_compressions_command", "RESUME": "resume_compressions_command"}
+         "START": "start_compressions_command", "RESUME": "resume_compressions_command",
+         "TONE": "charging_sound"}   # the defibrillator's charging tone (GT step 5; A11, D-139)
+LENGTH = {"TONE": 0.8}   # the tone's own duration; a command carries its 1 s Whisper segment
 VIDEO = {"GEL": "Gel applied", "GEL2": "Gel applied", "TAKE1": "first_paddle_taken",
          "PLACE": "first_paddle_firmly_on_the_chest", "APICAL": "apical_paddle_placed", "TAKE2": "second_paddle_taken",
          "STERNAL": "sternal_paddle_placed", "FIRM": "paddles_firmly_on_chest", "PRESS": "both_paddle_buttons_pressed",
          "SHOCK": "shock_delivered_on_screen", "REMOVE": "paddles_removed_after_shock"}
-LECTURER = {"A1": 2, "A3": 4, "A2": 6, "CHARGE": 8, "GEL": 10, "GEL2": 11.5, "GELCMD": 10, "A4": 13, "TAKE1": 15,
+LECTURER = {"A1": 2, "A3": 4, "A2": 6, "CHARGE": 8, "TONE": 9.05, "GEL": 10, "GEL2": 11.5, "GELCMD": 10, "A4": 13, "TAKE1": 15,
             "PLACE": 16, "APICAL": 16, "TAKE2": 17, "STERNAL": 17.5, "FIRM": 18, "PRESS": 19, "SHOCK": 20,
             "REMOVE": 21, "START": 23}
 
@@ -50,7 +52,7 @@ LECTURER = {"A1": 2, "A3": 4, "A2": 6, "CHARGE": 8, "GEL": 10, "GEL2": 11.5, "GE
 def event(key, t, end=None, confidence=0.9, event_id=None):
     name = key.split("#")[0]
     if name in AUDIO:
-        return Event(AUDIO[name], t, end if end is not None else t + 1.0, "audio", confidence,
+        return Event(AUDIO[name], t, end if end is not None else t + LENGTH.get(name, 1.0), "audio", confidence,
                      event_id=event_id or key, metadata={"text": "x", "confidence_kind": "asr_proxy"})
     return Event(VIDEO[name], t, t, "annotation", 1.0 if confidence == 0.9 else confidence, event_id=event_id or key,
                  camera_angle="LS")
@@ -96,7 +98,8 @@ class Matrix(unittest.TestCase):
         result = run(timeline())
         self.assertFails(result, ())
         self.assertEqual(result.overall.result, "incomplete")   # timing not checked (unset limits), never a Fail
-        for rule_id in ("R1", "R2", "R8", "R3", "R4", "R5", "R6", "A1", "A2", "A3", "A4", "R7", "A6", "A7", "S1"):
+        for rule_id in ("R1", "R2", "R8", "R3", "R4", "R5", "R6", "A1", "A2", "A3", "A4", "R7", "A6", "A7", "A9", "A10",
+                        "A11", "S1"):
             self.assertEqual(result.outcome(rule_id).kind, "pass_direct", rule_id)
 
     # 2
@@ -204,7 +207,9 @@ class Matrix(unittest.TestCase):
         self.assertEqual((a8.kind, a8.flags), ("unable_to_verify", ("timing_uncertain",)))
 
     # 13: the cross-modal OQ-078 case
-    BRIDGE = dict(CHARGE=16.5, GEL=None, GEL2=None, GELCMD=None, A4=None)   # charging after the first take (15 s)
+    # charging after the first take (15 s); the tone not detected, so these scenarios stay about the spoken word
+    # (A11 never fails with the shock on the screen, D-139)
+    BRIDGE = dict(CHARGE=16.5, TONE=None, GEL=None, GEL2=None, GELCMD=None, A4=None)
 
     def test_13_stop_missing_charging_after_the_first_take(self):
         """The audio clear, no stop and no "applying gel": A4 and A10 fail missing (each its own mistake); S1 judges
@@ -246,6 +251,32 @@ class Matrix(unittest.TestCase):
         self.assertFails(result, {"R1"})
         self.assertEqual(result.outcome("R1").failure_code, "after_placement")
         self.assertIn("reported by their own rule: R1", result.outcome("S1").reason)
+
+    # 15-17: the defibrillator's charging tone (GT step 5; A11, D-139)
+    def test_15_no_charging_tone_with_the_shock_on_screen_fails_nothing(self):
+        """The audio clear, the shock on the screen, no tone: the shock proves the charge, so the evidence
+        contradicts itself. A11 is Unable to Verify, never a Fail; S1 just doesn't see the tone."""
+        result = run(timeline(TONE=None))
+        self.assertFails(result, ())
+        self.assertEqual(result.outcome("A11").kind, "unable_to_verify")
+        self.assertIn("contradictory", result.outcome("A11").flags)
+
+    def test_16_the_tone_after_the_gel_phase_is_s1s(self):
+        """The tone after the gel phase (12.2 s), still before the stop and the shock: A11 passes (before the
+        shock); S1 owns "tone before the gel phase" (not A7: the tone is not a command) and fails, once."""
+        result = run(timeline(TONE=12.2))
+        self.assertFails(result, {"S1"})
+        self.assertEqual(result.outcome("A11").kind, "pass_direct")
+        self.assertEqual(result.outcome("A7").kind, "pass_direct")
+        self.assertIn("TONE (charging_sound at 12.2 s)", result.outcome("S1").reason)
+
+    def test_17_the_tone_only_after_the_shock_fails_nothing(self):
+        """The tone only after the shock (a recharge, or the first tone missed): A11 is Unable to Verify,
+        contradictory; S1 leaves the misplaced tone to A11, which owns tone -> shock. No rule fails."""
+        result = run(timeline(TONE=24.5))
+        self.assertFails(result, ())
+        self.assertEqual(result.outcome("A11").kind, "unable_to_verify")
+        self.assertIn("contradictory", result.outcome("A11").flags)
 
 
 if __name__ == "__main__":

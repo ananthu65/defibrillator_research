@@ -28,10 +28,10 @@ class Mapping(unittest.TestCase):
         self.assertEqual(prepared.events[0].metadata["source_label"], "Gel applied")
 
     def test_unknown_unused_and_unresolved_labels_are_reported_not_dropped(self):
-        prepared = prepare_timeline([event("gel applied", 1), event("charging_sound", 2, "audio", 0.9),
+        prepared = prepare_timeline([event("gel applied", 1), event("object_visible:paddle_sternal", 2, "video", 0.9),
                                      event("resume_compressions_command", 3, "audio", 0.9)], CONFIG)
         self.assertEqual([i.label for i in prepared.unknown_labels], ["gel applied"])
-        self.assertEqual([i.label for i in prepared.unused_labels], ["charging_sound"])
+        self.assertEqual([i.label for i in prepared.unused_labels], ["object_visible:paddle_sternal"])   # D-139: charging_sound is A11's
         self.assertEqual([i.label for i in prepared.unresolved_labels], ["resume_compressions_command"])
         self.assertEqual(len(prepared.events), 3)
 
